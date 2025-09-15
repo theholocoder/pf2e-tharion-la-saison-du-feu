@@ -9,9 +9,12 @@
   "authors": [
     {
       "name": "Lazybobcat",
+      "url": "https://github.com/lazybobcat",
+      "discord": "lazybobcat_",
       "flags": {}
     }
   ],
+  "readme": "README.md",
   "url": "https://github.com/lazybobcat/pf2e-tharion-la-saison-du-feu",
   "flags": {
     "canUpload": true

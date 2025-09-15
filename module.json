@@ -1,6 +1,7 @@
 {
   "id": "lazybobcat-pf2e-tharion-la-saison-du-feu",
   "title": "Lazybobcat - PF2e - Tharion, La saison du feu",
+  "description": "<i>Module contenant le contenu de la campagne Tharion, La saison du feu, pour Pathfinder 2e édition.</i>",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "13",
@@ -19,90 +20,102 @@
   "flags": {
     "canUpload": true
   },
+  "esmodules": [
+    "main.js"
+  ],
+  "media": [
+    {
+      "type": "setup",
+      "caption": "Tharion - La saison du feu",
+      "thumbnail": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
+      "loop": false,
+      "flags": {}
+    }
+  ],
   "packs": [
     {
       "name": "actors",
       "label": "Acteurs",
+      "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/actors",
       "type": "Actor",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
       "system": "pf2e",
-      "flags": {}
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "items",
       "label": "Objets",
+      "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/items",
       "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
       "system": "pf2e",
-      "flags": {}
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "journal-entries",
       "label": "Journaux",
+      "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/journal-entries",
       "type": "JournalEntry",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
       "system": "pf2e",
-      "flags": {}
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "macros",
       "label": "Macros",
+      "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/macros",
       "type": "Macro",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
       "system": "pf2e",
-      "flags": {}
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "playlists",
       "label": "Playlists",
+      "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/playlists",
       "type": "Playlist",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
       "system": "pf2e",
-      "flags": {}
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "tables",
       "label": "Tables aléatoires",
+      "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/tables",
       "type": "RollTable",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
       "system": "pf2e",
-      "flags": {}
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
     },
     {
       "name": "scenes",
       "label": "Scènes",
+      "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/scenes",
       "type": "Scene",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      },
       "system": "pf2e",
-      "flags": {}
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "relationships": {
@@ -120,6 +133,5 @@
         "compatibility": {}
       }
     ]
-  },
-  "description": ""
+  }
 }

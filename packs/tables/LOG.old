@@ -1,0 +1,7 @@
+2025/09/16-00:45:06.361 66bc Recovering log #19
+2025/09/16-00:45:06.370 66bc Delete type=0 #19
+2025/09/16-00:45:06.370 66bc Delete type=3 #16
+2025/09/16-00:50:09.928 6518 Level-0 table #25: started
+2025/09/16-00:50:09.928 6518 Level-0 table #25: 0 bytes OK
+2025/09/16-00:50:09.933 6518 Delete type=0 #23
+2025/09/16-00:50:09.953 6518 Manual compaction at level-0 from '!folders!6PbGv6eyxWca045A' @ 72057594037927935 : 1 .. '!tables.results!z1SaU4LBpxR8bwk5.vmGOy4p7Fic7iCEh' @ 0 : 0; will stop at (end)

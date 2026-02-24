@@ -1,7 +1,7 @@
 {
   "id": "lazybobcat-pf2e-tharion-la-saison-du-feu",
   "title": "Lazybobcat - PF2e - Tharion, La saison du feu",
-  "description": "<i>Module contenant le contenu de la campagne Tharion, La saison du feu, pour Pathfinder 2e édition.</i>",
+  "description": "<p><em>Module contenant le contenu de la campagne Tharion, La saison du feu, pour Pathfinder 2e édition.</em></p>",
   "version": "1.0.0",
   "compatibility": {
     "minimum": "13",
@@ -22,6 +22,11 @@
   },
   "esmodules": [
     "main.js"
+  ],
+  "styles": [
+    {
+      "src": "styles/journal.css"
+    }
   ],
   "media": [
     {
@@ -116,6 +121,17 @@
         "PLAYER": "LIMITED",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "sessions",
+      "label": "Sessions",
+      "path": "packs/sessions",
+      "type": "Adventure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e"
     }
   ],
   "relationships": {

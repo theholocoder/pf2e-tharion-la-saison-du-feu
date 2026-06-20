@@ -1,0 +1,85 @@
+{
+  "name": "Forgemestre Aldric Sommefer",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Aldric Sommefer est un nain trapu, à peine plus grand qu'un humanoïde de taille standard mais aussi large qu'une porte de grange. Son visage buriné est marqué par des années passées près des forges et dans les mines. Une barbe grise et hirsute, tressée de petits anneaux de métal, encadrée des yeux vifs qui brillent d'une intensité presque dérangeante quand il parle de minerai ou d'alliages.</p><p>Il porte une armure de cuir épais, renforcée par des plaques de métal sombre aux épaules — les couleurs et l'emblème de la République de Thaldris. À sa ceinture, tout un arsenal d'outils de forgeron et de prospecteur : marteaux, pinces, un sample de minerai qu'il examine sans cesse. Ses mains sont calleuses, tachées de suie et de métal, mais précises dans leurs gestes.</p><p>Il avance d'un pas assuré, presque militaire, et sa voix est grave, directe. Il ne perd pas de temps en politesses inutiles. Quand il parle, c'est pour poser des questions techniques ou donner son avis, souvent tranché.</p><h2>Informations</h2><p>TODO</p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>nain</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.YmFXJxNHGghrugRI"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.Ii7vjNJSkPUDPQJO"
+        ],
+        "notes": "<h2>Interactions possibles :</h2><ul><li><p>Aldric peut servir de source d'information sur le minerai de fer sombre et ses propriétés</p></li><li><p>Il peut négocier avec les PJ pour une part du profit de l'exploitation future</p></li><li><p>Il peut demander une escorte armée pour explorer les zones plus profondes de la grotte</p></li><li><p>Il peut offrir son expertise technique</p></li></ul><h2>Informations détenues :</h2><ul><li><p>Les propriétés techniques du minerai : résistance, malléabilité, potentiel pour la forge d'armes ou armures</p></li><li><p>Le fait que le Fer conserve des \"écho mémoriels\" — un phénomène qu'il ne comprend pas encore</p></li></ul><h2>Objectifs de l'équipe de prospection :</h2><ul><li><p>Évaluer l'étendue du gisement et confirmer les réserves exploitables</p></li><li><p>Identifier les zones les plus sûres pour implanter les premiers chantiers</p></li><li><p>Prélever des échantillons représentatifs pour analyse approfondie à Port-Lointain</p></li><li><p>Cartographier les réseaux de grottes accessibles</p></li><li><p>Estimer les besoins en main-d'œuvre et en infrastructure</p></li></ul><h2>Plan d'établissement de la mine :</h2><ul><li><p>Phase 1 (court terme) : Installation de campements temporaires, creusement de galeries de reconnaissance</p></li><li><p>Phase 2 (moyen terme) : Construction de structures permanentes, installation de systèmes d'aération et d'éclairage</p></li><li><p>Phase 3 (long terme) : Exploitation à grande échelle</p></li></ul>",
+        "tagMode": false
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/aldric-sommefer.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Forgemestre Aldric Sommefer</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "dnmiCp1U3vCdv6Y2",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463914,
+        "modifiedTime": 1781952463914
+      },
+      "_key": "!journal.pages!eMRLoY2B2KZhyhE6.dnmiCp1U3vCdv6Y2"
+    }
+  ],
+  "_id": "eMRLoY2B2KZhyhE6",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 700000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463914,
+    "modifiedTime": 1781952463914,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!eMRLoY2B2KZhyhE6"
+}

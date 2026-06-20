@@ -1,0 +1,90 @@
+{
+  "name": "Korvax Oeil-de-fer",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": "Actor.dHG4NBU06Dmm5Tb1",
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><h2>Description</h2><p>Korvax est un nain trapu d’1,35 m, bâti comme un bloc de granit. Sa barbe noire et grise, épaisse et longue, est tressée avec soin et ornée d’anneaux d’acier gravés de runes de précision – un signe d’honneur chez les nains thaldrisiens. Ses yeux gris acier, perçants sous d’épais sourcils broussailleux, semblent toujours scruter l’horizon, même au repos.</p><p>Il porte un manteau thaldrisien renforcé de plaques métalliques rivetées, usé par les campagnes mais entretenu avec soin, et une cicatrice pâle barre son front : souvenir d’un éclat de roche projeté lors d’un tir raté dans sa jeunesse, quand il apprenait encore à dompter le recul d’une arquebuse.</p><p>À son cou pend un pendentif singulier : une balle fondue, déformée par l’impact de son tir légendaire. Il la touche parfois du bout des doigts, comme pour se rappeler qu’un seul projectile bien placé peut changer le cours d’une bataille… ou d’une expédition.</p><h2>Missions effectuées</h2><ul><li><p>05/02 - Port-Lointain</p></li><li><p>19/02 - Les ruines du nord</p></li><li><p>15/03 - Une grotte au sud-est</p></li></ul></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.Ii7vjNJSkPUDPQJO",
+          "JournalEntry.4K4hSLMVfuGnpzui",
+          "JournalEntry.b9rgIwrWcw6IY3Ac"
+        ],
+        "notes": "<h2>Notes du joueur au MJ</h2><p>À 79 ans, Vulkar a eu le temps de devenir un maître gunsmith respecté dans les ateliers de guerre de Thaldris, de perfectionner son art du tir à longue distance sur des décennies, et d’assister, impuissant, à la lente agonie de Kaerith rongée par la sécheresse. Il porte sur son visage et dans son regard la marque des fumées d’ateliers, des nuits de veille et des vents arides qui ont fini par le chasser vers Nyssor.</p><p>Personnalité</p><p>Méthodique jusqu’à l’obsession, taciturne par nature, Vulkar parle peu… sauf quand il démonte une arme en trois phrases sèches et précises, ponctuées d’un humour caustique qui surprend toujours ceux qui le prennent pour un vieux grognon.</p><p>Il est profondément loyal à la République de Thaldris, mais pragmatique avant tout : il sait que la survie de son peuple ne se jouera plus sur les champs de bataille de Kaerith, mais sur les terres inconnues de Nyssor. Il accepte les ordres du Commandant Aelys Tarn sans discuter, mais n’hésite pas à donner son avis quand la stratégie met en danger la mission… ou la vie des colons.</p><p>Le surnom « Œil-de-Fer »</p><p>Il y a une vingtaine d’années, alors que Kaerith était encore fertile, Vulkar participa à une campagne frontalière contre des pillards des plaines arides. Posté sur une tour de guet à 150 pieds au-dessus du champ de bataille, il repéra un chef ennemi embusqué sur une crête lointaine, arbalète lourde pointée sur l’un des stratèges de Thaldris.</p><p>Sans un mot, il leva son arquebuse prototype, visa à travers la poussière et la fumée, et pressa la détente.</p><p>La balle traversa exactement l’œil droit du chef, le tuant net et brisant l’assaut avant qu’il ne commence.</p><p>Les soldats, médusés, murmurèrent entre eux que seul un œil forgé dans le fer pouvait accomplir un tel tir à cette distance.</p><p>Le surnom resta. Vulkar l’adopta comme un serment personnel :</p><p>« Mon œil ne tremble jamais, et ma poudre ne ment pas. »</p>",
+        "tagMode": false,
+        "sheetTypeLabelOverride": "PJ",
+        "tags": [
+          "PJ"
+        ]
+      }
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Korvax Oeil-de-fer - Journal</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "bfZokbaUEaCHnVbj",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453977,
+        "modifiedTime": 1781952453977
+      },
+      "_key": "!journal.pages!IPhHtDIAkIFQ5Mbd.bfZokbaUEaCHnVbj"
+    }
+  ],
+  "_id": "IPhHtDIAkIFQ5Mbd",
+  "folder": "qxyXuM5bDFpdAn8w",
+  "categories": [],
+  "sort": 106250,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453977,
+    "modifiedTime": 1781952453977,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!IPhHtDIAkIFQ5Mbd"
+}

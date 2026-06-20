@@ -1,0 +1,81 @@
+{
+  "folder": "LgUdVEoA9uVfw6qP",
+  "name": "Pas sapé comme jamais",
+  "type": "effect",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": 0.955,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "description": {
+      "value": "<p>Pas sapé comme jamais.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "value": -2,
+        "type": "circumstance",
+        "selector": [
+          "all"
+        ]
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": -1,
+      "unit": "unlimited",
+      "expiry": null,
+      "sustained": false
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "unidentified": false,
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "badge": null,
+    "fromSpell": false,
+    "context": null
+  },
+  "_id": "VMsQEV4RS9nQJpqY",
+  "img": "systems/pf2e/icons/equipment/worn-items/other-worn-items/experimental-clothing.webp",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781953021019,
+    "modifiedTime": 1781953049721,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 100000,
+  "_key": "!items!VMsQEV4RS9nQJpqY"
+}

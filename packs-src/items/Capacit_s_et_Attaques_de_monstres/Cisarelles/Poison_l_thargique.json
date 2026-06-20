@@ -1,0 +1,59 @@
+{
+  "folder": "oXh7vYe3QCiSJflW",
+  "name": "Poison léthargique",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p><span class=\"text-pre\">Le corps des Cisarelles est recouverts de pics recouverts d'un poison léthargique; <strong class=\"font-normal\">jet de sauvegarde</strong> </span>@Check[type:fortitude|traits:|dc:14|]</p><p><span class=\"text-pre\"><strong class=\"font-normal\">Durée maximale</strong> 6 rounds<br /><strong class=\"font-normal\">Stade 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralysé} </span><span class=\"font-normal font-weight-normal\">(1 round)<br /></span><span class=\"text-pre\"><strong>S</strong><strong class=\"font-normal\">tade 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Inconscient} </span><span class=\"font-normal font-weight-normal\">(endormi)</span></p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "cisarelle",
+        "poison"
+      ]
+    },
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": null,
+    "deathNote": false
+  },
+  "_id": "EAl28OsWs6mUSj8y",
+  "img": "icons/commodities/materials/slime-green.webp",
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1768695986910,
+    "modifiedTime": 1769858529877,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!EAl28OsWs6mUSj8y"
+}

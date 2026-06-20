@@ -1,0 +1,22 @@
+{
+  "type": "Item",
+  "folder": "W2D4YXiGtUcCCCFe",
+  "name": "Attaques Sournoises",
+  "color": null,
+  "sorting": "a",
+  "_id": "SoZ2LdgDcHc1hcDm",
+  "description": "",
+  "sort": -50000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "lastModifiedBy": "PvPjXusFjWDUZTa6",
+    "modifiedTime": 1769339345189
+  },
+  "_key": "!folders!SoZ2LdgDcHc1hcDm"
+}

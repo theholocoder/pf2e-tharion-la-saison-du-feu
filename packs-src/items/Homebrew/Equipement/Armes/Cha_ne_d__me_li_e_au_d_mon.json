@@ -1,0 +1,151 @@
+{
+  "img": "systems/pf2e/icons/equipment/weapons/specific-magic-weapons/soul-chain.webp",
+  "name": "Chaîne d'âme liée au démon",
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>Une <em>chaîne d'âme</em> est une <em>Chaîne cloutée</em> qui a été maudite après qu'un invocateur l'ait utilisée pour se lier à un démon. Une chaîne d'âme fusionne avec son porteur la première fois que celui qui la manie en frappant une créature vivante avec l'arme. Un personnage qui meurt alors qu'il transporte une <em>chaîne d'âme</em> doit tenter un jet de @Check[will|dc:20]. En cas d'échec, il est immédiatement transformé en un tas de cendre sans possible de le rescuciter.</p>"
+    },
+    "rules": [],
+    "slug": "soul-chain",
+    "_migration": {
+      "version": 0.955,
+      "lastMigration": null,
+      "previous": null
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "cursed",
+        "disarm",
+        "finesse",
+        "fire",
+        "trip"
+      ],
+      "rarity": "rare"
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "level": {
+      "value": 6
+    },
+    "quantity": 1,
+    "baseItem": "spiked-chain",
+    "bulk": {
+      "value": 1
+    },
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "hardness": 0,
+    "price": {
+      "value": {
+        "gp": 200
+      }
+    },
+    "equipped": {
+      "carryType": "worn",
+      "invested": null,
+      "handsHeld": 0
+    },
+    "containerId": null,
+    "size": "med",
+    "material": {
+      "type": null,
+      "grade": null
+    },
+    "identification": {
+      "status": "identified",
+      "unidentified": {
+        "name": "Chaîne cloutée inhabituel",
+        "img": "systems/pf2e/icons/equipment/weapons/specific-magic-weapons/soul-chain.webp",
+        "data": {
+          "description": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "usage": {
+      "value": "held-in-one-hand"
+    },
+    "category": "martial",
+    "group": "flail",
+    "bonus": {
+      "value": 0
+    },
+    "damage": {
+      "dice": 1,
+      "die": "d8",
+      "damageType": "slashing",
+      "persistent": null
+    },
+    "splashDamage": {
+      "value": 0
+    },
+    "range": null,
+    "expend": null,
+    "ammo": null,
+    "reload": {
+      "value": null
+    },
+    "grade": null,
+    "runes": {
+      "potency": 1,
+      "striking": 0,
+      "property": [
+        "flaming"
+      ]
+    },
+    "specific": {
+      "material": {
+        "type": null,
+        "grade": null
+      },
+      "runes": {
+        "potency": 1,
+        "striking": 0,
+        "property": [
+          "flaming"
+        ]
+      }
+    },
+    "subitems": [],
+    "bonusDamage": {
+      "value": 0
+    }
+  },
+  "type": "weapon",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.12.2",
+    "createdTime": 1777412286043,
+    "modifiedTime": 1781954980026,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "effects": [],
+  "folder": "sY5cEK8VtJwB8brZ",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "babele": {
+      "translated": true,
+      "hasTranslation": true,
+      "originalName": "Soul Chain"
+    }
+  },
+  "_id": "1XCX3lUNPeNp72m6",
+  "sort": 300000,
+  "_key": "!items!1XCX3lUNPeNp72m6"
+}

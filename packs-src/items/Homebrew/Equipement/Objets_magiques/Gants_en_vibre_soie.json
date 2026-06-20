@@ -1,0 +1,105 @@
+{
+  "folder": "y3fnfog0i80zp3VN",
+  "name": "Gants en vibre-soie",
+  "type": "equipment",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>Les gants permettent à leur propriétaire d'obtenir un bonus d'objet de +1 aux tests de Discrétion</p>"
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "value": 1,
+        "type": "item",
+        "selector": [
+          "stealth"
+        ]
+      }
+    ],
+    "slug": null,
+    "_migration": {
+      "version": 0.955,
+      "lastMigration": null
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "invested",
+        "magical"
+      ],
+      "rarity": "uncommon"
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "level": {
+      "value": 3
+    },
+    "quantity": 1,
+    "baseItem": null,
+    "bulk": {
+      "value": 0.1
+    },
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "hardness": 0,
+    "price": {
+      "value": {
+        "gp": 50
+      }
+    },
+    "equipped": {
+      "carryType": "worn",
+      "invested": null
+    },
+    "containerId": null,
+    "size": "med",
+    "material": {
+      "type": null,
+      "grade": null
+    },
+    "identification": {
+      "status": "identified",
+      "unidentified": {
+        "name": "Objet inhabituel",
+        "img": "icons/equipment/hand/glove-simple-leather-purple.webp",
+        "data": {
+          "description": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "usage": {
+      "value": "worn"
+    },
+    "subitems": []
+  },
+  "img": "icons/equipment/hand/glove-simple-leather-purple.webp",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.12.2",
+    "createdTime": 1773590838502,
+    "modifiedTime": 1781954696313,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "0qgOBVJd4zHYgztj",
+  "sort": 200000,
+  "_key": "!items!0qgOBVJd4zHYgztj"
+}

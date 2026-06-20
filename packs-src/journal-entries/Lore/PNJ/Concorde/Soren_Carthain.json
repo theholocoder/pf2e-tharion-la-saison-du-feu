@@ -1,0 +1,107 @@
+{
+  "name": "Soren Carthain",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Un tengu d'âge mûr, tenue sombre impeccable, gants fins, une chaîne de platine discrète au cou. Plumage noir profond aux reflets ternes, bec parfaitement entretenu, regard fixe, comme un guichet qui a appris à ne pas s'émouvoir. Il porte un parapheur épais et un stylet qu'il n'utilise qu'à bon escient.</p><h2>Informations</h2><p>Conseiller de la @UUID[JournalEntry.TCWqCSk2ZgjlefTy]{Ligue de Veyra}</p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>tengu</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.TCWqCSk2ZgjlefTy",
+          "JournalEntry.rIV10kl4ZXoGCAS2",
+          "JournalEntry.WmkWL69ECfT4D94S"
+        ],
+        "notes": "<div class=\"lgc-box-text statblock-influence\"><h4 class=\"statblock-influence__name\">Soren Carthain</h4><section class=\"statblock-influence__content\"><section class=\"traits\"><p>Humanoïde</p><p>Unique</p><p>Tengu</p></section><p>Commissaire aux contrats de la Main de Platine : Carthain n'achète pas la vérité, il achète une vérité écrivable.</p><p><strong>Perception</strong> +12</p><p><strong>Volonté</strong> +9</p><p><strong>Connaissances (Contrats & Droit commercial)</strong> +10, <strong>Société</strong> +9, <strong>Diplomatie</strong> +9, <strong>Duperie</strong> +9, <strong>Performance</strong> +9</p><hr><p><strong>Historique</strong> Affecté à Port-Lointain pour transformer les crises en clauses et les rumeurs en preuves, Soren sert de filtre : il écoute, encadre, scelle, puis laisse le temps travailler.</p><p><strong>Apparence</strong> Plumage noir aux reflets ternes, tenue sombre impeccable, gants fins, chaîne de platine discrète, parapheur épais et stylet.</p><p><strong>Personnalité</strong> Froid, méthodique, implacable.</p><p><strong>Oral, signe distinctif</strong> Phrases courtes. N'élève presque jamais la voix. Répète : « Sans écrit, il n'y a pas de vérité. »</p><hr><p><strong>Découverte</strong> Connaissances (Contrats & Droit commercial) DD 12 (ce qu'il respecte: formulation courte; \"sceau de courtoisie\"), Société DD 15 (son rôle de filtre et ce qu'il bloque), Perception DD 18 (quand il \"ouvre\" son parapheur; ce qui l'agace en public)</p><p><strong>Compétences d'influence</strong> Connaissances (Contrats & Droit commercial) DD 12, Performance DD 15 (toast bref, oratoire net), Société DD 16 (cadre acceptable par toutes les factions), Duperie DD 18 (\"bonne\" omission, dangereux), Diplomatie DD 19, Intimidation DD 22 (menace ses réseaux; très risqué)</p><p><strong>Influence 2.</strong> Neutralité : il ne s'opposera pas à votre demande (il ne bloquera pas), mais ne la soutiendra pas non plus.</p><p><strong>Influence 4.</strong> Soutien conditionnel : il prendra la parole pour défendre votre position si la proposition reste dans un cadre simple (3-5 clauses max, réciprocité, garde-fous clairs).</p><p><strong>Influence 6.</strong> Sway : il devient porteur actif : il tranche en faveur de votre formulation et s'engage à la défendre comme \"la seule version qui tiendra\" devant le Conseil de la Brèche.</p><p><strong>Influence 8.</strong> Il ouvre une faveur de Veyra : accélérer un dossier, offrir une ligne de crédit officieuse, ou protéger une information derrière un sceau (au prix d'une dette RP).</p><p><strong>Résistances.</strong> Tenter de l'émouvoir (+2), discours moraliste anti-argent (+2), contradictions sans preuve (+2).</p><p><strong>Faiblesses.</strong> Offrir (ou faire apporter) un petit nécessaire d'écriture de qualité / demander un \"sceau de courtoisie\" sur un billet d'intention (−2) ; porter un toast bref et élégant (−2).</p></section></div><p></p><h2>Background</h2><p>Issu du réseau bancaire de la Ligue de Veyra, Soren Carthain a appris à convertir les crises en clauses et les rumeurs en preuves écrites. Affecté à Port-Lointain, il sert de filtre : il écoute, encadre, scelle — puis laisse le temps travailler.</p><h2>Buts, objectifs</h2><p>Protéger la Ligue de Veyra des risques politiques en transformant toute relation en cadre contractuel (clauses, scellés, déni plausible). Il ne cherche pas la vérité : il cherche une vérité écrivable.</p><p>À Clefmont, Carthain n'était qu'un nom parmi d'autres : un technicien du contrat. À Port-Lointain, il devient une fonction essentielle — car tout y est fragile : la survie, la politique, la réputation.</p><p>Soren ne combat pas, ne menace pas ouvertement, ne commande pas. Il encadre. Son pouvoir vient de sa capacité à transformer une information en levier sans jamais apparaître au grand jour : une clause, un reçu daté, une confidentialité “provisoire” qui n'expire que si cela arrange la guilde.</p><p>En présence d'aventuriers, il adopte une posture simple : il ne donne rien, il observe ce qu'on est prêt à concéder. Pour lui, la loyauté commence par un acte administratif : signer.</p><p></p><details><summary><strong>Secret</strong></summary><p>Carthain sert moins Valerion que la Main de Platine : si un “actif” (ex : les tubes) peut renforcer la position bancaire de la guilde face aux autres guildes de Veyra, il ralentira volontairement toute remontée “directe” à l'Intendant.</p></details>",
+        "tagMode": false,
+        "linkedQuests": [
+          "JournalEntry.0vyjjskuhqYKfnFq",
+          "JournalEntry.0Wg1amYyVGFqZ3FM"
+        ],
+        "widgets": {
+          "relationshiptrackerextended": {
+            "Jo18mkYxxWZ9vnng": {
+              "relationships": []
+            }
+          }
+        }
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/soren-carthain.webp",
+      "sheet-widgets": [
+        {
+          "id": "Jo18mkYxxWZ9vnng",
+          "widgetName": "Relationship Tracker Extended",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Soren Carthain</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "rWm76X5xrRTSIjeA",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463913,
+        "modifiedTime": 1781952463913
+      },
+      "_key": "!journal.pages!ad2brn6sbeCqozVG.rWm76X5xrRTSIjeA"
+    }
+  ],
+  "_id": "ad2brn6sbeCqozVG",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 183594,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463913,
+    "modifiedTime": 1781952463913,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!ad2brn6sbeCqozVG"
+}

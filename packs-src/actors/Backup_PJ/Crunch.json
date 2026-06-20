@@ -1,0 +1,1210 @@
+{
+  "folder": "sMTwy2Cephlqmm1r",
+  "name": "Crunch",
+  "type": "character",
+  "ownership": {
+    "default": 1,
+    "cmVdgkCvP47fJwWP": 3,
+    "kRrsM5lNzz4djOXr": 3,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      },
+      "monks-tokenbar": {
+        "include": "default"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "actorLink": true,
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "name": "Crunch",
+    "displayName": 30,
+    "texture": {
+      "src": "tokenizer/pc-images/crunch.token.webp?1773591584356",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 34,
+        "temp": 0
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 3
+      },
+      "biography": {
+        "appearance": "",
+        "backstory": "",
+        "birthPlace": "",
+        "attitude": "",
+        "beliefs": "",
+        "anathema": [],
+        "edicts": [],
+        "likes": "",
+        "dislikes": "",
+        "catchphrases": "",
+        "campaignNotes": "",
+        "allies": "",
+        "enemies": "",
+        "organizations": "",
+        "visibility": {
+          "appearance": true,
+          "backstory": false,
+          "personality": false,
+          "campaign": false
+        }
+      },
+      "keyability": {
+        "value": "str"
+      },
+      "xp": {
+        "value": 0,
+        "min": 0,
+        "max": 1000
+      },
+      "age": {
+        "value": ""
+      },
+      "height": {
+        "value": ""
+      },
+      "weight": {
+        "value": ""
+      },
+      "gender": {
+        "value": ""
+      },
+      "ethnicity": {
+        "value": ""
+      },
+      "nationality": {
+        "value": ""
+      },
+      "alliance": "party"
+    },
+    "resources": {
+      "heroPoints": {
+        "value": 1,
+        "max": 3
+      }
+    },
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": 0.955,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "abilities": null,
+    "skills": {},
+    "pfs": {
+      "playerNumber": null,
+      "characterNumber": null,
+      "levelBump": false,
+      "currentFaction": "EA",
+      "school": null,
+      "reputation": {
+        "EA": null,
+        "GA": null,
+        "HH": null,
+        "VS": null,
+        "RO": null,
+        "VW": null
+      }
+    },
+    "exploration": []
+  },
+  "_id": "hI8aw92xUf8JrGwW",
+  "img": "tokenizer/pc-images/apocalypse.avatar.webp?1773591584356",
+  "items": [
+    {
+      "name": "Prototype créature artificielle",
+      "type": "ancestry",
+      "img": "systems/pf2e/icons/default-icons/ancestry.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 400000,
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Prototype Construct"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "constructCompanion": {
+              "id": "ISoVak5dr3KJZo6W",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "override",
+            "path": "system.traits.size.value",
+            "value": "{item|flags.pf2e.rulesSelections.companionSize}"
+          },
+          {
+            "adjustName": false,
+            "choices": [
+              {
+                "label": "PF2E.ActorSizeMedium",
+                "value": "med"
+              },
+              {
+                "label": "PF2E.ActorSizeSmall",
+                "value": "sm"
+              }
+            ],
+            "flag": "companionSize",
+            "key": "ChoiceSet",
+            "prompt": "PF2E.SpecificRule.Prompt.CreatureSize",
+            "selection": "med"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.OJePkZgnguu5Z8cA",
+            "predicate": [
+              {
+                "not": "class:construct-companion"
+              }
+            ],
+            "flag": "constructCompanion"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "override",
+            "path": "flags.pf2e.disableABP",
+            "value": true,
+            "priority": 10
+          }
+        ],
+        "slug": "prototype-construct",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "construct",
+            "minion"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Guns & Gears",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "hp": 10,
+        "size": "med",
+        "hands": 2,
+        "reach": 5,
+        "speed": 25,
+        "boosts": {
+          "0": {
+            "value": []
+          },
+          "1": {
+            "value": []
+          },
+          "2": {
+            "value": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ]
+          }
+        },
+        "flaws": {
+          "0": {
+            "value": []
+          }
+        },
+        "languages": {
+          "value": [
+            "common"
+          ],
+          "custom": ""
+        },
+        "additionalLanguages": {
+          "count": 0,
+          "value": [],
+          "custom": ""
+        },
+        "items": {
+          "qmtw9": {
+            "img": "systems/pf2e/icons/unarmed-attacks/fist-earth-elemental.webp",
+            "name": "Unarmed Strike 1",
+            "level": 1,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Construct-Companions.Item.i4Fz5yg9JufpyVns"
+          },
+          "v1ive": {
+            "img": "systems/pf2e/icons/spells/impaling-spike.webp",
+            "name": "Unarmed Strike 2",
+            "level": 1,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Construct-Companions.Item.mjDtydpNNfI9SuFq"
+          }
+        },
+        "vision": "normal"
+      },
+      "ownership": {
+        "default": 0,
+        "0tWA9mscoVx3YLRI": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951072518,
+        "modifiedTime": 1781951072518,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "mYuyEpWZOYfLjez4",
+      "_key": "!actors.items!hI8aw92xUf8JrGwW.mYuyEpWZOYfLjez4"
+    },
+    {
+      "name": "Compagnon créature artificielle",
+      "type": "class",
+      "img": "systems/pf2e/icons/default-icons/class.svg",
+      "effects": [],
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Construct Companion"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "mYuyEpWZOYfLjez4",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "value": 3,
+            "mode": "add",
+            "path": "system.abilities.str.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 3,
+            "mode": "add",
+            "path": "system.abilities.dex.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 2,
+            "mode": "add",
+            "path": "system.abilities.con.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": -4,
+            "mode": "add",
+            "path": "system.abilities.int.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 1,
+            "mode": "add",
+            "path": "system.abilities.wis.mod"
+          },
+          {
+            "key": "DamageDice",
+            "selector": "unarmed-attack-damage",
+            "override": {
+              "dieSize": "d8"
+            }
+          },
+          {
+            "key": "Immunity",
+            "type": "bleed"
+          },
+          {
+            "key": "Immunity",
+            "type": "death-effects"
+          },
+          {
+            "key": "Immunity",
+            "type": "disease"
+          },
+          {
+            "key": "Immunity",
+            "type": "doomed"
+          },
+          {
+            "key": "Immunity",
+            "type": "drained"
+          },
+          {
+            "key": "Immunity",
+            "type": "fatigued"
+          },
+          {
+            "key": "Immunity",
+            "type": "healing"
+          },
+          {
+            "key": "Immunity",
+            "type": "void"
+          },
+          {
+            "key": "Immunity",
+            "type": "nonlethal-attacks"
+          },
+          {
+            "key": "Immunity",
+            "type": "paralyzed"
+          },
+          {
+            "key": "Immunity",
+            "type": "poison"
+          },
+          {
+            "key": "Immunity",
+            "type": "sickened"
+          },
+          {
+            "key": "Immunity",
+            "type": "unconscious"
+          }
+        ],
+        "slug": "construct-companion",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Guns & Gears",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "keyAbility": {
+          "value": [],
+          "selected": null
+        },
+        "items": {},
+        "hp": 6,
+        "trainedSkills": {
+          "value": [
+            "acrobatics",
+            "athletics"
+          ],
+          "additional": 0
+        },
+        "perception": 1,
+        "savingThrows": {
+          "fortitude": 1,
+          "reflex": 1,
+          "will": 1
+        },
+        "attacks": {
+          "simple": 0,
+          "martial": 0,
+          "advanced": 0,
+          "unarmed": 1,
+          "other": {
+            "name": "",
+            "rank": 0
+          }
+        },
+        "defenses": {
+          "unarmored": 1,
+          "light": 0,
+          "medium": 0,
+          "heavy": 0
+        },
+        "spellcasting": 0,
+        "ancestryFeatLevels": {
+          "value": []
+        },
+        "classFeatLevels": {
+          "value": []
+        },
+        "generalFeatLevels": {
+          "value": []
+        },
+        "skillFeatLevels": {
+          "value": []
+        },
+        "skillIncreaseLevels": {
+          "value": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951072518,
+        "modifiedTime": 1781951072518,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 11300000,
+      "ownership": {
+        "default": 0,
+        "thw0Ox3kKEThnAFP": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_id": "ISoVak5dr3KJZo6W",
+      "_key": "!actors.items!hI8aw92xUf8JrGwW.ISoVak5dr3KJZo6W"
+    },
+    {
+      "name": "Machoire broyeuse du mécani'chien",
+      "type": "feat",
+      "img": "systems/pf2e/icons/unarmed-attacks/fist-earth-elemental.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 600000,
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Unarmed Strike 1"
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Rename this feat to rename the strike created by it, the image of this feat can also be adjusted to the image you want for the strike.</p>"
+        },
+        "rules": [
+          {
+            "category": "unarmed",
+            "damage": {
+              "base": {
+                "damageType": "bludgeoning",
+                "dice": 1,
+                "die": "d8"
+              }
+            },
+            "group": "brawling",
+            "key": "Strike",
+            "range": null,
+            "traits": [
+              "unarmed"
+            ]
+          }
+        ],
+        "slug": "unarmed-strike-1",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Guns & Gears",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestryfeature",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": "mYuyEpWZOYfLjez4",
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "0tWA9mscoVx3YLRI": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951072518,
+        "modifiedTime": 1781951072518,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "9iOEknWRMJm3VtkN",
+      "_key": "!actors.items!hI8aw92xUf8JrGwW.9iOEknWRMJm3VtkN"
+    },
+    {
+      "name": "Griffe d'Acier",
+      "type": "feat",
+      "img": "systems/pf2e/icons/spells/impaling-spike.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 700000,
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Unarmed Strike 2"
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Rename this feat to rename the strike created by it, the image of this feat can also be adjusted to the image you want for the strike.</p>"
+        },
+        "rules": [
+          {
+            "adjustName": false,
+            "choices": [
+              {
+                "label": "PF2E.TraitSlashing",
+                "value": "slashing"
+              },
+              {
+                "label": "PF2E.TraitPiercing",
+                "value": "piercing"
+              }
+            ],
+            "flag": "damageChoice",
+            "prompt": "PF2E.UI.RuleElements.ChoiceSet.Prompt",
+            "key": "ChoiceSet",
+            "selection": "piercing"
+          },
+          {
+            "category": "unarmed",
+            "damage": {
+              "base": {
+                "damageType": "{item|flags.pf2e.rulesSelections.damageChoice}",
+                "dice": 1,
+                "die": "d6"
+              }
+            },
+            "group": "brawling",
+            "key": "Strike",
+            "range": null,
+            "traits": [
+              "finesse",
+              "agile",
+              "unarmed"
+            ]
+          }
+        ],
+        "slug": "unarmed-strike-2",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Guns & Gears",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestryfeature",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": "mYuyEpWZOYfLjez4",
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "0tWA9mscoVx3YLRI": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951072518,
+        "modifiedTime": 1781951072518,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "2BZVTuy9CDHc8hDx",
+      "_key": "!actors.items!hI8aw92xUf8JrGwW.2BZVTuy9CDHc8hDx"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Livreur d'objet",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "familiar",
+        "description": {
+          "value": "<p>Vous pouvez utiliser <strong data-start=\"21\" data-end=\"45\">une action Interagir</strong> pour charger sur votre compagnon animal <strong data-start=\"86\" data-end=\"120\">jusqu’à deux objets consommables, alchimiques, différents</strong> d’Encombrement léger ou inférieur. Cette opération peut être réalisée <strong data-start=\"191\" data-end=\"206\">hors combat</strong>.</p><p data-start=\"209\" data-end=\"499\">En combat, lorsque vous utilisez <strong data-start=\"242\" data-end=\"265\">Commander un animal</strong>, votre compagnon peut employer ses <strong data-start=\"301\" data-end=\"317\">deux actions</strong> pour se déplacer jusqu’à une créature consentante puis <strong data-start=\"373\" data-end=\"412\">administrer l’un des objets chargés</strong>, à condition que celui-ci puisse être utilisé en une seule action (comme un élixir).</p><p data-start=\"501\" data-end=\"601\" data-is-last-node data-is-only-node></p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core 2",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "item-delivery",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951072518,
+        "modifiedTime": 1781951072518,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Item Delivery"
+        }
+      },
+      "_id": "7F2tFyNqvxEs8tcX",
+      "_key": "!actors.items!hI8aw92xUf8JrGwW.7F2tFyNqvxEs8tcX"
+    },
+    {
+      "folder": "uvoUph00yyGpYtNh",
+      "name": "Collier de Strangulot",
+      "type": "equipment",
+      "effects": [],
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Ce collier pour compagnon animal fait de dents de requins permet à votre compagnon d'obtenir un bonus d'objet de +1 en Athlétisme.</p>"
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "value": 1,
+            "selector": [
+              "athletics"
+            ],
+            "type": "item"
+          }
+        ],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "companion",
+            "invested",
+            "magical"
+          ],
+          "rarity": "uncommon"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 2
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 34
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": true,
+          "handsHeld": 0,
+          "inSlot": true
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Objet inhabituel",
+            "img": "icons/equipment/neck/choker-simple-teeth.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "worncollar"
+        },
+        "subitems": []
+      },
+      "img": "icons/equipment/neck/choker-simple-teeth.webp",
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951072518,
+        "modifiedTime": 1781951072518,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 1400000,
+      "_id": "fSbv6UuOvPiFffg6",
+      "_key": "!actors.items!hI8aw92xUf8JrGwW.fSbv6UuOvPiFffg6"
+    },
+    {
+      "_id": "UsW5ApRYReXZEFuN",
+      "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-elixirs/drakeheart-mutagen.webp",
+      "name": "Mutagène de coeur de drake modéré",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p><strong>Activation</strong> <span class=\"action-glyph\">1</span> (manipulation)</p>\n<hr>\n<p>Votre peau se couvre d'écailles comme un drake, votre vision s'aiguise alors que vos pupilles deviennent fendues, mais votre esprit et vos réflexes deviennent lents.</p>\n<p><strong>Avantage</strong> Vous obtenez un bonus d'objet de +5 à la CA, un maximum de Dextérité de +2 (comme à l'ordinaire, vous utilisez le plus faible des maximum de Dextérité si vous en avez plus d'un) et un bonus d'objet de +2 aux tests de Perception. Si vous portez une armure, vous calculez toujours votre bonus de maîtrise à la CA en fonction de votre degré de maîtrise dans l'armure que vous portez, même si le mutagène de cœur de drake possède un bonus d'objet supérieur. Vous obtenez aussi l'action @UUID[Compendium.pf2e.actionspf2e.Item.EHa0owz6mccnmSBf]{Accélération finale}.</p>\n<p><strong>Inconvénient</strong> Vous subissez une pénalité de -1 aux jets de Volonté, aux jets de Réflexes et à tous les tests pour @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Vous souvenir}.</p>\n<p><strong>Durée</strong> 10 minutes ou jusqu'à ce que vous utilisiez Impulsion finale, selon ce qui se produit en premier.</p>\n<p>@UUID[Compendium.pf2e.equipment-effects.Item.BV8RPntjc9FUzD3g]{Effet : Mutagène de cœur de drake modéré}</p>"
+        },
+        "rules": [],
+        "slug": "drakeheart-mutagen-moderate",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "alchemical",
+            "consumable",
+            "elixir",
+            "infused",
+            "mutagen",
+            "polymorph"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core 2",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 3
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 12
+          }
+        },
+        "equipped": {
+          "carryType": "worn"
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-elixirs/drakeheart-mutagen.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "category": "mutagen",
+        "uses": {
+          "value": 1,
+          "max": 1,
+          "autoDestroy": true
+        },
+        "damage": null,
+        "usage": {
+          "value": "held-in-one-hand"
+        },
+        "spell": null,
+        "temporary": true
+      },
+      "type": "consumable",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951072518,
+        "modifiedTime": 1781951072518,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Drakeheart Mutagen (Moderate)"
+        }
+      },
+      "_key": "!actors.items!hI8aw92xUf8JrGwW.UsW5ApRYReXZEFuN"
+    }
+  ],
+  "flags": {
+    "pf2e": {
+      "sheetTabs": {
+        "pfs": false,
+        "biography": false,
+        "crafting": false,
+        "spellcasting": false
+      },
+      "dailyCraftingComplete": false
+    },
+    "pf2e-creature-sounds": {
+      "soundset": "Hellhound"
+    },
+    "pf2e-dailies": {
+      "rested": true
+    },
+    "sequencer": {
+      "effects": []
+    },
+    "pf2e-threat-tracker": {},
+    "pf2e-hud": {
+      "shortcuts": {
+        "PvPjXusFjWDUZTa6": {
+          "1": [
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/unarmed-attacks/fist-earth-elemental.webp",
+              "name": "Frappe à mains nues 1",
+              "type": "strike",
+              "itemId": "9iOEknWRMJm3VtkN",
+              "attachment": false,
+              "slug": "frappe-à-mains-nues-1"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/spells/impaling-spike.webp",
+              "name": "Frappe à mains nues 2",
+              "type": "strike",
+              "itemId": "2BZVTuy9CDHc8hDx",
+              "attachment": false,
+              "slug": "frappe-à-mains-nues-2"
+            }
+          ]
+        },
+        "kRrsM5lNzz4djOXr": {
+          "1": [
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/unarmed-attacks/fist-earth-elemental.webp",
+              "name": "Coup de tête du mécani'chien",
+              "type": "strike",
+              "itemId": "9iOEknWRMJm3VtkN",
+              "attachment": false,
+              "slug": "coup-de-tête-du-mécanichien"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/spells/impaling-spike.webp",
+              "name": "Griffe d'Acier",
+              "type": "strike",
+              "itemId": "2BZVTuy9CDHc8hDx",
+              "attachment": false,
+              "slug": "griffe-dacier"
+            },
+            {
+              "custom": {},
+              "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+              "name": "Croc-en-jambe",
+              "type": "skillAction",
+              "key": "trip",
+              "override": {},
+              "sourceId": "Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP",
+              "statistic": "athletics"
+            },
+            {
+              "custom": {},
+              "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+              "name": "Saisir",
+              "type": "skillAction",
+              "key": "grapple",
+              "override": {},
+              "sourceId": "Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD",
+              "statistic": "athletics"
+            }
+          ]
+        }
+      }
+    },
+    "xdy-pf2e-workbench": {}
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951072518,
+    "modifiedTime": 1781951096236,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 1400000,
+  "_key": "!actors!hI8aw92xUf8JrGwW"
+}

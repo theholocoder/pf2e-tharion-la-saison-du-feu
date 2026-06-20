@@ -1,0 +1,1915 @@
+{
+  "name": "Echo de mage Arachnomorphe",
+  "type": "npc",
+  "img": "tokenizer/npc-images/echo_de_mage_arachnomorphe.avatar.webp?1775814166935",
+  "_id": "65VcByHdQ4mW42GU",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 27,
+        "temp": 0,
+        "max": 27,
+        "details": ""
+      },
+      "ac": {
+        "value": 17,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [
+          {
+            "type": "fly",
+            "value": 25
+          }
+        ],
+        "details": "",
+        "total": 25,
+        "breakdown": "Vitesse Terrestre 25 pieds"
+      },
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": 5
+        }
+      ],
+      "immunities": [
+        {
+          "type": "death-effects",
+          "exceptions": []
+        },
+        {
+          "type": "unconscious",
+          "exceptions": []
+        },
+        {
+          "type": "disease",
+          "exceptions": []
+        },
+        {
+          "type": "paralyzed",
+          "exceptions": []
+        },
+        {
+          "type": "poison",
+          "exceptions": []
+        },
+        {
+          "type": "precision",
+          "exceptions": []
+        },
+        {
+          "type": "bleed",
+          "exceptions": []
+        }
+      ],
+      "resistances": [
+        {
+          "type": "all-damage",
+          "value": 5,
+          "exceptions": [
+            "spirit",
+            "force",
+            "ghost-touch",
+            "vitality",
+            "fire"
+          ],
+          "doubleVs": [
+            "non-magical"
+          ]
+        }
+      ],
+      "adjustment": null
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 2
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": null,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "abilities": {
+      "str": {
+        "mod": -5
+      },
+      "dex": {
+        "mod": 3
+      },
+      "con": {
+        "mod": 0
+      },
+      "int": {
+        "mod": 3
+      },
+      "wis": {
+        "mod": 3
+      },
+      "cha": {
+        "mod": 4
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 8,
+      "senses": [
+        {
+          "type": "darkvision",
+          "acuity": "precise",
+          "range": null,
+          "source": null,
+          "label": "Vision dans le noir",
+          "emphasizeLabel": false
+        }
+      ],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 5,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 8,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 11,
+        "saveDetail": ""
+      }
+    },
+    "skills": {},
+    "traits": {
+      "value": [
+        "fantme",
+        "intangible",
+        "mort-vivant",
+        "spirit"
+      ],
+      "rarity": "uncommon",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Echo de mage Arachnomorphe",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/echo_de_mage_arachnomorphe.token.webp?1775814166935",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Main spectrale",
+      "type": "melee",
+      "system": {
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "traits": {
+          "value": [
+            "agile",
+            "finesse"
+          ],
+          "otherTags": [],
+          "config": {}
+        },
+        "bonus": {
+          "value": 11
+        },
+        "damageRolls": {
+          "3pRjOsdEfEXZRWPr": {
+            "damage": "1d10+4",
+            "damageType": "bludgeoning",
+            "category": null
+          }
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "range": null,
+        "subjectToMAP": true
+      },
+      "effects": [],
+      "_id": "PZa2OiIZWfNAy24T",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!65VcByHdQ4mW42GU.PZa2OiIZWfNAy24T"
+    },
+    {
+      "name": "Echo de mage Arachnomorphe Spellcasting",
+      "type": "spellcastingEntry",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": []
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "ability": {
+          "value": "cha"
+        },
+        "spelldc": {
+          "value": 7,
+          "dc": 22
+        },
+        "tradition": {
+          "value": "occult"
+        },
+        "prepared": {
+          "value": "innate",
+          "flexible": false
+        },
+        "showSlotlessLevels": {
+          "value": true
+        },
+        "proficiency": {
+          "value": 1
+        },
+        "slots": {
+          "slot0": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot1": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot2": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot3": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot4": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot5": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot6": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot7": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot8": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot9": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot10": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot11": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          }
+        },
+        "autoHeightenLevel": {
+          "value": null
+        },
+        "preparation": {
+          "value": "innate"
+        }
+      },
+      "effects": [],
+      "_id": "8RqgGQ1Xm92Lx4K9",
+      "img": "systems/pf2e/icons/default-icons/spellcastingEntry.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!65VcByHdQ4mW42GU.8RqgGQ1Xm92Lx4K9"
+    },
+    {
+      "_id": "iji3MQUTq9rsUfSY",
+      "folder": "D7UVaOiB40wTR6kv",
+      "img": "icons/magic/symbols/runes-triangle-blue.webp",
+      "name": "Prestidigitation",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Même la plus simple des magies peut vous servir. Vous pouvez accomplir des effets magiques simples tant que vous Maintenez le sort. Chaque fois que vous Maintenez le sort, vous pouvez choisir une parmi quatre options :</p>\n<ul>\n<li><strong>Cuisine</strong> Réchauffe, refroidit ou aromatise 500 g de matériau non vivant.</li>\n<li><strong>Soulève</strong> Soulève lentement à 30 cm au-dessus du sol un objet non porté d'Encombrement léger ou moins.</li>\n<li><strong>Fabrique</strong> Crée un objet temporaire d'Encombrement négligeable, composé de substance magique congelée. L'objet paraît grossier, artificiel et extrêmement fragile — Il ne peut servir d'outil, ni d'arme, ni de locus, ni de coût pour un sort.</li>\n<li><strong>Nettoie</strong> Colorise, nettoie ou salit un objet d'Encombrement léger ou moins. Vous pouvez affecter un objet d'Encombrement 1 après 10 rounds de concentration et un objet encore plus grand avec 1 minute par Encombrement.</li>\n</ul>\n<p><em>Prestidigitation</em> ne peut pas infliger de dégâts ou provoquer des états défavorables. Tout changement réel apporté à un objet (en plus de ceux précisés plus haut) persiste tant que vous Maintenez le sort.</p>"
+        },
+        "rules": [],
+        "slug": "prestidigitation",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cantrip",
+            "concentrate",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult",
+            "primal"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 objet (cuisine, soulève ou nettoie uniquement)"
+        },
+        "range": {
+          "value": "3 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": true
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "8RqgGQ1Xm92Lx4K9"
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Prestidigitation"
+        }
+      },
+      "_key": "!actors.items!65VcByHdQ4mW42GU.iji3MQUTq9rsUfSY"
+    },
+    {
+      "_id": "p82IzAjTkRWdHl2q",
+      "folder": "T8AzYUgNIAgTJ9Iz",
+      "img": "systems/pf2e/icons/spells/ray-of-enfeeblement.webp",
+      "name": "Affaiblissement",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous sapez la force de la cible, en fonction de son jet de Vigueur.</p>\n<hr>\n<p><strong>Succès critique</strong> La cible n'est pas affectée.</p>\n<p><strong>Succès</strong> La cible est @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaiblie 1} jusqu'au début de votre prochain tour.</p>\n<p><strong>Échec</strong> La cible est @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaiblie 2} pendant 1 minute.</p>\n<p><strong>Échec critique</strong> La cible est @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaiblie 3} pendant 1 minute.</p>"
+        },
+        "rules": [],
+        "slug": "enfeeble",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "variable",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "fortitude"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "8RqgGQ1Xm92Lx4K9"
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Enfeeble"
+        }
+      },
+      "_key": "!actors.items!65VcByHdQ4mW42GU.p82IzAjTkRWdHl2q"
+    },
+    {
+      "_id": "1msEYQj8QZhE6C3Z",
+      "folder": "lPzcDrjGDFbzuF2r",
+      "img": "icons/skills/melee/strike-weapon-polearm-ice-blue.webp",
+      "name": "Manoeuvre télékinésique",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Grâce à une poussée de pouvoir télékinésique, vous déplacez un ennemi ou une chose qu'il transporte. Vous pouvez tenter de @UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Désarmer}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pousser}, @UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Repositionner} ou faire un @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Croc-en-jambe} à la cible en utilisant un jet d'attaque de sort au lieu d'un test d'Athlétisme.</p>"
+        },
+        "rules": [],
+        "slug": "telekinetic-maneuver",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "attack",
+            "concentrate",
+            "force",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 2
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "18 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "8RqgGQ1Xm92Lx4K9"
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Telekinetic Maneuver"
+        }
+      },
+      "_key": "!actors.items!65VcByHdQ4mW42GU.1msEYQj8QZhE6C3Z"
+    },
+    {
+      "folder": "D7UVaOiB40wTR6kv",
+      "img": "systems/pf2e/icons/spells/mage-hand.webp",
+      "name": "Manipulation télékinésique",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous créez une main flottante magique, soit invisible soit fantomatique, qui saisit l'objet ciblé et le déplace lentement jusqu'à 6 mètres dans n'importe quelle direction. Lorsque vous Maintenez le sort, Vous pouvez déplacer l'objet de 6 mètres supplémentaires. Si l'objet est en l'air lorsque le sort se termine, il tombe.</p>\n<hr>\n<p><strong>Intensifié (3e)</strong> Vous pouvez cibler un objet non porté d'Encombrement 1 ou inférieur.</p>\n<p><strong>Intensifié (5e)</strong> La portée passe à 18 mètres et vous pouvez cibler un objet non porté d'Encombrement 1 ou inférieur.</p>\n<p><strong>Intensifié (7e)</strong> La portée passe à 18 mètres et vous pouvez cibler un objet non porté d'Encombrement 2 ou inférieur.</p>"
+        },
+        "rules": [],
+        "slug": "telekinetic-hand",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cantrip",
+            "concentrate",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 objet non tenu d'Encombrement léger ou inférieur"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": true
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "8RqgGQ1Xm92Lx4K9"
+        },
+        "counteraction": false,
+        "heightening": {
+          "levels": {
+            "3": {
+              "target": {
+                "value": "1 objet non tenu d'Encombrement 1 ou inférieur"
+              }
+            },
+            "5": {
+              "range": {
+                "value": "18 mètres"
+              }
+            },
+            "7": {
+              "target": {
+                "value": "objet non tenu d'Encombrement 2 ou inférieur"
+              }
+            }
+          },
+          "type": "fixed"
+        }
+      },
+      "type": "spell",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Telekinetic Hand"
+        }
+      },
+      "_id": "WfKv6l7bLzDztAjM",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.WfKv6l7bLzDztAjM"
+    },
+    {
+      "folder": "D7UVaOiB40wTR6kv",
+      "img": "systems/pf2e/icons/spells/chill-touch.webp",
+      "name": "Distorsion du vide",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous invoquez l'énergie du vide pour endommager la force vitale. La cible subit 2d4 dégâts de vide avec un jet de Vigueur basique. La cible est aussi @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaiblie 1} jusqu'au début de votre prochain tour en cas d'échec critique.</p>\n<hr>\n<p><strong>Intensifié (+1)</strong> Les dégâts de vide infligés aux créatures vivantes augmentent de 1d4.</p>"
+        },
+        "rules": [],
+        "slug": "void-warp",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cantrip",
+            "concentrate",
+            "manipulate",
+            "void"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature vivante"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {
+          "0": {
+            "applyMod": false,
+            "category": null,
+            "formula": "2d4",
+            "kinds": [
+              "damage"
+            ],
+            "materials": [],
+            "type": "void"
+          }
+        },
+        "defense": {
+          "save": {
+            "basic": true,
+            "statistic": "fortitude"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "8RqgGQ1Xm92Lx4K9"
+        },
+        "counteraction": false,
+        "heightening": {
+          "damage": {
+            "0": "1d4"
+          },
+          "interval": 1,
+          "type": "interval"
+        }
+      },
+      "type": "spell",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Void Warp"
+        }
+      },
+      "_id": "GIhK7IKQublsVItS",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.GIhK7IKQublsVItS"
+    },
+    {
+      "folder": "T8AzYUgNIAgTJ9Iz",
+      "img": "systems/pf2e/icons/spells/telekinetic-ram.webp",
+      "name": "Bélier kinétique",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Après avoir rassemblé l'énergie cinétique, vous la concentrez en une ligne droite ou la dispersez sous forme d'ondulations encerclantes. Toute créature visée par ce sort doit réussir un jet de Vigueur ou être repoussée à 3 mètres de vous (ou 6 mètres en cas d'échec critique).</p>\n<p>La zone ou la portée du sort et le nombre de créatures qu'il affecte dépendent du nombre d'actions que vous dépensez lorsque vous Lancez le sort.</p>\n<hr>\n<p><span class=\"action-glyph\">1</span> Le sort cible une créature à moins de 4,50 mètres.</p>\n<p><span class=\"action-glyph\">2</span> Le sort cible une créature à moins de 9 mètres. La distance à laquelle la cible est poussée si elle obtient un échec est doublée et, sur un échec critique, la cible tombe aussi @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{À terre} et subit @Damage[1d6[bludgeoning]]{1d6 dégâts contondants}.</p>\n<p><span class=\"action-glyph\">3</span> Le sort cible toutes les créatures dans une @Template[emanation|distance:5]{émanation de 1,50 mètre}.</p>"
+        },
+        "rules": [],
+        "slug": "kinetic-ram",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "force"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Dark Archive (Remastered)",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 ou plusieurs créatures"
+        },
+        "range": {
+          "value": "variable"
+        },
+        "area": null,
+        "time": {
+          "value": "1 to 3"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "fortitude"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "8RqgGQ1Xm92Lx4K9",
+          "heightenedLevel": 1
+        },
+        "counteraction": false,
+        "overlays": {
+          "1wl9k6lqynkjha9q": {
+            "_id": "1wl9k6lqynkjha9q",
+            "overlayType": "override",
+            "sort": 2,
+            "system": {
+              "range": {
+                "value": "30"
+              },
+              "target": {
+                "value": "1 creature"
+              },
+              "time": {
+                "value": "2"
+              }
+            }
+          },
+          "juu7b3p8ujr36quq": {
+            "_id": "juu7b3p8ujr36quq",
+            "overlayType": "override",
+            "sort": 3,
+            "system": {
+              "area": {
+                "areaType": "emanation",
+                "value": "5"
+              },
+              "range": {
+                "value": ""
+              },
+              "target": {
+                "value": "all creatures"
+              },
+              "time": {
+                "value": "3"
+              }
+            }
+          },
+          "rc0m5cmiwmosbhg4": {
+            "_id": "rc0m5cmiwmosbhg4",
+            "overlayType": "override",
+            "sort": 1,
+            "system": {
+              "range": {
+                "value": "15"
+              },
+              "target": {
+                "value": "1 creature"
+              },
+              "time": {
+                "value": "1"
+              }
+            }
+          }
+        }
+      },
+      "type": "spell",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Kinetic Ram"
+        }
+      },
+      "_id": "LCYpJskZ0QehnFja",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.LCYpJskZ0QehnFja"
+    },
+    {
+      "folder": "lPzcDrjGDFbzuF2r",
+      "img": "icons/magic/fire/projectile-flaming-eyeball-red.webp",
+      "name": "Craindre le soleil",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous rendez la vision de la créature particulièrement sensible. La créature doit tenter un jet de Vigueur. La créature est alors temporairement immunisée pendant 1 minute.</p>\n<hr>\n<p><strong>Succès critique</strong> La créature n'est pas affectée.</p>\n<p><strong>Succès</strong> La créature est @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Éblouie} pendant 1 round.</p>\n<p><strong>Échec</strong> La créature est Éblouie pendant 1 minute.</p>\n<p><strong>Échec critique</strong> La créature obtient @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.I0HYG0ctCLP5JRsW]{Aveuglé par la lumière} pendant 1 minute. Si la créature est déjà exposée à une lumière vive, elle devient immédiatement @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Aveuglée} jusqu'à la fin de son prochain tour, car elle n'est pas acclimatée à l'Aveuglement par la lumière nouvellement acquise.</p>\n<hr>\n<p><strong>Intensifié (6e)</strong> Vous pouvez cibler jusqu'à 10 créatures.</p>"
+        },
+        "rules": [],
+        "slug": "fear-the-sun",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult",
+            "primal"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Lost Omens Divine Mysteries",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 2
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "variable",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "fortitude"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "8RqgGQ1Xm92Lx4K9"
+        },
+        "counteraction": false,
+        "heightening": {
+          "levels": {
+            "6": {
+              "target": {
+                "value": "10 créatures"
+              }
+            }
+          },
+          "type": "fixed"
+        }
+      },
+      "type": "spell",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Fear the Sun"
+        }
+      },
+      "_id": "NUGTlUFsQejKm9Ha",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.NUGTlUFsQejKm9Ha"
+    },
+    {
+      "folder": "lPzcDrjGDFbzuF2r",
+      "img": "icons/creatures/magical/construct-stone-earth-gray.webp",
+      "name": "Invisibilité",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Des illusions courbent la lumière autour de la cible, la rendant @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Invisible}. Cela la rend @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Non détectée} par toutes les créatures, bien que les créatures puissent tenter de trouver la cible, la rendant @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Cachée} vis-à-vis d'elles à la place. Si la cible effectue une action hostile, le sort se termine une fois que cette action hostile est terminée.</p>\n<hr>\n<p><strong>Intensifié (4e)</strong> Le sort dure 1 minute mais ne se termine pas si la cible utilise une action hostile.</p>"
+        },
+        "rules": [],
+        "slug": "invisibility",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "illusion",
+            "manipulate",
+            "subtle"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 2
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "contact"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "10 minutes",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "8RqgGQ1Xm92Lx4K9"
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Invisibility"
+        }
+      },
+      "_id": "wVuPWEFNlLOJPNGl",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.wVuPWEFNlLOJPNGl"
+    },
+    {
+      "folder": "lPzcDrjGDFbzuF2r",
+      "img": "icons/magic/fire/beam-jet-stream-embers.webp",
+      "name": "Torrent de radiance intérieure",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous manifestez progressivement votre énergie spirituelle dans vos mains en coupe avant de tirer une tempête de carreaux et de rayons qui infligent 4d4 dégâts de force à toutes les créatures dans une ligne de 18 mètres. Les créatures dans la zone doivent tenter un jet de Réflexes basique. En cas d'échec critique, elles sont également aveuglées pendant 1 round. Le nombre d'actions que vous dépensez lorsque vous lancez ce sort détermine la zone. Si la ligne traverse une zone de ténèbres magiques ou cible une créature affectée par les ténèbres magiques, <em>Torrent de radiance intérieure</em> tente de contrer les ténèbres.</p>\n<p><span class=\"action-glyph\">2</span> <strong>(manipulation)</strong> La ligne mesure @Template[line|distance:60]{18 mètres} de long.</p>\n<p><span class=\"action-glyph\">3</span> <strong>(manipulation)</strong> La ligne mesure @Template[line|distance:120]{36 mètres} de long.</p>\n<p><strong>Deux rounds</strong> La ligne mesure est de 36 mètres de long. Si vous dépensez 3 actions à Lancer le sort, vous pouvez éviter de finir le sort pour dépenser 3 actions supplémentaires au cours de votre prochain tour pour renforcer le sort encore davantage. Si vous choisissez de le faire, les dégâts infligés par ce sort augmentent de 4d4 et vous vous mettez à briller pendant 1 minute, vous faisant émettre de la lumière qui inflige @Damage[1[force]]{1 dégât de force} aux créatures qui terminent leur tour en vous étant adjacentes.</p>\n<hr>\n<p><strong>Intensifié (+1)</strong> Les dégâts initiaux, ainsi que les dégâts supplémentaires pour la version à deux rounds d'incantation, augmentent chacun de 2d4 et les dégâts infligés aux créatures adjacentes lorsque vous brillez augmentent de 1.</p>"
+        },
+        "rules": [],
+        "slug": "inner-radiance-torrent",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "force",
+            "light"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Secrets of Magic",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 2
+        },
+        "requirements": "",
+        "target": {
+          "value": ""
+        },
+        "range": {
+          "value": ""
+        },
+        "area": {
+          "type": "line",
+          "value": 60
+        },
+        "time": {
+          "value": "2 à 2 rounds"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {
+          "0": {
+            "applyMod": false,
+            "category": null,
+            "formula": "4d4",
+            "kinds": [
+              "damage"
+            ],
+            "type": "force"
+          }
+        },
+        "defense": {
+          "save": {
+            "basic": true,
+            "statistic": "reflex"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "8RqgGQ1Xm92Lx4K9",
+          "heightenedLevel": 2
+        },
+        "counteraction": true,
+        "heightening": {
+          "area": 0,
+          "damage": {
+            "0": "2d4"
+          },
+          "interval": 1,
+          "type": "interval"
+        },
+        "overlays": {
+          "owbdx5mwkhnfjfe8": {
+            "_id": "owbdx5mwkhnfjfe8",
+            "overlayType": "override",
+            "sort": 2,
+            "system": {
+              "area": {
+                "value": "120"
+              },
+              "time": {
+                "value": "3"
+              },
+              "traits": {
+                "value": [
+                  "concentrate",
+                  "force",
+                  "light",
+                  "manipulate"
+                ]
+              }
+            }
+          },
+          "qrxkquqbapot642g": {
+            "_id": "qrxkquqbapot642g",
+            "overlayType": "override",
+            "sort": 1,
+            "system": {
+              "time": {
+                "value": "2"
+              }
+            }
+          },
+          "zzgj6vleao856t2k": {
+            "name": "Torrent de radiance intérieure (2 Rounds)",
+            "overlayType": "override",
+            "sort": 3,
+            "system": {
+              "area": {
+                "value": "120"
+              },
+              "damage": {
+                "0": {
+                  "category": null,
+                  "formula": "8d4"
+                }
+              },
+              "heightening": {
+                "damage": {
+                  "0": "4d4"
+                }
+              },
+              "time": {
+                "value": "2 rounds"
+              },
+              "traits": {
+                "value": [
+                  "concentrate",
+                  "force",
+                  "light",
+                  "manipulate"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "type": "spell",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Inner Radiance Torrent"
+        }
+      },
+      "_id": "ZeLUv7bQlUuCPRdj",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.ZeLUv7bQlUuCPRdj"
+    },
+    {
+      "folder": "LOmu7fmjWOthtbvt",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "(Fantôme) Lamentation d'épouvante",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Le fantôme pleure sur son sort, ce qui oblige chaque créature vivante dans une @Template[emanation|distance:30]{émanation de 9 mètres} à faire un jet de @Check[will|dc:|options:area-effect,inflicts:frightened]. Si la créature obtient un échec à son jet de sauvegarde, elle devient @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Effrayée 2} (ou @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Effrayée 3} en cas d'échec critique). Si elle obtient un succès, elle est temporairement immunisée contre la lamentation d'épouvante de ce fantôme pendant 1 minute.</p>\n<p>Pour les DD, utiliser le DD de sort élevé du niveau du fantôme.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "auditory",
+            "divine",
+            "emotion",
+            "fear",
+            "mental"
+          ],
+          "otherTags": []
+        },
+        "slug": "ghost-frightful-moan",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "(Ghost) Frightful Moan"
+        }
+      },
+      "_id": "DEX4WHANMqrH75U3",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.DEX4WHANMqrH75U3"
+    },
+    {
+      "folder": "LOmu7fmjWOthtbvt",
+      "img": "systems/pf2e/icons/actions/TwoActions.webp",
+      "name": "(Fantôme) Toucher affaiblissant",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>D'un contact, le fantôme tente de drainer la force vitale d'une créature vivante. Il effectue une Frappe de main spectrale mais n'inflige aucun dégât s'il touche.</p>\n<p>À la place, la cible est @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drainée 1} pendant 1 jour et le fantôme récupère un @Damage[(max(1,floor(@actor.level/2)))[healing]]{nombre de PV égal à la moitié de son propre niveau}.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "ghost-draining-touch",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "(Ghost) Draining Touch"
+        }
+      },
+      "_id": "saNZiXxXppsGQjFG",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.saNZiXxXppsGQjFG"
+    },
+    {
+      "name": "Soins du néant",
+      "type": "action",
+      "system": {
+        "description": {
+          "value": "<p>Une créature possédant ce pouvoir tire sa santé de l'énergie du néant et non de celle de la vitalité. L'énergie de vitalité lui inflige des dégâts et des effets de vitalité de guérison ne la soignent pas. L'énergie du néant ne lui inflige pas de dégâts et elle est soignée par les effets du néant qui guérissent les mort-vivants.</p>",
+          "gm": ""
+        },
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "actions": {
+          "value": null
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "cOam6rO6x2e0Oe4w",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.cOam6rO6x2e0Oe4w"
+    },
+    {
+      "folder": "LOmu7fmjWOthtbvt",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "(Fantôme) Lié à un site",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Un fantôme typique ne peut pas s'éloigner de l'endroit où il a été tué ou du site qu'il hante. La limite typique est de 36 mètres. Certains fantômes sont plutôt liés à une pièce, un bâtiment, un objet ou une créature qui avait de l'importance à ses yeux et non à un endroit.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "ghost-site-bound",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "(Ghost) Site Bound"
+        }
+      },
+      "_id": "Ls5Sy2T01U67akki",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.Ls5Sy2T01U67akki"
+    },
+    {
+      "folder": "LOmu7fmjWOthtbvt",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "(Fantôme) Reconstruction",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "deathNote": true,
+        "description": {
+          "value": "<p>Quand un fantôme est détruit, il reprend forme au bout de [[/gmr 2d4 #jours]]{2d4 jours} à l'intérieur du site auquel il est lié, totalement guéri. Un fantôme ne peut être définitivement détruit que si quelqu'un trouve la raison expliquant son existence et rétablit le tort qui empêche son esprit de trouver le repos.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "divine"
+          ],
+          "otherTags": []
+        },
+        "slug": "ghost-rejuvenation",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951615764,
+        "modifiedTime": 1781951615764,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "(Ghost) Rejuvenation"
+        }
+      },
+      "_id": "xo6wFrnMmpYADpqp",
+      "_key": "!actors.items!65VcByHdQ4mW42GU.xo6wFrnMmpYADpqp"
+    }
+  ],
+  "effects": [],
+  "folder": "PSGkDufL6vta5BVF",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951615764,
+    "modifiedTime": 1781951615764,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0,
+  "_key": "!actors!65VcByHdQ4mW42GU"
+}

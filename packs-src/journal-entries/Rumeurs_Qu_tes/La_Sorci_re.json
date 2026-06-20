@@ -1,0 +1,115 @@
+{
+  "name": "La Sorcière",
+  "flags": {
+    "campaign-codex": {
+      "type": "quest",
+      "data": {
+        "description": "<p>Une missive écrite en gobelin et le Tisse-Chef Krux mentionnent une \"sorcière\" dans la forêt proche de la grotte en <strong>0413</strong>.</p>",
+        "notes": "",
+        "quests": [
+          {
+            "id": "yEKbLExOZcnfltgN",
+            "title": "La Sorcière Gentille",
+            "description": "<p>Une \"gentille\" guenaude qui a appris aux Kroass-Goll à parler vivrait dans la forêt.</p>",
+            "completed": false,
+            "visible": true,
+            "pinned": true,
+            "objectives": [
+              {
+                "id": "cm2yupMSzT4w3SOV",
+                "text": "Trouver la \"sorcière\"",
+                "completed": false,
+                "failed": false,
+                "visible": true,
+                "objectives": []
+              }
+            ],
+            "enrichedDescription": "<p>Une \"gentille\" guenaude qui a appris aux Kroass-Goll à parler vivrait dans la forêt.</p>",
+            "dependencies": [],
+            "unlocks": [],
+            "relatedUuids": [
+              "JournalEntry.YmFXJxNHGghrugRI",
+              "JournalEntry.770A2pZwl9JlcTsA"
+            ],
+            "checkIns": [],
+            "failed": false,
+            "hideRewards": false,
+            "notifyPlayers": false,
+            "urgency": "medium",
+            "updatedAt": 1775830965601,
+            "inventory": [],
+            "inactive": true,
+            "boardColumn": "active",
+            "questGiverUuid": "JournalEntry.tnhO4IcAYDekbSWV",
+            "sidebarOrder": 3
+          }
+        ],
+        "inventory": []
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/ui_icon_map.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.QuestSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>La Sorcière Gentille</h1><p>Quest details...</p>",
+        "format": 1
+      },
+      "_id": "vuo8karT6cfqzNMS",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952474197,
+        "modifiedTime": 1781952474197
+      },
+      "_key": "!journal.pages!Y1DO0X3IgdlIN6ew.vuo8karT6cfqzNMS"
+    }
+  ],
+  "_id": "Y1DO0X3IgdlIN6ew",
+  "folder": "9XJDfS3tJ5QyqQpe",
+  "categories": [],
+  "sort": 125000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952474197,
+    "modifiedTime": 1781952474197,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!Y1DO0X3IgdlIN6ew"
+}

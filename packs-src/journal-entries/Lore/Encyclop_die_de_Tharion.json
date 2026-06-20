@@ -1,0 +1,89 @@
+{
+  "name": "Encyclopédie de Tharion",
+  "flags": {
+    "campaign-codex": {
+      "type": "shop",
+      "data": {
+        "description": "<p>Ce lore est réservé aux MJ. Il décrit les événements historiques depuis longtemps oubliés, les faits géographiques que seul un maître des cartes pourrait découvrir ou encore le desseim des dieux eux-mêmes.</p>",
+        "linkedNPCs": [],
+        "linkedLocation": null,
+        "inventory": [],
+        "linkedScene": null,
+        "markup": 1,
+        "notes": "",
+        "linkedStandardJournals": [
+          "JournalEntry.EL0kKwW5HwgyKDEw",
+          "JournalEntry.hwFIqAPs69joLGWf"
+        ],
+        "widgets": {
+          "progress clock": {}
+        }
+      },
+      "icon-override": "fa-solid fa-book-bookmark",
+      "sheet-widgets": []
+    },
+    "core": {
+      "sheetClass": "campaign-codex.ShopSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Encyclopédie de Tharion</h1><p>Entry overview...</p>",
+        "format": 1
+      },
+      "_id": "tCvqjpgaUT2xhDWM",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463855,
+        "modifiedTime": 1781952463855
+      },
+      "_key": "!journal.pages!4A6Lut5CT936hZ5D.tCvqjpgaUT2xhDWM"
+    }
+  ],
+  "_id": "4A6Lut5CT936hZ5D",
+  "folder": "nMAfIWHinl0u65sC",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463855,
+    "modifiedTime": 1781952463855,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!4A6Lut5CT936hZ5D"
+}

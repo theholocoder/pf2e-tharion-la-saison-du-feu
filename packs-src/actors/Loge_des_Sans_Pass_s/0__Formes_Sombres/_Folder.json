@@ -1,0 +1,22 @@
+{
+  "type": "Actor",
+  "folder": "5BJ5faxw6szCJEoi",
+  "name": "0. Formes Sombres",
+  "color": null,
+  "sorting": "a",
+  "_id": "nUo2KMbq6MH8hjtG",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "lastModifiedBy": "PvPjXusFjWDUZTa6",
+    "modifiedTime": 1770489294506
+  },
+  "_key": "!folders!nUo2KMbq6MH8hjtG"
+}

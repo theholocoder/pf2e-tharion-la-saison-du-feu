@@ -1,0 +1,614 @@
+{
+  "folder": "Oai8jachNll3buKQ",
+  "name": "Arracheuse Cisarelle",
+  "type": "npc",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "height": 2,
+    "width": 2,
+    "name": "Arracheuse Cisarelle",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "tokenizer/npc-images/arracheuse_cisarelle.token.webp?1768857626696",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 2
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 25,
+        "temp": 0,
+        "max": 25,
+        "details": ""
+      },
+      "ac": {
+        "value": 12,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [
+          {
+            "type": "fly",
+            "value": 60
+          }
+        ],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 1
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 3
+      },
+      "dex": {
+        "mod": 0
+      },
+      "con": {
+        "mod": 0
+      },
+      "int": {
+        "mod": 2
+      },
+      "wis": {
+        "mod": 0
+      },
+      "cha": {
+        "mod": 2
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 5,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 2,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 8,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 5,
+        "saveDetail": ""
+      }
+    },
+    "skills": {},
+    "traits": {
+      "value": [],
+      "rarity": "common",
+      "size": {
+        "value": "lg"
+      }
+    }
+  },
+  "_id": "DigpOcb5ffaxxxdz",
+  "img": "tokenizer/npc-images/arracheuse_cisarelle.avatar.webp?1768857626696",
+  "items": [
+    {
+      "folder": "4ftv5jrAMORjoUoj",
+      "name": "Capacités de Cisarelle",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.953,
+          "previous": null
+        },
+        "description": {
+          "value": "<p>Accorde au monstre les capacités standard des Cisarelles.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.OuZH7hM5V3jcirHg",
+            "allowDuplicate": false,
+            "flag": "mandibules"
+          },
+          {
+            "key": "Resistance",
+            "type": "mental",
+            "value": "2 + @actor.level"
+          },
+          {
+            "acuity": "imprecise",
+            "key": "Sense",
+            "range": 30,
+            "selector": "scent"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.bo6qJIRul6wC89SN",
+            "allowDuplicate": false,
+            "flag": "appelerUneArracheuse"
+          },
+          {
+            "key": "ActorTraits",
+            "add": [
+              "beast",
+              "cisarelle"
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "system.build.languages.granted",
+            "value": {
+              "slug": "cisarelle"
+            }
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "itemGrants": {
+            "mandibules": {
+              "id": "1giicLK0cELKFSAb",
+              "onDelete": "detach"
+            },
+            "appelerUneArracheuse": {
+              "id": "l1Eo095wGyisnjNV",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.QK5DTCmPVFXUpoi3",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "createdTime": 1768856901883,
+        "modifiedTime": 1768856901883,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "PFKsIxJ1jwqQ65PG",
+      "_key": "!actors.items!DigpOcb5ffaxxxdz.PFKsIxJ1jwqQ65PG"
+    },
+    {
+      "folder": "oXh7vYe3QCiSJflW",
+      "name": "Mandibules",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.953,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "damageType": "piercing",
+            "value": "1 + @actor.level",
+            "selector": [
+              "mandibules-damage"
+            ]
+          },
+          {
+            "key": "FlatModifier",
+            "selector": [
+              "mandibules-attack-roll"
+            ],
+            "value": "@actor.system.abilities.dex.mod"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "finesse"
+          ]
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "GntY83z1ayJuGjI2": {
+            "damage": "1d4",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 4
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": null
+      },
+      "img": "icons/creatures/abilities/stinger-poison-green.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "PFKsIxJ1jwqQ65PG",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.OuZH7hM5V3jcirHg",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "createdTime": 1768856901883,
+        "modifiedTime": 1768857017533,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "1giicLK0cELKFSAb",
+      "_key": "!actors.items!DigpOcb5ffaxxxdz.1giicLK0cELKFSAb"
+    },
+    {
+      "type": "melee",
+      "name": "Ravisseuses",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.953,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "cB8h3hTt40JAIU1M": {
+            "damage": "1d4",
+            "damageType": "slashing"
+          }
+        },
+        "bonus": {
+          "value": 8
+        },
+        "attackEffects": {
+          "value": [
+            "arracher"
+          ]
+        },
+        "range": null
+      },
+      "_id": "Cccg8Nn8IVuG9u52",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "createdTime": 1768857091384,
+        "modifiedTime": 1768857284028,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!actors.items!DigpOcb5ffaxxxdz.Cccg8Nn8IVuG9u52"
+    },
+    {
+      "type": "action",
+      "name": "Arracher",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "description": {
+          "value": "<p><span class=\"text-pre\"><strong class=\"font-normal\">Conditions</strong> La dernière action de la créature était une Frappe réussie qui indique Arracher dans ses dégâts, ou elle a une créature agrippée en utilisant cette action.</span></p><div class=\"hanging-indent\"><p><span class=\"text-pre\"><strong class=\"font-normal\">Effet</strong> La créature Agrippe automatiquement la cible jusqu'à la fin de son prochain tour. La créature est agrippée par la partie du corps avec laquelle le monstre a attaqué, et cette partie du corps ne peut pas être utilisée pour Frapper des créatures autres que la créature agrippée. Le monstre peut se déplacer avec la créature aggripée à la moitié de sa vitesse.</span></p></div>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "manipulate"
+          ]
+        },
+        "_migration": {
+          "version": 0.953,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.8.0"
+          }
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "8YpV37YBu024uyVN",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "createdTime": 1768857207547,
+        "modifiedTime": 1768857233604,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!actors.items!DigpOcb5ffaxxxdz.8YpV37YBu024uyVN"
+    },
+    {
+      "type": "action",
+      "name": "Lâcher Prise",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "description": {
+          "value": "<p><span class=\"text-pre\"><strong class=\"font-normal\">Déclencheur</strong> L'Arracheuse subit un coup critique alors qu'elle tient une créature agrippée. </span></p><div class=\"hanging-indent\"><p><span class=\"text-pre\"><strong class=\"font-normal\">Effet</strong> L'Arracheuse lâche immédiatement la créature agrippée. Si elle est en vol, la créature tombe </span><span class=\"font-normal font-weight-normal\">(les règles de dégâts de chute s'appliquent)</span><span class=\"text-pre\">.</span></p></div>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "_migration": {
+          "version": 0.953,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.8.0"
+          }
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "cylMHoTDXs5P8rRz",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "createdTime": 1768857302709,
+        "modifiedTime": 1768857342602,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!actors.items!DigpOcb5ffaxxxdz.cylMHoTDXs5P8rRz"
+    }
+  ],
+  "sort": 150000,
+  "flags": {
+    "pf2e-creature-sounds": {
+      "soundset": "Insectoid"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1768856891451,
+    "modifiedTime": 1769901494498,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!actors!DigpOcb5ffaxxxdz"
+}

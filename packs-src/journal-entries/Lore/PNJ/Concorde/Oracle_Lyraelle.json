@@ -1,0 +1,108 @@
+{
+  "name": "Oracle Lyraelle",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><p>Elfe à la chevelure argentée, a connu le Kaerith d'avant la famine. Voix calme, parle par métaphores.</p></div><div style=\"flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 1rem;\"><div style=\"background: #0000001a; padding: 1rem; border-radius: 5px; border: 1px solid #0000003b;\"><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Rôle</strong><br>Conseillère spirituelle principale et médiatrice</p><p></p></div></div><div style=\"background: #0000001a; padding: 1rem; border-radius: 5px; border: 1px solid #0000003b;\"><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Age</strong> <span>287 (apparaît 50 ans)</span></p><p></p></div></div></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [
+          "JournalEntry.yFJlaXDYOZLxEKw2"
+        ],
+        "associates": [
+          "JournalEntry.DDIlm470xhfPF8nU"
+        ],
+        "notes": "",
+        "tagMode": false,
+        "linkedQuests": []
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/oracle-lyraelle.webp",
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Oracle Lyraelle</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "hZRDWaOvZhp9Q1no",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463907,
+        "modifiedTime": 1781952463907
+      },
+      "_key": "!journal.pages!5go5O8rMNA4aBVTc.hZRDWaOvZhp9Q1no"
+    }
+  ],
+  "_id": "5go5O8rMNA4aBVTc",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 178125,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463907,
+    "modifiedTime": 1781952463907,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!5go5O8rMNA4aBVTc"
+}

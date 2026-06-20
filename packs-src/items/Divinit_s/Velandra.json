@@ -1,0 +1,85 @@
+{
+  "folder": "LooHfTBuBP6OxnPP",
+  "name": "Velandra",
+  "type": "deity",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<h2>La Princesse de la Loi</h2><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Velandra veille à l'ordre et au devoir, exigeant que la parole donnée soit respectée et que les innocents soient défendus avec dignité.</span></p><p><strong>Préoccupations</strong> <span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">loi, devoir</span></p><p><strong>Edits.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Faire respecter l’ordre et la parole donnée</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Défendre les innocents sous la loi</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Servir avec dignité et constance</span></p></li></ul><p><strong>Anathèmes.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Mentir sous serment</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Encourager la rébellion ou le chaos</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Abandonner un devoir sacré</span></p></li></ul>"
+    },
+    "rules": [],
+    "slug": null,
+    "_migration": {
+      "version": 0.943,
+      "lastMigration": null
+    },
+    "traits": {
+      "otherTags": []
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "category": "deity",
+    "sanctification": {
+      "modal": "must",
+      "what": [
+        "holy"
+      ]
+    },
+    "domains": {
+      "primary": [
+        "truth",
+        "ambition",
+        "freedom"
+      ],
+      "alternate": [
+        "duty",
+        "protection"
+      ]
+    },
+    "font": [
+      "heal",
+      "harm"
+    ],
+    "attribute": [
+      "wis",
+      "cha"
+    ],
+    "skill": [
+      "society",
+      "diplomacy"
+    ],
+    "weapons": [
+      "starknife"
+    ],
+    "spells": {
+      "1": "Compendium.pf2e.spells-srd.Item.Gb7SeieEvd0pL2Eh",
+      "3": "Compendium.pf2e.spells-srd.Item.LJHrndGJRmLdxgXD",
+      "6": "Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj"
+    }
+  },
+  "_id": "vvEKJGlNyShx7vVs",
+  "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pantheon/velandra.webp",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "pf2e",
+    "systemVersion": "7.5.1",
+    "createdTime": 1761560472387,
+    "modifiedTime": 1761560659654,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!vvEKJGlNyShx7vVs"
+}

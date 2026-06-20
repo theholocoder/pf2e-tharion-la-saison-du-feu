@@ -1,0 +1,128 @@
+{
+  "name": "Olgar le Borgne",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<p>Visage marqué par une cicatrice traversant l'orbite gauche vide, cachée par un bandeau de cuir. Porte un tablier épais sur des vêtements simples. Bras noueux.</p><hr><p>Tenancier de @UUID[JournalEntry.bkQpxVr5r3LP8xvE]{L&#x27;Hydre à Deux Choppes}.</p>",
+        "linkedLocations": [],
+        "linkedShops": [
+          "JournalEntry.bkQpxVr5r3LP8xvE"
+        ],
+        "associates": [
+          "JournalEntry.rE65PdhWfse4CqEJ"
+        ],
+        "notes": "<p>Olgar est une figure du quartier du Rempart. Son passé militaire lui attire le respect des nouvelles recrues de l'Expédition des Fendeurs de Glace. Bien qu'il se dise à la retraite, il garde son marteau de guerre à portée de main sous le comptoir, \"au cas où\". Il s'inquiète pour @UUID[JournalEntry.rE65PdhWfse4CqEJ]{Bruna}, sa fille adoptive.</p><details><summary><strong>Buts, motivations</strong></summary><ul><li><p>Maintenir l'ordre dans sa taverne et assurer un avenir sûr à sa fille adoptive, @UUID[JournalEntry.rE65PdhWfse4CqEJ]{Bruna}.</p></li></ul></details><p></p><hr><p><strong>Historique</strong> Ancien soldat de la Concorde, Olgar a perdu son œil lors d'une escarmouche il y a vingt ans. Il a pris sa retraite pour ouvrir cette taverne à Port-Lointain dès les premières vagues de colonisation. Il a trouvé Bruna, orpheline, lors d'un raid de bandits sur un convoi et l'a élevée comme sa propre fille.</p><p><strong>Apparence</strong> Visage marqué par une cicatrice traversant l'orbite gauche vide, cachée par un bandeau de cuir. Porte un tablier épais sur des vêtements simples. Bras noueux.</p><p><strong>Personnalité</strong> Strict, Loyal, Protecteur</p><p><strong>Oral, signe distinctif</strong> Accent allemand. Voix grave et rocailleuse, tape du poing sur le comptoir pour réclamer le silence. Expression: \"Ouvrir un oeil, et le bon!\"</p><hr><p></p>",
+        "tagMode": false,
+        "sheetTypeLabelOverride": "PNJ",
+        "widgets": {
+          "actordropper": {
+            "iOf96fysdIWTq2Qk": {
+              "actors": [
+                {
+                  "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.csjSi0GCMg7rtUrm",
+                  "quantity": 1
+                }
+              ],
+              "title": "Token"
+            }
+          }
+        }
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/olgar.webp",
+      "sheet-widgets": [
+        {
+          "id": "iOf96fysdIWTq2Qk",
+          "widgetName": "Actor Dropper",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ],
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Olgar le Borgne</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "CxhoUTTCX6APXPSE",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463909,
+        "modifiedTime": 1781952463909
+      },
+      "_key": "!journal.pages!AenVMilxA9Ws8RJt.CxhoUTTCX6APXPSE"
+    }
+  ],
+  "_id": "AenVMilxA9Ws8RJt",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 425000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463909,
+    "modifiedTime": 1781952463909,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!AenVMilxA9Ws8RJt"
+}

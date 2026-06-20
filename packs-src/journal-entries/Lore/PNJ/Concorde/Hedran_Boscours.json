@@ -1,0 +1,171 @@
+{
+  "name": "Hedran Boscours",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Grand gaillard</p><h2>Informations</h2></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>humain</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.2aL2rdX5TPUpIsiO",
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.4K4hSLMVfuGnpzui"
+        ],
+        "notes": "<p>Grand gaillard cordial, mains fendillees de resine; veut nourrir Port-Lointain et repartir vivant ; particularite : connait 3 raccourcis et 1 zone “interdite” (les murmures) mais n’ose pas dire pourquoi.</p><p></p><p><span style=\"color: rgb(248, 249, 250); font-family: &#x27;Segoe UI&#x27;, Tahoma, Geneva, Verdana, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(26, 26, 26); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Enlevé par les cisarelles sur le raid 2</span></p>",
+        "tagMode": false,
+        "inventory": [
+          {
+            "itemUuid": "Item.VBupfYlcBwo7YC23",
+            "itemId": "VBupfYlcBwo7YC23",
+            "name": "Charbon d'os blanc",
+            "img": "modules/kctg-2e/images/Coal.webp",
+            "type": "treasure",
+            "inventoryCategory": "treasure",
+            "ownership": {
+              "default": 0,
+              "4aaH8Ynb1RGRYofG": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 5,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 3,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.IrWZSLy6UjMfiOKX",
+            "itemId": "IrWZSLy6UjMfiOKX",
+            "name": "Charbon rougeoyant inhabituel",
+            "img": "icons/commodities/stone/ore-chunk-red.webp",
+            "type": "equipment",
+            "inventoryCategory": "equipment",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 1750,
+            "currency": "gp",
+            "weight": null
+          }
+        ],
+        "widgets": {
+          "actordropper": {
+            "SmzP4HEM3Pd3Vot6": {
+              "actors": [
+                {
+                  "uuid": "Actor.2jOXyIbGldcLBrUp",
+                  "quantity": 1
+                }
+              ]
+            }
+          }
+        },
+        "inventoryCacheVersion": 1
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/hedran-boscours.webp",
+      "tab-overrides": [
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ],
+      "sheet-widgets": [
+        {
+          "id": "SmzP4HEM3Pd3Vot6",
+          "widgetName": "Actor Dropper",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Hedran Boscours</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "7GE9qRm29MFEPpVN",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463911,
+        "modifiedTime": 1781952463911
+      },
+      "_key": "!journal.pages!M9JiYanowrVfxOIl.7GE9qRm29MFEPpVN"
+    }
+  ],
+  "_id": "M9JiYanowrVfxOIl",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463911,
+    "modifiedTime": 1781952463911,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!M9JiYanowrVfxOIl"
+}

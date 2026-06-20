@@ -1,0 +1,160 @@
+{
+  "img": "systems/pf2e/icons/ancestries/human.webp",
+  "name": "Humain",
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p><em>Plus imprévisibles et disparates que n'importe quel autre peuple habitant sur Golarion, les humains font preuve d'une volonté exceptionnelle qui les pousse à s'étendre envers et contre tout. Si de nombreuses civilisations ont prospéré avant l'ascension de l'humanité, celle-ci est à l'origine des plus grandes et plus terribles sociétés de l'histoire et elle constitue aujourd'hui la majorité de la population du pourtour de la Mer Intérieure.</em></p><p><em>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.7pU8yM7yPMw92SY3]{Humain}</em></p>"
+    },
+    "rules": [
+      {
+        "itemType": "action",
+        "key": "ItemAlteration",
+        "mode": "override",
+        "predicate": [
+          "item:slug:change-shape"
+        ],
+        "property": "description",
+        "value": [
+          {
+            "text": "PF2E.SpecificRule.ChangeShape.Kitsune"
+          }
+        ]
+      },
+      {
+        "itemType": "action",
+        "key": "ItemAlteration",
+        "mode": "add",
+        "predicate": [
+          "item:slug:change-shape"
+        ],
+        "property": "traits",
+        "value": "divine"
+      },
+      {
+        "alwaysActive": true,
+        "key": "RollOption",
+        "label": "PF2E.NPCAbility.ChangeShape.Label",
+        "mergeable": true,
+        "option": "change-shape",
+        "predicate": [
+          {
+            "not": "non-tailless-form"
+          }
+        ],
+        "suboptions": [
+          {
+            "label": "PF2E.NPCAbility.ChangeShape.Form.Tailless",
+            "value": "tailless"
+          }
+        ],
+        "toggleable": true
+      }
+    ],
+    "slug": "kitsune",
+    "_migration": {
+      "version": 0.953,
+      "lastMigration": null,
+      "previous": null
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "humanoid",
+        "kitsune"
+      ],
+      "rarity": "uncommon"
+    },
+    "publication": {
+      "title": "Pathfinder Lost Omens Ancestry Guide",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "hp": 8,
+    "size": "med",
+    "hands": 2,
+    "reach": 5,
+    "speed": 25,
+    "boosts": {
+      "0": {
+        "value": [
+          "cha"
+        ]
+      },
+      "1": {
+        "value": []
+      },
+      "2": {
+        "value": [
+          "str",
+          "dex",
+          "con",
+          "int",
+          "wis",
+          "cha"
+        ]
+      }
+    },
+    "flaws": {
+      "0": {
+        "value": []
+      }
+    },
+    "languages": {
+      "value": [
+        "common"
+      ],
+      "custom": ""
+    },
+    "additionalLanguages": {
+      "count": 0,
+      "value": [
+        "dwarven",
+        "elven",
+        "fey",
+        "gnomish",
+        "goblin",
+        "halfling"
+      ],
+      "custom": ""
+    },
+    "items": {
+      "60Ac2": {
+        "uuid": "Compendium.pf2e.ancestryfeatures.Item.knaVRiZ2QNteat1P",
+        "img": "icons/creatures/mammals/humanoid-fox-cat-archer.webp",
+        "name": "Changement de forme",
+        "level": 1
+      }
+    },
+    "vision": "low-light-vision"
+  },
+  "type": "ancestry",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1768043173715,
+    "modifiedTime": 1768043388111,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "effects": [],
+  "folder": "uxbV9scw2EsSFDtF",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "babele": {
+      "translated": true,
+      "hasTranslation": true,
+      "originalName": "Kitsune"
+    }
+  },
+  "_id": "cjdexYDPkterLKEJ",
+  "sort": 0,
+  "_key": "!items!cjdexYDPkterLKEJ"
+}

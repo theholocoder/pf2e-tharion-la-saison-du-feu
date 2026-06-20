@@ -1,0 +1,22 @@
+{
+  "type": "Actor",
+  "folder": "vd4b8Z2FgAJyhIbB",
+  "name": "Zone 1",
+  "color": "#4fa9b5",
+  "sorting": "a",
+  "_id": "ejFqpg3TQmESBBBl",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "pf2e",
+    "systemVersion": "7.4.3",
+    "lastModifiedBy": "JPl9inaylrdkMdME",
+    "modifiedTime": 1757974796314
+  },
+  "_key": "!folders!ejFqpg3TQmESBBBl"
+}

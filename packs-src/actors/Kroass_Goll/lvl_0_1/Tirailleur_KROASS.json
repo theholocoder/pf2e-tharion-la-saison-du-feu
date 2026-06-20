@@ -1,0 +1,2031 @@
+{
+  "name": "Tirailleur KROASS",
+  "type": "npc",
+  "img": "tokenizer/npc-images/tirailleur_kroass.avatar.webp?1769009394480",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 20,
+        "temp": 0,
+        "max": 20,
+        "details": ""
+      },
+      "ac": {
+        "value": 14,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 30,
+        "otherSpeeds": [],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 1
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.955,
+      "previous": {
+        "schema": 0.954,
+        "foundry": "13.351",
+        "system": "7.10.0"
+      }
+    },
+    "abilities": {
+      "str": {
+        "mod": 3
+      },
+      "dex": {
+        "mod": 4
+      },
+      "con": {
+        "mod": 3
+      },
+      "int": {
+        "mod": 1
+      },
+      "wis": {
+        "mod": 1
+      },
+      "cha": {
+        "mod": 1
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 7,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 4,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 10,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 7,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "acrobatics": {
+        "base": 7
+      },
+      "athletics": {
+        "base": 6
+      },
+      "nature": {
+        "base": 6
+      },
+      "stealth": {
+        "base": 7
+      },
+      "survival": {
+        "base": 7
+      },
+      "thievery": {
+        "base": 7
+      }
+    },
+    "traits": {
+      "value": [],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Tirailleur KROASS",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/tirailleur_kroass.token.webp?1769009394480",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "img": "systems/pf2e/icons/equipment/adventuring-gear/net.webp",
+      "name": "Filet",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous pouvez utiliser un filet soit seul, soit attaché à une corde. Lorsqu'il est attaché à une corde, vous pouvez utiliser le filet pour @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Saisir} une créature moyenne ou plus petite à une distance de 3 mètres (au lieu de seulement les créatures adjacentes). Vous pouvez continuer à Saisir pour maintenir votre prise sur la cible tant que celle-ci reste dans un rayon de 3 mètres et que vous continuez à tenir le filet. La créature agrippée bénéficie d'un bonus de circonstances de +2 pour s'échapper, sauf si vous êtes adjacent à elle, et elle peut tenter un test d'@Check[athletics|dc:16|traits:action:force-open] pour @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Ouvrir de force} le filet. Une fois que la cible n'est plus agrippée, le filet est peu maniable jusqu'à ce qu'il soit replié qui nécessite une action d'interaction avec le trait concentration et vos deux mains. Si le filet est utilisé sans être replié, les tests pour Saisir la créature avec le filet subissent une pénalité de -2.</p>\n<p>Lorsque le filet est détaché, vous pouvez tenter un jet d'attaque à distance utilisant votre maîtrise d'armes simple contre une créature de taille moyenne ou plus petite située dans un rayon de 6 mètres. En cas de succès, la cible se retrouve Prise au dépourvu et subit une pénalité de circonstances de -3 mètres à sa Vitesse jusqu'à ce qu'elle S'échappe, et en cas de succès critique, elle est également Immobilisée jusqu'à ce qu'elle S'échappe ([[/act escape dc=16]]). Une créature adjacente à la cible peut interagir pour retirer le filet.</p>"
+        },
+        "rules": [],
+        "slug": "net",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 1
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/adventuring-gear/net.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-two-hands"
+        },
+        "subitems": []
+      },
+      "type": "equipment",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Net"
+        },
+        "pf2e": {}
+      },
+      "_id": "2cSwchIXuO7Y3y82",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.2cSwchIXuO7Y3y82"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/weapons/adze.webp",
+      "name": "Essette",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>C'est une version plus petite d'une herminette, utile pour le travail délicat du bois dans des espaces restreints. Les tripkees utilisent l'essette pour l'artisanat et comme arme de combat rapproché.</p>"
+        },
+        "rules": [],
+        "slug": "hand-adze",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "finesse",
+            "grippli",
+            "sweep",
+            "thrown-10"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core 2",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": "hand-adze",
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "sp": 5
+          }
+        },
+        "equipped": {
+          "carryType": "held",
+          "invested": null,
+          "handsHeld": 1
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Essette/petite herminette inhabituel",
+            "img": "systems/pf2e/icons/equipment/weapons/adze.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand",
+          "canBeAmmo": false
+        },
+        "category": "martial",
+        "group": "axe",
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d4",
+          "damageType": "slashing",
+          "persistent": null
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": null,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": null
+        },
+        "grade": null,
+        "runes": {
+          "potency": 0,
+          "striking": 0,
+          "property": []
+        },
+        "specific": null,
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        }
+      },
+      "type": "weapon",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Hand Adze"
+        },
+        "pf2e": {}
+      },
+      "_id": "NMvNFz1VnfjVbpD6",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.NMvNFz1VnfjVbpD6"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-tools/smokestick.webp",
+      "name": "Boule de fumée inférieure",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p><strong>Activation</strong> <span class=\"action-glyph\">1</span> (manipulation)</p>\n<hr />\n<p>En claquant cette boule sur le sol, vous créez instantanément un écran de fumée opaque épais en une @Template[burst|distance:5]{explosion de 1,50 mètre} centrée sur un coin de votre espace. Toutes les créatures au sein de cette zone sont @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Masquées} et toutes les autres créatures leur sont Masquées. La fumée persiste pendant 1 minute ou jusqu'à ce qu'elle soit dispersée par un vent fort.</p>"
+        },
+        "rules": [],
+        "slug": "smoke-ball-lesser",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "traits": {
+          "otherTags": [
+            "alchemical-tool"
+          ],
+          "value": [
+            "alchemical",
+            "consumable"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder GM Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 3
+          }
+        },
+        "equipped": {
+          "carryType": "worn"
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-tools/smokestick.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "category": "other",
+        "uses": {
+          "value": 1,
+          "max": 1,
+          "autoDestroy": true
+        },
+        "damage": null,
+        "usage": {
+          "value": "held-in-two-hands"
+        },
+        "spell": null
+      },
+      "type": "consumable",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Smoke Ball (Lesser)"
+        },
+        "pf2e": {}
+      },
+      "_id": "6f1GQSKaypbHgckS",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.6f1GQSKaypbHgckS"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+      "name": "Fléchette",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Cette arme de jet est plus large qu'une flèche, mais plus courte qu'un javelot. Elle a généralement une courte tige de bois se terminant par une pointe en métal et est parfois stabilisée par des plumes ou de la fourrure.</p>"
+        },
+        "rules": [],
+        "slug": "dart",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "thrown"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": "dart",
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "cp": 1
+          }
+        },
+        "equipped": {
+          "carryType": "held",
+          "invested": null,
+          "handsHeld": 1
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand",
+          "canBeAmmo": true
+        },
+        "category": "simple",
+        "group": "dart",
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d4",
+          "damageType": "piercing",
+          "persistent": null
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": 20,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": "-"
+        },
+        "grade": null,
+        "runes": {
+          "potency": 0,
+          "striking": 0,
+          "property": []
+        },
+        "specific": null,
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        }
+      },
+      "type": "weapon",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Dart"
+        },
+        "pf2e": {}
+      },
+      "_id": "Iff1BUIghDDQqpsy",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.Iff1BUIghDDQqpsy"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+      "name": "Fléchette",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Cette arme de jet est plus large qu'une flèche, mais plus courte qu'un javelot. Elle a généralement une courte tige de bois se terminant par une pointe en métal et est parfois stabilisée par des plumes ou de la fourrure.</p>"
+        },
+        "rules": [],
+        "slug": "dart",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "thrown"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": "dart",
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "cp": 1
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null,
+          "handsHeld": 0
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand",
+          "canBeAmmo": true
+        },
+        "category": "simple",
+        "group": "dart",
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d4",
+          "damageType": "piercing",
+          "persistent": null
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": 20,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": "-"
+        },
+        "grade": null,
+        "runes": {
+          "potency": 0,
+          "striking": 0,
+          "property": []
+        },
+        "specific": null,
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        }
+      },
+      "type": "weapon",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Dart"
+        },
+        "pf2e": {}
+      },
+      "_id": "OgiC5cGk9bBCnX38",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.OgiC5cGk9bBCnX38"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+      "name": "Fléchette",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Cette arme de jet est plus large qu'une flèche, mais plus courte qu'un javelot. Elle a généralement une courte tige de bois se terminant par une pointe en métal et est parfois stabilisée par des plumes ou de la fourrure.</p>"
+        },
+        "rules": [],
+        "slug": "dart",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "thrown"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": "dart",
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "cp": 1
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null,
+          "handsHeld": 0
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand",
+          "canBeAmmo": true
+        },
+        "category": "simple",
+        "group": "dart",
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d4",
+          "damageType": "piercing",
+          "persistent": null
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": 20,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": "-"
+        },
+        "grade": null,
+        "runes": {
+          "potency": 0,
+          "striking": 0,
+          "property": []
+        },
+        "specific": null,
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        }
+      },
+      "type": "weapon",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Dart"
+        },
+        "pf2e": {}
+      },
+      "_id": "bPgKJ92b58J9kw42",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.bPgKJ92b58J9kw42"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+      "name": "Fléchette",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Cette arme de jet est plus large qu'une flèche, mais plus courte qu'un javelot. Elle a généralement une courte tige de bois se terminant par une pointe en métal et est parfois stabilisée par des plumes ou de la fourrure.</p>"
+        },
+        "rules": [],
+        "slug": "dart",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "thrown"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": "dart",
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "cp": 1
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null,
+          "handsHeld": 0
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand",
+          "canBeAmmo": true
+        },
+        "category": "simple",
+        "group": "dart",
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d4",
+          "damageType": "piercing",
+          "persistent": null
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": 20,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": "-"
+        },
+        "grade": null,
+        "runes": {
+          "potency": 0,
+          "striking": 0,
+          "property": []
+        },
+        "specific": null,
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        }
+      },
+      "type": "weapon",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Dart"
+        },
+        "pf2e": {}
+      },
+      "_id": "3tIkz0HQQzWi0vvE",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.3tIkz0HQQzWi0vvE"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+      "name": "Fléchette",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Cette arme de jet est plus large qu'une flèche, mais plus courte qu'un javelot. Elle a généralement une courte tige de bois se terminant par une pointe en métal et est parfois stabilisée par des plumes ou de la fourrure.</p>"
+        },
+        "rules": [],
+        "slug": "dart",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "thrown"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": "dart",
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "cp": 1
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null,
+          "handsHeld": 0
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/weapons/dart.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand",
+          "canBeAmmo": true
+        },
+        "category": "simple",
+        "group": "dart",
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d4",
+          "damageType": "piercing",
+          "persistent": null
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": 20,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": "-"
+        },
+        "grade": null,
+        "runes": {
+          "potency": 0,
+          "striking": 0,
+          "property": []
+        },
+        "specific": null,
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        }
+      },
+      "type": "weapon",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Dart"
+        },
+        "pf2e": {}
+      },
+      "_id": "66UB7xvlGaLDfTi5",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.66UB7xvlGaLDfTi5"
+    },
+    {
+      "folder": "r41Ut6K1RS0joCfJ",
+      "name": "Fléchette Kroass",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "label": "Fléchette Kroass",
+            "value": "-1+@actor.level",
+            "selector": [
+              "fléchette-kroass-attack"
+            ]
+          },
+          {
+            "key": "FlatModifier",
+            "label": "Fléchette Kroass",
+            "value": "@actor.system.abilities.str.mod",
+            "selector": [
+              "fléchette-kroass-damage"
+            ]
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "thrown-20"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "TzN6zM4dqRkEXbqf": {
+            "damage": "1d4",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 9
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": null
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "3n4V7thgzRcAXa4z",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.3n4V7thgzRcAXa4z"
+    },
+    {
+      "folder": "d0SD2kK3MEegVd7A",
+      "name": "Capacités de Kroass-goll",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p>Rassemble l'ensemble des capacités communes de la faction des Kroass-Goll. </p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "ActorTraits",
+            "add": [
+              "kroass-goll",
+              "grippli",
+              "humanoid"
+            ]
+          },
+          {
+            "key": "CreatureSize",
+            "value": "small"
+          },
+          {
+            "key": "GrantItem",
+            "allowDuplicate": false,
+            "uuid": "Compendium.pf2e.bestiary-ability-glossary-srd.Item.HBrBrUzjfvj2gDXB",
+            "flag": "aquaticAmbush"
+          },
+          {
+            "key": "BaseSpeed",
+            "slug": "swim-speed",
+            "value": 15,
+            "label": "Vitesse de nage",
+            "selector": "swim-speed"
+          },
+          {
+            "key": "BaseSpeed",
+            "slug": "land-speed",
+            "value": 20,
+            "selector": "land-speed",
+            "label": "Vitesse Terrestre"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.BqtKas8cYUuT1S8n",
+            "allowDuplicate": false,
+            "flag": "échoDuMarais"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.lPszED3SrwSEPcWX",
+            "allowDuplicate": false,
+            "flag": "enfantDeLaBrume"
+          },
+          {
+            "key": "Sense",
+            "selector": "darkvision",
+            "label": "Vision dans le noir"
+          },
+          {
+            "key": "Weakness",
+            "type": "electricity",
+            "value": "@actor.level"
+          },
+          {
+            "key": "Resistance",
+            "type": "fire",
+            "value": "@actor.level"
+          },
+          {
+            "key": "Immunity",
+            "type": "poison"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.SCVFGyK0oraxv8FV",
+            "allowDuplicate": false,
+            "flag": "goblangue"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr",
+            "allowDuplicate": false,
+            "flag": "grab"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.ib7hzlryQmqO43Nn",
+            "flag": "filetKroass1combat"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.dzlaRJczbevUabFy",
+            "flag": "crachatDeFumée1combat"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "kroass-goll"
+          ]
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "pf2e": {
+          "itemGrants": {
+            "aquaticAmbush": {
+              "id": "AlLKOc67LpF1Jzbo",
+              "onDelete": "detach"
+            },
+            "échoDuMarais": {
+              "id": "kiaqlBXV2VWYA9n6",
+              "onDelete": "detach"
+            },
+            "enfantDeLaBrume": {
+              "id": "tyGlbBvu2QA0N6md",
+              "onDelete": "detach"
+            },
+            "goblangue": {
+              "id": "hjPTqXGEPWR6j0eO",
+              "onDelete": "detach"
+            },
+            "grab": {
+              "id": "ShDV1ZvdAFoxgNTk",
+              "onDelete": "detach"
+            },
+            "filetKroass1combat": {
+              "id": "44ztnPPWHzuuaZPc",
+              "onDelete": "detach"
+            },
+            "crachatDeFumée1combat": {
+              "id": "XolgdQa61KRPfP7Z",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "qYoTVFGBj5UN0qRS",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.qYoTVFGBj5UN0qRS"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Embuscade aquatique",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.AquaticAmbush]</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "RollOption",
+            "option": "aquatic-ambush",
+            "toggleable": true
+          },
+          {
+            "key": "EphemeralEffect",
+            "predicate": [
+              "aquatic-ambush"
+            ],
+            "selectors": [
+              "strike-attack-roll",
+              "strike-damage"
+            ],
+            "uuid": "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg"
+          }
+        ],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "aquatic-ambush",
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Aquatic Ambush"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "qYoTVFGBj5UN0qRS",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "AlLKOc67LpF1Jzbo",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.AlLKOc67LpF1Jzbo"
+    },
+    {
+      "folder": "5MaLhOL5fBUNbyh9",
+      "name": "Écho du marais",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p><span>Ce sens permet à un monstre de ressentir les vibrations causées par un déplacement. Perception des ondes IMPRECIS, 6m, il fonctionne que si le monstre et le sujet se trouvent sur la même surface, ou dans un même environnement liquide.<br /></span></p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "Sense",
+            "selector": "tremorsense",
+            "range": 30,
+            "acuity": "imprecise",
+            "label": "Sens des vibrations"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "qYoTVFGBj5UN0qRS",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "kiaqlBXV2VWYA9n6",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.kiaqlBXV2VWYA9n6"
+    },
+    {
+      "folder": "5MaLhOL5fBUNbyh9",
+      "name": "Enfant de la Brume",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p>Vous obtenez automatiquement un succès sur le test nu DD 5 pour cibler une créature @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Masquée} si cette céature est camouflée uniquement par la fumée.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "kroass-goll"
+          ]
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "qYoTVFGBj5UN0qRS",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "tyGlbBvu2QA0N6md",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.tyGlbBvu2QA0N6md"
+    },
+    {
+      "folder": "r41Ut6K1RS0joCfJ",
+      "name": "Crachat de Fumée (1/combat)",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p><strong data-start=\"168\" data-end=\"182\">Activation</strong> ◆◆ (manipulation), une main libre</p><p data-start=\"201\" data-end=\"452\">Le kroass-goll extrait de son équipement un petit <strong data-start=\"233\" data-end=\"273\">champignon spongieux des marécages</strong>, le mâchonne brièvement, puis le <strong data-start=\"307\" data-end=\"344\">recrache avec force contre le sol</strong>. Au contact de l’air, la pulpe éclate et libère instantanément un nuage épais de spores et de fumée sombre.</p><p data-start=\"454\" data-end=\"855\">Cela crée un écran de fumée opaque en une @Template[burst|distance:5]{explosion de 1,50 mètre} centrée sur un coin de l’espace du kroass-goll.<br data-start=\"596\" data-end=\"599\" />Toutes les créatures dans la zone sont @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Masquées}.<br data-start=\"759\" data-end=\"762\" />La fumée persiste pendant <strong data-start=\"788\" data-end=\"800\">1 minute</strong>, ou jusqu’à ce qu’elle soit dissipée par un vent fort.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "qYoTVFGBj5UN0qRS",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "XolgdQa61KRPfP7Z",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.XolgdQa61KRPfP7Z"
+    },
+    {
+      "folder": "r41Ut6K1RS0joCfJ",
+      "name": "Gob'langue",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p>La langue du kroass-goll est couverte de toxines du marais. Une créature touchée par cette attaque subit les dégâts normaux de l’attaque, ainsi que des <strong data-start=\"1346\" data-end=\"1378\">dégâts de poison persistants</strong>.</p><p></p><p>Si l'attaque est réussie, avec une action supplémentaire, le personnage peut tenter de @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Saisir} SANS pénalité d'attaque multiple. <br />(voir @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.csPqCOfS6u6WSfIB]{Agrippement Kroass} pour plus de détails). <br /><br /></p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "label": "Gob'Langue",
+            "value": "3+@actor.level+max(@actor.system.abilities.dex.mod,@actor.system.abilities.str.mod)",
+            "selector": [
+              "goblangue-attack"
+            ]
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "finesse",
+            "grapple",
+            "reach-10"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "p7eJPxELMLUGyn7V": {
+            "damage": "1d4",
+            "damageType": "bludgeoning",
+            "category": null
+          },
+          "cLDrDLu7vfOprqek": {
+            "damage": "1",
+            "damageType": "poison",
+            "category": "persistent"
+          }
+        },
+        "bonus": {
+          "value": 0
+        },
+        "attackEffects": {
+          "value": [
+            "grab"
+          ]
+        },
+        "range": null
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "sort": 200000,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "wqnPthYjsAj8giDf",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.wqnPthYjsAj8giDf"
+    },
+    {
+      "folder": "r41Ut6K1RS0joCfJ",
+      "name": "Agrippement kroass",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p><strong>Conditions</strong> La dernière action du monstre était une Frappe réussie de Gob'Langue, ou est déjà @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agrippée}</p><p></p><p><strong>Effet</strong> Si utilisé après une Frappe, le monstre tente de @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Saisir} la créature, sans aucune pénalité d'attaques multiples.</p><p>Le monstre peut également utiliser Agrippement Kroass, pour prolonger automatiquement cet état jusqu'à la fin de son prochain tour.</p><p><br /><strong>Note</strong> : Contrairement à un agrippement normal, la créature n'est PAS IMMOBILISEE. Mais elle ne peut s'éloigner au delà de l'allonge de la langue. <br /><br />La créature peut la <strong>trancher</strong> en touchant de CA de 15, en infligeant au moins 3 dégats TRANCHANTS. <br /><br />Ceci ne fait aucun dégats au Kroass Goll, mais cela l'empêche d'utiliser Gob'Langue pendant une semaine, le temps qu'elle repousse.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "CqgU4Oz6Vc08psSl",
+      "_key": "!actors.items!mYUslg7FFeuIKZro.CqgU4Oz6Vc08psSl"
+    }
+  ],
+  "effects": [],
+  "folder": "1344wHNd9yqdjC5h",
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "createdTime": 1770488807345,
+    "modifiedTime": 1770488807535,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_id": "mYUslg7FFeuIKZro",
+  "sort": 300000,
+  "_key": "!actors!mYUslg7FFeuIKZro"
+}

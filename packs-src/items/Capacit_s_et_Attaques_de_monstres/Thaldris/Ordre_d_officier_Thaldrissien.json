@@ -1,0 +1,65 @@
+{
+  "folder": "WUh4rzn4LK5ZB3CL",
+  "name": "Ordre d'officier Thaldrissien",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.954,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>Donne un ordre tactique rapide à un membre de la <strong>République de Thaldris</strong>, la cible gagne un bonus de circonstances de +2 sur son prochain jet d'attaque.</p><p><strong>Effet.</strong> @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.I7J04WsaDaNfdhCz]{Ordre d'officier Thaldrissien (effet)}</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": null,
+    "deathNote": false,
+    "selfEffect": null,
+    "frequency": {
+      "max": 1,
+      "per": "round"
+    }
+  },
+  "_id": "cDe64lYFCxy1NTrD",
+  "img": "systems/pf2e/icons/spells/agitate.webp",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "pf2e-toolbelt": {
+      "actionable": {}
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.9.1",
+    "createdTime": 1769900117802,
+    "modifiedTime": 1769900846005,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!cDe64lYFCxy1NTrD"
+}

@@ -1,0 +1,90 @@
+{
+  "name": "Citolin",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": "Actor.pjNjM6WinYbh026P",
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><h2>Description</h2><p>-</p><h2>Missions effectuées</h2><ul><li><p>05/02 - Port-Lointain</p></li><li><p>19/02 - Les ruines du nord</p></li></ul></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.DDIlm470xhfPF8nU",
+          "JournalEntry.4K4hSLMVfuGnpzui",
+          "JournalEntry.b9rgIwrWcw6IY3Ac"
+        ],
+        "notes": "<h2>Notes du joueur au MJ</h2><p>Citolin est très secret sur son âge réel et son origine.</p><p>Il n'apparait jamais devant autrui sous sa forme Yaoguai, une Citole en bois de noyer.</p><p>La Citole dont est issu Citolin fût l'objet de la passion et l'utilisation assidue des nombreux Pères supérieurs successifs du prieuré de Ghéade.</p><p>Citolin est adepte des farces, discrètes et inoffensives.</p><p>Dans sa forme humaine, il a des épaules carrées et un peu de bide, rappelant son origine de Citole.</p><p>Il a les cheveux bruns, la peau brune foncée (proche de la couleur du bois de noyer) et les yeux gris clairs.</p><p>Une certaine harmonie musicale accompagne ses vers, y compris sous forme humaine, une influence de sa forme d'origine.</p><p>Il a formé un lien très fort avec les représentants de la congrégation des Petits frères du Bon Négoce de la ville de Ghéade auquel il a apporté son assistance depuis sa \"naissance\".</p><p>Le Père supérieur du prieuré, Graoc, fut le premier à le découvrir sous sa forme incarnée il y'a plusieurs centaines/milliers d'années, et a gardé le secret jusqu'à la tombe.</p><p>L'isolement du prieuré et les préoccupations proéminentes liées à l'apocalypse annoncée par les visions d'Aranys ont facilité le maintient de sa réelle identité secrète.</p><p>La congrégation des Petits frères du Bon Négoce est entièrement dédiée à Parnis et son dogme.</p><p>Citolin est particulièrement attaché à la maxime peu répandue dans ce nouveau monde de Négocier Sans Vice**** qui est la fierté des Petits frères du Bon Négoce.</p><p>Citolin a été envoyé par Gumien, le Père supérieur actuel du prieuré de Ghéade à Port-Lointain auprès de Maéc, une sœur apôtre guerrière de la congrégation venant d'une grande ville voisine de Ghéade et qui s'est déjà établie dans le nouveau bastion de la Concorde.</p><p>Citolin est venu accompagné d'une missive enquérant Maéc de l'introduire auprès d'autres membres de l'Ordre et de l'aider à s'enrôler dans une expédition.</p><p>Les membres de la congrégation des Petits frères du Bon Négoce de la ville de Ghéade sont appelés les Ghéadiens, et leur nom adopté après leur intégration commence toujours pas la lettre G. Citolin fait exception car il a choisi son nom.</p>",
+        "tagMode": false,
+        "sheetTypeLabelOverride": "PJ",
+        "tags": [
+          "PJ"
+        ]
+      }
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Citolin - Journal</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "vAktIGNlYhhpISJ5",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453976,
+        "modifiedTime": 1781952453976
+      },
+      "_key": "!journal.pages!FzpB2P2FDVVFqyFH.vAktIGNlYhhpISJ5"
+    }
+  ],
+  "_id": "FzpB2P2FDVVFqyFH",
+  "folder": "qxyXuM5bDFpdAn8w",
+  "categories": [],
+  "sort": 150000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453976,
+    "modifiedTime": 1781952453976,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!FzpB2P2FDVVFqyFH"
+}

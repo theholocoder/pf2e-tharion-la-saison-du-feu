@@ -1,0 +1,162 @@
+{
+  "folder": "6PbGv6eyxWca045A",
+  "name": "Zone 1 - Plaine - Créatures",
+  "_id": "dFkLRqYJaYnLdCuu",
+  "img": "icons/svg/pawprint.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "_id": "XAJX9NNocjiUvBsO",
+      "name": "Faction",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Rencontre aléatoire en rapport avec une faction pour l'hexagone exploré.</p><p>Voir dans le journal de l'hexagone exploré.</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.4.3",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "modifiedTime": 1761583472657
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dFkLRqYJaYnLdCuu.XAJX9NNocjiUvBsO"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "_id": "lGboQU65cpqtSEkD",
+      "name": "Vautours",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<blockquote><p>Vous entendez des sifflements rauques ainsi que des grognements proches. En regardant dans cette direction, vous constatez qu'ils proviennent de vautours.</p></blockquote><h4>Charognards</h4><p>Lorsqu'un personnage joueur ou un PNJ se retrouve @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{À terre} dans cet hexagone, des vautours se précipitent sur le corps et tentent de le dévorer.</p><hr /><h4>Attaque surprise</h4><p>Le groupe est attaqué par surprise par un @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.k8QGyfBuBSVfIjLa]{Vautour géant} ayant un bonus de circonstances de +2 à son initiative la journée et de +5 dès la tombée de la nuit.</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.4.3",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "modifiedTime": 1761583473273
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dFkLRqYJaYnLdCuu.lGboQU65cpqtSEkD"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "_id": "CUZApxnxsDDgpiAO",
+      "name": "Vestige de la saison du feu",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<blockquote><p>Vous approchez ce qui ressemble à des nuages de fumée noire au-dessus d'un tas de déchets en feu. Des visages apparaissent et disparaissent au-dessus de la fumée tandis que les déchets en feu, de toute évidence vivants, se tordent agités de spasmes.</p></blockquote><hr /><h4>Combat</h4><p>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.DUXCfN7IeZebU30G]{Immondice embrasée}</p><hr /><h4>Diplomatie</h4><p>Si un joueur a une affinité particulière avec les élémentaires ou parle le Pyrique, un @Check[type:diplomacy|dc:15] permet d'obtenir les informations suivantes :</p><ul><li><p>L'élémentaire est constitué des âmes errantes de plusieurs mages (\"nous\")</p></li><li><p>Les mages sont morts violemment lors de la dernière saison du feu</p></li><li><p>C'était il y a si longtemps, bien trop longtemps pour se souvenir de qui \"nous\" étions</p></li></ul>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.4.3",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "modifiedTime": 1761583473877
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dFkLRqYJaYnLdCuu.CUZApxnxsDDgpiAO"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "_id": "BWcIAaddSnKizQ7i",
+      "name": "Trotteurs des plaines",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<blockquote><p><span class=\"ryNqvb\">Les trotteurs terrestres sont des quadrupèdes herbivores caractérisés par leur peau couleur crème, leurs pattes en échasses et leurs moustaches proéminentes.</span><span class=\"HwtZe\" lang=\"fr\"> </span><span class=\"ryNqvb\">Deux à trois fois plus grands qu'un humain, ils broutent principalement, utilisant leur longue langue pour aspirer le nectar des arbres en fleurs ou arracher les feuilles des branches.</span></p><img src=\"modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/landstriders.webp\" /></blockquote><h4>Apprivoiser un trotteur</h4><p>Afin d'apprivoiser un trotteur, il faut réussir trois jets successifs de @Check[type:nature|dc:20] à environ deux heures d'intervalle.</p><hr /><h4>Patrouille</h4><p>Quelques sentinelles de la faction de l'hexagone sont en patrouille sur des @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.ZqCe2OosXXmQWZx0]{Trotteur des plaines}.</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.5.1",
+        "createdTime": 1761578935313,
+        "modifiedTime": 1761583474898,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dFkLRqYJaYnLdCuu.BWcIAaddSnKizQ7i"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "_id": "daRoSqWzZfFV8eHn",
+      "name": "Bandits",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<h4>Troupe de bandits</h4><p>Le groupe tombe nez-à-nez avec une troupe de bandits en train de dévaliser des voyageurs. Faites un jet de @Check[type:discretion|dc:17] de groupe pour savoir s'ils vous ont entendu approcher. Qu'allez-vous faire ?</p><hr /><h4>Butin de bandits</h4><p>Les joueurs tombent sur les rebuts d'un butin abandonné près d'un feu de camp éteint ou sur la carcasse brûlée d'une chariotte pillée.</p><hr /><p>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.wuasCRsI4nGn2IKH]{Éclaireur bandit (lvl 0)} @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.WJXrvv6u2lTQCrD0]{Bandit (lvl 1)} @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.rsvClIrWeqNVCnAy]{Bandit (lvl 2)} @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.MAZMvZ0m1Lqs1GWu]{Lieutenant bandit (lvl 2)} @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.GrSqbvxyVNA3eGvY]{Meneur bandit (lvl 3)}</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.5.1",
+        "createdTime": 1761581466910,
+        "modifiedTime": 1761595474369,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!dFkLRqYJaYnLdCuu.daRoSqWzZfFV8eHn"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "JPl9inaylrdkMdME": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "pf2e",
+    "systemVersion": "7.4.3",
+    "createdTime": 1757973097814,
+    "modifiedTime": 1761595514739,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "formula": "1d5",
+  "_key": "!tables!dFkLRqYJaYnLdCuu"
+}

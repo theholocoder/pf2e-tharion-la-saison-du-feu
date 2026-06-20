@@ -1,0 +1,354 @@
+{
+  "name": "Ligue de Veyra",
+  "flags": {
+    "campaign-codex": {
+      "type": "tag",
+      "data": {
+        "linkedActor": null,
+        "description": "",
+        "linkedLocations": [],
+        "linkedShops": [
+          "JournalEntry.cvXCuWvWdIFnojqK"
+        ],
+        "associates": [
+          "JournalEntry.bhWy3Ii5n8EQHf6y",
+          "JournalEntry.rIV10kl4ZXoGCAS2",
+          "JournalEntry.ad2brn6sbeCqozVG",
+          "JournalEntry.WmkWL69ECfT4D94S",
+          "JournalEntry.uLRv6S5RHlYYdz2M",
+          "JournalEntry.8VyXotuzt5R67msT",
+          "JournalEntry.zSPQCEZuLvMJ730a",
+          "JournalEntry.k9faMvdtiPJyNeN7",
+          "JournalEntry.F7pEQazPGVEfCo5n",
+          "JournalEntry.yrd3NEInJRyRPGSb",
+          "JournalEntry.unszTqZ36TzTNhmJ",
+          "JournalEntry.S048cOTREKz1Wkng",
+          "JournalEntry.qkLOVmxVSWQcxHyq",
+          "JournalEntry.PzihYiyQFTGMMYBm",
+          "JournalEntry.WbYRhFGe0ublZS3z",
+          "JournalEntry.9k6qKHqRb4JmRLyC"
+        ],
+        "notes": "",
+        "tagMode": true,
+        "widgets": {
+          "reputationtracker": {
+            "O5E5I0BGsxxwh8if": {
+              "reputationValue": 5
+            }
+          },
+          "relationshiptrackerextended": {
+            "s4aRMUSdwtVoa7L1": {
+              "relationships": [
+                {
+                  "uuid": "Actor.lnFPuksqWTb5tWCn",
+                  "value": 4
+                },
+                {
+                  "uuid": "Actor.Ot9kLPaNmBuWVFzG",
+                  "value": 3
+                },
+                {
+                  "uuid": "Actor.v6Wg8Rj9Ulde9396",
+                  "value": 3
+                },
+                {
+                  "uuid": "Actor.4JJx19WX3keKtWc3",
+                  "value": 4
+                },
+                {
+                  "uuid": "Actor.ewv4vWKIrA1oOFfJ",
+                  "value": 1
+                }
+              ]
+            }
+          },
+          "orgchart": {
+            "jM9Ets1GhklIzrX7": {
+              "hierarchy": [
+                {
+                  "id": "JournalEntry.rIV10kl4ZXoGCAS2",
+                  "parentId": "JournalEntry.ad2brn6sbeCqozVG",
+                  "name": "Korran Vraxx",
+                  "title": "npc",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true
+                },
+                {
+                  "id": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "parentId": null,
+                  "className": "root-node",
+                  "name": "Ligue de Veyra",
+                  "title": "Tag"
+                },
+                {
+                  "id": "JournalEntry.bhWy3Ii5n8EQHf6y",
+                  "parentId": "JournalEntry.8VyXotuzt5R67msT",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Eliror Thruwin Stromo",
+                  "title": "npc"
+                },
+                {
+                  "id": "JournalEntry.ad2brn6sbeCqozVG",
+                  "parentId": "JournalEntry.WmkWL69ECfT4D94S",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Soren Carthain",
+                  "title": "npc"
+                },
+                {
+                  "id": "JournalEntry.WmkWL69ECfT4D94S",
+                  "parentId": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Main de Platine",
+                  "title": "Tag"
+                },
+                {
+                  "id": "JournalEntry.uLRv6S5RHlYYdz2M",
+                  "parentId": "JournalEntry.8VyXotuzt5R67msT",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Maren Kestrel",
+                  "title": "npc"
+                },
+                {
+                  "id": "JournalEntry.8VyXotuzt5R67msT",
+                  "parentId": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Mille Voiles",
+                  "title": "Tag"
+                },
+                {
+                  "id": "JournalEntry.zSPQCEZuLvMJ730a",
+                  "parentId": "JournalEntry.k9faMvdtiPJyNeN7",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Nessa Varline",
+                  "title": "npc"
+                },
+                {
+                  "id": "JournalEntry.k9faMvdtiPJyNeN7",
+                  "parentId": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Clef des Lanternes",
+                  "title": "Tag"
+                },
+                {
+                  "id": "JournalEntry.F7pEQazPGVEfCo5n",
+                  "parentId": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Œil de Verre",
+                  "title": "Tag"
+                },
+                {
+                  "id": "JournalEntry.yrd3NEInJRyRPGSb",
+                  "parentId": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Yojimbo Mizunomu",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.unszTqZ36TzTNhmJ",
+                  "parentId": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Voss Vitriox",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.S048cOTREKz1Wkng",
+                  "parentId": "JournalEntry.k9faMvdtiPJyNeN7",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Théobald Greyheart",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.qkLOVmxVSWQcxHyq",
+                  "parentId": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Logan",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.PzihYiyQFTGMMYBm",
+                  "parentId": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Chiro Kono",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.WbYRhFGe0ublZS3z",
+                  "parentId": "JournalEntry.TCWqCSk2ZgjlefTy",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Intendant Sébastien Valerion",
+                  "title": "npc"
+                }
+              ],
+              "viewState": "matrix(0.934142, 0, 0, 0.934142, -36, -97)"
+            }
+          }
+        },
+        "tags": [
+          "faction"
+        ]
+      },
+      "sheet-widgets": [
+        {
+          "id": "O5E5I0BGsxxwh8if",
+          "widgetName": "Reputation Tracker",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        },
+        {
+          "id": "s4aRMUSdwtVoa7L1",
+          "widgetName": "Relationship Tracker Extended",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        },
+        {
+          "id": "jM9Ets1GhklIzrX7",
+          "widgetName": "orgChart",
+          "counter": 1,
+          "active": true,
+          "tab": "widgets"
+        }
+      ],
+      "widgets-position": true,
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-veyra.webp",
+      "icon-override": "fa-solid fa-key",
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "quests",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "journals",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "widgets",
+          "label": "Organigramme",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.TagSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Ligue de Veyra</h1><p>Tag details...</p>",
+        "format": 1
+      },
+      "_id": "vXli5TW48HuGAxl5",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463881,
+        "modifiedTime": 1781952463881
+      },
+      "_key": "!journal.pages!TCWqCSk2ZgjlefTy.vXli5TW48HuGAxl5"
+    }
+  ],
+  "_id": "TCWqCSk2ZgjlefTy",
+  "folder": "dJUxAkCzyNimYCar",
+  "categories": [],
+  "sort": 50000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463881,
+    "modifiedTime": 1781952463881,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!TCWqCSk2ZgjlefTy"
+}

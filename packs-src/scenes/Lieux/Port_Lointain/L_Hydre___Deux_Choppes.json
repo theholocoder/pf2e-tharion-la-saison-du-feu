@@ -1,0 +1,519 @@
+{
+  "folder": "UolKw5udJByNBKLA",
+  "name": "L'Hydre à Deux Choppes",
+  "navigation": false,
+  "thumb": "worlds/la-saison-du-feu/assets/scenes/IB0gs2Y4pmDFkPRY-thumb.webp",
+  "width": 1536,
+  "height": 1024,
+  "padding": 0,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 0
+  },
+  "environment": {
+    "darknessLevel": 0.05,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0.13861386138613863,
+      "intensity": 0.3,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.634703196347032,
+      "intensity": 0.3,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [
+    {
+      "_id": "XrlPfCW6R4ehi0ay",
+      "x": 748,
+      "y": 108,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 17.4,
+        "color": null,
+        "coloration": 1,
+        "dim": 34.81,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        }
+      },
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!X16CMW2Fw9T5zRv0.XrlPfCW6R4ehi0ay"
+    },
+    {
+      "_id": "gYicYrM4iFLHJL13",
+      "x": 1131,
+      "y": 120,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 19.07,
+        "color": null,
+        "coloration": 1,
+        "dim": 38.15,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        }
+      },
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!X16CMW2Fw9T5zRv0.gYicYrM4iFLHJL13"
+    },
+    {
+      "_id": "MIs0EoiMjEc6SIDZ",
+      "x": 699,
+      "y": 246,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 343,
+        "bright": 17.24,
+        "color": null,
+        "coloration": 1,
+        "dim": 34.49,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        }
+      },
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!X16CMW2Fw9T5zRv0.MIs0EoiMjEc6SIDZ"
+    },
+    {
+      "_id": "rwVfXl9VZhepc8KS",
+      "x": 947,
+      "y": 253,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 19.78,
+        "color": null,
+        "coloration": 1,
+        "dim": 39.55,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        }
+      },
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!X16CMW2Fw9T5zRv0.rwVfXl9VZhepc8KS"
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "flags": {
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": false
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "off",
+      "forceInitialView": false
+    },
+    "hexplorer": {
+      "enabled": false
+    },
+    "pf2e-visioner": {
+      "disableAVS": false,
+      "hiddenIndicatorHalf": 10,
+      "dimThreshold": 0.25,
+      "deletedEntryCache": {
+        "cI5MCDV8JeCvMdz4": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        }
+      },
+      "partyTokenStateCache": {
+        "267ab4f8-6e02-5381-9b17-1ca6b6fec20c": {
+          "tokenId": "cTxE1vdaji8JGDzw",
+          "actorId": "4JJx19WX3keKtWc3",
+          "actorSignature": "267ab4f8-6e02-5381-9b17-1ca6b6fec20c",
+          "name": "Chiro Kono",
+          "savedAt": 1770295073037,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "26383fe9-750b-50ff-8c64-c6a67127f342": {
+          "tokenId": "Op3bXhCmjaEU2mu7",
+          "actorId": "EDfX5ccJs8dirREV",
+          "actorSignature": "26383fe9-750b-50ff-8c64-c6a67127f342",
+          "name": "Lyra",
+          "savedAt": 1770295073038,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "f25b8ead-2c47-539d-aa69-ef6fe0c14cf0": {
+          "tokenId": "XjZYEa6eenNBhntV",
+          "actorId": "Ot9kLPaNmBuWVFzG",
+          "actorSignature": "f25b8ead-2c47-539d-aa69-ef6fe0c14cf0",
+          "name": "Théobald Greyheart",
+          "savedAt": 1770295073039,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "a349ff10-71c3-519b-9e6d-49ad3d0f537c": {
+          "tokenId": "eJivDuqvmsnW8f8r",
+          "actorId": "v6Wg8Rj9Ulde9396",
+          "actorSignature": "a349ff10-71c3-519b-9e6d-49ad3d0f537c",
+          "name": "Voss Vitriox",
+          "savedAt": 1770295073040,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "5c7b7b7a-76aa-5e44-be55-c3c5afb58053": {
+          "tokenId": "S0UnfKPH0H178MB3",
+          "actorId": "hddpIHWkOkoG8R8J",
+          "actorSignature": "5c7b7b7a-76aa-5e44-be55-c3c5afb58053",
+          "name": "Yoko",
+          "savedAt": 1770295073041,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "294bc7ee-2448-56a7-9b24-ddf2987b8ed2": {
+          "tokenId": "j3PjuOgqPEqgmtJY",
+          "actorId": "lnFPuksqWTb5tWCn",
+          "actorSignature": "294bc7ee-2448-56a7-9b24-ddf2987b8ed2",
+          "name": "Logan",
+          "savedAt": 1770295073041,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "fbda0cfc-3bac-5c3e-9678-3df02c200c68": {
+          "tokenId": "uCe2ZOIDqnG6Ssq1",
+          "actorId": "5YzIiMtxAdWmeLGM",
+          "actorSignature": "fbda0cfc-3bac-5c3e-9678-3df02c200c68",
+          "name": "Biscotte",
+          "savedAt": 1770473638103,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "8d53593e-1145-55b3-a9a7-b22cccda5f80": {
+          "tokenId": "hw1CNLOO0ooKxZ4m",
+          "actorId": "dHG4NBU06Dmm5Tb1",
+          "actorSignature": "8d53593e-1145-55b3-a9a7-b22cccda5f80",
+          "name": "Vulkar Oeil-de-fer",
+          "savedAt": 1770473638106,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "b45e14a2-cc58-56f3-9692-5fbc26403a7f": {
+          "tokenId": "lKS2WeNEROFceyIS",
+          "actorId": "vnbxV9V5uO9VtNpf",
+          "actorSignature": "b45e14a2-cc58-56f3-9692-5fbc26403a7f",
+          "name": "Fenn Brindebois",
+          "savedAt": 1770473638109,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "77becda3-75ca-5a15-bb49-03f27710ee70": {
+          "tokenId": "wM1sxgidcFF17Dxk",
+          "actorId": "r1O3qI837rMwrtDp",
+          "actorSignature": "77becda3-75ca-5a15-bb49-03f27710ee70",
+          "name": "Noctis",
+          "savedAt": 1770473638111,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "cbc728ba-f50a-5c48-81e3-ffe5613499c9": {
+          "tokenId": "wFRxDVymVxZBCD2p",
+          "actorId": "ewv4vWKIrA1oOFfJ",
+          "actorSignature": "cbc728ba-f50a-5c48-81e3-ffe5613499c9",
+          "name": "Yojimbo",
+          "savedAt": 1770473638114,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "8dd330df-9e56-5330-9cf1-6cb15cdb0519": {
+          "tokenId": "lRsU3riWRiE5gSdY",
+          "actorId": "pjNjM6WinYbh026P",
+          "actorSignature": "8dd330df-9e56-5330-9cf1-6cb15cdb0519",
+          "name": "Citolin",
+          "savedAt": 1770473638117,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        }
+      }
+    },
+    "simple-timekeeping": {
+      "darknessSync": "darknessOnly"
+    },
+    "conversation-hud": {
+      "sceneConversation": "pnD4n4ah5HgzB2IP",
+      "sceneConversationVisibilityOff": true
+    },
+    "pf2e": {
+      "rulesBasedVision": null,
+      "hearingRange": null,
+      "environmentTypes": [],
+      "syncDarkness": "default"
+    },
+    "levels-3d-preview": {
+      "particlePreset2": "rain"
+    },
+    "progress-tracker": {
+      "progressId": "JESNbA8nlkePUOaSRQot"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781955963300,
+    "modifiedTime": 1781956104604,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "navName": "",
+  "_id": "X16CMW2Fw9T5zRv0",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "L'Hydre à Deux Choppes",
+      "background": {
+        "color": "#999999",
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/lieux/hydre-a-deux-choppes.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!X16CMW2Fw9T5zRv0.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "active": false,
+  "navOrder": 0,
+  "sort": 300000,
+  "_key": "!scenes!X16CMW2Fw9T5zRv0",
+  "templates": []
+}

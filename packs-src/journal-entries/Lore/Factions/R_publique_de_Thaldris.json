@@ -1,0 +1,144 @@
+{
+  "name": "République de Thaldris",
+  "flags": {
+    "campaign-codex": {
+      "type": "tag",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"cc-enriched\"><div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><blockquote><p>« Le fer ne ment jamais, et la mer ne pardonne pas aux faibles. Nous sommes l'ancre qui retient ce monde à la dérive. Tant que la Reine de Fer tiendra debout, Halvorn ne pliera pas. »</p><p>— Amiral Kaelen Var, lors du lancement de la Flotte de l'Exode.</p></blockquote><p></p><h3>Informations</h3><p>Monarchie féodale dirigée par la Reine Ydris Halvorn Reine de Fer et de Sel), puissance navale et métallurgique cherchant à sécuriser ports et routes maritimes.</p></div><div style=\"flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 1rem;\"><div style=\"background: #0000001a; padding: 1rem; border-radius: 5px; border: 1px solid #0000003b;\"><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Dirigeant</strong> <span>12/12/2021</span></p></div><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Capitale</strong> <span>Hulgard (Kaerith)</span></p><p></p></div></div><div class=\"style=&quot;background:\"><h3></h3></div></div></div><div style=\"margin-top: 2rem;\"><hr><h3></h3></div></div>",
+        "linkedLocations": [],
+        "linkedShops": [
+          "JournalEntry.cvXCuWvWdIFnojqK"
+        ],
+        "associates": [
+          "JournalEntry.7t012fCFcyTbGlUI",
+          "JournalEntry.FMjGiZUB9OJ8mZxT",
+          "JournalEntry.ZmNJKUkkqdhDOW64",
+          "JournalEntry.IPhHtDIAkIFQ5Mbd",
+          "JournalEntry.mCe7qHiEiaTLY8Qu",
+          "JournalEntry.AiAEytveTRsJFWS6",
+          "JournalEntry.XDW3APcjhYVOOBZi",
+          "JournalEntry.eMRLoY2B2KZhyhE6"
+        ],
+        "notes": "",
+        "tagMode": true,
+        "widgets": {
+          "relationshiptrackerextended": {
+            "sooQK775wQW2jdl4": {
+              "relationships": [
+                {
+                  "uuid": "Actor.EDfX5ccJs8dirREV",
+                  "value": 3
+                },
+                {
+                  "uuid": "Actor.dHG4NBU06Dmm5Tb1",
+                  "value": 3
+                },
+                {
+                  "uuid": "Actor.r1O3qI837rMwrtDp",
+                  "value": 2
+                },
+                {
+                  "uuid": "Actor.D7FS4hTi5tKVTUM7",
+                  "value": 0
+                }
+              ],
+              "showPlayers": true
+            }
+          },
+          "reputationtracker": {
+            "ukaNIZV4chN5v5Ao": {
+              "reputationValue": 5,
+              "useLoyalty": false
+            }
+          }
+        },
+        "tags": [
+          "faction"
+        ]
+      },
+      "sheet-widgets": [
+        {
+          "id": "sooQK775wQW2jdl4",
+          "widgetName": "Relationship Tracker Extended",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        },
+        {
+          "id": "ukaNIZV4chN5v5Ao",
+          "widgetName": "Reputation Tracker",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ],
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-thaldris.webp",
+      "widgets-position": false,
+      "icon-override": "fa-solid fa-shield"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.TagSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>République de Thaldris</h1><p>Tag details...</p>",
+        "format": 1
+      },
+      "_id": "sXg185WDg7kUjBR0",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463878,
+        "modifiedTime": 1781952463878
+      },
+      "_key": "!journal.pages!Ii7vjNJSkPUDPQJO.sXg185WDg7kUjBR0"
+    }
+  ],
+  "_id": "Ii7vjNJSkPUDPQJO",
+  "folder": "dJUxAkCzyNimYCar",
+  "categories": [],
+  "sort": 75000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463878,
+    "modifiedTime": 1781952463878,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!Ii7vjNJSkPUDPQJO"
+}

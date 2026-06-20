@@ -1,0 +1,143 @@
+{
+  "folder": "on8eN7PXKFU0AlX3",
+  "name": "Astronomie de Tharion",
+  "_id": "EL0kKwW5HwgyKDEw",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Aperçu du système",
+      "type": "text",
+      "_id": "8ecRUobBOPe6AwhL",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/souffle-d-aranys/souffle-aranys-7.webp\"><p>Tharion évolue sur une orbite stable entre les deux soleils jumeaux <strong>Pyrrhos</strong> et <strong>Ignaris</strong>. Les dieux ont résolu le \"problème à trois corps\", offrant des saisons cycliques malgré la proximité stellaire.</p><p>La planète reste verrouillée gravitationnellement : chaque hémisphère éternellement tournée vers son soleil. <strong>Kaerith</strong> baigne dans la lumière mordorée de Pyrrhos, tandis que <strong>Nyssor</strong> subsiste sous l'éclat d'Ignaris.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952463864,
+        "modifiedTime": 1781952463864,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!EL0kKwW5HwgyKDEw.8ecRUobBOPe6AwhL"
+    },
+    {
+      "sort": 200000,
+      "name": "Le voile d'Aranys",
+      "type": "text",
+      "_id": "G52cf1XRZf989cQO",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/souffle-d-aranys/souffle-aranys-3.webp\"><p>La lune <strong>Aranys</strong> parcourt un plan incliné et opacifie tour à tour l'un des soleils. Durant ce passage, un crépuscule profond enveloppe l'hémisphère concerné : c'est la nuit.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952463864,
+        "modifiedTime": 1781952463864,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!EL0kKwW5HwgyKDEw.G52cf1XRZf989cQO"
+    },
+    {
+      "sort": 150000,
+      "name": "Pyrrhos et Ignaris",
+      "type": "text",
+      "_id": "Tnhel0WapxbTfz7m",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Pyrrhos est le soleil faisant face à Kaerith. Il est considéré comme un dieu plutôt bon. C'est lui qui provoque la @UUID[JournalEntry.GQWlxRl3pR12bh2q]{Saison du Feu} en train de débuter.</p></li><li><p>Ignaris est le soleil faisant face à Nyssor. Il est considéré comme un dieu destructeur du fait qu'il soit responsable de la dernière Saison du Feu.</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952463864,
+        "modifiedTime": 1781952463864,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!EL0kKwW5HwgyKDEw.Tnhel0WapxbTfz7m"
+    }
+  ],
+  "categories": [],
+  "sort": 400000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463864,
+    "modifiedTime": 1781952463864,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!EL0kKwW5HwgyKDEw"
+}

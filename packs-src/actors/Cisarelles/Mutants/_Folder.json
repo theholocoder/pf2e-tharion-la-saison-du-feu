@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "LaTPgIC4TNbw2qyI",
+  "name": "Mutants",
+  "color": null,
+  "sorting": "a",
+  "_id": "OirViFYB6gZ7YCRz",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951927234,
+    "modifiedTime": 1781951927234,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!OirViFYB6gZ7YCRz"
+}

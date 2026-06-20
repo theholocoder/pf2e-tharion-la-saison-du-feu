@@ -1,0 +1,170 @@
+{
+  "name": "Maera \"Voile-Court\"",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Femme aux cheveux ras, doigts tachés d’encre, sourire “sans chaleur”.</p><h2>Informations</h2><p></p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>humain</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.2aL2rdX5TPUpIsiO"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.c0AffBLakqV74qia"
+        ],
+        "notes": "<ul><li><p>arbitre les litiges,</p></li><li><p>fait circuler les “dettes” et les infos ;</p></li></ul><p><strong>Particularité</strong> : ne donne jamais de vrai nom, et fait jurer des serments minuscules mais cumulables (“une parole, une piece, un service”).</p>",
+        "tagMode": false,
+        "inventory": [
+          {
+            "itemUuid": "Compendium.pf2e.equipment-srd.Item.tUAfKD2iIrQxHYWp",
+            "itemId": "tUAfKD2iIrQxHYWp",
+            "name": "Anneau de Torag",
+            "img": "icons/equipment/finger/ring-cabochon-squared-gold-red.webp",
+            "type": "equipment",
+            "inventoryCategory": "equipment",
+            "ownership": {
+              "default": 2
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 60,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Compendium.pf2e.equipment-srd.Item.tEXUCp02ylyoJoyP",
+            "itemId": "tEXUCp02ylyoJoyP",
+            "name": "Autorisée (rune)",
+            "img": "systems/pf2e/icons/equipment/runes/weapon-property-runes/weapon-property-runes.webp",
+            "type": "equipment",
+            "inventoryCategory": "equipment",
+            "ownership": {
+              "default": 2
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 50,
+            "currency": "gp",
+            "weight": null
+          }
+        ],
+        "widgets": {
+          "actordropper": {
+            "3EaXEG5u9VP5EN1J": {
+              "actors": [
+                {
+                  "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.r1L7POpX8cHc9yxa",
+                  "quantity": 1
+                }
+              ]
+            }
+          }
+        },
+        "tags": [
+          "sans-passé"
+        ],
+        "inventoryCacheVersion": 1
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/maera-voile-court.webp",
+      "tab-overrides": [
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ],
+      "sheet-widgets": [
+        {
+          "id": "3EaXEG5u9VP5EN1J",
+          "widgetName": "Actor Dropper",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Maera \"Voile-Court\"</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "QNpXFoBB5bfdB9zL",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463925,
+        "modifiedTime": 1781952463925
+      },
+      "_key": "!journal.pages!m7YfwdbLVqnziZXk.QNpXFoBB5bfdB9zL"
+    }
+  ],
+  "_id": "m7YfwdbLVqnziZXk",
+  "folder": "vGChDHjGodZJjcGx",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463925,
+    "modifiedTime": 1781952463925,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!m7YfwdbLVqnziZXk"
+}

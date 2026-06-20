@@ -1,0 +1,103 @@
+{
+  "name": "Chiro Kono",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": "Actor.4JJx19WX3keKtWc3",
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><h2>Description</h2><p>Chiro KONO est un orc des profondeurs à la peau bleue, façonnée par les embruns, le froid et les années de survie loin des cités. Sa carrure est puissante mais contenue, bâtie pour l’endurance, et chacun de ses gestes trahit une vigilance constante, presque instinctive. Une crête sombre coupe son crâne, accentuant la dureté de ses traits, tandis que ses yeux rouges, brûlants mais étonnamment calmes, semblent analyser le monde avec une lucidité implacable.</p><p>Deux défenses ivoire émergent de sa mâchoire, donnant à son visage une dureté naturelle que contredit parfois une forme de retenue, presque de tristesse. Sur son épaule s’étend un tatouage de phénix rouge, tracé dans la chair comme un serment ancien, symbole de lien, de perte et de persévérance. Sa peau porte plusieurs cicatrices discrètes, souvenirs de chasses, de routes dangereuses et de combats qu’il n’a jamais cherchés, mais qu’il a toujours su conclure.</p><p>Il porte un équipement fonctionnel fait de cuir renforcé, de plaques de métal rivetées et de cordages solides, sans ornement superflu : chaque pièce a une utilité, chaque détail une raison d’être. Ses armes sont entretenues avec un soin méticuleux, car pour lui, la précision vaut mieux que la force brute.</p><p>Chiro parle peu, mais quand il observe, rien ne lui échappe vraiment. Il est devenu compagnon d’aventure de Voss non seulement par hasard, mais parce qu’il a reconnu en lui un esprit qui cherche des réponses plutôt que des excuses. À Nyssor, il avance comme un chasseur sur une piste fragile, attentif à chaque anomalie, chaque plante, chaque comportement étrange, convaincu que quelque part, dans ces terres inconnues, se trouve la clé qu’il refuse encore d’abandonner.</p><h2>Missions effectuées</h2><ul><li><p>01/02 - Port-Lointain</p></li><li><p>26/02 - L'épave de la Clef d'Ecume</p></li><li><p>15/03 - Une grotte au sud-est</p></li></ul></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.TCWqCSk2ZgjlefTy",
+          "JournalEntry.b9rgIwrWcw6IY3Ac"
+        ],
+        "notes": "",
+        "tagMode": false,
+        "sheetTypeLabelOverride": "PJ",
+        "tags": [
+          "PJ"
+        ]
+      },
+      "tab-overrides": [
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Chiro Kono - Journal</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "W4mYTSnPEvl1bI1O",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453978,
+        "modifiedTime": 1781952453978
+      },
+      "_key": "!journal.pages!PzihYiyQFTGMMYBm.W4mYTSnPEvl1bI1O"
+    }
+  ],
+  "_id": "PzihYiyQFTGMMYBm",
+  "folder": "qxyXuM5bDFpdAn8w",
+  "categories": [],
+  "sort": 300000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453978,
+    "modifiedTime": 1781952453978,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!PzihYiyQFTGMMYBm"
+}

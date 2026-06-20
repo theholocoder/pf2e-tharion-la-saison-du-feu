@@ -1,0 +1,94 @@
+{
+  "name": "Erevan Moonblade",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Attaché aux rites et à la médiation, Erevan a vu trop de colonies \"réussir\" en se damnant. Sa mission est d'empêcher Port-Lointain de devenir un autre sacrifice.</p><h2>Informations</h2><p>TODO</p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>elfe</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.DDIlm470xhfPF8nU"
+        ],
+        "notes": "<div class=\"lgc-box-text statblock-influence\"><h4 class=\"statblock-influence__name\">Erevan Moonblade</h4><section class=\"statblock-influence__content\"><section class=\"traits\"><p>Humanoïde</p><p>Unique</p><p>elfe</p></section><p>Conseiller de Myrr : calme, tranchant dans ses principes, attentif aux serments que l'on prononce sans y penser.</p><p><strong>Perception</strong> +12</p><p><strong>Religion</strong> +10, <strong>Occultisme</strong> +9, <strong>Médecine</strong> +9, <strong>Diplomatie</strong> +9, <strong>Performance</strong> +9</p><p><strong>Volonté</strong> +9</p><hr><p><strong>Historique</strong> Attaché aux rites et à la médiation, Erevan a vu trop de colonies \"réussir\" en se damnant. Sa mission est d'empêcher Port-Lointain de devenir un autre sacrifice.</p><p><strong>Divinité</strong> Aurelion, Gardien des Cieux Primordiaux (création, protection, loyauté, dragons)</p><p><strong>Apparence</strong> Robes claires brodées de motifs d'astres et de flammes, parfum d'encens, regard qui \"écoute\".</p><p><strong>Personnalité</strong> Bienveillant, inflexible, lucide.</p><p><strong>Oral, signe distinctif</strong> Parle en images simples ; marque les silences comme des parenthèses de jugement.</p><hr><p><strong>Découverte</strong> Connaissances (Divinité) DD 12 (ce qui est acceptable en public; comment demander une bénédiction), Performance DD 15 (il préfère la musique sobre; un chant bien choisi le touche), Religion DD 12 (sa divinité), Perception DD 18 (il se place près des fenêtres et observe la lune; il jauge les intentions)</p><p><strong>Compétences d'influence</strong> Connaissances (Divinité) DD 12, Performance DD 16 (chant sobre / accompagner les musiciens), Médecine DD 17 (protéger les civils, soins), Religion DD 18, Occultisme DD 18 (présages, prudence), Société DD 18 (équilibres de la Concorde), Diplomatie DD 19, Duperie DD 22 (très risqué)</p><p><strong>Influence 2.</strong> Neutralité : il ne s'opposera pas à votre demande, mais ne la bénira pas ni ne la défendra.</p><p><strong>Influence 4.</strong> Soutien conditionnel : il appuie si la proposition respecte un cadre moral et rituel (protection des innocents, réparation en cas d'offense, pas de profanation) et si le ton reste digne.</p><p><strong>Influence 6.</strong> Sway : porteur actif : il s'engage publiquement, prend le rôle de garant/médiateur, et pousse la décision au Conseil comme \"nécessaire et juste\".</p><p><strong>Influence 8.</strong> Il accorde une faveur de Myrr : médiation formelle, sanctuaire, ou divination limitée liée aux conséquences d'une décision.</p><p><strong>Résistances.</strong> Cynisme sur la foi (+2), instrumentaliser la religion (+2), moquerie des rites (+2).</p><p><strong>Faiblesses.</strong> Proposer un toast rituel bref \"pour les vivants et les absents\" et lui demander une bénédiction symbolique (−2) ; offrir une lumière (bougie/lanterne) dédiée aux civils et éclaireurs (−2) ; intervenir quand quelqu'un ridiculise un rite ou humilie un innocent (−2).</p></section></div><p></p>",
+        "tagMode": false
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/erevan-moonblade.webp",
+      "sheet-widgets": [
+        {
+          "id": "D4V6uZNsoAiEw8ig",
+          "widgetName": "Relationship Tracker Extended",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Erevan Moonblade</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "Obtrnb11LPyfSMuo",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463907,
+        "modifiedTime": 1781952463907
+      },
+      "_key": "!journal.pages!1DeW3hkjT1pqlO8R.Obtrnb11LPyfSMuo"
+    }
+  ],
+  "_id": "1DeW3hkjT1pqlO8R",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 112500,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463907,
+    "modifiedTime": 1781952463907,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!1DeW3hkjT1pqlO8R"
+}

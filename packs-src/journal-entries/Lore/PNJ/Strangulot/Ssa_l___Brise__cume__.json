@@ -1,0 +1,80 @@
+{
+  "name": "Ssaïl « Brise-Écume »",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": "Actor.I8lrCnSxp0KdF8rF",
+        "description": "",
+        "linkedLocations": [],
+        "linkedShops": [],
+        "associates": [],
+        "notes": "",
+        "tagMode": false
+      }
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Ssaïl « Brise-Écume »</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "A6qOlA9ooGTL6Wj0",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463926,
+        "modifiedTime": 1781952463926
+      },
+      "_key": "!journal.pages!Yoalkkwq4uViO5eP.A6qOlA9ooGTL6Wj0"
+    }
+  ],
+  "_id": "Yoalkkwq4uViO5eP",
+  "folder": "Z0pz3IJMXRX5TYzO",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463926,
+    "modifiedTime": 1781952463926,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!Yoalkkwq4uViO5eP"
+}

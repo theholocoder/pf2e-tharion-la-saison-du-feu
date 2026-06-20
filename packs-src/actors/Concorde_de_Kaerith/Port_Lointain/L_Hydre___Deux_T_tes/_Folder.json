@@ -1,0 +1,21 @@
+{
+  "type": "Actor",
+  "folder": "N2HjtIzi5S3sYSpf",
+  "name": "L'Hydre à Deux Têtes",
+  "color": null,
+  "sorting": "a",
+  "_id": "Efl0m1g9a3FU9iaS",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!Efl0m1g9a3FU9iaS"
+}

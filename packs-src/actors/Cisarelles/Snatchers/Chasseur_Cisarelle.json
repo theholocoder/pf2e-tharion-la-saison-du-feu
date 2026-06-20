@@ -1,0 +1,687 @@
+{
+  "name": "Chasseur Cisarelle",
+  "type": "npc",
+  "img": "tokenizer/npc-images/chasseur_cisarelle.avatar.webp?1768757730385",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 12,
+        "temp": 0,
+        "max": 12,
+        "details": ""
+      },
+      "ac": {
+        "value": 15,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 0
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": null,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 2
+      },
+      "dex": {
+        "mod": 3
+      },
+      "con": {
+        "mod": 2
+      },
+      "int": {
+        "mod": 2
+      },
+      "wis": {
+        "mod": 0
+      },
+      "cha": {
+        "mod": -1
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 9,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 3,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 9,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 6,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "acrobatics": {
+        "base": 6
+      },
+      "athletics": {
+        "base": 5
+      },
+      "nature": {
+        "base": 5
+      },
+      "survival": {
+        "base": 3
+      }
+    },
+    "traits": {
+      "value": [],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Chasseur Cisarelle",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/chasseur_cisarelle.token.webp?1768757730385",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "folder": "oXh7vYe3QCiSJflW",
+      "name": "Poison léthargique",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.953,
+          "previous": null
+        },
+        "description": {
+          "value": "<p><span class=\"text-pre\">Le corps des Cisarelles est recouverts de pics recouverts d'un poison léthargique; <strong class=\"font-normal\">jet de sauvegarde</strong> </span>@Check[type:fortitude|traits:|dc:14|]</p><p><span class=\"text-pre\"><strong class=\"font-normal\">Durée maximale</strong> 6 rounds<br /><strong class=\"font-normal\">Stade 1</strong> @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralysé} </span><span class=\"font-normal font-weight-normal\">(1 round)<br /></span><span class=\"text-pre\"><strong>S</strong><strong class=\"font-normal\">tade 2</strong> @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Inconscient} </span><span class=\"font-normal font-weight-normal\">(endormi)</span></p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cisarelle",
+            "poison"
+          ]
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "icons/commodities/materials/slime-green.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "92RirZ4kF1RPJxTs",
+      "_key": "!actors.items!8lFD8YDYz07N9j8A.92RirZ4kF1RPJxTs"
+    },
+    {
+      "folder": "oXh7vYe3QCiSJflW",
+      "name": "Tire-pic",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.953,
+          "previous": null
+        },
+        "description": {
+          "value": "<p>Rechargement 1</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "fpvybsTdJTT91y9S": {
+            "damage": "1d6+2",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 8
+        },
+        "attackEffects": {
+          "value": [
+            "poison-léthargique"
+          ]
+        },
+        "range": {
+          "increment": 30,
+          "max": null
+        }
+      },
+      "img": "icons/commodities/bones/tooth-spiked-brown.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "modifiedTime": 1776328469383,
+        "createdTime": null
+      },
+      "_id": "xR2esKi0bFn3i9e6",
+      "_key": "!actors.items!8lFD8YDYz07N9j8A.xR2esKi0bFn3i9e6"
+    },
+    {
+      "folder": "oXh7vYe3QCiSJflW",
+      "name": "Pics empoisonnés",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.953,
+          "previous": null
+        },
+        "description": {
+          "value": "<p><strong>Nombre de pics</strong> 3</p><p>10 minutes;  Il faut du temps avant que les pics recouvrant le corps de la Cisarelles soient à nouveau empoisonnés</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cisarelle"
+          ]
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "icons/creatures/abilities/stinger-poison-scorpion-brown.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "GdVQFt9ah4zabGEL",
+      "_key": "!actors.items!8lFD8YDYz07N9j8A.GdVQFt9ah4zabGEL"
+    },
+    {
+      "folder": "4ftv5jrAMORjoUoj",
+      "name": "Capacités de Cisarelle",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.953,
+          "previous": null
+        },
+        "description": {
+          "value": "<p>Accorde au monstre les capacités standard des Cisarelles.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.OuZH7hM5V3jcirHg",
+            "allowDuplicate": false,
+            "flag": "mandibules"
+          },
+          {
+            "key": "Resistance",
+            "type": "mental",
+            "value": "2 + @actor.level"
+          },
+          {
+            "acuity": "imprecise",
+            "key": "Sense",
+            "range": 30,
+            "selector": "scent"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.bo6qJIRul6wC89SN",
+            "allowDuplicate": false,
+            "flag": "appelerUneArracheuse"
+          },
+          {
+            "key": "ActorTraits",
+            "add": [
+              "beast",
+              "cisarelle"
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "system.build.languages.granted",
+            "value": {
+              "slug": "cisarelle"
+            }
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "itemGrants": {
+            "mandibules": {
+              "id": "hJRCfx3dhhljNpBV",
+              "onDelete": "detach"
+            },
+            "appelerUneArracheuse": {
+              "id": "pwvJ4ywyG312mFfV",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.QK5DTCmPVFXUpoi3",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "createdTime": 1768854438864,
+        "modifiedTime": 1768854438864,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "wc7pYyZ4LkjMamjJ",
+      "_key": "!actors.items!8lFD8YDYz07N9j8A.wc7pYyZ4LkjMamjJ"
+    },
+    {
+      "folder": "oXh7vYe3QCiSJflW",
+      "name": "Mandibules",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.953,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "damageType": "piercing",
+            "value": "1 + @actor.level",
+            "selector": [
+              "mandibules-damage"
+            ]
+          },
+          {
+            "key": "FlatModifier",
+            "selector": [
+              "mandibules-attack-roll"
+            ],
+            "value": "@actor.system.abilities.str.mod"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "finesse"
+          ]
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "GntY83z1ayJuGjI2": {
+            "damage": "1d4",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 4
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": null
+      },
+      "img": "icons/creatures/abilities/stinger-poison-green.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "wc7pYyZ4LkjMamjJ",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.OuZH7hM5V3jcirHg",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "createdTime": 1768854438864,
+        "modifiedTime": 1768854438864,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "hJRCfx3dhhljNpBV",
+      "_key": "!actors.items!8lFD8YDYz07N9j8A.hJRCfx3dhhljNpBV"
+    },
+    {
+      "name": "Appeler une Arracheuse",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.953,
+          "previous": null
+        },
+        "description": {
+          "value": "<p><strong>Condition</strong> u<span class=\"text-pre\">ne action avec le trait <em>Cisarelle</em> réussi.</span></p><p><span class=\"text-pre\">Permet à une <strong class=\"font-normal\">Arracheuse</strong> dans un rayon de 60ft de se déplacer de la moitié de sa vitesse.</span></p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "deathNote": false
+      },
+      "img": "icons/creatures/claws/claw-curved-jagged-yellow.webp",
+      "folder": "oXh7vYe3QCiSJflW",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "wc7pYyZ4LkjMamjJ",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.bo6qJIRul6wC89SN",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.8.0",
+        "createdTime": 1768854438864,
+        "modifiedTime": 1768854438864,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "pwvJ4ywyG312mFfV",
+      "_key": "!actors.items!8lFD8YDYz07N9j8A.pwvJ4ywyG312mFfV"
+    }
+  ],
+  "effects": [],
+  "folder": "Oai8jachNll3buKQ",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "pf2e-creature-sounds": {
+      "soundset": "Spider_Queen"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1768853864659,
+    "modifiedTime": 1769901472927,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "8lFD8YDYz07N9j8A",
+  "sort": 200000,
+  "_key": "!actors!8lFD8YDYz07N9j8A"
+}

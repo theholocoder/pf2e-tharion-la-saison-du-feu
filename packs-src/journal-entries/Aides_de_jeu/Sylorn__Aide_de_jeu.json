@@ -1,0 +1,105 @@
+{
+  "name": "Sylorn: Aide de jeu",
+  "_id": "6JY5f31wsyb69bgH",
+  "pages": [
+    {
+      "sort": 200000,
+      "name": "Préparatifs",
+      "type": "text",
+      "_id": "AtNhHwoiOQVi9D85",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Utiliser @UUID[Actor.C1S8r1yLpCJFwiVJ.Item.jOZ0ub04PhkoqYIt]{Précaution du conjurateur} du bâton en début de session (ou en début de journée).</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287550,
+        "modifiedTime": 1781952287550,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!6JY5f31wsyb69bgH.AtNhHwoiOQVi9D85"
+    },
+    {
+      "sort": 300000,
+      "name": "En combat",
+      "type": "text",
+      "_id": "DGHruRtL657nmsjh",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Attaques</h1><h2>Eidolon</h2><ul><li><p>Mon Eidolon peut avoir une allonge de 10ft en utilisant l'action @UUID[Actor.nXsKNe9HKm3UvlWW.Item.92Q4bTA4k92PQI6A]{Tendril Strike}.</p></li><li><p>Utiliser l'attaque \"Racine nouante\" pour faire plus de dégâts, mais \"Poing d'écorce\" a les traits <strong>Agile</strong> et <strong>Croc-en-Jambe</strong>.</p></li><li><p>Si il me reste une action sur l'Eidolon, utiliser @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{s'apréter à aider} (avec une attaque simultanée) et utiliser la réaction au tour d'un copain pour lui filer un bonus sur son attaque (voir @UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Aider}). L'Eidolon peut aussi @UUID[Macro.dwWN00HRnePMqruH]{Soigner les blessures} (il a un kit de guérisseur).</p></li></ul><h2>Personnage</h2><ul><li><p>@UUID[Actor.C1S8r1yLpCJFwiVJ.Item.sX4T0crLedV0XoIw]{Arc électrique} + 2 Attaques de l'Eidolon est équivalent à @UUID[Actor.C1S8r1yLpCJFwiVJ.Item.FwPe46OjLW1z1psw]{boost eidolon} + 3 attaques en monocible, mais meilleur en multicible.</p></li><li><p>Utiliser @UUID[Actor.C1S8r1yLpCJFwiVJ.Item.kEGvOqRj7D94F66f]{Étendre le boost} et @UUID[Actor.C1S8r1yLpCJFwiVJ.Item.FwPe46OjLW1z1psw]{Booster l'eidolon} en même temps (1 action) puis 3 attaques de l'Eidolon.</p></li><li><p>Utiliser @UUID[Actor.C1S8r1yLpCJFwiVJ.Item.pwLKcN7IKzl2k2cK]{Malédiction de l'albatros} sur un boss pour bien le faire chier.</p></li><li><p>Rappel: le MAP est partagé avec l'Eidolon</p></li></ul><h1>Défenses</h1><ul><li><p>Si je dois effectuer un jet de sauvegarde, je peux utiliser une <span class=\"action-glyph\">r</span> pour @UUID[Actor.C1S8r1yLpCJFwiVJ.Item.tVzuexs0U1vg2wdx]{Superstition léchie} qui me donne un +1 sur le jet.</p></li><li><p>Utiliser @UUID[Actor.C1S8r1yLpCJFwiVJ.Item.034yKvaFkdbxOrMn]{Protéger le compagnon}  ou @UUID[Actor.C1S8r1yLpCJFwiVJ.Item.v1wEIVWePb81PBv5]{Corps runique} pour buff mon Eidolon.</p></li><li><p>Tenter le DD 20 sur le jet de médecine pour rendre plus et retirer un état (maladroit, affaibli, stupéfié) grace à @UUID[Actor.C1S8r1yLpCJFwiVJ.Item.j38ffmul6s0xTBVr]{Traitement inhabituel}.</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287550,
+        "modifiedTime": 1781952287550,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!6JY5f31wsyb69bgH.DGHruRtL657nmsjh"
+    }
+  ],
+  "folder": "62UEuBt6cMUW6435",
+  "categories": [],
+  "sort": -150000,
+  "ownership": {
+    "default": 0,
+    "YJgbPhvjLwddwJBI": 3,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952287550,
+    "modifiedTime": 1781952287586,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!6JY5f31wsyb69bgH"
+}

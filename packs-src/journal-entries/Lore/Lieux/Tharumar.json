@@ -1,0 +1,298 @@
+{
+  "name": "Tharumar",
+  "flags": {
+    "campaign-codex": {
+      "type": "location",
+      "data": {
+        "description": "",
+        "linkedNPCs": [
+          "JournalEntry.pZ1uZRA4DlLPg42z",
+          "JournalEntry.LHxxT2pdMAOv61pH"
+        ],
+        "linkedScene": null,
+        "linkedShops": [],
+        "notes": "",
+        "parentRegion": "JournalEntry.JvPS1eCY8XlL3zuS",
+        "isLoot": true,
+        "inventory": [
+          {
+            "itemUuid": "Actor.qsleOVFGxIAYkBqQ.Item.d6sFGG6gMFiIzI9k",
+            "itemId": "d6sFGG6gMFiIzI9k",
+            "name": "Dague",
+            "img": "icons/weapons/daggers/dagger-straight-blue.webp",
+            "type": "weapon",
+            "inventoryCategory": "weapon",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.2,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Actor.qsleOVFGxIAYkBqQ.Item.1QRE2I3ofM0QyLTc",
+            "itemId": "1QRE2I3ofM0QyLTc",
+            "name": "Diapason d'atténuation spectrale",
+            "img": "modules/kctg-2e/images/Pitch%20fork.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Actor.qsleOVFGxIAYkBqQ.Item.RkqgVZRYM8tF7ESY",
+            "itemId": "RkqgVZRYM8tF7ESY",
+            "name": "Mutagène de vif-argent modéré",
+            "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-elixirs/quicksilver-mutagen.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "PvPjXusFjWDUZTa6": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 2,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 12,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Actor.qsleOVFGxIAYkBqQ.Item.Th4SK7xJjkilC5Iz",
+            "itemId": "Th4SK7xJjkilC5Iz",
+            "name": "Croc de loup",
+            "img": "systems/pf2e/icons/equipment/consumables/talismans/wolf-fang.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "rbJLzYqOQ5ol9p3T": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 4,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Actor.rBTfe4DXA4sRvn1O.Item.7zA8dL8hosWBSjgE",
+            "itemId": "7zA8dL8hosWBSjgE",
+            "name": "Lance d'arçon",
+            "img": "systems/pf2e/icons/equipment/weapons/lance.webp",
+            "type": "weapon",
+            "inventoryCategory": "weapon",
+            "ownership": {
+              "default": 0,
+              "BrPsax1S7k0hpS4o": 3,
+              "PvPjXusFjWDUZTa6": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 1,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Actor.rBTfe4DXA4sRvn1O.Item.xRDZUrYnbOWmyK2r",
+            "itemId": "xRDZUrYnbOWmyK2r",
+            "name": "Bouclier harnaché (Ajustement désarmer - pousser)",
+            "img": "icons/equipment/shield/heater-steel-grey.webp",
+            "type": "shield",
+            "inventoryCategory": "shield",
+            "ownership": {
+              "default": 0,
+              "BrPsax1S7k0hpS4o": 3,
+              "PvPjXusFjWDUZTa6": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 5,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Actor.rBTfe4DXA4sRvn1O.Item.y5wIu7xMzGOjlotn",
+            "itemId": "y5wIu7xMzGOjlotn",
+            "name": "Pointes de bouclier",
+            "img": "systems/pf2e/icons/equipment/weapons/shield-spikes.webp",
+            "type": "weapon",
+            "inventoryCategory": "weapon",
+            "ownership": {
+              "default": 0,
+              "PvPjXusFjWDUZTa6": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.5,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Actor.rBTfe4DXA4sRvn1O.Item.5Ymsgf5vyXL4Tf9N",
+            "itemId": "5Ymsgf5vyXL4Tf9N",
+            "name": "Bouclier en acier (pointes de bouclier)",
+            "img": "systems/pf2e/icons/equipment/shields/steel-shield.webp",
+            "type": "shield",
+            "inventoryCategory": "shield",
+            "ownership": {
+              "default": 0,
+              "PvPjXusFjWDUZTa6": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 2,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Actor.rBTfe4DXA4sRvn1O.Item.oDtsjp6uJkm8yScc",
+            "itemId": "oDtsjp6uJkm8yScc",
+            "name": "Matériel de guérisseur",
+            "img": "icons/containers/bags/pouch-gold-green.webp",
+            "type": "equipment",
+            "inventoryCategory": "equipment",
+            "ownership": {
+              "default": 0,
+              "PvPjXusFjWDUZTa6": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 5,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Actor.rBTfe4DXA4sRvn1O.Item.Bmd6RDXDO4Zt24ZH",
+            "itemId": "Bmd6RDXDO4Zt24ZH",
+            "name": "Élixir de vie mineur",
+            "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-elixirs/elixir-of-life.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "PvPjXusFjWDUZTa6": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 3,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 3,
+            "currency": "gp",
+            "weight": null
+          }
+        ],
+        "inventoryCash": 223,
+        "inventoryCacheVersion": 1
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/lieux/tharumar.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.LocationSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Tharumar</h1><p>Location overview...</p>",
+        "format": 1
+      },
+      "_id": "TLL8qUQZMk755Nq8",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463895,
+        "modifiedTime": 1781952463895
+      },
+      "_key": "!journal.pages!FiwMeTR1hJpj4ZGt.TLL8qUQZMk755Nq8"
+    }
+  ],
+  "_id": "FiwMeTR1hJpj4ZGt",
+  "folder": "TuTSeGebEfNxojXG",
+  "categories": [],
+  "sort": 125000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463895,
+    "modifiedTime": 1781952463895,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!FiwMeTR1hJpj4ZGt"
+}

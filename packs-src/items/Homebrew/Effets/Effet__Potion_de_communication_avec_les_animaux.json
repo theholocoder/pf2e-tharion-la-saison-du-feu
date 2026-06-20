@@ -1,0 +1,91 @@
+{
+  "folder": "gd8rS1C2w7o2zK8H",
+  "name": "Effet: Potion de communication avec les animaux",
+  "type": "effect",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.955,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>Cette potion vous permet de parler avec un type d'animal déterminé lors de sa fabrication (poil de chat pour parler aux félins par exemple). En consommant cette potion, vous pouvez parler aux animaux de ce type pendant 15 minutes. Vous gagnez également un bonus d'objet de +1 aux tests de Diplomatie pour Faire bonne impression sur ces animaux. Vous obtenez également un malus d'objet de -1 aux tests de Diplomatie sur tous les jets concernant d'autres types de créatures, du aux effets secondaires de la potion.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "value": -1,
+        "type": "item",
+        "selector": [
+          "diplomacy-check"
+        ],
+        "predicate": [
+          "target:trait:humanoid"
+        ]
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "diplomacy-check"
+        ],
+        "value": 1,
+        "type": "item",
+        "predicate": [
+          "target:trait:beast"
+        ]
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "level": {
+      "value": 1
+    },
+    "duration": {
+      "value": 15,
+      "unit": "minutes",
+      "expiry": "turn-start",
+      "sustained": false
+    },
+    "tokenIcon": {
+      "show": true
+    },
+    "unidentified": false,
+    "start": {
+      "value": 0,
+      "initiative": null
+    },
+    "badge": null,
+    "fromSpell": false,
+    "context": null
+  },
+  "_id": "8MzdpLKGlplPBHec",
+  "img": "modules/kctg-2e/images/potions-tinctures/Homemade%20Counteractant.webp",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.12.2",
+    "createdTime": 1775986201941,
+    "modifiedTime": 1781955066038,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!8MzdpLKGlplPBHec"
+}

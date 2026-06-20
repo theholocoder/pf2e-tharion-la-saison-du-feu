@@ -1,0 +1,82 @@
+{
+  "name": "Intrigue de la campagne",
+  "flags": {
+    "campaign-codex": {
+      "type": "shop",
+      "data": {
+        "description": "<details><summary><strong>Menace principale</strong></summary><p>@UUID[JournalEntry.ChJVKV7zo997b7Ml]{Varkesh, le Héraut du Silence}, veut briser le cycle éternel des Saisons du Feu en détruisant <strong>Pyrrhos</strong> lors de la prochaine grande conjonction.<br><strong>Conséquence :</strong> Nyssor sera éjectée de son orbite actuelle pour se stabiliser autour d'<strong>Ignaris</strong>.<br><strong>La Vérité cachée :</strong> La destruction de Pyrrhos provoquera une onde de choc thermique qui détruira toute la surface de la planète avant la stabilisation. Varkesh sacrifie toute vie actuelle pour sauver la \"structure\" planétaire et l'ADN stocké dans son arche.</p></details><h2 data-heading=\"Les Mensonges de Varkesh\">Les Mensonges de Varkesh</h2><p>Pour s'assurer la loyauté de ses lieutenants, il leur ment sur l'avenir :</p><ul><li><strong>À @UUID[JournalEntry.FU8N9BWtdTRtp0uX]{Golgotha, la Mère des Chairs} :</strong> Il promet que le @UUID[JournalEntry.AOEi20rgCIF59yXx]{Mangeur d'Astre} deviendra un \"Soleil Vivant\" de chair, créant une jungle éternelle pour la Primus. (Réalité : La bête mourra et tout brûlera).</li><li><strong>À @UUID[JournalEntry.nUJTCuJVi0IGhx3I]{Kaelen, l'Architecte de Fer} :</strong> Il promet l'énergie pour un Monde-Machine autour d'Ignaris. (Réalité : Kaelen construit le détonateur de sa propre fin).</li><li><strong>À @UUID[JournalEntry.zuP2OX6RmL76Ns9c]{Vespera, la Sibylle des Cendre} :</strong> Il promet un \"Grand Sommeil\" mystique et une transition douce. (Réalité : Une calcination brutale).</li></ul><h2 data-heading=\"Structure des Actes\">Structure des Actes</h2><p>Cette trame sert de fil rouge à la campagne West Marches. Les joueurs découvrent des indices petit à petit.</p><h3 data-heading=\"Acte 1 : La Chair (Niveaux 1-4) - EN COURS\">Acte 1 : La Chair (Niveaux 1-4) - EN COURS</h3><ul><li><strong>Thème :</strong> Mutations, enlèvements, biologie aberrante.</li><li><strong>Antagoniste :</strong> @UUID[JournalEntry.FU8N9BWtdTRtp0uX]{Golgotha, la Mère des Chairs} (Mutalide Cisarelle).</li><li><strong>Objectif Ennemi :</strong> Créer un hôte biologique capable de dévorer un soleil.</li><li><strong>Plan :</strong> Golgotha corrompt l'Œuf Royal de la Primus des Cisarelles avec des mutagènes fournis par Varkesh.</li><li><strong>Climax :</strong> Les PJ infiltrent le Lieu-Cendre. Ils battent Golgotha, mais la <strong>Larve du Mangeur d'Astre</strong> éclot et s'échappe (ou est récupérée par les sbires de Varkesh).</li></ul><h3 data-heading=\"Acte 2 : Le Fer (Niveaux 5-8) - A VENIR\">Acte 2 : Le Fer (Niveaux 5-8) - A VENIR</h3><ul><li><strong>Thème :</strong> Industrie, vol de ressources, technologie interdite.</li><li><strong>Antagoniste :</strong> @UUID[JournalEntry.nUJTCuJVi0IGhx3I]{Kaelen, l'Architecte de Fer}.</li><li><strong>Objectif Ennemi :</strong> Protéger la larve et lui permettre de survivre dans le vide spatial.</li><li><strong>Plan :</strong> Kaelen construit une \"Armure du Vide\" et des propulseurs pour la créature grandissante. Il pille les mines de Cristaux d’Ether pour le carburant.</li><li><strong>Climax :</strong> Assaut sur la fonderie de Kaelen. La créature est équipée, mais Kaelen tombe.</li></ul><h3 data-heading=\"Acte 3 : Le Voile (Niveaux 9-12) - A VENIR\">Acte 3 : Le Voile (Niveaux 9-12) - A VENIR</h3><ul><li><strong>Thème :</strong> Complot, illusions, magie mentale.</li><li><strong>Antagoniste :</strong> @UUID[JournalEntry.zuP2OX6RmL76Ns9c]{Vespera, la Sibylle des Cendres}.</li><li><strong>Objectif Ennemi :</strong> Cacher la bête devenue titanesque et préparer son esprit.</li><li><strong>Plan :</strong> Vespera brouille les pistes magiques et sème la discorde parmi les factions de Nyssor pour empêcher une armée de se lever. Elle nourrit la bête d'énergie psychique.</li><li><strong>Climax :</strong> Les PJ percent le voile d'illusion et découvrent la localisation de la base de Varkesh.</li></ul><h3 data-heading=\"Acte 4 : Le Néant (Niveaux 13-16) - A VENIR\">Acte 4 : Le Néant (Niveaux 13-16) - A VENIR</h3><ul><li><strong>Thème :</strong> Astronomie, gravité, fin du monde.</li><li><strong>Antagoniste : </strong>@UUID[JournalEntry.ChJVKV7zo997b7Ml]{Varkesh, le Héraut du Silence}.</li><li><strong>Lieu</strong> : @UUID[JournalEntry.jTH3wLVc1tNYQMmb]{Observatoire du Néant}.</li><li><strong>Plan :</strong> La <strong>Conjonction du Zénith Noir</strong> commence. Varkesh active le lancement du Mangeur d'Astre.</li><li><strong>Climax :</strong> Combat contre Varkesh. Sa mort ne stoppe pas la bête, déjà en route vers l'orbite.</li></ul><h3 data-heading=\"Final : L&#x27;Apocalypse (Niveaux 17-20) - A VENIR\">Final : L'Apocalypse (Niveaux 17-20) - A VENIR</h3><ul><li><strong>Antagoniste :</strong> Le @UUID[JournalEntry.AOEi20rgCIF59yXx]{Mangeur d'Astre} (Kaiju Cosmique).</li><li><strong>Lieu :</strong> Haute atmosphère / Espace proche.</li><li><strong>Action :</strong> Les PJ doivent intercepter et tuer la bête avant qu'elle n'atteigne Pyrrhos. Combat en plusieurs phases sur le dos de la créature ou via des moyens volants.</li></ul>",
+        "linkedNPCs": [],
+        "linkedLocation": null,
+        "inventory": [],
+        "linkedScene": null,
+        "markup": 1,
+        "notes": ""
+      },
+      "icon-override": "fa-solid fa-lock",
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/sceau-expedition-fendeurs-de-glace.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.ShopSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Intrigue de la campagne</h1><p>Entry overview...</p>",
+        "format": 1
+      },
+      "_id": "EukQWYRjk1GpGyyV",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453964,
+        "modifiedTime": 1781952453964
+      },
+      "_key": "!journal.pages!jaMPpmCZCT96MUOe.EukQWYRjk1GpGyyV"
+    }
+  ],
+  "_id": "jaMPpmCZCT96MUOe",
+  "folder": "mi3YXDjehJZ1x2w5",
+  "categories": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453964,
+    "modifiedTime": 1781952453964,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!jaMPpmCZCT96MUOe"
+}

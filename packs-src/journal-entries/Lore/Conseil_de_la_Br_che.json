@@ -1,0 +1,142 @@
+{
+  "name": "Conseil de la Brèche",
+  "flags": {
+    "campaign-codex": {
+      "type": "shop",
+      "data": {
+        "description": "<h2>Résumé</h2><p>Le Conseil de la Brèche est l'organe exécutif qui maintient un équilibre précaire entre les quatre factions de la @UUID[JournalEntry.4K4hSLMVfuGnpzui]{Concorde de Kaerith}. Chaque décision est une négociation constante où les intérêts factionnels s'opposent à la survie commune. Le siège du conseil se trouve dans la Citadelle Blanche de @UUID[JournalEntry.Ey55hsVDSxFI6GMn]{Port-Lointain}, dans une salle circulaire symbolisant l'égalité formelle des membres. Composé des plus hauts dirigeants du continent, il représente l'élite politique et militaire venue sauver ce qui peut l'être sur le continent de @UUID[JournalEntry.JvPS1eCY8XlL3zuS]{Nyssor}.</p><p></p><h2>Buts & méthodes</h2><table><tbody><tr><td><p><strong>Court terme</strong></p></td><td><p>- Assurer la survie immédiate de Port-Lointain (nourriture, défense, logistique) <br>- Coordonner les missions d'exploration de @UUID[JournalEntry.JvPS1eCY8XlL3zuS]{Nyssor}</p></td></tr><tr><td><p><strong>Long terme</strong></p></td><td><p>- Établir un modèle de gouvernance viable pour Nyssor qui préserve l'influence de chaque faction <br>- Préparer l'arrivée massive de réfugiés de Kaerith</p></td></tr><tr><td><p><strong>Tabous / lignes rouges</strong></p></td><td><p>- Aucune faction ne peut prendre le contrôle exclusif d'une ressource vitale sans l'accord des trois autres</p></td></tr></tbody></table><h2 data-heading=\"Membres\">Membres</h2><p>Le Conseil fonctionne selon un principe d'égalité formelle : chaque voix compte équitablement, mais les alliances informelles et les rapports de force influencent souvent les décisions. Le siège du Conseil se trouve dans la Citadelle Blanche, dans une salle circulaire où chaque membre dispose d'un espace égal.</p><table><thead><tr><th>Membre</th><th>Faction</th><th>Âge</th><th>Rôle(s)</th><th>Description</th></tr></thead><tbody><tr><td><strong>Amiral Borin Poingdacier</strong></td><td>@UUID[JournalEntry.3jrb3WVSpExKQDXy]{Royaume d&#x27;Halvorn}</td><td>142 ans</td><td>Maître des docks et commissaire aux affaires maritimes</td><td>Nain de haute lignée, barbe tressée avec anneaux de navigation. Porte une prothèse de jambes en fer forgé. Rugueux mais juste, a connu un Kaerith prospère.</td></tr><tr><td><strong>Stratège Marcus Valerius</strong></td><td>@UUID[JournalEntry.Ii7vjNJSkPUDPQJO]{République de Thaldris}</td><td>58 ans</td><td>Commandant suprême des forces de Port-Lointain</td><td>Vétéran cicatrisé, ancien instructeur à l'académie de guerre. Discipliné jusqu'à l'excès, parle toujours en termes tactiques.</td></tr><tr><td><strong>Oracle Lyraelle</strong></td><td>@UUID[JournalEntry.DDIlm470xhfPF8nU]{Ordre de Myrr}</td><td>287 ans (apparaît 50 ans)</td><td>Conseillère spirituelle principale et médiatrice</td><td>Elfe à la chevelure argentée, a connu le Kaerith d'avant la famine. Voix calme, parle par métaphores.</td></tr><tr><td><strong>Intendant Sébastien Valerion</strong></td><td>@UUID[JournalEntry.TCWqCSk2ZgjlefTy]{Ligue de Veyra}</td><td>62 ans</td><td>Trésorier en chef et négociateur principal</td><td>Homme d'affaires élégant, manipulateur né. Chaleureux en public, impitoyable en privé, maître du \"cadeau empoisonné\".</td></tr></tbody></table><h2 data-heading=\"Relations\">Relations</h2><ul><li><strong>Alliés :</strong> L'Expédition des Fendeurs de Glace (bras opérationnel du Conseil), les colons dépendants de l'autorité centrale</li><li><strong>Rivaux :</strong> Tensions constantes entre les factions du Conseil, les autochtones de Nyssor (contact limité mais potentiellement hostile)</li><li><strong>Neutres / opportunistes :</strong> Marchands indépendants, aventuriers, guildes locales émergentes</li></ul>",
+        "linkedNPCs": [
+          "JournalEntry.fcVdkjccUMtwhRdd",
+          "JournalEntry.mCe7qHiEiaTLY8Qu",
+          "JournalEntry.5go5O8rMNA4aBVTc",
+          "JournalEntry.WbYRhFGe0ublZS3z",
+          "JournalEntry.4K4hSLMVfuGnpzui",
+          "JournalEntry.b9rgIwrWcw6IY3Ac"
+        ],
+        "linkedLocation": null,
+        "inventory": [],
+        "linkedScene": null,
+        "markup": 1,
+        "notes": "<h2>Secrets</h2><details><summary><strong>Secrets, leviers, plans</strong></summary><ul><li><p><strong>La dette de sang silencieuse</strong> : Lyraelle (l'elfe) de l'Ordre de Myrr doit sa nomination au Conseil à un accord secret avec la famille de la Reine Ydris Halvorn. Elle a sauvé la vie de la jeune princesse héritière des décennies plus tôt lors d'une tentative d'assassinat, et en échange de son silence sur les commanditaires (membres influents de Veyra), elle a obtenu cette position stratégique.</p></li><li><p><strong>Le pacte intergénérationnel :</strong> Borin (le nain) et Marcus (l'humain âgé) ont servi ensemble dans leur jeunesse et maintiennent une alliance secrète pour contrebalancer l'influence économique de Veyra et spirituelle de Myrr.</p></li><li><p><strong>La double loyauté</strong> : Sébastien Valerion (Veyra) a secrètement conclu des accords parallèles avec des guildes indépendantes à Kaerith, assurant sa position même si la Concorde venait à s'effondrer.</p></li><li><p><strong>Le dossier noir :</strong> Marcus (Thaldris) compile des informations compromettantes sur tous les membres du conseil, \"pour la sécurité de Port-Lointain\" selon lui, mais s'en sert comme levier politique.</p></li></ul></details>",
+        "linkedQuests": [
+          "JournalEntry.7WIur5lm208uPpKf"
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/sceau-conseil-de-la-breche.webp",
+      "icon-override": "fa-solid fa-life-ring",
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "npcs",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "factions",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "quests",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "journals",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.ShopSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Conseil de la Brèche</h1><p>Entry overview...</p>",
+        "format": 1
+      },
+      "_id": "2AlRTRdK1M9LzrdU",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463862,
+        "modifiedTime": 1781952463862
+      },
+      "_key": "!journal.pages!yFJlaXDYOZLxEKw2.2AlRTRdK1M9LzrdU"
+    }
+  ],
+  "_id": "yFJlaXDYOZLxEKw2",
+  "folder": "nMAfIWHinl0u65sC",
+  "categories": [],
+  "sort": 600000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463862,
+    "modifiedTime": 1781952463862,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!yFJlaXDYOZLxEKw2"
+}

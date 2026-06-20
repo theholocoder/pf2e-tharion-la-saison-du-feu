@@ -1,0 +1,95 @@
+{
+  "name": "Marketplace",
+  "flags": {
+    "campaign-codex": {
+      "type": "group",
+      "data": {
+        "description": "",
+        "members": [
+          "JournalEntry.0IcJdFtlPoARi3Wc",
+          "JournalEntry.ZHUEHhoZ31uVR4eq",
+          "JournalEntry.666hVxYsiA0wm5yN"
+        ],
+        "notes": ""
+      },
+      "icon-override": "fa-solid fa-coins",
+      "tab-overrides": [
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.GroupSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Marketplace</h1><p>Group overview...</p>",
+        "format": 1
+      },
+      "_id": "hZgCvtdrONxC07bd",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453964,
+        "modifiedTime": 1781952453964
+      },
+      "_key": "!journal.pages!n9Ki8fh4cHPYP9GM.hZgCvtdrONxC07bd"
+    }
+  ],
+  "_id": "n9Ki8fh4cHPYP9GM",
+  "folder": "mi3YXDjehJZ1x2w5",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453964,
+    "modifiedTime": 1781952453964,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!n9Ki8fh4cHPYP9GM"
+}

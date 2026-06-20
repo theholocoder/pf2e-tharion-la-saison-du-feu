@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "gpga7gLDBjeBanmH",
+  "name": "Objets et composants",
+  "color": "#926b16",
+  "sorting": "a",
+  "_id": "7ptZMEjqxOc8MELx",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781953557912,
+    "modifiedTime": 1781955163295,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!7ptZMEjqxOc8MELx"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Lieux",
+  "type": "JournalEntry",
+  "color": "#634c1b",
+  "flags": {
+    "campaign-codex": {
+      "type": "shop",
+      "autoOrganize": true
+    }
+  },
+  "_id": "TuTSeGebEfNxojXG",
+  "description": "",
+  "folder": "nMAfIWHinl0u65sC",
+  "sorting": "a",
+  "sort": 100000,
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463574,
+    "modifiedTime": 1781952463574,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!folders!TuTSeGebEfNxojXG"
+}

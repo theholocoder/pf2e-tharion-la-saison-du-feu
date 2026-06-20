@@ -1,0 +1,129 @@
+{
+  "name": "Introduction à la campagne",
+  "flags": {
+    "campaign-codex": {
+      "type": "shop",
+      "data": {
+        "description": "<h1>L'Expédition des Fendeurs de Glace</h1><p>Depuis des générations, le monde de Kaerith a vécu dans une lumière familière… mais quelque chose change. Les terres s'assèchent, les récoltes meurent plus vite qu'elles ne poussent, les nuits ne sont plus aussi sombres qu'avant.<br>Les oracles murmurent des prophéties de Saison du Feu qu'ils n'osaient plus prononcer depuis des siècles, et les savants s'accordent à dire que ce n'est pas un simple caprice du monde. Il y a tension dans l'air, une inquiétude partagée par les rois comme par les paysans.<br>Alors, pour la première fois depuis des siècles, les puissances de Kaerith ont uni leurs forces sous la bannière de la Concorde de Kaerith. Ensemble, ils ont percé la Couronne Blanche, cette barrière de glace entourant le monde que l'on croyait éternelle et infranchissable… et au-delà, ils ont découvert un continent oublié : Nyssor.</p><p>Derrière la brèche, un nouvel espoir a pris racine. Tandis que les foules commencent lentement leur migration vers cette terre inconnue, un port y est fondé : Port-Lointain, dernier refuge de ceux qui quittent Kaerith… et premier bastion d'un avenir incertain.<br>Mais Nyssor n'est pas une terre vide. C'est un pays sauvage, dangereux, chargé d'anciennes traces et de présences inconnues. C'est là que commence votre rôle au sein de l'Expédition des Fendeurs de Glace : explorer ces territoires encore vierges de cartes, sécuriser des routes, découvrir des ressources vitales, comprendre qui, ou quoi, vit déjà sur ces terres, forger des alliances quand cela est possible… et défendre Port-Lointain lorsque cela deviendra nécessaire. L'avenir de Kaerith pourrait bien dépendre de ce que vous trouverez, bâtirez ou réveillerez.</p><h2 data-heading=\"La Campagne\">La Campagne</h2><h3 data-heading=\"Objectif\">Objectif</h3><p>Cette campagne a pour ambition de proposer une expérience <strong>souple et ouverte</strong>, pensée pour s’adapter aux contraintes et aux envies des joueurs.</p><ul><li><strong>Les joueurs ont l’initiative</strong> : ils planifient les sessions selon leurs disponibilités, et choisissent les missions qu’ils souhaitent réaliser.</li><li><strong>Les groupes sont modulables</strong> : jouez quand vous pouvez, aucune équipe n’est fixe et plusieurs MJs contribuent à faire vivre le monde.</li><li><strong>L’absence n’est jamais pénalisante</strong> : chacun participe quand il le peut et le souhaite, sans contrainte de suivi strict.</li></ul><h3 data-heading=\"Ruez-vous vers l’ouest !\">Ruez-vous vers l’ouest !</h3><p>Pour ce faire, cette campagne utilisera un style \"Westmarch\" qui permet de jouer avec un nombre indéfini de joueurs dans un monde ouvert à explorer :</p><ul><li>Campagne de type \"sandbox\" axée sur l'exploration d'un monde nouveau.</li><li>Les joueurs partagent leurs rapports et proposent les missions suivantes.</li><li>Chaque session ne dure qu'une soirée (sauf exceptions).</li><li>Utilisation de points d'XP individuels.</li><li>Tenue d'un calendrier \"in-game\" pour le suivi des activités d'intermède ou événements.</li></ul><h3 data-heading=\"Factions\">Factions</h3><p>La Concorde de Kaerith est constituée de 4 factions. Votre personnage fera partie de l'une de ces factions. Plus de détails dans la suite du document.</p><h3 data-heading=\"Bastions\">Bastions</h3><p>À l'issue du premier arc de la campagne, vous aurez la possibilité de fonder votre \"bastion\" (un château, un manoir, une tour de mage, un magasin, etc.) dans lequel vous pourrez faire construire des pièces spécialisées moyennant de l'or. Ces pièces vous apporteront différents bonus et vous permettront de gagner de l'or passivement grâce à vos employés.<br>Vous pouvez garder votre bastion pour vous ou vous associer à d'autres joueurs.</p><h3 data-heading=\"Hexploration\">Hexploration</h3><p>Le continent de Nyssor sera découpé en <strong>hexagones</strong> qui seront inexplorés au départ de la campagne et qui seront révélés au fur et à mesure des aventures. Chaque hexagone a un type de territoire et une difficulté associée. En fonction de l'avancement de la campagne et des actions des joueurs, ils pourront être peuplés de différentes factions de PNJ, contenir les bastions des joueurs ou choisis afin d'y construire routes, ponts et villages.</p><h3 data-heading=\"Faites prospérer Port-Lointain\">Faites prospérer Port-Lointain</h3><p>Vous pourrez débloquer de nouveaux PNJ, bâtiments ou pièces pour vos bastions lors de vos aventures ou en récompense de mission !</p><p>Vous rencontrez un herboriste émérite perdu dans la forêt ? Tentez de le convaincre de s'installer à Port-Lointain pour qu'il confectionne des potions ! Des autochtones fabriquent une étoffe résistante aux dégâts tranchants ? Vous avez tout intérêt à établir une relation commerciale !</p><h2 data-heading=\"Le Lore\">Le Lore</h2><h3 data-heading=\"Les factions\">Les factions</h3><p>Afin de fuir la désolation et le cataclysme annoncé par les événements climatiques et la prophécie du Souffle d'Aranys, les 4 factions majeures de Kaerith se sont unies pour leur survie.</p><p>Lors de la création de votre personnage, choisissez sa faction d'origine parmi celles ci-dessous. Vous obtiendrez un <strong>don de campagne</strong> spécifique à cette faction. Réussir des missions apportera de l'influence à votre faction lors des décisions prises par le Conseil de la Brèche, l'assemblée dirigeant la ville de Port-lointain.</p><h4>Le Royaume d'Halvorn</h4><p>Halvorn est une monarchie féodale actuellement dirigée par la Reine Ydris Halvorn, surnommée la Reine de Fer et de Sel. La puissance de ce Royaume réside principalement dans sa flotte, le commerce maritime, l’artisanat du métal et des armes. Leur objectif sur ce nouveau monde est de sécuriser de nouveaux ports et routes maritimes pour assurer leur suprématie navale.</p><h4>La Ligue de Veyra</h4><p>La Ligue de Veyra est une confédération marchande. Elle est dirigée par Le Conseil des Cinq Clés (cinq grandes guildes marchandes qui détiennent le monopole du commerce et de la finance). Ses domaines de prédilection : banques, échanges, ressources rares. L'entreprenariat est encouragé mais la concurrence est difficile. La Ligue de Veyra finance tout ce qui peut lui être bénéfique, que ce soit ouvertement ou sous le manteau. Leur sceau sur un contrat vaut plus qu’une armée. Leur objectif est de monopoliser les ressources rares de Nyssor et imposer leurs routes commerciales.</p><h4>La République de Thaldris</h4><p>Thaldris est une République militaire et élective, dirigée par des \"stratèges\" élus. Le Sénat des Stratèges, actuellement mené par l'Archistratège Korvan Drael, est chargé de s'assurer du maintien des troupes, des équipements, mais aussi du développement de nouveaux types d'armes ou défenses. Thaldris peut se targuer d'avoir les meilleures armées disciplinées, une ingénierie de guerre à la pointe et les fortifications les plus résistantes. Sur Nyssor, ils cherchent à étendre leur influence militaire, fonder des colonies qui deviendront des avant-postes stratégiques et améliorer encore leurs armes et défenses.</p><h4>L'Ordre de Myrr</h4><p>L'Ordre de Myrr est une théocratie dirigée par un conclave d’oracles et de prêtres appelé Le Synode d’Aranys et présidé par Grande Oracle Serelith. Ils conservent les textes anciens et enseignent comment prêcher les différents dieux. Ils affirment avoir prévu un cataclysme grâce aux visions d'Aranys. Ils revendiquent une mission sacrée : guider les peuples vers Nyssor où ils souhaitent construire des sanctuaires et prêcher leur parole pour convertir le plus grand nombre.</p><h3>Représentant de faction</h3><p>Votre faction gagne en <strong>influence</strong> à chaque fois que vous terminez des missions. Cette influence aura un impact dans les événements de la campagne.</p><h3 data-heading=\"Port-Lointain\">Port-Lointain</h3><p>Le bourg de Port-Lointain est l'avant-poste de La Concorde sur le continent appelé Nyssor. Il s'agit d'un port en eaux profondes au fond d'un petit golfe. La ville est située à proximité d'une forêt dense et ancienne et est bordée par des plaines fertiles converties en champs. Une palissade en bois protège la ville entre le port et le promontoire rocheux sur lequel sont érigés les bâtiments politiques et militaires.</p><p>Les membres de l'Expédition des Fendeurs de Glace composent une bonne partie de la population, mais des civils ont également été envoyés sur place avant même l'arrivée de votre personnage : des fermiers et paysans, des architectes, des bûcherons, des ouvriers, quelques marchands et artisans... Toutes les personnes utiles au développement rapide et sûr d'une colonie.</p><h3 data-heading=\"Le Conseil de la Brèche\">Le Conseil de la Brèche</h3><p>Ce conseil dirige la ville de Port-Lointain et comporte 4 sièges : un pour un représentant de chaque faction. Ce conseil est également en charge de l'Expédition des Fendeurs de Glace dont vous faites partie, par l'intermédiaire du Commandant Aelys Tarn. Aelys Tarn est aguerrie, droite et pragmatique.</p><h2 data-heading=\"Le système\">Le système</h2><p>Nous utiliserons <strong>Pathfinder 2e</strong> (second edition, remaster).</p><h3 data-heading=\"Règles alternatives / variantes\">Règles alternatives / variantes</h3><p>Afin de faciliter la gestion de votre personnage et afin de faciliter la gestion du \"westmarch\", nous utiliserons certaines règles alternatives dans cette campagne :</p><p><strong>Primes d'ascendance alternatives (optionnel) :</strong> Plutôt que de prendre les 3 primes d'attributs (force, dextérité, sagesse, constitution, charisme, intelligence) et 1 pénalité d'attribut suggérée par votre ascendance, vous pouvez choisir à la place 2 attributs libres quelle que soit votre ascendance.</p><p><strong>Archétype gratuit :</strong> Permet de choisir un <strong>don d'archétype</strong> supplémentaire à partir du niveau 2 et tous les deux niveaux ensuite. Cela vous permet de renforcer le concept de votre personnage (ex: <em>Célébrité</em>) ou d'accéder à des compétences (amoindries) réservées à d'autres classes (ex: <em>Roublard</em> pour l'<em>Attaque Sournoise</em>). Certains de ces dons sont dits de \"dévouement\", cela veut dire qu'il faudra prendre au moins 3 dons de ce dévouement au total avant de pouvoir vous engager dans un autre dévouement.</p><p><strong>Progression automatique des runes :</strong> Habituellement il faut acheter des \"runes\" et les faire placer sur vos armes et armures afin que les combats de Pathfinder soient équilibrés. Puisque cela demande du temps (à la fois in-game et pour le MJ), la variante de règle considère que vous obtiendrez ces runes, elles sont donc données et placées sur votre équipement automatiquement en fonction de votre niveau. <strong>Note:</strong> puisque cette règle a tendance à favoriser les classes martiales, des bâtons magiques seront donnés en récompense de quêtes pour les classes magiques et qui progresseront également en fonction du niveau.</p>",
+        "linkedNPCs": [
+          "JournalEntry.4K4hSLMVfuGnpzui",
+          "JournalEntry.TCWqCSk2ZgjlefTy",
+          "JournalEntry.DDIlm470xhfPF8nU",
+          "JournalEntry.Ii7vjNJSkPUDPQJO",
+          "JournalEntry.3jrb3WVSpExKQDXy"
+        ],
+        "linkedLocation": null,
+        "inventory": [],
+        "linkedScene": null,
+        "markup": 1,
+        "notes": "",
+        "linkedStandardJournals": [
+          "JournalEntry.8ylCl7rNcRfoRSw3",
+          "JournalEntry.92H5HQq5RnUBf63l"
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/campain-logo.webp",
+      "tab-overrides": [
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "npcs",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "widgets",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "notes",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.ShopSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Introduction à la campagne</h1><p>Entry overview...</p>",
+        "format": 1
+      },
+      "_id": "L5XkSPv92KezSqPF",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453961,
+        "modifiedTime": 1781952453961
+      },
+      "_key": "!journal.pages!cvXCuWvWdIFnojqK.L5XkSPv92KezSqPF"
+    }
+  ],
+  "_id": "cvXCuWvWdIFnojqK",
+  "folder": "mi3YXDjehJZ1x2w5",
+  "categories": [],
+  "sort": 150000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453961,
+    "modifiedTime": 1781952453961,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!cvXCuWvWdIFnojqK"
+}

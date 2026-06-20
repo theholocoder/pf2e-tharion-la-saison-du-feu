@@ -1,0 +1,92 @@
+{
+  "name": "Tisse-Chef Krux",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Petit même pour un gobelin, peau gris-bleutée tachée de suie, yeux luisants comme des perles de verre. Ses avant-bras portent des tatouages de nœuds et de vagues concentriques (motif Reflet-Suie).</p><p>Il porte un harnais de soie durcie, un sac de bobines et un Vibra’soie bricolé (cadre d’os + cordes tissées). Son odeur : laine humide, fumée froide.</p><p>Son araignée-jumelle, Siffl’Toile, reste rarement loin : une chasseuse au duvet sombre, pattes annelées, toujours en appui sur un fil tendu “pour écouter”.</p><h2>Informations</h2><p>Lors de <em>S005 - La grotte Gobeliée</em>, les PJ ont laissé Krux en vie et l’ont installé comme <strong>Tisse-Chef</strong>.</p><p>Krux s’est engagé à :</p><ul><li><p>Construire une passerelle au-dessus du gouffre afin de sécuriser l’accès au gisement.</p></li><li><p>Prévenir d’autres Gobeliés que les PJ peuvent être des alliés (message par vibrations de soie + émissaires).</p></li></ul><p>Ce que Krux attend en retour (non verbal mais évident) :</p><ul><li><p>Qu’on ne profane pas la Trame (toiles, nids),</p></li><li><p>Qu’on aide à gérer les “fantômes” (fumées noires volantes) signalés autour des veines de fer.</p></li></ul></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>gobe'lié</span></p></div><div><p><strong>Statut</strong> <span>mort</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.YmFXJxNHGghrugRI"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.yfgKXLKJ0HgIbtct"
+        ],
+        "notes": "<p>Krux n’était pas destiné à diriger. Chez les Gobeliés, le rang se tisse : compétence, utilité, soutien de l’Entrelass’. Dans la grotte des Reflet-Suie, la direction appartenait au Tisse-Chef précédent.</p><p>Après l’affrontement avec les gens-de-surface (et la perte de la plupart de sa Maille), Krux a compris qu’il ne lui restait qu’une option viable : **recycler la défaite en nœud**. Il a accepté la “couronne” que les PJ lui ont posée sur la tête, parce qu’un titre—even imposé—donne un fil auquel s’accrocher quand la Trame se déchire.</p><p>Depuis, il agit en funambule :</p><ul><li><p>maintenir une présence minimale dans la grotte pour ne pas perdre le territoire,</p></li><li><p>recontacter d’autres Mailles sans passer pour un traître,</p></li><li><p>et éviter que la peur des “fantômes” ne fasse fuir ses rares alliés… ou n’attire des prédateurs.</p></li></ul><hr><div class=\"lgc-box-text statblock-influence\"><h4 class=\"statblock-influence__name\">Tisse-Chef Krux</h4><section class=\"statblock-influence__content\"><section class=\"traits\"><p>Humanoïde</p><p>Unique</p></section><p>Chef par nécessité de la Maille « Reflet-Suie », Krux parle avec des métaphores de tissage et traite chaque promesse comme un nœud qu’on peut serrer… ou couper.</p><p><strong>Perception</strong> +6</p><p><strong>Volonté</strong> +6</p><hr><p><strong>Historique</strong> Dernier survivant connu de la Maille Reflet-Suie après l’incursion des gens-de-surface; “nommé” Tisse-Chef par les PJ, il tente de reconstituer une Trame minimale et de reprendre contact avec d’autres Mailles.</p><p><strong>Apparence</strong> Gobelin de suie et de soie, harnais tissé, Vibra’soie toujours à portée.</p><p><strong>Personnalité</strong> prudent, calculateur, superstitieux.</p><p><strong>Oral, signe distinctif</strong> phrases courtes (“nœud bon / nœud mauvais”), écoute la toile avant de répondre; il marque les décisions en tirant un fil et en le nouant.</p><hr><p><strong>Découverte</strong> Connaissances (Gobe’liés) DD 14 (tabous, rangs, notion d’Entrelass’), Connaissances (Soie / Tissage) DD 14 (techniques, signaux vibratoires), Perception DD 16 (il jauge la force et la sincérité avant tout), Société DD 15 (il pèse “qui commande” côté Concorde)</p><p><strong>Compétences d'influence</strong> Connaissances (Soie / Tissage) DD 16 (parler de nœuds, ponts, plans), Intimidation DD 18 (montrer qu’on tient la grotte / ses accès), Duperie DD 20 (si on “tisse une histoire” crédible), Diplomatie DD 16</p><p><strong>Influence 2</strong> Krux enseigne le code : « Il n’y a que maille qui maille. » + un contre-signal simple en vibrations (pour ne pas être pris pour une proie).</p><p><strong>Influence 4</strong> Ses élcaireurs ont repéré la maison de la \"Sorcière\" dans la forêt, ils ne sont plus assez forts pour l'affronter mais ils peuvent partager l'emplacement.</p><p><strong>Influence 6</strong> TODO</p><p><strong>Influence 8</strong> Krux propose une rencontre encadrée avec d’autres Gobeliés (sans garantie).</p><p><strong>Résistances</strong> Briser des toiles (surtout “sacrées”), menacer ou blesser une araignée, traiter Krux comme un Décousu.</p><p><strong>Faiblesses</strong> Respect explicite de l’Entrelass’, offrir du matériel (bois/fer/cordage), parler d’alliance “utile” plutôt que de domination.</p></section></div><p></p>",
+        "tagMode": false,
+        "linkedQuests": [
+          "JournalEntry.Y1DO0X3IgdlIN6ew",
+          "JournalEntry.6zEXkxguJgyC0cLe"
+        ],
+        "tags": [
+          "gobelié"
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/tokens/monsters/Factions/gobelies/gobelie-tisse-chef-ride.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Tisse-Chef Krux</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "MYpBbQBSzqCso6GO",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463921,
+        "modifiedTime": 1781952463921
+      },
+      "_key": "!journal.pages!tnhO4IcAYDekbSWV.MYpBbQBSzqCso6GO"
+    }
+  ],
+  "_id": "tnhO4IcAYDekbSWV",
+  "folder": "rN22SCav61axzEUQ",
+  "categories": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463921,
+    "modifiedTime": 1781952463921,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!tnhO4IcAYDekbSWV"
+}

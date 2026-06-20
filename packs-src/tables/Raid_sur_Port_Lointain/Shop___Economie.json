@@ -1,0 +1,165 @@
+{
+  "folder": "ekoK5aIIpEFAn0Lk",
+  "name": "Shop - Economie",
+  "_id": "Geb3zMYwmfJLbmtU",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "name": "Caisse d'intendance",
+      "img": "systems/pf2e/icons/equipment/adventuring-gear/alchemists-lab.webp",
+      "documentUuid": "Item.NLUEvllRlh2mnQUA",
+      "_id": "Jc9gUyfTQ18EjaR9",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959924160,
+        "modifiedTime": 1781959924160,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!Geb3zMYwmfJLbmtU.Jc9gUyfTQ18EjaR9"
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        3,
+        4
+      ],
+      "name": "Chaîne de commandement",
+      "img": "systems/pf2e/icons/equipment/adventuring-gear/chain.webp",
+      "documentUuid": "Item.bQ4B8wKqlc7sFeFB",
+      "_id": "RwNw2oomaQDRbvJp",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959924160,
+        "modifiedTime": 1781959924160,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!Geb3zMYwmfJLbmtU.RwNw2oomaQDRbvJp"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "name": "Héros du peuple",
+      "img": "systems/pf2e/icons/equipment/shields/specific-shields/indestructible-shield.webp",
+      "documentUuid": "Item.Ep93IuxUXpIRU0PS",
+      "_id": "hg8z7g9a4n2vEriG",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959924160,
+        "modifiedTime": 1781959924160,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!Geb3zMYwmfJLbmtU.hg8z7g9a4n2vEriG"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "name": "Planification impeccable",
+      "img": "systems/pf2e/icons/equipment/contracts/infernal-contracts/unending-youth.webp",
+      "documentUuid": "Item.pIFvgjHor2syIvda",
+      "_id": "xsIL9O21jZUw45mN",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959924160,
+        "modifiedTime": 1781959924160,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!Geb3zMYwmfJLbmtU.xsIL9O21jZUw45mN"
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        7,
+        8
+      ],
+      "name": "Prime de coordination",
+      "img": "systems/pf2e/icons/equipment/treasure/currency/gold-pieces.webp",
+      "documentUuid": "Item.8XpjqVxZPxGbZ65W",
+      "_id": "u1knHm5Jt7azRYIU",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959924160,
+        "modifiedTime": 1781959924160,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!Geb3zMYwmfJLbmtU.u1knHm5Jt7azRYIU"
+    }
+  ],
+  "replacement": false,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781959924160,
+    "modifiedTime": 1781959924464,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "formula": "1d8",
+  "sort": 200000,
+  "_key": "!tables!Geb3zMYwmfJLbmtU"
+}

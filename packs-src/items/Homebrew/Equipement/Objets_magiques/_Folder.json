@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "oBeqXnUBL4TgLCul",
+  "name": "Objets magiques",
+  "color": null,
+  "sorting": "a",
+  "_id": "y3fnfog0i80zp3VN",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781953881135,
+    "modifiedTime": 1781953881135,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!y3fnfog0i80zp3VN"
+}

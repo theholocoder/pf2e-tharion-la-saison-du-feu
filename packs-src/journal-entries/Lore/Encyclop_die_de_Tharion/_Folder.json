@@ -1,0 +1,23 @@
+{
+  "type": "JournalEntry",
+  "folder": "nMAfIWHinl0u65sC",
+  "name": "Encyclopédie de Tharion",
+  "color": null,
+  "sorting": "a",
+  "_id": "on8eN7PXKFU0AlX3",
+  "description": "",
+  "sort": 300000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463573,
+    "modifiedTime": 1781952463573,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!folders!on8eN7PXKFU0AlX3"
+}

@@ -1,0 +1,85 @@
+{
+  "name": "Valdris Nuévite",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>???</p><h2>Informations</h2><p>???</p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>???</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.FiwMeTR1hJpj4ZGt"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.LHxxT2pdMAOv61pH"
+        ],
+        "notes": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Valdris mesure près d'un mètre quatre-vingt, mais il semble plus grand tant sa posture est rigide, presque militaire. Son visage est anguleux, avec des pommettes hautes et une mâchoire ciselée. Une cicatrice fine parcourt sa tempe gauche jusqu'à l'arête du nez, vestige d'un affrontement avec un chasseur de primes.</p><p>Il porte une toge noire brodée de fils d'obsidienne, sans ornementation inutile — only the symbol of a broken chain over a void-black circle. Sous la toge, une armure légère en cuir durci teinte de gris. Autour de ses poignets, des bracelets d'os gravés qui cliquettent doucement quand il se déplace.</p><p>Ses mains sont toujours froides — même au toucher.</p><h2>Informations</h2><p>TODO</p><h2>Equipement notable</h2><p><strong>Bâton de Commandement</strong> (masqué en simple walking stick) — Permet de lancer <em>Domination</em> 1/jour</p><ul><li><strong>Amulette du Lien Obscur</strong> — Résistant aux effets de peur et de charme</li><li><strong>Gants de Crâne Noir</strong> — +2 aux tests d'Intimidation, cachent des griffes rétractables</li></ul></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>Dhampir</span></p></div><div><p><strong>Statut</strong> <span>vivant (mort-vivant)</span></p></div></section></div></div><p></p>",
+        "tagMode": false
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/valdris-nuevite.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Valdris Nuévite</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "5k5NtnpRaBX6BlXX",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463905,
+        "modifiedTime": 1781952463905
+      },
+      "_key": "!journal.pages!pZ1uZRA4DlLPg42z.5k5NtnpRaBX6BlXX"
+    }
+  ],
+  "_id": "pZ1uZRA4DlLPg42z",
+  "folder": "Fxj6uLNZzzmGX2hN",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463905,
+    "modifiedTime": 1781952463905,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!pZ1uZRA4DlLPg42z"
+}

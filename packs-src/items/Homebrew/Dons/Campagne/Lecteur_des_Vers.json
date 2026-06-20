@@ -1,0 +1,73 @@
+{
+  "folder": "ZjholY5m0dq3NMZk",
+  "name": "Lecteur des Vers",
+  "type": "feat",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p><strong>Prérequis</strong> faction <em>Ordre de Myrr</em></p><p>Tu connais des fragments des textes sacrés.</p><p>Tu peux reconnaître une référence religieuse ou prophétique.</p><p>Le MJ peut t’accorder une interprétation symbolique d’un événement étrange.</p><p>Vous devenez également expert en <strong>Connaissance d'une divinité à choisir</strong>.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "campagne",
+        "myrr"
+      ],
+      "rarity": "common"
+    },
+    "level": {
+      "value": 1
+    },
+    "category": "bonus",
+    "onlyLevel1": true,
+    "maxTakable": 1,
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "location": null
+  },
+  "_id": "O6Lw60XsdeGNe6PR",
+  "img": "systems/pf2e/icons/deities/aroden.webp",
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.11.3",
+    "createdTime": 1767543118821,
+    "modifiedTime": 1775123370281,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!O6Lw60XsdeGNe6PR"
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Voss Vitriox",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": "Actor.v6Wg8Rj9Ulde9396",
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><h2>Description</h2><p>-</p><h2>Missions effectuées</h2><ul><li><p>01/02 - Port-Lointain</p></li><li><p>19/02 - Les ruines du nord</p></li><li><p>15/03 - Une grotte au sud-est</p></li></ul></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.TCWqCSk2ZgjlefTy",
+          "JournalEntry.4K4hSLMVfuGnpzui",
+          "JournalEntry.b9rgIwrWcw6IY3Ac",
+          "JournalEntry.F7pEQazPGVEfCo5n"
+        ],
+        "notes": "<h2>Notes du joueurs pour le MJ</h2><p>Voss Vitriox a longtemps été un rouage invisible, exerçant pour le compte de l’Oeil de Verre (Guilde possédant les ressources rares) au sein des laboratoires des Dômes de Verre de Clefmont. Il était un hobgobelin de plus parmi ceux qui mélangeaient, filtraient et distillaient. Son apparence était quelconque, une peau rouge, le dos voûté, quelques marques de brûlures et de cicatrices. Au sein de la Ligue de Veyra, le contrat faisait loi, et Voss avait signé sans lire, comme tous les autres. Il travaillait pour rembourser une dette qu’il n’avait jamais contractée lui-même, héritage administratif d’un père mort trop tôt. Alors il produisait. Sans poser de questions. Mais il observait, mémorisait tout, et comprenait plus que ses superviseurs ne l’imaginaient. Les recettes, les marges d’erreur, les défauts structurels des mélanges industriels… tout devenait clair avec le temps.</p><p>Passé les années de dure labeur et libéré de son crédit, il quitta les Dômes et personne ne chercha à le retenir. Voss perdit d’abord le confort relatif d’un laboratoire fixe, mais gagna quelque chose de plus rare : la liberté de rater selon ses propres termes. C’est à cette période qu’il recueillit une créature maigre et méfiante, trop jeune pour survivre seule. Un jeune worg. Il aurait pu l’abandonner mais il ne l’a pas fait. Il l’a gardé, nourri, soigné, laissé dormir près de ses affaires. Il l’appela d’abord d’une façon très originale : “WORG”. Puis, très vite, devant les dégâts, les fugues et les catastrophes qu’il semait autour de lui, il le rebaptisa Apocalypse. Malgré tout, ils restèrent ensemble et pour la première fois, Voss eut la sensation d’être important pour quelqu’un. Pas utile. Pas remplaçable. Important.</p><p>La Bombonnière**** naquit ensuite sur les routes, assemblage de chaudrons fêlés, de fioles dépareillées et de chariots rafistolés : un atelier instable, dangereux, offrant la possibilité de produire vite, bien et surtout différemment. Ses bombes étaient capricieuses, ses élixirs parfois étranges, mais ils fonctionnaient. Et cela suffisait pour attirer clients, mercenaires, contrebandiers… et parfois ceux qui n’avaient plus d’autre espoir. Apocalypse le suivait partout. Il montait la garde sans qu’on le lui demande. Il dormait sous le chariot. Il faisait partie de l’atelier. Indomptable pour les autres, mais docile avec Voss.</p><p>C’est ainsi qu’il rencontra Chiro Kono. Un orc silencieux, aux gestes précis, qui réfléchissait avant d’agir. Pas un homme de contrat, pas un homme de discours. Mais un homme qui portait un poids clair dans le regard : sa sœur jumelle, Chira, était en train de mourir d’une maladie inconnue, apparue avec les dérèglements de la Saison du Feu. Les soigneurs avaient échoué. Les remèdes traditionnels étaient inutiles. Cela apparut comme un défi intéressant pour Voss. Alors il fit une promesse à l’Orc, pas celle de guérir, mais de chercher. Cela a suffi pour que Chiro reste. Peu à peu, l’Orc devint le deuxième être qu’Apocalypse acceptait vraiment. Une meute réduite à trois êtres fissurés, mais fonctionnelle.</p><p>La Saison du Feu détruisit la Bombonnière. Une explosion spectaculaire survint après une lente réaction incontrôlable, nourrie par la chaleur, par la pression, par une formule que Voss croyait maîtriser. Le feu rampa, les vapeurs empoisonnèrent, les parois cédèrent. L’Hobgobelin à la peau rouge comprit trop tard. Sans Chiro, il serait mort là, prisonnier de ses propres créations. C’est lui qui l’arracha aux flammes, qui le traîna hors du chariot pendant que l’atelier se consumait. Mais le souffle tua Apocalypse. Lorsque tout s’éteignit, il ne restait qu’un champ de verre fondu, de cendres… et un silence inhabituel.</p><p>Voss n’a jamais fait son deuil, ni accepté de se séparer de son compagnon. Il a placé le corps du worg dans un coffre hermétique, soigneusement scellé, qui voyage toujours avec lui.</p><p>Lorsque la Ligue de Veyra recruta pour l’expédition vers Nyssor, Voss comprit immédiatement l’intérêt réel derrière les discours : monopoles, routes, ressources nouvelles. Toujours la même logique : contrôler avant que d’autres ne puissent exister.</p><p>Mais pour une fois, leurs intérêts et les siens convergeaient.</p><p>Officiellement, il s’engagea comme expert alchimiste. Officieusement, il partait chercher ce que Veyra n’avait jamais pu lui offrir. Nyssor n’était pas un eldorado. C’était un laboratoire à ciel ouvert. Un endroit où il pourrait recommencer sans chaînes, sans dette, sans superviseur… et peut-être trouver ce qui manquait encore à ses recherches. Il avait l’espoir de trouver une solution pour Chiro, pour recréer son atelier et peut-être… seulement peut-être, donner une nouvelle vie à son compagnon. </p><p>Voss n’est pas un homme bon. Il n’est pas cruel non plus. Il aide quand cela sert un équilibre, quand l’expérience est intéressante, quand Chiro juge que l’effort en vaut la peine. Il abandonne quand la logique dit que la survie collective exige un sacrifice. Sa morale est pragmatique, forgée dans les contrats brisés et les ateliers brûlés. Il avance parce qu’il refuse de redevenir un rouage. Parce qu’il veut reconstruire la Bombonnière, non pas comme un chariot branlant, mais comme quelque chose de durable, capable d’endurer la chaleur, le chaos, les saisons, les empires.</p><p>Et au fond de lui, une idée grandit lentement : si Nyssor contient vraiment des matériaux capables de résister au feu, au temps, à l’échec… alors peut-être qu’il ne s’agit plus seulement de survivre. Peut-être qu’il existe quelque part la combinaison parfaite, la formule capable de stabiliser ce monde instable.</p><p>Pas pour le sauver.</p><p>Mais parce qu’aucun problème ne mérite d’exister sans être résolu.</p>",
+        "tagMode": false,
+        "mapMarker": "",
+        "sheetTypeLabelOverride": "PJ",
+        "linkedQuests": [
+          "JournalEntry.6zEXkxguJgyC0cLe"
+        ],
+        "tags": [
+          "PJ"
+        ]
+      }
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Voss Vitriox - Journal</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "FmvhfedbxCE8A8Kr",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453981,
+        "modifiedTime": 1781952453981
+      },
+      "_key": "!journal.pages!unszTqZ36TzTNhmJ.FmvhfedbxCE8A8Kr"
+    }
+  ],
+  "_id": "unszTqZ36TzTNhmJ",
+  "folder": "qxyXuM5bDFpdAn8w",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453981,
+    "modifiedTime": 1781952453981,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!unszTqZ36TzTNhmJ"
+}

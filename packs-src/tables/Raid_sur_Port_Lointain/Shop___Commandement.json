@@ -1,0 +1,165 @@
+{
+  "folder": "ekoK5aIIpEFAn0Lk",
+  "name": "Shop - Commandement",
+  "_id": "1WyjGZhp3MnD8YGZ",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        1,
+        2
+      ],
+      "name": "Action héroïque",
+      "img": "systems/pf2e/icons/abilities/blue-fist-in-the-air.webp",
+      "documentUuid": "Item.wWEEKh5e3dTT2lnV",
+      "_id": "yIvqCc2bRuo1GW9l",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959920734,
+        "modifiedTime": 1781959920734,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!1WyjGZhp3MnD8YGZ.yIvqCc2bRuo1GW9l"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "name": "Aelys Tarn",
+      "img": "tokenizer/npc-images/commandant_aelys_tarn.token.webp",
+      "documentUuid": "Item.enChbAk0E5mSxWxb",
+      "_id": "ZwuszpIsLfMqvbrz",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959920734,
+        "modifiedTime": 1781959920734,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!1WyjGZhp3MnD8YGZ.ZwuszpIsLfMqvbrz"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "name": "Clonage",
+      "img": "systems/pf2e/icons/spells/mirror-image.webp",
+      "documentUuid": "Item.KRsw119lWOeEbDqY",
+      "_id": "3c7y0BoOn91XQ4ES",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959920734,
+        "modifiedTime": 1781959920734,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!1WyjGZhp3MnD8YGZ.3c7y0BoOn91XQ4ES"
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        5,
+        6
+      ],
+      "name": "Echec et mat",
+      "img": "systems/pf2e/icons/abilities/purple-third-eye.webp",
+      "documentUuid": "Item.W0CscMWrLXdE0z3z",
+      "_id": "eESpERNbRUJ5Ibue",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959920734,
+        "modifiedTime": 1781959920734,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!1WyjGZhp3MnD8YGZ.eESpERNbRUJ5Ibue"
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        7,
+        8
+      ],
+      "name": "Ordres inspirés",
+      "img": "systems/pf2e/icons/abilities/yellow-sonic-scream.webp",
+      "documentUuid": "Item.ROCjvJ7OPaTzDdyl",
+      "_id": "ojzQyaZHqh58KJAj",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959920734,
+        "modifiedTime": 1781959920734,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!1WyjGZhp3MnD8YGZ.ojzQyaZHqh58KJAj"
+    }
+  ],
+  "replacement": false,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781959920734,
+    "modifiedTime": 1781959922750,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "formula": "1d8",
+  "sort": 300000,
+  "_key": "!tables!1WyjGZhp3MnD8YGZ"
+}

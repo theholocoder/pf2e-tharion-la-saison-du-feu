@@ -1,0 +1,132 @@
+{
+  "name": "Panthéon",
+  "flags": {
+    "campaign-codex": {
+      "type": "shop",
+      "data": {
+        "description": "<table><thead><tr><th><strong>Dieu</strong></th><th><strong>Préoccupations</strong></th><th><strong>Domaines</strong></th><th><strong>Edits</strong></th><th><strong>Anathèmes</strong></th></tr></thead><tbody><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.AzhG58o0DkxhGMG0]{Aranys}</strong><br>La Déesse Lune</p></td><td>lune, voyage, vie</td><td>Lune, Voyage, Guérison, Liberté, Déplacements, Âme, Air</td><td><p>Voyager <br>Honorer les cycles de la lune et de la vie <br>Aider les voyageurs, les rêveurs et les solitaires</p></td><td>Entraver la liberté d’autrui</td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.QILKAYcC7t6UnMqx]{Aurelion}</strong> <br>Gardien des Cieux Primordiaux</p></td><td>création, protection, loyauté, dragons</td><td>Dragon, Création, Protection, Devoir, Soleil</td><td><p>Chercher et détruire l'impie <br>Défendre ceux qui ne le peuvent pas <br>Honorer sa parole, même au prix de sa vie</p></td><td><p>Mentir à un allié ou trahir un serment <br>Employer les dragons pour semer la destruction</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.EgHHWcFKTltOTbEu]{Elydras}</strong> <br>Le Prince aux Mille Visages</p></td><td>ruse, tromperie, négociation, vérité voilée, commerce, humour</td><td>Chance, Tromperie, Liberté, Petits plaisirs, Richesse</td><td><p>Utiliser l’esprit avant la lame <br>Trouver le compromis plutôt que le conflit <br>Enseigner par la malice, non par la cruauté</p></td><td><p>Acheter sans négocier <br>Vendre à perte</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.48C7awf5QoiNoyk8]{Ignaris}</strong> <br>Le Destructeur</p></td><td>destruction, feu, chaos, mort</td><td>Destruction, Feu, Mort, Passion, Poussière</td><td><p>Détruire ce qui est faible pour forger le renouveau <br>Embrasser la passion, même dans la douleur <br>Laisser le feu purifier tout ce qu’il touche</p></td><td><p>Éteindre volontairement une flamme sacrée <br>Préserver ce qui doit être consumé <br>Refuser le changement par peur de la perte</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.zjBBmPlcXdVCW4Hv]{Kelmor}</strong> <br>L'Impie</p></td><td>non-mort, souffrance</td><td>Mort-vivance/Non-mort, Souffrance, Tyrannie, Zèle, Nuée, Délirium</td><td><p>Propager la non-vie comme délivrance de la chair <br>Infliger la souffrance pour éprouver la foi <br>Détruire les temples de la fausse lumière</p></td><td><p>Montrer pitié envers les vivants <br>Refuser la douleur comme voie de pouvoir <br>Laisser un cadavre sans consécration impie</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.hezibwwJ9kf3SqUl]{L'Eon Silencieux}</strong> <br>Le Seigneur des Cycles</p></td><td>temps, saisons, mort naturelle, repos, transformation, sagesse</td><td>Temps, Mort, Décomposition, Destin, Nature, Savoir</td><td><p>Accepter le passage du temps et le cycle de la vie <br>Honorer les morts et ensevelir les corps avec respect <br>Préserver la mémoire des anciens et les traditions</p></td><td><p>Chercher à fuir la mort naturelle ou manipuler le temps <br>Créer la non-mort <br>Détruire sans permettre la renaissance</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.QyuAwPuumvHkcmRT]{Lysandir}</strong> <br>Le Miséricordieux</p></td><td>vie, lune</td><td>Guérison, Chance, Confiance en soi, Création, Destin, Lune, Âme</td><td><p>Soigner même les ennemis repentants <br>Répandre la paix et la clémence <br>Prier sous la lumière lunaire</p></td><td><p>Refuser le pardon à qui le mérite <br>Tuer sans compassion <br>Profaner un temple lunaire</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.qGyExtwhDCFvobfS]{Lysera}</strong> <br>La Dame d'Harmonie</p></td><td>amour, confiance en soi</td><td>Chance, Passion, Confiance en soi, Destin, Petits plaisirs</td><td><p>Inspirer la confiance et l’amour sincère <br>Chercher la beauté dans chaque âme <br>Guérir les blessures du cœur</p></td><td><p>Manipuler les sentiments d’autrui <br>Semer la discorde entre amants <br>Dénigrer la beauté ou la compassion</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.LrHxRC5gxwpXjykB]{Malkor}</strong> <br>Le Discordant</p></td><td>rêves, cauchemars, chaos</td><td>Cauchemar, Rêves, Changement, Souvenir, Tromperie, Délirium</td><td><p>Déstabiliser la certitude pour révéler la vérité cachée <br>Inspirer les artistes, les fous et les prophètes</p></td><td><p>Étouffer l’imagination ou nier les rêves <br>Tenter d’imposer une réalité unique</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.tAkb1l8B56EaizTg]{Moradiel}</strong> <br>Le Bâtisseur</p></td><td>création, artisanat, travail, bâtisseurs, communautés, progrès</td><td>Création, Perfection, Labeur, Terre, Famille, Villes</td><td><p>Construire pour durer, non pour paraître <br>Enseigner ton art à ceux qui veulent apprendre <br>Travailler avec patience, persévérance et fierté</p></td><td><p>Détruire inutilement une œuvre artisanale <br>Négliger un travail ou mentir sur sa qualité <br>Profaner une construction sacrée ou ancienne</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.p4gIfS0MJnNLnPKl]{Movrax}</strong> <br>Le Dragon des Abysses</p></td><td>domination, convoitise, dragons</td><td>Dragon, Anéantissement, Destruction, Fléau, Tromperie, Ténèbres</td><td><p>Amasser tout ce qui brille, peu importe le sang versé <br>Venger son peuple ou ses proches du mal qui leur a été fait</p></td><td><p>Laisser une offense impunie <br>Épargner un ennemi par compassion</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.pZg6Q1ntE8vPzJT1]{Orgal}</strong> <br>Le Dieu Tempête</p></td><td>tempête, air, eau, nature</td><td>Air, Eau, Foudre, Froid, Nature, Poussière</td><td><p>Ne jamais fuir face aux éléments <br>Rechercher la force et le courage</p></td><td><p>Craindre la tempête ou se cacher d’elle <br>Détruire un navire sans raison</p></td></tr><tr><td><p><strong>@UUID[Actor.D7FS4hTi5tKVTUM7.Item.gQ0LTFCnsgbElxIx]{Orlune}</strong> <br>La Déesse Animale</p></td><td>nature, animaux, miséricorde</td><td>Nature, Création, Décomposition, Déplacements, Famille, Terre, Bois, Nuée</td><td><p>Respecter chaque créature comme un enfant de la terre <br>Prendre soin des bêtes blessées <br>Maintenir l’équilibre entre chasse et vie</p></td><td><p>Tuer pour le plaisir <br>Torturer un animal <br>Détruire un habitat naturel</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.VP2zEGSyQ68E9kTl]{Orval}</strong> <br>Le Brasseur</p></td><td>bière, bravoure, liberté, humour</td><td>Petits plaisirs, Villes, Liberté, Puissance</td><td><p>Boire <br>Aider les opprimés <br>Chercher gloire et aventures</p></td><td><p>Gaspiller de l'alcool <br>Se montrer méchant lorsqu'on est ivre <br>Oppresser les vulnérables</p></td></tr><tr><td><p><strong>@UUID[Actor.pjNjM6WinYbh026P.Item.NpX1i0shTkHGrgqR]{Parnis}</strong> <br>Le Maître des Coffres</p></td><td>commerce, ville, butin</td><td>Famille, Labeur, Petits plaisirs, Richesse, Villes, Métal</td><td><p>Enrichir sa famille et sa cité <br>Récompenser le travail et l’ingéniosité <br>Négocier avant de voler</p></td><td><p>Rompre un contrat <br>Gaspiller la richesse <br>Trahir ses associés</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.W1D9L00AFWf3KL0o]{Pyrrhos}</strong> <br>Le Maître de la Lumière</p></td><td>lumière, vie, feu</td><td>Etoiles, Feu, Création, Soleil, Zèle, Perfection, Âme</td><td><p>Propager la lumière là où règne l’obscurité <br>Guérir les blessés et purifier les impurs <br>Brûler les mensonges et célébrer la vérité</p></td><td>Profaner un lieu sacré, Cacher volontairement la vérité, Servir les ténèbres ou les morts-vivants</td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.ibHXBezPSLhFYWRo]{Thalor}</strong> <br>Celui qui voit tout</p></td><td>savoir, destin, air</td><td>Air, Destin, Savoir, Vérité, Souvenir, Temps, Veille</td><td><p>Chercher la vérité dans chaque chose <br>Accepter le destin, mais toujours questionner <br>Observer avant d’agir</p></td><td><p>Mentir délibérément <br>Fermer les yeux sur l’injustice <br>Détruire un savoir ancien</p></td></tr><tr><td><p><strong>@UUID[Actor.C1S8r1yLpCJFwiVJ.Item.rtoKRd0tjyapmuvl]{Tharn le Primordial}</strong> <br>Le Sauvage</p></td><td>nature, force</td><td>Nature, Changement, Puissance, Terre, Bois, Poussière</td><td><p>Défendre la nature contre la corruption <br>Suivre les instincts primaires <br>Respecter la loi du plus fort et la force du vivant</p></td><td><p>Détruire la nature sans nécessité <br>S’enfermer dans le confort de la civilisation <br>Renier sa propre force</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.sdrLot0ODGtBSB3m]{Tharun le Sombre}</strong><br>Le Dieu de l'Obéissance</p></td><td>tyrannie, ténèbres</td><td>Tyrannie, Tromperie, Ténèbres, Secret, Abomination</td><td><p>Dominer pour instaurer la soumission <br>Réduire les faibles à l’obéissance <br>Répandre les ténèbres et la peur</p></td><td><p>Montrer de la pitié <br>Libérer un esclave ou un captif <br>Désobéir à une autorité légitime</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.KhzXKrmlCPm48l4N]{Thesra la Runique }</strong><br>La Maîtresse des Arcanes</p></td><td>magie, destruction</td><td>Anéantissement, Destruction, Magie, Temps, Secret, Veille</td><td><p>Poursuivre la connaissance magique, coûte que coûte <br>Cacher les secrets dangereux aux indignes</p></td><td><p>Dévoiler un secret arcanique sans discernement <br>Laisser la magie se corrompre <br>Se détourner de l’étude ou du progrès magique</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.MrqxBhnLHgye3B6y]{Variel}</strong> <br>Le Tisserand de la Paix</p></td><td>paix, miséricorde, eau</td><td>Eau, Guérison, Vérité, Quiétude, Famille, Introspection</td><td><p>Réconcilier les ennemis <br>Apaiser les colères par la parole <br>Guérir les blessures du corps et de l’esprit</p></td><td><p>Provoquer inutilement un conflit <br>Refuser d’aider un mourant</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.vvEKJGlNyShx7vVs]{Velandra}</strong> <br>La Princesse de la Loi</p></td><td>loi, devoir</td><td>Vérité, Ambition, Liberté, Protection, Devoir</td><td><p>Faire respecter l’ordre et la parole donnée <br>Défendre les innocents sous la loi <br>Servir avec dignité et constance</p></td><td><p>Mentir sous serment <br>Encourager la rébellion ou le chaos <br>Abandonner un devoir sacré</p></td></tr><tr><td><p><strong>@UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.XyNxKRmLzWzCAIx6]{Veldros le Marteau Juste}</strong> <br>Le Porteur de Conflits</p></td><td>ordre, guerre</td><td>Puissance, Vérité, Protection, Destruction</td><td><p>Chercher la victoire honorable <br>Défendre l’ordre par la guerre si nécessaire <br>Combattre sans cruauté inutile</p></td><td><p>Fuir un combat juste <br>Utiliser la guerre pour semer le chaos <br>Massacrer les innocents</p></td></tr></tbody></table>",
+        "linkedNPCs": [],
+        "linkedLocation": null,
+        "inventory": [],
+        "linkedScene": null,
+        "markup": 1,
+        "notes": ""
+      },
+      "tab-overrides": [
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "npcs",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "factions",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "quests",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "journals",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "widgets",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        }
+      ],
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pantheon/ignaris.webp",
+      "icon-override": "fa-solid fa-hands-holding"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.ShopSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Panthéon</h1><p>Entry overview...</p>",
+        "format": 1
+      },
+      "_id": "kiqRwchj72dcmKyh",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463858,
+        "modifiedTime": 1781952463858
+      },
+      "_key": "!journal.pages!fR7LVO1R3Vo54u8z.kiqRwchj72dcmKyh"
+    }
+  ],
+  "_id": "fR7LVO1R3Vo54u8z",
+  "folder": "nMAfIWHinl0u65sC",
+  "categories": [],
+  "sort": 500000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463858,
+    "modifiedTime": 1781952463858,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!fR7LVO1R3Vo54u8z"
+}

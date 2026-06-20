@@ -1,0 +1,86 @@
+{
+  "name": "Nessa Varline",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><h1>Nessa Varline</h1><h2>Appearance</h2><p>A description of the character's physical appearance, clothing, and distinguishing features goes here. Keep it concise but evocative.</p><h2>Roleplaying</h2><p>Notes on the character's personality, mannerisms, voice, and typical behavior. This section helps in portraying the character consistently.</p><h2>Background</h2><p>The character's history, motivations, and significant life events. This can include their origins, key relationships, and what drives them.</p></div><div style=\"flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 1rem;\"><div style=\"background: #0000000d; padding: 1rem; border-radius: 5px; border: 1px solid #0000001a;\"><h3 style=\"margin-top: 0; border-bottom: 1px solid #0000001a; padding-bottom: 0.5rem;\">Bio</h3><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Ascendance</strong> <span>Gnome</span></p></div><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Statut</strong> <span>Vivante</span></p><p></p></div></div><div style=\"background: #0000000d; padding: 1rem; border-radius: 5px; border: 1px solid #0000001a;\"><h3 style=\"margin-top: 0; border-bottom: 1px solid #0000001a; padding-bottom: 0.5rem;\">Social</h3><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Attitude</strong> <span style=\"color: #2E7D32;\">Friendly</span></p></div><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Faction</strong> <span style=\"color: #B71C1C;\">Ligue de Veyra</span></p></div><div style=\"display: flex; justify-content: space-between; margin-bottom: 0;\"><p><strong>Vocation</strong> Représentante de la guilde la @UUID[JournalEntry.k9faMvdtiPJyNeN7]{Clef des Lanternes} à @UUID[JournalEntry.Ey55hsVDSxFI6GMn]{Port-Lointain}</p></div></div></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.k9faMvdtiPJyNeN7",
+          "JournalEntry.TCWqCSk2ZgjlefTy"
+        ],
+        "notes": "<h2>Interactions avec les PJ</h2><ul><li><p>Souffle à Théobald Greyheart que la description du type louche de l'entrepôt (S001 - Port-Lointain) correspond à homme de la ligue, qui serait de la guilde L’Œil de Verre, qui disparaît de temps en temps dans la forêt au sud de la ville.</p></li></ul>",
+        "tagMode": false
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/nessa-varline.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Nessa Varline</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "mRrjnIC0tIJExj9U",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463920,
+        "modifiedTime": 1781952463920
+      },
+      "_key": "!journal.pages!zSPQCEZuLvMJ730a.mRrjnIC0tIJExj9U"
+    }
+  ],
+  "_id": "zSPQCEZuLvMJ730a",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 450000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463920,
+    "modifiedTime": 1781952463920,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!zSPQCEZuLvMJ730a"
+}

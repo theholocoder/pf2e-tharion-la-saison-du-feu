@@ -1,0 +1,109 @@
+{
+  "name": "Nouvelle piste au Sud-Ouest",
+  "flags": {
+    "campaign-codex": {
+      "type": "quest",
+      "data": {
+        "description": "<blockquote style=\"background:#0000000d;padding:1rem;border-radius:5px;border:1px solid #0000001a\"><p>Lors de mon passage dans un bâtiment gouvernemental, j'ai pu apercevoir au travers d'une porte entre ouverte une carte de la région un point d'intérêt marqué d'une croix au Sud-Ouest. Avec Théobald, nous souhaitons aller explorer ce point d'intérêt pour voir ce qu'il s'y passe. Nous recherchons des aventuriers supplémentaires pour nous aider !</p><p><strong>— Logan.</strong></p></blockquote><p></p>",
+        "notes": "",
+        "quests": [
+          {
+            "id": "Pq7GtsE3Cqe1YJAl",
+            "title": "Nouvelle piste au Sud-Ouest",
+            "description": "",
+            "inactive": false,
+            "completed": true,
+            "failed": false,
+            "visible": true,
+            "pinned": false,
+            "hideRewards": true,
+            "notifyPlayers": false,
+            "messageOnCompleted": false,
+            "urgency": "medium",
+            "boardColumn": "completed",
+            "questGiverUuid": "JournalEntry.qkLOVmxVSWQcxHyq",
+            "relatedUuids": [
+              "JournalEntry.S048cOTREKz1Wkng"
+            ],
+            "dependencies": [],
+            "unlocks": [],
+            "checkIns": [],
+            "linkedMacros": [],
+            "rewardXP": 330,
+            "rewardCurrency": 20,
+            "rewardReputation": 0,
+            "rewardClaimed": false,
+            "updatedAt": 1774545387055,
+            "objectives": [],
+            "inventory": [],
+            "sidebarOrder": 0
+          }
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/ui_icon_map.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.QuestSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Nouvelle piste au Sud-Ouest</h1><p>Quest details...</p>",
+        "format": 1
+      },
+      "_id": "iGiHFeYkuqhZzjbX",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952474198,
+        "modifiedTime": 1781952474198
+      },
+      "_key": "!journal.pages!mu1zLCiorc5pCkbB.iGiHFeYkuqhZzjbX"
+    }
+  ],
+  "_id": "mu1zLCiorc5pCkbB",
+  "folder": "9XJDfS3tJ5QyqQpe",
+  "categories": [],
+  "sort": 300000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952474198,
+    "modifiedTime": 1781952474198,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!mu1zLCiorc5pCkbB"
+}

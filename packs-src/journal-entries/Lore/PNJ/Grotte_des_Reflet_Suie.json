@@ -1,0 +1,147 @@
+{
+  "name": "Grotte des Reflet-Suie",
+  "flags": {
+    "campaign-codex": {
+      "type": "location",
+      "data": {
+        "description": "",
+        "linkedNPCs": [
+          "JournalEntry.tnhO4IcAYDekbSWV",
+          "JournalEntry.yfgKXLKJ0HgIbtct",
+          "JournalEntry.eMRLoY2B2KZhyhE6"
+        ],
+        "linkedScene": "Scene.TJeNOlQmiLERrw2H",
+        "linkedShops": [],
+        "notes": "",
+        "linkedQuests": [
+          "JournalEntry.6zEXkxguJgyC0cLe",
+          "JournalEntry.JgwtOPo0cT4SvbmR",
+          "JournalEntry.Y1DO0X3IgdlIN6ew"
+        ],
+        "widgets": {
+          "mapnote": {
+            "Y5mbUAOEgwdDxCim": {
+              "notes": [
+                {
+                  "id": "9cfVveBBvYwQtanx",
+                  "content": "<p>TODO</p>",
+                  "title": "Entrée",
+                  "mapId": "A",
+                  "visible": false
+                },
+                {
+                  "id": "CesgFaArS4YLGDCc",
+                  "content": "<blockquote class=\"lgc-box-text narrative\"><p>Vous descendez un court tunnel sur la droite. Vous débouchez sur une petite cavité remplie de toiles filandreuses et phosphorescentes et de déchets en tout genres.</p><p>Quelques cocons pendent du plafond et des parois, certains à taille d'animal, d'autres plus petits.</p><p>Et là, au centre, elle se dresse. Une araignée massive. Son corps est noir et gris, couvert d'un duvet. Huit pattes la maintiennent sur un lit de soie brute. Son abdomen est gonflé.</p><p>Mais ce qui vous frappe, ce sont ses yeux. Pas l'éclat vide d'une bête, mais quelque chose de plus ancien. Ils vous observent avec une intelligence calme.</p></blockquote><section class=\"lgc-box-text encounter\"><header><img src=\"icons/svg/sword.svg\" width=\"96\"><h2>Archaeonex (\"Mémoire Vive\")</h2></header><article><p>@UUID[JournalEntry.VpdpS1nqShtTbQh2]{Archaeonex}</p><ul><li><p>Accepte d'aider les PJ à condition qu'ils l'aident à</p><ul><li><p>Récupérer la Glande à Succus dans la grotte.</p></li><li><p>Puis, dès qu'ils le pourront, récupérer son Fil-Mémoire en territoire Cisarelle.</p></li></ul></li><li><p>Elle donne aux PJ un \"Diapason d'atténuation spectrale\" pour détruire l'ancrage des spectres une fois qu'ils sont détruits et retournés à la roche.</p></li></ul></article></section><p></p>",
+                  "title": "La couvée",
+                  "mapId": "B",
+                  "visible": false
+                },
+                {
+                  "id": "q8euoCiLQUXlSKW4",
+                  "content": "<p><span style=\"color: rgb(239, 230, 216); font-family: Signika, &#x27;Palatino Linotype&#x27;, sans-serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(11, 10, 19, 0.9); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">La cavité principale est le lieu de vie de la maille Reflet-Suie. Elle sert de cuisine, dortoir, salle d'entraînement. On y stocke aussi les moutons et les prisonniers.</span></p><blockquote class=\"lgc-box-text narrative\"><p>Vous êtes sur un chemin en surplomb ; sur votre gauche le tunnel s'ouvre sur une grande cavité naturelle chargée d'une odeur de laine et de ragoût fumant. Une falaise d'environ trois mètres vous sépare du sol de la grande cavité. Plus loin, le chemin continue en se cachant à nouveau derrière la roche. Un ouverture sur la droite semble mener plus bas dans la grotte.</p><p>En bas, dans la grande cavité, vous apercevez un enclos de fortune où des moutons se serrent, une « cuisine » faite de pierres noircies et de broches, des tables basses, des couchettes sommaires.</p></blockquote><p></p>",
+                  "title": "Cavité principale",
+                  "mapId": "C",
+                  "visible": false
+                },
+                {
+                  "id": "2kt8TKQhYvXkdrLz",
+                  "content": "<blockquote class=\"lgc-box-text narrative\"><p>La galerie débouche dans une salle coupée net par un rift profond.</p><p>Tout en bas de cette brisure dans la roche, une lueur orange pulse lentement ; de la lave coule lentement, et l'air porte une chaleur sèche qui racle la gorge.</p><p>Du côté proche de la grande cavité, un tas d'ossements, de détritus et de crasse gobeline forme un dépotoir. Une odeur nauséabonde s'en dégage.</p><p>Dans la paroi rocheuse affleure des zébrures d'un minéral noir brillant, semblant produire une faible lumière.</p></blockquote><p></p>",
+                  "title": "Le puits de lave",
+                  "mapId": "D",
+                  "visible": false
+                },
+                {
+                  "id": "Sn5a7WuS80zKoQ5N",
+                  "content": "<blockquote class=\"lgc-box-text narrative\"><p>L'air change. Un écoulement d'eau naturel chante sur la pierre.</p><p>La caverne est organisée : un bureau fabriqué à partir de planches récupérées, un siège étonnamment confortable, et un lit de soie tendue et de peaux.</p><p>Des cordes de toile forment des étagères, des suspensions, des petits paquets noués.</p><p>Près du mur, un espace à l'écart est réservé à une araignée : une zone de toile tendue, propre, avec des restes de nourriture.</p><p>Dans la paroi rocheuse affleure des zébrures d'un minéral noir brillant, semblant produire une faible lumière.</p></blockquote><p>@UUID[Macro.48F5GIp5e17zIopL]{Lettre gobeline}</p>",
+                  "title": "Le bureau du big boss",
+                  "mapId": "E",
+                  "visible": false
+                },
+                {
+                  "id": "pKAcuv4TnRbCLIHD",
+                  "content": "<blockquote class=\"lgc-box-text narrative\"><p>Les parois sont rayées de veines noires, nombreuses, épaisses.</p><p>Des fragments d'artefacts sont pris dans la roche : une arête de métal aux angles trop parfaits, des gemmes brillantes, des toiles d'araignées que le temps a transformé en une soie cristallisée.</p><p>Plus vous avancez, plus l'air semble « charger » vos pensées. Les ombres ne suivent pas vos mouvements. Vous avez la sensation absurde qu'il y a des silhouettes juste derrière vous.</p></blockquote><h2>Malédiction</h2><p>Détruire les vestiges des âmes Arachnomorphes avec le diapason n'est pas sans conséquence.</p><p>@UUID[Item.ceabLgo04tPeBd9l]{Malédiction de l'ombre du remords}</p><h2>Vestiges du passé</h2><p>Le @UUID[Item.t72YEb12UzhVZ4SL]{Miroir de Memnon} permet de \"voir\" la civilisation figée avant son extinction.</p><blockquote class=\"lgc-box-text narrative\"><p>Une cité semblant être construite de soie et de carapaces. Le paysage est sec, on ne peut voir aucune plante.<br>Des sortes d'araignées géantes se dressant sur 4 pattes, le buste haut. Les habitants semblent tous tournés dans la même direction, effrayés. En faisant pivoter le miroir tu peux voir pourquoi. Le soleil est immense dans le ciel, menaçant. A quelques centaines de mètres de la ville, une vague de feu si grande qu'elle semble rejoindre le soleil dévastateur. Elle approche de la ville, ce sont les derniers instants de ce peuples, leur dernières seconde de vie dans l'attente de l'anihilation inéluctable.</p></blockquote><p></p>",
+                  "title": "Le gisement",
+                  "mapId": "F",
+                  "visible": false
+                }
+              ]
+            }
+          }
+        }
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/lieux/grotte-gobeliee.webp",
+      "sheet-widgets": [
+        {
+          "id": "Y5mbUAOEgwdDxCim",
+          "widgetName": "Map Notes",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.LocationSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Grotte des Reflet-Suie</h1><p>Location overview...</p>",
+        "format": 1
+      },
+      "_id": "NpnxwUHsNLTtOTwD",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463904,
+        "modifiedTime": 1781952463904
+      },
+      "_key": "!journal.pages!YmFXJxNHGghrugRI.NpnxwUHsNLTtOTwD"
+    }
+  ],
+  "_id": "YmFXJxNHGghrugRI",
+  "folder": "Fxj6uLNZzzmGX2hN",
+  "categories": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463904,
+    "modifiedTime": 1781952463904,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!YmFXJxNHGghrugRI"
+}

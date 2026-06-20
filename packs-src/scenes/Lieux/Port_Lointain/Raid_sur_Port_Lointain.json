@@ -1,0 +1,3361 @@
+{
+  "folder": "UolKw5udJByNBKLA",
+  "name": "Raid sur Port-Lointain",
+  "_id": "y90SWeYHKjYhQcTa",
+  "navigation": false,
+  "thumb": "worlds/la-saison-du-feu/assets/scenes/y90SWeYHKjYhQcTa-thumb.webp",
+  "width": 2048,
+  "height": 1536,
+  "padding": 0,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "grid": {
+    "type": 1,
+    "size": 72,
+    "style": "squarePoints",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 1
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0.13861386138613863,
+      "intensity": 0.3,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.634703196347032,
+      "intensity": 0.3,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [
+    {
+      "_id": "RCHMHHz76qHl5iw5",
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "r",
+        "width": 72,
+        "height": 90,
+        "radius": null,
+        "points": []
+      },
+      "x": 828,
+      "y": 81,
+      "elevation": 0,
+      "sort": 0,
+      "rotation": 0,
+      "bezierFactor": 0.5,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 0,
+      "texture": null,
+      "text": "1",
+      "fontFamily": "Signika",
+      "fontSize": 48,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": false,
+      "locked": false,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {
+          "tags": [
+            "counter"
+          ]
+        }
+      },
+      "levels": [],
+      "name": "",
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.RCHMHHz76qHl5iw5"
+    },
+    {
+      "_id": "eE8ARC5nh0GQNido",
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "p",
+        "width": 621,
+        "height": 486,
+        "radius": null,
+        "points": [
+          342,
+          486,
+          0,
+          243,
+          18,
+          117,
+          144,
+          27,
+          423,
+          0,
+          621,
+          216,
+          549,
+          234,
+          513,
+          261,
+          513,
+          360,
+          369,
+          432,
+          369,
+          468,
+          342,
+          486
+        ]
+      },
+      "x": 387,
+      "y": 585,
+      "elevation": 0,
+      "sort": 1,
+      "rotation": 0,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.5,
+      "strokeWidth": 4,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 0.001,
+      "texture": null,
+      "fontFamily": "Signika",
+      "fontSize": 48,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": false,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {
+          "tags": [
+            "ancrage-zone"
+          ]
+        }
+      },
+      "text": "",
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.eE8ARC5nh0GQNido"
+    },
+    {
+      "_id": "D6gqjqOX3pUDMF7S",
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "p",
+        "width": 603,
+        "height": 441,
+        "radius": null,
+        "points": [
+          261,
+          18,
+          603,
+          261,
+          369,
+          342,
+          324,
+          441,
+          90,
+          405,
+          36,
+          324,
+          0,
+          198,
+          36,
+          63,
+          180,
+          0,
+          261,
+          18
+        ]
+      },
+      "x": 126,
+      "y": 810,
+      "elevation": 0,
+      "sort": 2,
+      "rotation": 0,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.5,
+      "strokeWidth": 4,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 0.001,
+      "texture": null,
+      "fontFamily": "Signika",
+      "fontSize": 48,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": false,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {
+          "tags": [
+            "terrasses-zone"
+          ]
+        }
+      },
+      "text": "",
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.D6gqjqOX3pUDMF7S"
+    },
+    {
+      "_id": "68G0My4xFGJbfWV7",
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "p",
+        "width": 675,
+        "height": 468,
+        "radius": null,
+        "points": [
+          9,
+          270,
+          36,
+          252,
+          36,
+          216,
+          180,
+          144,
+          180,
+          45,
+          216,
+          18,
+          288,
+          0,
+          522,
+          27,
+          675,
+          144,
+          675,
+          207,
+          585,
+          252,
+          513,
+          252,
+          504,
+          315,
+          261,
+          468,
+          0,
+          306,
+          9,
+          270
+        ]
+      },
+      "x": 720,
+      "y": 801,
+      "elevation": 0,
+      "sort": 3,
+      "rotation": 0,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.5,
+      "strokeWidth": 4,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 0.001,
+      "texture": null,
+      "fontFamily": "Signika",
+      "fontSize": 48,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": false,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {
+          "tags": [
+            "rempart-zone"
+          ]
+        }
+      },
+      "text": "",
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.68G0My4xFGJbfWV7"
+    },
+    {
+      "_id": "HKLoa9xGkKYqQg4R",
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "p",
+        "width": 630,
+        "height": 504,
+        "radius": null,
+        "points": [
+          0,
+          261,
+          27,
+          441,
+          99,
+          504,
+          315,
+          504,
+          531,
+          387,
+          630,
+          198,
+          531,
+          0,
+          414,
+          0,
+          324,
+          45,
+          252,
+          45,
+          243,
+          108,
+          0,
+          261
+        ]
+      },
+      "x": 981,
+      "y": 1008,
+      "elevation": 0,
+      "sort": 4,
+      "rotation": 0,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.5,
+      "strokeWidth": 4,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 0.001,
+      "texture": null,
+      "fontFamily": "Signika",
+      "fontSize": 48,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": false,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {
+          "tags": [
+            "noue-zone"
+          ]
+        }
+      },
+      "text": "",
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.HKLoa9xGkKYqQg4R"
+    },
+    {
+      "_id": "JXoOohnK6lpHgefT",
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "p",
+        "width": 648,
+        "height": 585,
+        "radius": null,
+        "points": [
+          216,
+          468,
+          369,
+          585,
+          585,
+          504,
+          648,
+          306,
+          513,
+          90,
+          126,
+          0,
+          18,
+          18,
+          0,
+          117,
+          117,
+          360,
+          216,
+          468
+        ]
+      },
+      "x": 1026,
+      "y": 360,
+      "elevation": 0,
+      "sort": 5,
+      "rotation": 0,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.5,
+      "strokeWidth": 4,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 0.001,
+      "texture": null,
+      "fontFamily": "Signika",
+      "fontSize": 48,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": false,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {
+          "tags": [
+            "citadelle-zone"
+          ]
+        }
+      },
+      "text": "",
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.JXoOohnK6lpHgefT"
+    },
+    {
+      "_id": "IK67CVpNfNNNU9aF",
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "r",
+        "width": 144,
+        "height": 72,
+        "radius": null,
+        "points": []
+      },
+      "x": 288,
+      "y": 360,
+      "elevation": 0,
+      "sort": 6,
+      "rotation": 0,
+      "bezierFactor": 0.5,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "texture": null,
+      "text": "Rempart",
+      "fontFamily": "Signika",
+      "fontSize": 24,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": true,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {}
+      },
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.IK67CVpNfNNNU9aF"
+    },
+    {
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "r",
+        "width": 144,
+        "height": 72,
+        "radius": null,
+        "points": []
+      },
+      "x": 288,
+      "y": 432,
+      "elevation": 0,
+      "sort": 6,
+      "rotation": 0,
+      "bezierFactor": 0.5,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "texture": null,
+      "text": "H.-Terrasses",
+      "fontFamily": "Signika",
+      "fontSize": 24,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": true,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "_id": "SKxrM8wJ1FNPxaNb",
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.SKxrM8wJ1FNPxaNb"
+    },
+    {
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "r",
+        "width": 144,
+        "height": 72,
+        "radius": null,
+        "points": []
+      },
+      "x": 288,
+      "y": 504,
+      "elevation": 0,
+      "sort": 6,
+      "rotation": 0,
+      "bezierFactor": 0.5,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "texture": null,
+      "text": "La Noue",
+      "fontFamily": "Signika",
+      "fontSize": 24,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": true,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {}
+      },
+      "_id": "qqPgnbhCZ6bwyqJZ",
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.qqPgnbhCZ6bwyqJZ"
+    },
+    {
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "r",
+        "width": 144,
+        "height": 72,
+        "radius": null,
+        "points": []
+      },
+      "x": 288,
+      "y": 576,
+      "elevation": 0,
+      "sort": 6,
+      "rotation": 0,
+      "bezierFactor": 0.5,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "texture": null,
+      "text": "Citadelle",
+      "fontFamily": "Signika",
+      "fontSize": 24,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": true,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {}
+      },
+      "_id": "mlJlfHMvqnb5yDN0",
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.mlJlfHMvqnb5yDN0"
+    },
+    {
+      "author": "cmVdgkCvP47fJwWP",
+      "shape": {
+        "type": "r",
+        "width": 144,
+        "height": 72,
+        "radius": null,
+        "points": []
+      },
+      "x": 288,
+      "y": 288,
+      "elevation": 0,
+      "sort": 6,
+      "rotation": 0,
+      "bezierFactor": 0.5,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "texture": null,
+      "text": "L'ancrage",
+      "fontFamily": "Signika",
+      "fontSize": 24,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": true,
+      "locked": true,
+      "interface": true,
+      "flags": {
+        "LockView": {
+          "boundingBox": "disabled"
+        },
+        "tagger": {}
+      },
+      "_id": "DYwQ8vQOk4YmS9ng",
+      "levels": [],
+      "_key": "!scenes.drawings!y90SWeYHKjYhQcTa.DYwQ8vQOk4YmS9ng"
+    }
+  ],
+  "tokens": [
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": false,
+          "autoscale": false
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "stealthDC": 0,
+          "minPerceptionRank": "0"
+        },
+        "tagger": {
+          "tags": ""
+        },
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        }
+      },
+      "height": 2,
+      "width": 2,
+      "actorLink": true,
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "name": "Shop",
+      "displayName": 50,
+      "texture": {
+        "src": "icons/environment/settlement/market-stall.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 50,
+      "bar1": {
+        "attribute": null
+      },
+      "bar2": {
+        "attribute": "resources.commandPoints"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "nAwhX2yl9o5Hr9yf",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "XdNyhuGIUBnKRG2L",
+      "delta": null,
+      "x": 1008,
+      "y": 72,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 2,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!y90SWeYHKjYhQcTa.XdNyhuGIUBnKRG2L"
+    },
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": false,
+          "autoscale": false
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "stealthDC": 0,
+          "minPerceptionRank": "0"
+        },
+        "tagger": {
+          "tags": ""
+        },
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        }
+      },
+      "height": 1,
+      "width": 1,
+      "actorLink": true,
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "name": "Effets - L'Ancrage",
+      "displayName": 30,
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_icon_combat.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": null
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "VF3FrZXIj6GuyL7o",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "Z5V9po7s8i4do7cy",
+      "delta": null,
+      "x": 648,
+      "y": 864,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!y90SWeYHKjYhQcTa.Z5V9po7s8i4do7cy"
+    },
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": false,
+          "autoscale": false
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "stealthDC": 0,
+          "minPerceptionRank": "0"
+        },
+        "tagger": {
+          "tags": ""
+        },
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        }
+      },
+      "height": 1,
+      "width": 1,
+      "actorLink": true,
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "name": "Effets - Le Rempart",
+      "displayName": 30,
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_icon_combat.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": null
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "OhcuAGOCDU5mO0V5",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "53mZvhe0ddn64ZPD",
+      "delta": null,
+      "x": 1008,
+      "y": 864,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!y90SWeYHKjYhQcTa.53mZvhe0ddn64ZPD"
+    },
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": false,
+          "autoscale": false
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "stealthDC": 0,
+          "minPerceptionRank": "0"
+        },
+        "tagger": {
+          "tags": ""
+        },
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        }
+      },
+      "height": 1,
+      "width": 1,
+      "actorLink": true,
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "name": "Effets - Hautes Terrasses",
+      "displayName": 30,
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_icon_combat.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": null
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "gtqjvqU1Gz7yxCTz",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "eRs2ZF2ppFtoext0",
+      "delta": null,
+      "x": 360,
+      "y": 1080,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!y90SWeYHKjYhQcTa.eRs2ZF2ppFtoext0"
+    },
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": false,
+          "autoscale": false
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "stealthDC": 0,
+          "minPerceptionRank": "0"
+        },
+        "tagger": {
+          "tags": ""
+        },
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        }
+      },
+      "height": 1,
+      "width": 1,
+      "actorLink": true,
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "name": "Effets - La Noue",
+      "displayName": 30,
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_icon_combat.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": null
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "J44gHieSzMZiYmUA",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "dp8VpN9YMgnMZGgx",
+      "delta": null,
+      "x": 1368,
+      "y": 1080,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!y90SWeYHKjYhQcTa.dp8VpN9YMgnMZGgx"
+    },
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": false,
+          "autoscale": false
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "stealthDC": 0,
+          "minPerceptionRank": "0"
+        },
+        "tagger": {
+          "tags": ""
+        },
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        }
+      },
+      "height": 1,
+      "width": 1,
+      "actorLink": true,
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "name": "Effets - La Citadelle Blanche",
+      "displayName": 30,
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_icon_combat.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": 0,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": null
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "0BTGaMRtuPMHADHE",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "x4XmZEfFCRPVKZ0O",
+      "delta": null,
+      "x": 1368,
+      "y": 504,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!y90SWeYHKjYhQcTa.x4XmZEfFCRPVKZ0O"
+    }
+  ],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [
+    {
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_wave.webp",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 648,
+      "y": 0,
+      "width": 432,
+      "height": 288,
+      "elevation": 0,
+      "sort": 0,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "_id": "AVOqrNmTkQ8Ab6BG",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": true,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.AVOqrNmTkQ8Ab6BG"
+    },
+    {
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_defense.webp",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 216,
+      "y": 864,
+      "width": 360,
+      "height": 225,
+      "elevation": 0,
+      "sort": 2,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "_id": "LuY5s6iUzKXX3PMG",
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": true,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "monks-active-tiles": {
+          "name": "",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "all",
+          "trigger": [
+            "enter"
+          ],
+          "allowpaused": false,
+          "usealpha": false,
+          "pointer": false,
+          "vision": true,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.LuY5s6iUzKXX3PMG"
+    },
+    {
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_defense.webp",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 792,
+      "y": 1008,
+      "width": 360,
+      "height": 225,
+      "elevation": 0,
+      "sort": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": true,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "monks-active-tiles": {
+          "name": "",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "all",
+          "trigger": [
+            "enter"
+          ],
+          "allowpaused": false,
+          "usealpha": false,
+          "pointer": false,
+          "vision": true,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "_id": "m6TpHjzkknzpV4X1",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.m6TpHjzkknzpV4X1"
+    },
+    {
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_defense.webp",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1080,
+      "y": 1224,
+      "width": 360,
+      "height": 225,
+      "elevation": 0,
+      "sort": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": true,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "monks-active-tiles": {
+          "name": "",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "all",
+          "trigger": [
+            "enter"
+          ],
+          "allowpaused": false,
+          "usealpha": false,
+          "pointer": false,
+          "vision": true,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "_id": "SIjyCyJjHh0ixktX",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.SIjyCyJjHh0ixktX"
+    },
+    {
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_defense.webp",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 504,
+      "y": 648,
+      "width": 360,
+      "height": 225,
+      "elevation": 0,
+      "sort": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": true,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "monks-active-tiles": {
+          "name": "",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "all",
+          "trigger": [
+            "enter"
+          ],
+          "allowpaused": false,
+          "usealpha": false,
+          "pointer": false,
+          "vision": true,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "_id": "QQBXcHghBg0yVdf2",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.QQBXcHghBg0yVdf2"
+    },
+    {
+      "texture": {
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_defense.webp",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "x": 1224,
+      "y": 648,
+      "width": 360,
+      "height": 225,
+      "elevation": 0,
+      "sort": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "rotation": 0,
+      "alpha": 1,
+      "hidden": false,
+      "locked": true,
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {
+        "monks-active-tiles": {
+          "name": "",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "all",
+          "trigger": [
+            "enter"
+          ],
+          "allowpaused": false,
+          "usealpha": false,
+          "pointer": false,
+          "vision": true,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "_id": "2cJbSNWo6QAZOYdK",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.2cJbSNWo6QAZOYdK"
+    },
+    {
+      "x": 216,
+      "y": 360,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Rempart",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:rempart-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> rempart-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ff0000",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:rempart-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> rempart-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "1",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/red-crosshairs.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "VFUd5naunrlG2Log",
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.VFUd5naunrlG2Log"
+    },
+    {
+      "x": 144,
+      "y": 360,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Rempart",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:rempart-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> rempart-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ffffff",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:rempart-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> rempart-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "0.001",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/purple-broken-heart.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "l4wVZqTKVQ9XNqb4",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.l4wVZqTKVQ9XNqb4"
+    },
+    {
+      "x": 144,
+      "y": 288,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Ancrage",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:ancrage-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> ancrage-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ffffff",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:ancrage-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> ancrage-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "0.001",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/blue-arrow-up.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "I9XjF0pdK0AlePQX",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.I9XjF0pdK0AlePQX"
+    },
+    {
+      "x": 216,
+      "y": 288,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Ancrage",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:ancrage-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> ancrage-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ff0000",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:ancrage-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> ancrage-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "1",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/blue-criss.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "cw95e7rzRUv2eyml",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.cw95e7rzRUv2eyml"
+    },
+    {
+      "x": 216,
+      "y": 432,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Terrasses",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:terrasses-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> terrasses-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ff0000",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:terrasses-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> terrasses-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "1",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/yellow-emblem.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "sKrKfU5VNawJva1x",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.sKrKfU5VNawJva1x"
+    },
+    {
+      "x": 216,
+      "y": 504,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Noue",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:noue-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> noue-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ff0000",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:noue-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> noue-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "1",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/green-timer.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "L42ZjHmcSePTzXIS",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.L42ZjHmcSePTzXIS"
+    },
+    {
+      "x": 216,
+      "y": 576,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Citadelle",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:citadelle-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> citadelle-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ff0000",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:citadelle-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> citadelle-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "1",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/pink-target-sign.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "rO07HhFVgtd1mUjR",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.rO07HhFVgtd1mUjR"
+    },
+    {
+      "x": 144,
+      "y": 432,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Terrasses",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:terrasses-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> terrasses-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ffffff",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:terrasses-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> terrasses-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "0.001",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/yellow-fist.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "aKT8AjXf3BHdmpKq",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.aKT8AjXf3BHdmpKq"
+    },
+    {
+      "x": 144,
+      "y": 504,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Noue",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:noue-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> noue-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ffffff",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:noue-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> noue-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "0.001",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/green-upper-left-arrow.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "lfnW9Qux1tADG8p8",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.lfnW9Qux1tADG8p8"
+    },
+    {
+      "x": 144,
+      "y": 576,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 3,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Combat - Citadelle",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": 0,
+          "actions": [
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:citadelle-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> citadelle-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeColor",
+                "value": "#ffffff",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "qFd1dF9t2Y4XdKGc"
+            },
+            {
+              "action": "alter",
+              "data": {
+                "entity": {
+                  "id": "tagger:citadelle-zone",
+                  "match": "all",
+                  "scene": "_active",
+                  "name": "<i class=\"fas fa-tag fa-sm\"></i> citadelle-zone"
+                },
+                "collection": "tokens",
+                "attribute": "strokeAlpha",
+                "value": "0.001",
+                "chatMessage": false,
+                "rollmode": "roll"
+              },
+              "id": "I5S2qj7GJ0dHfnzP"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/purple-hourglass.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "hidden": true,
+      "locked": true,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "HlaBGpIlmVHiQ4o3",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.HlaBGpIlmVHiQ4o3"
+    },
+    {
+      "x": 648,
+      "y": 108,
+      "width": 72,
+      "height": 72,
+      "rotation": 0,
+      "elevation": 0,
+      "sort": 4,
+      "flags": {
+        "monks-active-tiles": {
+          "name": "Wave Incr.",
+          "active": true,
+          "record": false,
+          "restriction": "all",
+          "controlled": "gm",
+          "trigger": [
+            "click"
+          ],
+          "allowpaused": true,
+          "usealpha": false,
+          "pointer": false,
+          "vision": false,
+          "pertoken": false,
+          "minrequired": null,
+          "cooldown": null,
+          "chance": 100,
+          "fileindex": -1,
+          "actions": [
+            {
+              "action": "runmacro",
+              "data": {
+                "entity": {
+                  "id": "Macro.7kwOmuKhMHAkWoq3",
+                  "name": "Raid - Incr. wave"
+                },
+                "args": "",
+                "runasgm": "gm"
+              },
+              "id": "KvGCVUsCZYsAfzr8"
+            }
+          ],
+          "files": []
+        },
+        "tagger": {}
+      },
+      "texture": {
+        "src": "systems/pf2e/icons/abilities/yellow-three-skull-insignia.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "alphaThreshold": 0.75
+      },
+      "alpha": 1,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "hfUoqS4aKJVv425s",
+      "hidden": true,
+      "locked": false,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.hfUoqS4aKJVv425s"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Effects/Fire/fire_yellow_a5_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 88,
+      "height": 88,
+      "x": 512,
+      "y": 800,
+      "rotation": 15,
+      "hidden": true,
+      "locked": false,
+      "elevation": 0,
+      "sort": 6,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "flags": {
+        "fa-nexus": {
+          "shadow": true,
+          "shadowAlpha": 0.65,
+          "shadowDilation": 1.6,
+          "shadowBlur": 1.8,
+          "shadowOffsetDistance": 0,
+          "shadowOffsetAngle": 135,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 0
+        }
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "xa96hTB8giMR2mAm",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.xa96hTB8giMR2mAm"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Effects/Fire/fire_yellow_a5_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 88,
+      "height": 88,
+      "x": 260,
+      "y": 1088,
+      "rotation": 15,
+      "hidden": true,
+      "locked": false,
+      "elevation": 0,
+      "sort": 6,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "flags": {
+        "fa-nexus": {
+          "shadow": true,
+          "shadowAlpha": 0.65,
+          "shadowDilation": 1.6,
+          "shadowBlur": 1.8,
+          "shadowOffsetDistance": 0,
+          "shadowOffsetAngle": 135,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 0
+        }
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "hvDj2rXYqafjQY8A",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.hvDj2rXYqafjQY8A"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Effects/Fire/fire_yellow_a5_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 88,
+      "height": 88,
+      "x": 368,
+      "y": 872,
+      "rotation": 15,
+      "hidden": true,
+      "locked": false,
+      "elevation": 0,
+      "sort": 6,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "flags": {
+        "fa-nexus": {
+          "shadow": true,
+          "shadowAlpha": 0.65,
+          "shadowDilation": 1.6,
+          "shadowBlur": 1.8,
+          "shadowOffsetDistance": 0,
+          "shadowOffsetAngle": 135,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 0
+        }
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "44XbcTJNet8LFs0P",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.44XbcTJNet8LFs0P"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Effects/Fire/fire_yellow_a5_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 88,
+      "height": 88,
+      "x": 872,
+      "y": 764,
+      "rotation": 15,
+      "hidden": true,
+      "locked": false,
+      "elevation": 0,
+      "sort": 6,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "flags": {
+        "fa-nexus": {
+          "shadow": true,
+          "shadowAlpha": 0.65,
+          "shadowDilation": 1.6,
+          "shadowBlur": 1.8,
+          "shadowOffsetDistance": 0,
+          "shadowOffsetAngle": 135,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 0
+        }
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "SbMAdaXWfwLHYlhf",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.SbMAdaXWfwLHYlhf"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Effects/Fire/fire_yellow_a5_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 88,
+      "height": 88,
+      "x": 800,
+      "y": 1088,
+      "rotation": 15,
+      "hidden": true,
+      "locked": false,
+      "elevation": 0,
+      "sort": 6,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "flags": {
+        "fa-nexus": {
+          "shadow": true,
+          "shadowAlpha": 0.65,
+          "shadowDilation": 1.6,
+          "shadowBlur": 1.8,
+          "shadowOffsetDistance": 0,
+          "shadowOffsetAngle": 135,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 0
+        }
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "WtaAlMlDHpkX34Af",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.WtaAlMlDHpkX34Af"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Effects/Fire/fire_yellow_a5_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 88,
+      "height": 88,
+      "x": 1124,
+      "y": 1412,
+      "rotation": 15,
+      "hidden": true,
+      "locked": false,
+      "elevation": 0,
+      "sort": 6,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "flags": {
+        "fa-nexus": {
+          "shadow": true,
+          "shadowAlpha": 0.65,
+          "shadowDilation": 1.6,
+          "shadowBlur": 1.8,
+          "shadowOffsetDistance": 0,
+          "shadowOffsetAngle": 135,
+          "shadowOffsetX": 0,
+          "shadowOffsetY": 0
+        }
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "_id": "a7Dyhptj44BBUbZq",
+      "levels": [],
+      "_key": "!scenes.tiles!y90SWeYHKjYhQcTa.a7Dyhptj44BBUbZq"
+    }
+  ],
+  "walls": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": false
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "off",
+      "forceInitialView": false
+    },
+    "hexplorer": {
+      "enabled": false
+    },
+    "pf2e-visioner": {
+      "disableAVS": false,
+      "hiddenIndicatorHalf": 10,
+      "dimThreshold": 0.25,
+      "partyTokenStateCache": {
+        "35f35418-f29f-5df7-898a-d00e07513fb7": {
+          "tokenId": "n7m0sZp98IqhhLke",
+          "actorId": "uDMqdeiW0Co1h7Gb",
+          "actorSignature": "35f35418-f29f-5df7-898a-d00e07513fb7",
+          "name": "Tester McTesting",
+          "savedAt": 1779309390725,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "743206e5-25f3-5631-a186-56fbc222cde3": {
+          "tokenId": "qLT3lavlSl6SGsqC",
+          "actorId": "GGHCRGJmVxwEvMuL",
+          "actorSignature": "743206e5-25f3-5631-a186-56fbc222cde3",
+          "name": "Titus Peganes",
+          "savedAt": 1779381635988,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "294bc7ee-2448-56a7-9b24-ddf2987b8ed2": {
+          "tokenId": "4CXhbbtVwkNHF0Op",
+          "actorId": "lnFPuksqWTb5tWCn",
+          "actorSignature": "294bc7ee-2448-56a7-9b24-ddf2987b8ed2",
+          "name": "Logan",
+          "savedAt": 1779388422717,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "5c7b7b7a-76aa-5e44-be55-c3c5afb58053": {
+          "tokenId": "am8EUQcAASlpjYmd",
+          "actorId": "hddpIHWkOkoG8R8J",
+          "actorSignature": "5c7b7b7a-76aa-5e44-be55-c3c5afb58053",
+          "name": "Yoko",
+          "savedAt": 1779381635987,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "77becda3-75ca-5a15-bb49-03f27710ee70": {
+          "tokenId": "VZPA65Qn7ejvBmOb",
+          "actorId": "r1O3qI837rMwrtDp",
+          "actorSignature": "77becda3-75ca-5a15-bb49-03f27710ee70",
+          "name": "Noctis",
+          "savedAt": 1779381635988,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "f25b8ead-2c47-539d-aa69-ef6fe0c14cf0": {
+          "tokenId": "UdzXBnYbxJAb84OT",
+          "actorId": "Ot9kLPaNmBuWVFzG",
+          "actorSignature": "f25b8ead-2c47-539d-aa69-ef6fe0c14cf0",
+          "name": "Théobald Greyheart",
+          "savedAt": 1779381635988,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        }
+      },
+      "deletedEntryCache": {
+        "RKRUCAqeQ8rB1du7": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "HpK8IAP0QShQ3rI9": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "i3otRYSzgKGjRs6f": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "h7fQwgFmMcxvilrg": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "MsYt8ZvLE9W89vAN": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "168yOXsQnvZkQNW8": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "MVQgpVzitG5XCgq9": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        }
+      }
+    },
+    "simple-timekeeping": {
+      "darknessSync": "noSync"
+    },
+    "conversation-hud": {
+      "sceneConversation": "",
+      "sceneConversationVisibilityOff": false
+    },
+    "pf2e": {
+      "rulesBasedVision": null,
+      "hearingRange": null,
+      "environmentTypes": [],
+      "syncDarkness": "default"
+    },
+    "levels-3d-preview": {
+      "particlePreset2": "none"
+    },
+    "wall-height": {
+      "advancedVision": true
+    },
+    "pf2e-hud": {
+      "visible": [
+        "persistent",
+        "token",
+        "tooltip",
+        "tracker"
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781959497243,
+    "modifiedTime": 1781959497243,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "navName": "Port-Lointain",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Port-Lointain",
+      "background": {
+        "color": "#999999",
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/maps/port-lointain-raid.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!y90SWeYHKjYhQcTa.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "active": false,
+  "navOrder": 0,
+  "sort": 0,
+  "_key": "!scenes!y90SWeYHKjYhQcTa",
+  "templates": []
+}

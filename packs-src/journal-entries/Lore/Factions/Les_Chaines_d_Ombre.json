@@ -1,0 +1,91 @@
+{
+  "name": "Les Chaines d'Ombre",
+  "flags": {
+    "campaign-codex": {
+      "type": "tag",
+      "data": {
+        "linkedActor": null,
+        "description": "",
+        "linkedLocations": [
+          "JournalEntry.FiwMeTR1hJpj4ZGt"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.pZ1uZRA4DlLPg42z"
+        ],
+        "notes": "<p>Les Chaînes d'Ombre sont une secte secrète vouée au culte de Tharun le Sombre, le Dieu de l'Obéissance. Infiltrés dans plusieurs factions de la Concorde de Kaerith, particulièrement au sein de l'Ordre de Myrr, ils mènent une quête silencieuse pour récupérer les artefacts de l'Hégémonie Aethelgard disséminés dans les ruines de Nyssor.</p><p>Les effectifs sont inconnus, le culte est dirigé par l'influent Valdris Nuévite et selon les estimations, compte quelques dizaines de membres.</p><h1>Buts & méthodes</h1><p><strong>Court terme</strong></p><ul><li><p>Récupérer les artefacts de l'Hégémonie Aethelgard enfouis dans les ruines de Nyssor, en particulier ceux liés à la technomagie de contrôle mental. </p></li></ul><p><strong>Long terme</strong></p><ul><li><p>La secte cherche à assembler le Lanternon Noir, un artefact Aethelgard capable de soumettre la volonté des populations.</p></li><li><p>Une fois le Lanternon Noir complété, la secte compte l'activer pour soumettre une population entière, créant ainsi une armée d'obéissants voués à Tharun le Sombre.</p></li></ul><h1>Organisation interne</h1><p>Le culte a un \"siège\" (camp/village) en Nyssor dans des ruines près de la côte, qu'ils ont appelé Tharumar.</p><p></p><table><tbody><tr><td><p>Caste / Rang</p></td><td><p>Description</p></td></tr><tr><td><p>Premier Enchaîné - @UUID[JournalEntry.pZ1uZRA4DlLPg42z]{Valdris Nuévite}</p></td><td><p>Dirigeant du culte</p></td></tr><tr><td><p>Enchaînés</p></td><td><p>Membres supérieurs</p></td></tr><tr><td><p>Acolytes</p></td><td><p>Membres ordinaires identifiés par leurs chaînes noires</p></td></tr></tbody></table><h2>Faiblesses</h2><p><strong>Divisions internes :</strong> La soif de pouvoir des Enchaînés crée des tensions</p><p><strong>Dépendance aux artefacts :</strong> Sans le Lanternon Noir, leur influence reste limitée</p><p><strong>Fanatisme :</strong> Les membres sont prêts à mourir pour la cause, mais aussi à commettre des erreurs</p><h1>Symboles et Traditions</h1><h2>Le Rituel de la Chaîne</h2><p>Les acolytes reçoivent un maillon de chaîne noire qu'ils portent sur eux en permanence. Ce maillon, forgé dans un alliage inconnu imbibé de sang, est à la fois un symbole de dévotion et un marqueur magique permettant aux démons-serviteurs de la secte de les identifier.</p><h2>Les \"Enchaînés\"</h2><p>Les membres de rang supérieur sont appelés les Enchaînés. Paradoxalement, ces serviteurs ont atteint un rang où ils donnent les ordres plutôt que d'en recevoir — ils sont liés non plus par l'obéissance, mais par la domination.</p><h1>Objectifs</h1><h2>Objectif Actuel : Le Lanternon Noir</h2><p>La secte cherche à assembler le Lanternon Noir, un artefact Aethelgard capable de soumettre la volonté des populations. Il leur manque actuellement :</p><ul><li><p>Le prisme/cœur d'Ether (noirci)</p></li><li><p>La lentille gravée</p></li><li><p>La plaque d'accord</p></li></ul><p>Le démon Le limier d'Ether avait été déployé pour détecter ces composants, mais il a été détruit par les PJ.</p><h1>Méthodes</h1><h2>Infiltration</h2><p>Les Chaînes d'Ombre pratiquent l'infiltration à long terme. Des agents se sont glissés dans :</p><ul><li><p>L'Ordre de Myrr (leur présence est une abomination pour le Synode)</p></li><li><p>Des guildes marchandes de la Ligue de Veyra</p></li><li><p>Possiblement des cercles occultes</p></li></ul><h2>Transport de Démons</h2><p>La secte possède le savoir nécessaire pour capturer et contrôler des démons de rang inférieur. Le Limier d'Ether était un exemple de leur arsenal démoniaque.</p><h2>Fouilles Clandestines</h2><p>Ils opèrent principalement de nuit ou dans des zones isolées, fouillant les ruines sans éveiller l'attention. Leurs « hommes aux chaînes noires » sont devenus une légende urbaine à Port-Lointain.</p>",
+        "tagMode": true,
+        "linkedQuests": [
+          "JournalEntry.FZ1xBlTOvMXoXWwx"
+        ],
+        "linkedGroups": [
+          "JournalEntry.h8dImQ543l5huTVT"
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/blason-chaines-d-ombre.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.TagSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Les Chaines d'Ombre</h1><p>Faction details...</p>",
+        "format": 1
+      },
+      "_id": "wIiQUbh3qU6dt95I",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463880,
+        "modifiedTime": 1781952463880
+      },
+      "_key": "!journal.pages!LHxxT2pdMAOv61pH.wIiQUbh3qU6dt95I"
+    }
+  ],
+  "_id": "LHxxT2pdMAOv61pH",
+  "folder": "dJUxAkCzyNimYCar",
+  "categories": [],
+  "sort": 3125,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463880,
+    "modifiedTime": 1781952463880,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!LHxxT2pdMAOv61pH"
+}

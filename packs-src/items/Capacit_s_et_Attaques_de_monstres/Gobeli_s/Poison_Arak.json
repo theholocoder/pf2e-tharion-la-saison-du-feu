@@ -1,0 +1,59 @@
+{
+  "folder": "2EYQ0SljEA8f04Qd",
+  "name": "Poison Arak",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.955,
+      "previous": null
+    },
+    "description": {
+      "value": "<p><strong>Jet de sauvegarde</strong> @Check[fortitude|dc:17]</p><hr /><p><strong>Durée maximale</strong> 6 rounds</p><p><strong>Stade 1</strong> @Damage[1d6[poison]]{1d6 dégâts de poison}</p><p><strong>Stade 2</strong> @Damage[2d6[poison]]{2d6 dégâts de poison}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Maladroit 1}</p><p><strong>Stade 3</strong> @Damage[2d6[poison]]{2d6 dégâts de poison}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Maladroit 2}</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "gobelié",
+        "poison"
+      ]
+    },
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": null,
+    "deathNote": false
+  },
+  "_id": "krleQStlXzpVVYSS",
+  "img": "icons/creatures/slimes/slime-face-skull-green.webp",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.1",
+    "createdTime": 1773573920761,
+    "modifiedTime": 1773574183182,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!krleQStlXzpVVYSS"
+}

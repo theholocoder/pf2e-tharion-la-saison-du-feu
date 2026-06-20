@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "gpga7gLDBjeBanmH",
+  "name": "Equipement",
+  "color": "#926b16",
+  "sorting": "a",
+  "_id": "oBeqXnUBL4TgLCul",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781953517260,
+    "modifiedTime": 1781955135282,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!oBeqXnUBL4TgLCul"
+}

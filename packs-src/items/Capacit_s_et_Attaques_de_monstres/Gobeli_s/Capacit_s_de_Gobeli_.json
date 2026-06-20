@@ -1,0 +1,118 @@
+{
+  "folder": "2EYQ0SljEA8f04Qd",
+  "name": "Capacités de Gobelié",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.955,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>Accorde au monstre les capacités standard des Gobeliés.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ActorTraits",
+        "add": [
+          "gobelié",
+          "humanoid"
+        ]
+      },
+      {
+        "key": "ActiveEffectLike",
+        "mode": "add",
+        "path": "system.build.languages.granted",
+        "value": {
+          "slug": "goblin"
+        }
+      },
+      {
+        "key": "Resistance",
+        "type": "poison",
+        "value": "2 + @actor.level"
+      },
+      {
+        "acuity": "imprecise",
+        "key": "Sense",
+        "range": 30,
+        "selector": "scent"
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.lVU2SvDNuNxtoEwj",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.usIYj8GjQrv2zYgj",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.lJb3vq818VHtI4FJ",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.JDydxMVwt1hijqir",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.krleQStlXzpVVYSS",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.7sCx4IJYWYRmpUSA",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.mzoRXnhLNdAuPxl8",
+        "allowDuplicate": false
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": null,
+    "deathNote": false
+  },
+  "_id": "aMcsBrNI3EdHfBGs",
+  "img": "systems/pf2e/icons/default-icons/action.svg",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.1",
+    "createdTime": 1773576784535,
+    "modifiedTime": 1773577667216,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!aMcsBrNI3EdHfBGs"
+}

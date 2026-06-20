@@ -1,0 +1,84 @@
+{
+  "folder": "LooHfTBuBP6OxnPP",
+  "name": "Elydras",
+  "type": "deity",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<h2>Le Prince aux Mille Visages</h2><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Elydras manie la ruse et la négociation, cherchant le compromis plutôt que le conflit et enseignant par la malice.</span></p><p><strong>Préoccupations</strong> <span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">ruse, tromperie, négociation, vérité voilée, commerce, humour</span></p><p><strong>Edits.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Utiliser l’esprit avant la lame</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Trouver le compromis plutôt que le conflit</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Enseigner par la malice, non par la cruauté</span></p></li></ul><p><strong>Anathèmes.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Acheter sans négocier</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Vendre à perte</span></p></li></ul>"
+    },
+    "rules": [],
+    "slug": null,
+    "_migration": {
+      "version": 0.943,
+      "lastMigration": null
+    },
+    "traits": {
+      "otherTags": []
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "category": "deity",
+    "sanctification": {
+      "modal": "can",
+      "what": [
+        "unholy"
+      ]
+    },
+    "domains": {
+      "primary": [
+        "trickery",
+        "luck",
+        "wealth"
+      ],
+      "alternate": [
+        "freedom",
+        "indulgence"
+      ]
+    },
+    "font": [
+      "harm"
+    ],
+    "attribute": [
+      "cha",
+      "dex"
+    ],
+    "skill": [
+      "deception",
+      "thievery"
+    ],
+    "weapons": [
+      "glaive"
+    ],
+    "spells": {
+      "1": "Compendium.pf2e.spells-srd.Item.2oH5IufzdESuYxat",
+      "3": "Compendium.pf2e.spells-srd.Item.8cuqRFB3mWBOgy61",
+      "5": "Compendium.pf2e.spells-srd.Item.gfVXAW95YWRz0pJC"
+    }
+  },
+  "_id": "EgHHWcFKTltOTbEu",
+  "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pantheon/elydras.webp",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "pf2e",
+    "systemVersion": "7.5.1",
+    "createdTime": 1761570095771,
+    "modifiedTime": 1761570227041,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!EgHHWcFKTltOTbEu"
+}

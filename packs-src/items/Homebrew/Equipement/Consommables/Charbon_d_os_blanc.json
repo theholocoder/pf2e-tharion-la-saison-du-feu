@@ -1,0 +1,98 @@
+{
+  "name": "Charbon d'os blanc",
+  "type": "treasure",
+  "img": "modules/kctg-2e/images/Coal.webp",
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>Sac de charbon qui prennent feu même humides ; flamme vive mais courte, bonne pour démarrer un feu sous la pluie.</p>"
+    },
+    "rules": [],
+    "slug": null,
+    "_migration": {
+      "version": 0.955,
+      "previous": {
+        "schema": 0.953,
+        "foundry": "13.351",
+        "system": "7.11.3"
+      }
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [],
+      "rarity": "common"
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "level": {
+      "value": 0
+    },
+    "quantity": 1,
+    "baseItem": null,
+    "bulk": {
+      "value": 1
+    },
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "hardness": 0,
+    "price": {
+      "value": {
+        "gp": 3
+      },
+      "per": 1
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "containerId": null,
+    "size": "med",
+    "material": {
+      "type": null,
+      "grade": null
+    },
+    "identification": {
+      "status": "identified",
+      "unidentified": {
+        "name": "Unusual Treasure",
+        "img": "modules/kctg-2e/images/Coal.webp",
+        "data": {
+          "description": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "category": null,
+    "temporary": false
+  },
+  "effects": [],
+  "flags": {
+    "core": {}
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1774362488951,
+    "modifiedTime": 1781954953721,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "folder": "w7Rd82yKlZnLTRJU",
+  "ownership": {
+    "default": 0,
+    "4aaH8Ynb1RGRYofG": 3,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_id": "W0iFbwrpU9TJ42qk",
+  "sort": 200000,
+  "_key": "!items!W0iFbwrpU9TJ42qk"
+}

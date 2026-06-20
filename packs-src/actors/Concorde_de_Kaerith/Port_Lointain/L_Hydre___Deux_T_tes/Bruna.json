@@ -1,0 +1,591 @@
+{
+  "name": "Bruna",
+  "type": "npc",
+  "img": "tokenizer/npc-images/bruna.avatar.webp?1770218856160",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 25,
+        "temp": 0,
+        "max": 25,
+        "details": ""
+      },
+      "ac": {
+        "value": 13,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 1
+      },
+      "blurb": "",
+      "publicNotes": "<div data-visibility=\"gm\"><p>Fille adoptive d'Olgar, elle gère la taverne avec une efficacité redoutable.</p><hr /><p><strong>Historique</strong> Adoptée par Olgar alors qu'elle était tout enfant, Bruna n'a connu que la vie de taverne et de garnison. Elle considère les habitués comme sa famille éloignée mais garde une distance professionnelle.</p><p><strong>Apparence</strong> Robuste, cheveux châtains tirés en une natte stricte. Porte un dirndl (robe bavaroise) souvent tachée. Regard vif.</p><p><strong>Personnalité</strong> Efficace, Directe, Ambitieuse</p><p><strong>Oral, signe distinctif</strong> Accent allemand. Parle vite et sèchement quand elle travaille. A un rire franc mais rare.</p><hr /><p><strong>Découverte</strong> Connaissances des alcools DD 10, Perception DD 18, Société DD 16</p><p><strong>Compétences d'influence</strong> Connaissances des alcools DD 12 (nouveaux alcools), Nature DD 14 (lieux inconnus), Duperie DD 14, Diplomatie DD 15, Intimidation DD 17</p><p><strong>Influence 2.</strong> Rumeur @WB[quests.peuLwzZQb3ctd8MQ]{La Route de la Soif}.</p><p><strong>Influence 4.</strong> Rumeur @WB[quests.1H1L5QeRMIzs4iwX]{Les Moutons Merveilleux}.</p><p><strong>Influence 6.</strong> Rumeur @WB[quests.J3gz4WD5vAiI4jw3]{Le Marché Secret}.</p><p><strong>Résistances.</strong> Perdre au bras de fer contre elle augmente le DD de 3.</p><p><strong>Faiblesses.</strong> Lui parler d'un lieu/paysage naturel inconnu, lui raconter une histoire d'aventure diminue le DD de 3. Gagner au bras de fer contre elle diminue le DD de 2.</p></div>",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": null,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 5
+      },
+      "dex": {
+        "mod": 1
+      },
+      "con": {
+        "mod": 4
+      },
+      "int": {
+        "mod": 1
+      },
+      "wis": {
+        "mod": 1
+      },
+      "cha": {
+        "mod": 1
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 4,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 10,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 4,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 7,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "athletics": {
+        "base": 7
+      },
+      "deception": {
+        "base": 4
+      },
+      "society": {
+        "base": 7
+      }
+    },
+    "traits": {
+      "value": [
+        "human",
+        "humanoid"
+      ],
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Monster",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/bruna.token.webp?1770218856160",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Strike",
+      "type": "melee",
+      "system": {
+        "damageRolls": {
+          "strikeDamageID": {
+            "damage": "1d8+4",
+            "damageType": "bludgeoning",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 7
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "range": null
+      },
+      "_id": "zuT2T6qCuuOOx1eC",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 200000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "modifiedTime": 1770218898338,
+        "createdTime": null
+      },
+      "_key": "!actors.items!yQLs0xhfpkmiWYbL.zuT2T6qCuuOOx1eC"
+    },
+    {
+      "img": "icons/weapons/daggers/dagger-straight-blue.webp",
+      "name": "Dague",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Cette petite arme à lame se tient d'une main et est utilisée pour poignarder une créature en combat rapproché. Elle peut aussi être lancée.</p>"
+        },
+        "rules": [],
+        "slug": "dagger",
+        "_migration": {
+          "version": 0.954,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "finesse",
+            "thrown-10",
+            "versatile-s"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": "dagger",
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "sp": 2
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null,
+          "handsHeld": 0
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "icons/weapons/daggers/dagger-straight-blue.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand",
+          "canBeAmmo": false
+        },
+        "category": "simple",
+        "group": "knife",
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d4",
+          "damageType": "piercing",
+          "persistent": null
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": null,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": "-"
+        },
+        "grade": null,
+        "runes": {
+          "potency": 0,
+          "striking": 0,
+          "property": []
+        },
+        "specific": null,
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        }
+      },
+      "type": "weapon",
+      "_stats": {
+        "compendiumSource": "Compendium.pf2e.equipment-srd.Item.rQWaJhI5Bko5x14Z",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1770218880870,
+        "modifiedTime": 1770218880870,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Dagger"
+        }
+      },
+      "_id": "tdX8yKxi51wbkTIS",
+      "_key": "!actors.items!yQLs0xhfpkmiWYbL.tdX8yKxi51wbkTIS"
+    },
+    {
+      "_id": "KNFbTkXYIY4csDuc",
+      "name": "Dague",
+      "type": "melee",
+      "system": {
+        "slug": "dagger",
+        "bonus": {
+          "value": 9
+        },
+        "damageRolls": {
+          "WxNvuwbHZA4IUPjO": {
+            "damage": "1d4+5",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "traits": {
+          "value": [
+            "agile",
+            "finesse",
+            "versatile-s"
+          ],
+          "otherTags": []
+        },
+        "rules": [],
+        "range": null,
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.954,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.9.1"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        }
+      },
+      "flags": {
+        "pf2e": {
+          "linkedWeapon": "tdX8yKxi51wbkTIS"
+        }
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1770218884486,
+        "modifiedTime": 1770218898338,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!actors.items!yQLs0xhfpkmiWYbL.KNFbTkXYIY4csDuc"
+    },
+    {
+      "_id": "bLozFQ9u5IwCA6p9",
+      "name": "Dague",
+      "type": "melee",
+      "system": {
+        "slug": "dagger",
+        "bonus": {
+          "value": 9
+        },
+        "damageRolls": {
+          "0ir4nXISGJGtFQqE": {
+            "damage": "1d4+5",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "traits": {
+          "value": [
+            "agile",
+            "thrown-10",
+            "versatile-s"
+          ],
+          "otherTags": []
+        },
+        "rules": [],
+        "range": null,
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.954,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.9.1"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        }
+      },
+      "flags": {
+        "pf2e": {
+          "linkedWeapon": "tdX8yKxi51wbkTIS"
+        }
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 150000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1770218884486,
+        "modifiedTime": 1770218902311,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!actors.items!yQLs0xhfpkmiWYbL.bLozFQ9u5IwCA6p9"
+    }
+  ],
+  "effects": [],
+  "folder": "Efl0m1g9a3FU9iaS",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "core": {
+      "sheetClass": "pf2e.SimpleNPCSheet"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.11.3",
+    "createdTime": 1770218803387,
+    "modifiedTime": 1774135595182,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "yQLs0xhfpkmiWYbL",
+  "sort": 100000,
+  "_key": "!actors!yQLs0xhfpkmiWYbL"
+}

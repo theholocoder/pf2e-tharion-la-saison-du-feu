@@ -1,0 +1,82 @@
+{
+  "name": "Maelis Vornac",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>TODO</p><h2>Informations</h2><p>TODO</p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>TBD</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.F7pEQazPGVEfCo5n"
+        ],
+        "notes": "",
+        "tagMode": false
+      }
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Maelis Vornac</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "sTXMKm0i2oCUcv0X",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463924,
+        "modifiedTime": 1781952463924
+      },
+      "_key": "!journal.pages!FbVpKJRJsrgARzTF.sTXMKm0i2oCUcv0X"
+    }
+  ],
+  "_id": "FbVpKJRJsrgARzTF",
+  "folder": "osBdzL1yz7jtTgfS",
+  "categories": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463924,
+    "modifiedTime": 1781952463924,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!FbVpKJRJsrgARzTF"
+}

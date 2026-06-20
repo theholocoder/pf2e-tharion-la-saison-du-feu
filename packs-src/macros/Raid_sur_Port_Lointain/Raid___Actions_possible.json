@@ -1,0 +1,28 @@
+{
+  "folder": "49K5RQHL3gSHGAp7",
+  "name": "Raid - Actions possible",
+  "type": "script",
+  "_id": "BY1jR3JU9nfOszCV",
+  "author": "cmVdgkCvP47fJwWP",
+  "img": "icons/svg/dice-target.svg",
+  "scope": "global",
+  "command": "ChatMessage.create({\n\tuser: game.userId,\n\tcontent: \"@Check[type:athletics|traits:raid-defense-roll]{Tenir la zone (Athlétisme)}<br>\\\n@Check[type:athletics|traits:raid-defense-roll]{Bloquer la zone (Athlétisme)}<br>\\\n@Check[type:crafting|traits:raid-defense-roll]{Barricader (Artisanat)}<br>\\\n@Check[type:diplomacy|traits:raid-defense-roll]{Évacuer les civils (Diplomatie)}<br>\\\n@Check[type:diplomacy|traits:raid-defense-roll]{Coordonner les milices (Diplomatie)}<br>\\\n@Check[type:intimidation|traits:raid-defense-roll]{Ordonner (Intimidation)}<br>\\\n@Check[type:survival|traits:raid-defense-roll]{Prévoir l'approche (Survie)}<br>\\\n@Check[type:survival|traits:raid-defense-roll]{Tendre une embuscade (Survie)}<br>\\\n@Check[type:guerre-lore|traits:raid-defense-roll]{La taquetique (Connaissance de la guerre)}<br><hr><br>\\\nToute autre action de votre choix si elle a du sens. Bonus RP possible !\",\n\ttype: CONST.CHAT_MESSAGE_TYPES.IC\n})",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952730052,
+    "modifiedTime": 1781952730052,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!macros!BY1jR3JU9nfOszCV"
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Ruines de Mnesitheos",
+  "flags": {
+    "campaign-codex": {
+      "type": "location",
+      "data": {
+        "description": "",
+        "linkedNPCs": [],
+        "linkedScene": null,
+        "linkedShops": [],
+        "notes": "<h1>Résumé</h1><p>Les ruines d'une ancienne ville d'Aethelgard (@UUID[JournalEntry.H7P1FZAQPDXTxrda]{Hégémonie Aethelgard}). Il n'en reste plus grand chose, elle a été ensevelie sous terre et sous la végétation, ne sont apparent que les anciens systèmes d'irrigation. Mais qui sait, peut-être les ruines cachent plus de chose qu'il n'apparaît ?</p><p>Une ancienne ville d'Aethelgard, détruite/abandonnée lors de la dernière saison du feu il y a environ 2500 ans.</p>",
+        "parentRegion": "JournalEntry.0rEOlj78F59LvGRa",
+        "widgets": {
+          "journal sheets": {}
+        },
+        "linkedStandardJournals": [
+          "JournalEntry.m4sRP4ziL8q41wWA"
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/lieux/ruines-mnesitheos.webp",
+      "sheet-widgets": []
+    },
+    "core": {
+      "sheetClass": "campaign-codex.LocationSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Ruines de Mnesitheos</h1><p>Location overview...</p>",
+        "format": 1
+      },
+      "_id": "WsTBjKCuco4CV0sa",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463897,
+        "modifiedTime": 1781952463897
+      },
+      "_key": "!journal.pages!oRVeS1TghBoXuIil.WsTBjKCuco4CV0sa"
+    }
+  ],
+  "_id": "oRVeS1TghBoXuIil",
+  "folder": "TuTSeGebEfNxojXG",
+  "categories": [],
+  "sort": 112500,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463897,
+    "modifiedTime": 1781952463897,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!oRVeS1TghBoXuIil"
+}

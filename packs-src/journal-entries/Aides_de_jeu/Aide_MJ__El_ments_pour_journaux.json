@@ -1,0 +1,182 @@
+{
+  "name": "Aide MJ: Eléments pour journaux",
+  "_id": "QCYdv2SKSUrsNjD3",
+  "pages": [
+    {
+      "sort": 200000,
+      "name": "Blocs de texte",
+      "type": "text",
+      "_id": "gcG6KkJ2Cydawv8m",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p class=\"box-text narrative\">The stairs leading into the basement of the Otari Fishery creak with age as you make your way downstairs to find the beast that has been eating all the fish. In the center of the room, between stone pillars holding up the fishery overhead, are barrels filled with salted fish. Two of these barrels have been smashed open, spilling their contents on the floor. In the east wall is a large hole, opening into darkness.<br>Just a few hours ago, you gathered with a few other adventurers in the office of Tamily Tanderveil, where she offered you ten gold pieces each if you could put an end to this menace. She was thrilled when you agreed to help her with this simple task, but as you make your way downstairs, you can't help but wonder if this might be a lot more adventure than you bargained for.</p><hr><blockquote style=\"background:#0000000d;padding:1rem;border-radius:5px;border:1px solid #0000001a\"><p>« Dans les cendres du monde brûlé, le Psylith s’élève — une seule volonté, des milliers de corps, une perfection éternelle. »</p><p><strong>— Auteur.</strong></p></blockquote><hr><section class=\"box-text fvtt\"><header><img src=\"icons/vtt-512.png\" width=\"100\"><h2>Foundry VTT Advice</h2></header><article><p>One of the most commonly used call-outs, a box which looks like this one will give you instructions specific to using features of Foundry VTT.</p></article></section><section class=\"box-text encounter\"><header><img src=\"modules/pf2e-beginner-box/assets/artwork-other/icon-monster.webp\" width=\"100\"><h2>Encounters</h2></header><article><p>A box which looks like this one contains references to creatures or threats that are dangerous to the player characters, as well as tactics and advice for how to facilitate the encounter. Usually, the top of the box will contain a dynamic link to relevant Actor sheets so that you can quickly reference character stats or make rolls.</p></article></section><section class=\"box-text treasure\"><header><img src=\"modules/pf2e-beginner-box/assets/artwork-other/icon-treasure.webp\" width=\"100\"><h2>Treasure</h2></header><article><p>Treasure text boxes contain a summary of special items and goods to reward your players for their successes, and usually follow an encounter. You will find that most of these link to a special type of Actor Sheet called a \"Loot Sheet\" which contains all the special items and currency to be shared.</p></article></section>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287573,
+        "modifiedTime": 1781952287573,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!QCYdv2SKSUrsNjD3.gcG6KkJ2Cydawv8m"
+    },
+    {
+      "sort": 300000,
+      "name": "Tableaux",
+      "type": "text",
+      "_id": "TnhfcEbm7ytgmjdO",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Appliquer les classes HTML suivantes au tableau: <span data-visibility=\"gm\">border=\"1\" class=\"pf2e remaster\"</span></p><table border=\"1\" class=\"pf2e remaster\"><thead><tr><th>Vitesse (du plus lent)</th><th>Activités par jour</th></tr></thead><tbody><tr><td>3 mètres ou moins (10ft)</td><td>1/2</td></tr><tr><td>4,50 à 7,50 mètres (15-25ft)</td><td>1</td></tr><tr><td>9 à 12 mètres (30-40ft)</td><td>2</td></tr><tr><td>13,50 à 16,50 mètres (45-55ft)</td><td>3</td></tr><tr><td>18 mètres ou plus (60ft)</td><td>4</td></tr></tbody></table><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287573,
+        "modifiedTime": 1781952287573,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!QCYdv2SKSUrsNjD3.TnhfcEbm7ytgmjdO"
+    },
+    {
+      "sort": 400000,
+      "name": "Tests de compétences et attaques",
+      "type": "text",
+      "_id": "VvIYfVnvly77yXsP",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La documentation complète est disponible sur le <a href=\"https://github.com/foundryvtt/pf2e/wiki/Style-Guide#inline-check-links\">PF2e Style Guide</a>.</p><p>Des actions prêtes à cliquer à mettre directement dans le chat sont disponible dans @UUID[JournalEntry.5B5LzsUtm4E1KZJU.JournalEntryPage.jCuq5umv5OEHwCRn]{Actions de combat}.</p><hr><h2>Tests de compétence</h2><p>Pour générer un test de compétence à coller dans un journal, la macro suivante est utile : @UUID[Compendium.pf2e-exploration-effects.exploration-macros.Fh7teOHsB8HcnjRb]{Checkmaker.js}</p><hr><p>Les tests de compétences et jets de sauvegarde sont préfixés par un <span data-visibility=\"gm\">@</span> et commencent par <span data-visibility=\"gm\">Check[…]</span>.</p><hr><p>Il est possible de combiner deux tests de compétences atteignant le même but en séparant les différents types par des virgules (<span data-visibility=\"gm\">type:perception;society</span>)</p><p>@Check[type:crafting,thievery|dc:20|adjustment:0,-2] <span data-visibility=\"gm\">Check[type:crafting,thievery|dc:20|adjustment:0,-2]</span></p><p>On peut également utiliser les \"lore\" en mettant ce qui est dans la case \"lore\" des PJ et en suffixant avec <span data-visibility=\"gm\">-lore</span>, par exemple <span data-visibility=\"gm\">[type:navigation maritime-lore|dc:13]</span> :</p><p>@Check[type:navigation maritime-lore|dc:13] <span data-visibility=\"gm\">Check[type:navigation maritime-lore|dc:13]</span></p><p>On peut aussi faire le jet contre une caractéristique de l'adversaire avec <span data-visibility=\"gm\">against:skill</span> :</p><p>@Check[deception|against:perception] <span data-visibility=\"gm\">Check[deception|against:perception]</span></p><h3>Jets de sauvegarde</h3><p>On peut utiliser <span data-visibility=\"gm\">against:class-spell</span> pour effectuer un jet de sauvegarde contre le plus élevé entre le DD de classe et le DD des sorts (cas le plus courant) :</p><p>@Check[reflex|against:class-spell|basic] <span data-visibility=\"gm\">Check[reflex|against:class-spell|basic]</span></p><h2>Actions</h2><p>Les actions sont écrits entre double crochets <span data-visibility=\"gm\">[[ … ]]</span> et contiennent un <span data-visibility=\"gm\">/act &lt;nom de l'action&gt;</span>.</p><hr><p>On peut utiliser des actions pré-définies (très utile car le système s'occupe de faire tous les checks), par exemple : [[/act grapple]] <span data-visibility=\"gm\">/act grapple</span></p><p>On peut avoir un DD fixe ou la compétence de la cible avec dc=&lt;DD ou compétence&gt; :</p><p>[[/act sneak dc=20]] <span data-visibility=\"gm\">/act sneak dc=20</span></p><p>[[/act sneak dc=perception]] <span data-visibility=\"gm\">/act sneak dc=perception</span></p><h2>Gabarits de sorts de zone</h2><p>Les gabarits doivent préfixés par un @ puis par Template[type:…].<br>Les différents types de gabarits sont: emanation (aura), burst (explosion), cone et line.</p><hr><p>@Template[type:emanation|distance:15] <span data-visibility=\"gm\">Template[type:emanation|distance:15]</span></p><p>@Template[type:burst|distance:15] <span data-visibility=\"gm\">Template[type:burst|distance:15]</span></p><p>@Template[type:cone|distance:15] <span data-visibility=\"gm\">Template[type:cone|distance:15]</span></p><p>@Template[type:line|distance:15] <span data-visibility=\"gm\">Template[type:line|distance:15]</span></p><h2>Dés et Dégâts</h2><h3>Jeter des dés</h3><p>Pour jeter des dés, il suffit de placer entre double crochets <span data-visibility=\"gm\">[[…]]</span> la commande <span data-visibility=\"gm\">/r</span> pour un jet normal ou <span data-visibility=\"gm\">/gmr</span> pour un jet MJ seulement.<br>Les formules de dés sont du type <span data-visibility=\"gm\">Xd6+Y</span>.</p><p><strong>Ne pas utiliser ce type de syntaxe pour les jets de dégâts, voir \"Jeter des dégâts\" ci-dessous.</strong></p><hr><p>Rouler le nombre d'ennemis : [[/gmr 1d4+3 #Sentinelles]] <span data-visibility=\"gm\">/gmr 1d4+3 #Sentinelles</span></p><h3>Jeter des dégâts</h3><p>Pour les dégâts, utiliser le préfix @ puis la commande Damage[…] car cela permettra à PF2 de prendre en compte les éventuels bonus/malus.</p><hr><p>On peut préciser le type de dégâts entre crochets, par exemple :</p><p>@Damage[1d6[fire]] <span data-visibility=\"gm\">Damage[1d6[fire]]</span></p><p>On peut également préciser s'il y a une part de dégâts persistents ou s'il s'agit une attaque de zone :</p><p>@Damage[1d6[persistent,fire]] <span data-visibility=\"gm\">Damage[1d6[persistent,fire]]</span></p><p>@Damage[2d6[fire]|options:area-damage] <span data-visibility=\"gm\">Damage[2d6[fire]|options:area-damage]</span></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287573,
+        "modifiedTime": 1781952287573,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!QCYdv2SKSUrsNjD3.VvIYfVnvly77yXsP"
+    },
+    {
+      "sort": 500000,
+      "name": "test",
+      "type": "text",
+      "_id": "tiyRlKDEu0P12LmX",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<section class=\"lgc-box-text dice-roll\"><header><img src=\"icons/svg/d20.svg\" width=\"96\"><h2>Jets possibles</h2></header><article><p>Lister les jets possibles à effectuer et les résultats attendus ici.</p><table><tbody><tr><th><p>Rechercher</p></th><td><p>@Check[type:perception|dc:25]</p></td></tr></tbody></table></article></section><blockquote class=\"lgc-box-text citation\"><p>« Dans les cendres du monde brûlé, le Psylith s’élève — une seule volonté, des milliers de corps, une perfection éternelle. »</p><p><strong>— Auteur.</strong></p></blockquote><blockquote class=\"lgc-box-text narrative\"><p>Une description d'une scène ou un élément à donner aux joueurs.<br>Peut-être sur plusieurs lignes.</p></blockquote><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287573,
+        "modifiedTime": 1781952287573,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!QCYdv2SKSUrsNjD3.tiyRlKDEu0P12LmX"
+    }
+  ],
+  "folder": "62UEuBt6cMUW6435",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952287573,
+    "modifiedTime": 1781952287573,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!QCYdv2SKSUrsNjD3"
+}

@@ -1,0 +1,65 @@
+{
+  "img": "systems/pf2e/icons/actions/OneAction.webp",
+  "name": "Changement de forme",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "offensive",
+    "description": {
+      "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>",
+      "gm": ""
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Pathfinder Monster Core",
+      "authors": ""
+    },
+    "rules": [],
+    "traits": {
+      "value": [
+        "concentrate",
+        "polymorph"
+      ],
+      "otherTags": []
+    },
+    "slug": "change-shape",
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "deathNote": false
+  },
+  "type": "action",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1769277456579,
+    "modifiedTime": 1769339439967,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "effects": [],
+  "folder": "ooD0d1LOIJSNQnzl",
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {
+    "babele": {
+      "translated": true,
+      "hasTranslation": true,
+      "originalName": "Change Shape"
+    }
+  },
+  "_id": "CJ2sJ01xJJ2QcIjW",
+  "sort": 100000,
+  "_key": "!items!CJ2sJ01xJJ2QcIjW"
+}

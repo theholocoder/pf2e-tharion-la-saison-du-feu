@@ -1,0 +1,1073 @@
+{
+  "name": "Tisse-Chef Nirkz « Carto-Fil »",
+  "type": "npc",
+  "img": "tokenizer/npc-images/tisse_chef_nirkz_carto_fil_.avatar.webp?1773578703083",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 30,
+        "temp": 0,
+        "max": 20,
+        "details": ""
+      },
+      "ac": {
+        "value": 15,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      },
+      "adjustment": "elite"
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 1
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": null,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 3
+      },
+      "dex": {
+        "mod": 4
+      },
+      "con": {
+        "mod": 3
+      },
+      "int": {
+        "mod": 3
+      },
+      "wis": {
+        "mod": 3
+      },
+      "cha": {
+        "mod": 3
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 7,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 4,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 10,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 7,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "acrobatics": {
+        "base": 7
+      },
+      "athletics": {
+        "base": 6
+      }
+    },
+    "traits": {
+      "value": [],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Tisse-Chef Nirkz",
+    "displayName": 30,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/tisse_chef_nirkz_carto_fil_.token.webp?1773578703083",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "folder": "2EYQ0SljEA8f04Qd",
+      "name": "Capacités de Gobelié",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "description": {
+          "value": "<p>Accorde au monstre les capacités standard des Gobeliés.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "ActorTraits",
+            "add": [
+              "gobelié",
+              "humanoid"
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "system.build.languages.granted",
+            "value": {
+              "slug": "goblin"
+            }
+          },
+          {
+            "key": "Resistance",
+            "type": "poison",
+            "value": "2 + @actor.level"
+          },
+          {
+            "acuity": "imprecise",
+            "key": "Sense",
+            "range": 30,
+            "selector": "scent"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.lVU2SvDNuNxtoEwj",
+            "allowDuplicate": false,
+            "flag": "crocs"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.usIYj8GjQrv2zYgj",
+            "allowDuplicate": false,
+            "flag": "fléchette"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.lJb3vq818VHtI4FJ",
+            "allowDuplicate": false,
+            "flag": "lameCrochet"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.JDydxMVwt1hijqir",
+            "allowDuplicate": false,
+            "flag": "piègeDeToile"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.krleQStlXzpVVYSS",
+            "allowDuplicate": false,
+            "flag": "poisonArak"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.7sCx4IJYWYRmpUSA",
+            "allowDuplicate": false,
+            "flag": "toile"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "itemGrants": {
+            "crocs": {
+              "id": "WGzHW7g4K1UfSJEj",
+              "onDelete": "detach"
+            },
+            "fléchette": {
+              "id": "TzI7dcPhAYrQqKRX",
+              "onDelete": "detach"
+            },
+            "lameCrochet": {
+              "id": "nNFdrlqnnafmXw8S",
+              "onDelete": "detach"
+            },
+            "piègeDeToile": {
+              "id": "vNEGRQtra2Ff6iCJ",
+              "onDelete": "detach"
+            },
+            "poisonArak": {
+              "id": "CQdwLUvZ7MVtEYpx",
+              "onDelete": "detach"
+            },
+            "toile": {
+              "id": "5aXFcEI3Ci5Ojq9b",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "BOAIS4eFwHXpwpt6",
+      "_key": "!actors.items!y2ZlV7Ivywsp6ck5.BOAIS4eFwHXpwpt6"
+    },
+    {
+      "folder": "2EYQ0SljEA8f04Qd",
+      "name": "Crocs",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "value": "max(@actor.system.abilities.dex.mod,@actor.system.abilities.str.mod)",
+            "selector": [
+              "crocs-damage"
+            ]
+          },
+          {
+            "key": "FlatModifier",
+            "selector": [
+              "crocs-attack"
+            ],
+            "value": "3+@actor.level+max(@actor.system.abilities.dex.mod,@actor.system.abilities.str.mod)"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "finesse"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "guQri3I3uf6AHcuL": {
+            "damage": "1d6",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 0
+        },
+        "attackEffects": {
+          "value": [
+            "poison-arak"
+          ]
+        },
+        "range": null
+      },
+      "img": "icons/creatures/abilities/fang-tooth-poison-green.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "Rp16TadLfR6nTYXk",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "WGzHW7g4K1UfSJEj",
+      "_key": "!actors.items!y2ZlV7Ivywsp6ck5.WGzHW7g4K1UfSJEj"
+    },
+    {
+      "folder": "2EYQ0SljEA8f04Qd",
+      "name": "Fléchette",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "selector": [
+              "fléchette-attack"
+            ],
+            "value": "3+@actor.level+@actor.system.abilities.dex.mod"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "9aHMIDseKyMDkj8m": {
+            "damage": "1d6",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 0
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": {
+          "increment": 30,
+          "max": null
+        }
+      },
+      "img": "icons/weapons/thrown/dart-feathered.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "Rp16TadLfR6nTYXk",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "TzI7dcPhAYrQqKRX",
+      "_key": "!actors.items!y2ZlV7Ivywsp6ck5.TzI7dcPhAYrQqKRX"
+    },
+    {
+      "folder": "2EYQ0SljEA8f04Qd",
+      "name": "Lame-crochet",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "selector": [
+              "lame-crochet-damage"
+            ],
+            "value": "max(@actor.system.abilities.dex.mod,@actor.system.abilities.str.mod)"
+          },
+          {
+            "key": "FlatModifier",
+            "selector": [
+              "lame-crochet-attack"
+            ],
+            "value": "3+@actor.level+max(@actor.system.abilities.dex.mod,@actor.system.abilities.str.mod)"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "finesse"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "J5fLV1R6egeKzP92": {
+            "damage": "1d6",
+            "damageType": "slashing",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 0
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": null
+      },
+      "img": "icons/weapons/swords/sword-broad-worn.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "Rp16TadLfR6nTYXk",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "nNFdrlqnnafmXw8S",
+      "_key": "!actors.items!y2ZlV7Ivywsp6ck5.nNFdrlqnnafmXw8S"
+    },
+    {
+      "folder": "2EYQ0SljEA8f04Qd",
+      "name": "Piège de toile",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "description": {
+          "value": "<p>Une créature touchée par l'attaque de toile est @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilisée} et collée à la surface la plus proche jusqu'à ce qu'elle [[/act escape dc=17]]{S'échappe}.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "icons/creatures/webs/web-spider-caught-hand-purple.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "Rp16TadLfR6nTYXk",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "vNEGRQtra2Ff6iCJ",
+      "_key": "!actors.items!y2ZlV7Ivywsp6ck5.vNEGRQtra2Ff6iCJ"
+    },
+    {
+      "folder": "2EYQ0SljEA8f04Qd",
+      "name": "Poison Arak",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "description": {
+          "value": "<p><strong>Jet de sauvegarde</strong> @Check[fortitude|dc:17]</p><hr /><p><strong>Durée maximale</strong> 6 rounds</p><p><strong>Stade 1</strong> @Damage[1d6[poison]]{1d6 dégâts de poison}</p><p><strong>Stade 2</strong> @Damage[2d6[poison]]{2d6 dégâts de poison}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Maladroit 1}</p><p><strong>Stade 3</strong> @Damage[2d6[poison]]{2d6 dégâts de poison}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Maladroit 2}</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "gobelié",
+            "poison"
+          ]
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "icons/creatures/slimes/slime-face-skull-green.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "Rp16TadLfR6nTYXk",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "CQdwLUvZ7MVtEYpx",
+      "_key": "!actors.items!y2ZlV7Ivywsp6ck5.CQdwLUvZ7MVtEYpx"
+    },
+    {
+      "folder": "2EYQ0SljEA8f04Qd",
+      "name": "Toile",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "value": "3+@actor.level+@actor.system.abilities.dex.mod",
+            "selector": [
+              "toile-attack"
+            ]
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {},
+        "bonus": {
+          "value": 0
+        },
+        "attackEffects": {
+          "value": [
+            "piège-de-toile"
+          ]
+        },
+        "range": {
+          "increment": 30,
+          "max": null
+        }
+      },
+      "img": "icons/creatures/webs/web-spider-white-green.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "Rp16TadLfR6nTYXk",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "5aXFcEI3Ci5Ojq9b",
+      "_key": "!actors.items!y2ZlV7Ivywsp6ck5.5aXFcEI3Ci5Ojq9b"
+    },
+    {
+      "folder": "2EYQ0SljEA8f04Qd",
+      "name": "Capacités de Gobelié",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "description": {
+          "value": "<p>Accorde au monstre les capacités standard des Gobeliés.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "ActorTraits",
+            "add": [
+              "gobelié",
+              "humanoid"
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "system.build.languages.granted",
+            "value": {
+              "slug": "goblin"
+            }
+          },
+          {
+            "key": "Resistance",
+            "type": "poison",
+            "value": "2 + @actor.level"
+          },
+          {
+            "acuity": "imprecise",
+            "key": "Sense",
+            "range": 30,
+            "selector": "scent"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.lVU2SvDNuNxtoEwj",
+            "allowDuplicate": false,
+            "flag": "crocs"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.usIYj8GjQrv2zYgj",
+            "allowDuplicate": false,
+            "flag": "fléchette"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.lJb3vq818VHtI4FJ",
+            "allowDuplicate": false,
+            "flag": "lameCrochet"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.JDydxMVwt1hijqir",
+            "allowDuplicate": false,
+            "flag": "piègeDeToile"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.krleQStlXzpVVYSS",
+            "allowDuplicate": false,
+            "flag": "poisonArak"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.7sCx4IJYWYRmpUSA",
+            "allowDuplicate": false,
+            "flag": "toile"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.mzoRXnhLNdAuPxl8",
+            "allowDuplicate": false,
+            "flag": "vibrationDeLaTrame"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "itemGrants": {
+            "crocs": {
+              "id": "WGzHW7g4K1UfSJEj",
+              "onDelete": "detach"
+            },
+            "fléchette": {
+              "id": "TzI7dcPhAYrQqKRX",
+              "onDelete": "detach"
+            },
+            "lameCrochet": {
+              "id": "nNFdrlqnnafmXw8S",
+              "onDelete": "detach"
+            },
+            "piègeDeToile": {
+              "id": "vNEGRQtra2Ff6iCJ",
+              "onDelete": "detach"
+            },
+            "poisonArak": {
+              "id": "CQdwLUvZ7MVtEYpx",
+              "onDelete": "detach"
+            },
+            "toile": {
+              "id": "5aXFcEI3Ci5Ojq9b",
+              "onDelete": "detach"
+            },
+            "vibrationDeLaTrame": {
+              "id": "2D6DgpsKW4oiHEyK",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "Rp16TadLfR6nTYXk",
+      "_key": "!actors.items!y2ZlV7Ivywsp6ck5.Rp16TadLfR6nTYXk"
+    },
+    {
+      "folder": "2EYQ0SljEA8f04Qd",
+      "name": "Vibration de la trame",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "description": {
+          "value": "<p>Désigne une cible entoilée, jusqu'au début de son prochain tour, la cible est @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Prise au dépourvu} pour tous les Gobe'liés.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "icons/creatures/webs/webthin-blue.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "Rp16TadLfR6nTYXk",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "2D6DgpsKW4oiHEyK",
+      "_key": "!actors.items!y2ZlV7Ivywsp6ck5.2D6DgpsKW4oiHEyK"
+    }
+  ],
+  "effects": [],
+  "folder": "12PTmYk32GpXJCIU",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.11.3",
+    "createdTime": 1774363620121,
+    "modifiedTime": 1781951494359,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "y2ZlV7Ivywsp6ck5",
+  "sort": 700000,
+  "_key": "!actors!y2ZlV7Ivywsp6ck5"
+}

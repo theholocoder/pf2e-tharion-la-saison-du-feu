@@ -1,0 +1,88 @@
+{
+  "folder": "LooHfTBuBP6OxnPP",
+  "name": "Thalor",
+  "type": "deity",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<h2>Celui qui voit tout</h2><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Thalor observe le monde pour y déceler la vérité et les subtilités du destin, incitant à l'introspection avant toute action.</span></p><p><strong>Préoccupations</strong> <span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">savoir, destin, air</span></p><p><strong>Edits.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Chercher la vérité dans chaque chose</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Accepter le destin, mais toujours questionner</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Observer avant d’agir</span></p></li></ul><p><strong>Anathèmes.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Mentir délibérément</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Fermer les yeux sur l’injustice</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Détruire un savoir ancien</span></p></li></ul>"
+    },
+    "rules": [],
+    "slug": null,
+    "_migration": {
+      "version": 0.943,
+      "lastMigration": null
+    },
+    "traits": {
+      "otherTags": []
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "category": "deity",
+    "sanctification": {
+      "modal": "can",
+      "what": [
+        "holy",
+        "unholy"
+      ]
+    },
+    "domains": {
+      "primary": [
+        "fate",
+        "knowledge",
+        "time",
+        "vigil"
+      ],
+      "alternate": [
+        "air",
+        "truth"
+      ]
+    },
+    "font": [
+      "heal",
+      "harm"
+    ],
+    "attribute": [
+      "dex",
+      "int"
+    ],
+    "skill": [
+      "stealth",
+      "diplomacy"
+    ],
+    "weapons": [
+      "greataxe"
+    ],
+    "spells": {
+      "1": "Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM",
+      "3": "Compendium.pf2e.spells-srd.Item.fI20AVwOzJMHXRdo",
+      "6": "Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj",
+      "8": "Compendium.pf2e.spells-srd.Item.Oj1PJBMQD9vuwCv7"
+    }
+  },
+  "_id": "ibHXBezPSLhFYWRo",
+  "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pantheon/thalor.webp",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "pf2e",
+    "systemVersion": "7.5.1",
+    "createdTime": 1761564566182,
+    "modifiedTime": 1761564837727,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!ibHXBezPSLhFYWRo"
+}

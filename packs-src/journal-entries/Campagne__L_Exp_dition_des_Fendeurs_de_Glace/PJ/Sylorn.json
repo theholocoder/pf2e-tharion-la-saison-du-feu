@@ -1,0 +1,90 @@
+{
+  "name": "Sylorn",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": "Actor.C1S8r1yLpCJFwiVJ",
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><h2>Description</h2><p>-</p><h2>Missions effectuées</h2><p>-</p></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.DDIlm470xhfPF8nU",
+          "JournalEntry.4K4hSLMVfuGnpzui",
+          "JournalEntry.b9rgIwrWcw6IY3Ac"
+        ],
+        "notes": "<p>Note du MJ, non visible par le joueur ?</p>",
+        "tagMode": false,
+        "sheetTypeLabelOverride": "PJ",
+        "tags": [
+          "PJ"
+        ]
+      }
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Sylorn - Journal</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "hNLr8BPCHRE7Wtmk",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453977,
+        "modifiedTime": 1781952453977
+      },
+      "_key": "!journal.pages!MzKNwNaWzs4Le8wo.hNLr8BPCHRE7Wtmk"
+    }
+  ],
+  "_id": "MzKNwNaWzs4Le8wo",
+  "folder": "qxyXuM5bDFpdAn8w",
+  "categories": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453977,
+    "modifiedTime": 1781952453977,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!MzKNwNaWzs4Le8wo"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "HAyt2cBiTHeqzhDW",
+  "name": "Commandement",
+  "color": null,
+  "sorting": "a",
+  "_id": "E7eelny84OYoCtFU",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952981543,
+    "modifiedTime": 1781952981617,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!folders!E7eelny84OYoCtFU"
+}

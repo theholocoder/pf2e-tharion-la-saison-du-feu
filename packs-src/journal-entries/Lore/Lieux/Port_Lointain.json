@@ -1,0 +1,236 @@
+{
+  "name": "Port-Lointain",
+  "flags": {
+    "campaign-codex": {
+      "type": "location",
+      "data": {
+        "description": "<p>Port-Lointain est le bastion principal de la colonisation sur Nyssor. C'est une ville en pleine effervescence, marquée par une architecture pragmatique en bois et en pierre, où le bruit des marteaux de construction se mêle aux cris des mouettes et aux ordres des officiers. La ville est divisée en plusieurs quartiers distincts, s'étendant du littoral vers les terres.</p><p></p><h2>Quartiers</h2><h3>Le Rempart (Centre-Ville)</h3><p>Cœur battant de la cité, ce quartier rassemble la majorité des commerces, des auberges et des habitations actuelles. C'est ici que la vie sociale s'organise.</p><ul><li><p><strong>Architecture</strong> : Dense et fonctionnelle.</p></li><li><p><strong>Défense</strong> : Le quartier est actuellement ceinturé par une haute palissade en bois robuste. Des travaux sont en cours pour ériger un véritable mur d'enceinte en pierre qui délimitera le futur \"Bastion\" intérieur, gage de sécurité contre les menaces du continent.</p></li><li><p><strong>Lieux notables</strong> : La caserne de l'Expédition des Fendeurs de Glace, l'auberge de @UUID[JournalEntry.bkQpxVr5r3LP8xvE]{L'Hydre à Deux Choppes}.</p></li></ul><h3>La Citadelle Blanche</h3><p>Perchée sur un promontoire rocheux s'avançant dans la baie, la Citadelle domine la ville.</p><ul><li><p><strong>Accès</strong> : Un unique pont fortifié relie le promontoire au reste de la ville, rendant la zone très facile à défendre.</p></li><li><p><strong>Fonction</strong> : C'est le centre politique et religieux. On y trouve les bâtiments officiels et administratifs.</p></li><li><p><strong>Style</strong> : Contrairement au reste de la ville, les bâtiments y sont construits en pierre blanche dans un style gréco-romain, symbolisant l'ordre et la pérennité de la civilisation de Kaerith.</p></li></ul><h3>L'Ancrage (Les Docks)</h3><p>Zone portuaire et industrielle située en contrebas.</p><ul><li><p><strong>Atmosphère</strong> : Laborieuse et salée. On y trouve les entrepôts, les chantiers navals et les quais.</p></li><li><p><strong>Population</strong> : De nombreuses habitations y sont construites pour les ouvriers et marins, bien qu'une partie soit encore inoccupée, attendant les prochaines vagues de colons.</p></li></ul><h3>Les Hautes-Terrasses</h3><p>Quartier résidentiel flambant neuf situé sur les hauteurs.</p><ul><li><p><strong>État actuel</strong> : Presque vide. C'est une \"ville fantôme\" en attente.</p></li><li><p><strong>Vocation</strong> : Destiné à accueillir l'afflux massif de population de Kaerith une fois que le Rempart et l'Ancrage seront saturés. Les rues sont tracées, les maisons bâties, mais les fenêtres sont encore closes.</p></li></ul><h2>Alentours</h2><p>Au-delà des palissades, la colonisation s'étend timidement pour assurer la subsistance de la cité.</p><h3>La Noue</h3><p>Juste à l'est du Rempart. C'est le \"grenier\" immédiat de la ville, un village agricole entouré de champs et d'élevages.</p><h3>Bois-Moulin</h3><p>À environ 2 km au sud. Un second village agricole, fournissant probablement le bois et la farine.</p><h3>Brèche-Rive</h3><p>À 3 ou 4 km à l'est. Un hameau stratégique situé au niveau du premier gué sur la <strong>L'Aulne</strong>. C'est un point de passage obligé pour les transports terrestres vers le nord.</p><h3>Fosse-Claire</h3><p>Au nord, dans les reliefs accessibles via Brèche-Rive. C'est un camp de mineurs brut et poussiéreux, exploitant des carrières de pierre (pour la Citadelle et le futur mur) ainsi que des mines de fer et de charbon.</p>",
+        "linkedNPCs": [
+          "JournalEntry.4K4hSLMVfuGnpzui",
+          "JournalEntry.7t012fCFcyTbGlUI",
+          "JournalEntry.bhWy3Ii5n8EQHf6y",
+          "JournalEntry.zSPQCEZuLvMJ730a",
+          "JournalEntry.ad2brn6sbeCqozVG",
+          "JournalEntry.rIV10kl4ZXoGCAS2",
+          "JournalEntry.uLRv6S5RHlYYdz2M",
+          "JournalEntry.bUjjZ0pqLBqhSqBk",
+          "JournalEntry.yrd3NEInJRyRPGSb",
+          "JournalEntry.unszTqZ36TzTNhmJ",
+          "JournalEntry.S048cOTREKz1Wkng",
+          "JournalEntry.MzKNwNaWzs4Le8wo",
+          "JournalEntry.FMjGiZUB9OJ8mZxT",
+          "JournalEntry.ZmNJKUkkqdhDOW64",
+          "JournalEntry.qkLOVmxVSWQcxHyq",
+          "JournalEntry.IPhHtDIAkIFQ5Mbd",
+          "JournalEntry.0YenFSrLIymjTea7",
+          "JournalEntry.FzpB2P2FDVVFqyFH",
+          "JournalEntry.PzihYiyQFTGMMYBm",
+          "JournalEntry.mCe7qHiEiaTLY8Qu",
+          "JournalEntry.fcVdkjccUMtwhRdd",
+          "JournalEntry.5go5O8rMNA4aBVTc",
+          "JournalEntry.WbYRhFGe0ublZS3z",
+          "JournalEntry.M9JiYanowrVfxOIl",
+          "JournalEntry.BI46CY14vbzu3lGr",
+          "JournalEntry.9IdjfKfNj2hLUrLs",
+          "JournalEntry.MxpZyi68k7vKedLl",
+          "JournalEntry.9k6qKHqRb4JmRLyC",
+          "JournalEntry.AiAEytveTRsJFWS6",
+          "JournalEntry.kasEOC715unnGmFv",
+          "JournalEntry.EwKVwKTu1q7UlCDx",
+          "JournalEntry.XDW3APcjhYVOOBZi",
+          "JournalEntry.Wb5qjncuQ7Lx037n",
+          "JournalEntry.1DeW3hkjT1pqlO8R",
+          "JournalEntry.d24yWSYOeeYePyZY",
+          "JournalEntry.jZnrQnOGdo3L2Ifg",
+          "JournalEntry.dmQiOY1KUPPXLodE",
+          "JournalEntry.7ulRJ3qvFWt9KPjF"
+        ],
+        "linkedScene": null,
+        "linkedShops": [
+          "JournalEntry.bkQpxVr5r3LP8xvE",
+          "JournalEntry.ZHUEHhoZ31uVR4eq",
+          "JournalEntry.666hVxYsiA0wm5yN",
+          "JournalEntry.0IcJdFtlPoARi3Wc"
+        ],
+        "notes": "",
+        "parentRegion": "JournalEntry.JvPS1eCY8XlL3zuS",
+        "widgets": {
+          "worldmap": {
+            "INgVmtYd6sZmbVg4": {
+              "mapImage": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/maps/port-lointain.webp",
+              "pins": [
+                {
+                  "id": "bkzmIWVoBdHJ9u74",
+                  "name": "L'Hydre à Deux Choppes",
+                  "lat": 917.625,
+                  "lng": 777.5,
+                  "journalUuid": "JournalEntry.bkQpxVr5r3LP8xvE",
+                  "journalType": "tavern",
+                  "visibleToPlayers": true,
+                  "note": "",
+                  "customColor": "#d4af37",
+                  "backgroundColor": "#2a2a2a"
+                },
+                {
+                  "id": "ouY8pbrA0bhbQwNs",
+                  "name": "Les Elixirs de Verdan",
+                  "lat": 843.375,
+                  "lng": 683.25,
+                  "journalUuid": "JournalEntry.ZHUEHhoZ31uVR4eq",
+                  "journalType": "flask",
+                  "visibleToPlayers": true,
+                  "note": "",
+                  "customColor": "#d4af37",
+                  "backgroundColor": "#2a2a2a"
+                },
+                {
+                  "id": "X0dRmWJWIXvYhWkk",
+                  "name": "Post Scriptum",
+                  "lat": 866.75,
+                  "lng": 886.125,
+                  "journalUuid": "JournalEntry.666hVxYsiA0wm5yN",
+                  "journalType": "magic",
+                  "visibleToPlayers": true,
+                  "note": "",
+                  "customColor": "#d4af37",
+                  "backgroundColor": "#2a2a2a"
+                },
+                {
+                  "id": "ADnJCA7OLMkr6npG",
+                  "name": "La Bride et la Botte",
+                  "lat": 758.5,
+                  "lng": 539.75,
+                  "journalUuid": "JournalEntry.0IcJdFtlPoARi3Wc",
+                  "journalType": "shop",
+                  "visibleToPlayers": true,
+                  "note": "",
+                  "customColor": "#d4af37",
+                  "backgroundColor": "#2a2a2a"
+                },
+                {
+                  "id": "BOw4XcBPTHznzUqY",
+                  "name": "L'Aulne",
+                  "lat": 662,
+                  "lng": 2022,
+                  "journalUuid": null,
+                  "journalType": "tag",
+                  "visibleToPlayers": true,
+                  "note": "",
+                  "customColor": "#35bad4",
+                  "backgroundColor": "#2a2a2a"
+                }
+              ],
+              "dimensions": {
+                "width": 2048,
+                "height": 1536
+              }
+            }
+          },
+          "actordropper": {
+            "iVvsxHCLOntEFo96": {
+              "actors": [
+                {
+                  "uuid": "Actor.7OuThriJkDhmKNRX",
+                  "quantity": 1
+                }
+              ],
+              "title": "Monstres"
+            }
+          },
+          "actor dropper": {}
+        },
+        "tags": [
+          "ville"
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/lieux/port-lointain.webp",
+      "sheet-widgets": [
+        {
+          "id": "INgVmtYd6sZmbVg4",
+          "widgetName": "worldMap",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ],
+      "widgets-position": false,
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.LocationSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Port-Lointain</h1><p>Location overview...</p>",
+        "format": 1
+      },
+      "_id": "NrGewm0eQ82EokBd",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463894,
+        "modifiedTime": 1781952463894
+      },
+      "_key": "!journal.pages!Ey55hsVDSxFI6GMn.NrGewm0eQ82EokBd"
+    }
+  ],
+  "_id": "Ey55hsVDSxFI6GMn",
+  "folder": "TuTSeGebEfNxojXG",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463894,
+    "modifiedTime": 1781952463894,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!Ey55hsVDSxFI6GMn"
+}

@@ -1,0 +1,66 @@
+{
+  "folder": "qxyXuM5bDFpdAn8w",
+  "name": "Titus Peganes",
+  "_id": "ygF5ORxbKtpqeuJa",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Illustration",
+      "type": "text",
+      "_id": "LHDXF6WnVAUySgCJ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/la-saison-du-feu/assets/Max-MJ-Assets/PJs/titus-peganes.webp\" width=\"200\"><img src=\"worlds/la-saison-du-feu/assets/Max-MJ-Assets/PJs/titus-peganes-sans-casque.webp\" width=\"200\">"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952453981,
+        "modifiedTime": 1781952453981,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!ygF5ORxbKtpqeuJa.LHDXF6WnVAUySgCJ"
+    }
+  ],
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "kRrsM5lNzz4djOXr": 3,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453981,
+    "modifiedTime": 1781952453986,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!ygF5ORxbKtpqeuJa"
+}

@@ -1,0 +1,294 @@
+{
+  "folder": "57ybdibhjohuiLOQ",
+  "name": "Hex 0413 - Grotte des Reflet-Suie",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Handouts",
+      "type": "text",
+      "_id": "fOcKnrHMjUsqDcSz",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Portraits / Lieux</h2><p></p><h2>Documents</h2><p>@UUID[JournalEntry.ClnXoU2tqPmEuSyj]{Carte gobeline}</p><h2>Macros</h2><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952459099,
+        "modifiedTime": 1781952459099
+      },
+      "_key": "!journal.pages!TIwnIHspVKEU1A6s.fOcKnrHMjUsqDcSz"
+    },
+    {
+      "sort": 0,
+      "name": "Sommaire",
+      "type": "text",
+      "_id": "t8OitSfGtNORy0pu",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@SceneInline[Scene.qkrnCanJKStHtY3p]</p><hr><p>@OrderedToC</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "modifiedTime": 1781952459099,
+        "createdTime": 1781952459099
+      },
+      "_key": "!journal.pages!TIwnIHspVKEU1A6s.t8OitSfGtNORy0pu"
+    },
+    {
+      "sort": 25000,
+      "name": "Salle 1 - Cavité Principale",
+      "type": "text",
+      "_id": "KvHp07q3wy4E8wTs",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>La cavité principale est le lieu de vie de la maille Reflet-Suie. Elle sert de cuisine, dortoir, salle d'entraînement. On y stocke aussi les moutons et les prisonniers.</p><div class=\"box-text narrative\"><p>Vous êtes sur un chemin en surplomb ; sur votre gauche le tunnel s'ouvre sur une grande cavité naturelle chargée d'une odeur de laine et de ragoût fumant. Une falaise d'environ trois mètres vous sépare du sol de la grande cavité. Plus loin, le chemin continue en se cachant à nouveau derrière la roche. Un ouverture sur la droite semble mener plus bas dans la grotte.</p><p>En bas, dans la grande cavité, vous apercevez un enclos de fortune où des moutons se serrent, une « cuisine » faite de pierres noircies et de broches, des tables basses, des couchettes sommaires.</p><p>Près de l'enclos, une cage circulaire est suspendue au plafond ; à l'intérieur, un corps bouge à peine.</p></div><section class=\"box-text fvtt\"><header><img src=\"icons/vtt-512.png\" width=\"100\"><h2>Options de jet</h2></header><article><table class=\"pf2e remaster\" border=\"1\"><tbody><tr><th><p>Descendre la falaise</p></th><td><p>@Check[athletics|dc:16]{Escalader}</p></td></tr><tr><th><p>Ne pas se faire repérer</p></th><td><p>@Check[stealth|dc:17|traits:secret]{Discrétion}</p></td></tr><tr><th><p>Crocheter la cage</p></th><td><p>@Check[thievery|dc:17]{Crochetage}</p></td></tr><tr><th><p>Repérer les toiles d'araignées</p></th><td><p>@Check[perception|dc:16]{Chercher}</p></td></tr></tbody></table><p></p></article></section>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952459099,
+        "modifiedTime": 1781952459099
+      },
+      "_key": "!journal.pages!TIwnIHspVKEU1A6s.KvHp07q3wy4E8wTs"
+    },
+    {
+      "sort": 37500,
+      "name": "Salle 2 - Le nid des araignées",
+      "type": "text",
+      "_id": "aYLe9PEiSocb8Zoo",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p></p><div class=\"box-text narrative\"><p>Vous descendez un court tunnel sur la droite. Vous débouchez sur une petite cavité remplie de toiles filandreuses et de déchets en tout genres. Quelques cocons pendent du plafond et des parois, certains à taille d'animal, d'autres plus petits.</p><p>Au fond, un nid : un amoncellement d'œufs laiteux, luisants, à moitié enfouis dans de la paille.</p><p>Dans la roche affleure des zébrures d'un minéral noir brillant, semblant produire une faible lumière.</p></div><section class=\"box-text fvtt\"><header><img src=\"icons/vtt-512.png\" width=\"100\"><h2>Options de jet</h2></header><article><table class=\"pf2e remaster\"><tbody><tr><th><p>Ne pas se faire repérer</p></th><td><p>@Check[stealth|dc:17|traits:secret]{Discrétion}</p></td></tr><tr><th><p>Traverser les toiles d'araignées</p></th><td><p>@Check[acrobatics|dc:16]{Traverser les toiles}</p></td></tr><tr><th><p>Enquêter sur le nid</p></th><td><p>@Check[nature|dc:16]{Enquêter}</p></td></tr></tbody></table><p></p></article></section><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952459099,
+        "modifiedTime": 1781952459099
+      },
+      "_key": "!journal.pages!TIwnIHspVKEU1A6s.aYLe9PEiSocb8Zoo"
+    },
+    {
+      "sort": 40625,
+      "name": "Salle 3 - Le puits de lave",
+      "type": "text",
+      "_id": "ceQvEGhcJC136goQ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p></p><div class=\"box-text narrative\"><p>La galerie débouche dans une salle coupée net par un rift profond.</p><p>Tout en bas de cette brisure dans la roche, une lueur orange pulse lentement ; de la lave coule lentement, et l'air porte une chaleur sèche qui racle la gorge.</p><p>Du côté proche de la grande cavité, un tas d'ossements, de détritus et de crasse gobeline forme un dépotoir. Une odeur nauséabonde s'en dégage.</p><p>Dans la paroi rocheuse affleure des zébrures d'un minéral noir brillant, semblant produire une faible lumière.</p></div><section class=\"box-text fvtt\"><header><img src=\"icons/vtt-512.png\" width=\"100\"><h2>Options de jet</h2></header><article><table class=\"pf2e remaster\"><tbody><tr><th><p>Traverser le rift</p></th><td><p>@Check[athletics,acrobatics|dc:15]</p></td></tr></tbody></table><p></p></article></section>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952459099,
+        "modifiedTime": 1781952459099
+      },
+      "_key": "!journal.pages!TIwnIHspVKEU1A6s.ceQvEGhcJC136goQ"
+    },
+    {
+      "sort": 40625,
+      "name": "Salle 4 - Le bureau du big boss",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p></p><div class=\"box-text narrative\"><p>L'air change. Un écoulement d'eau naturel chante sur la pierre.</p><p>La caverne est organisée : un bureau fabriqué à partir de planches récupérées, un siège étonnamment confortable, et un lit de soie tendue et de peaux.</p><p>Des cordes de toile forment des étagères, des suspensions, des petits paquets noués.</p><p>Près du mur, un espace à l'écart est réservé à une araignée : une zone de toile tendue, propre, avec des restes de nourriture.</p><p>Dans la paroi rocheuse affleure des zébrures d'un minéral noir brillant, semblant produire une faible lumière.</p></div><section class=\"box-text fvtt\"><header><img src=\"icons/vtt-512.png\" width=\"100\"><h2>Options de jet</h2></header><article><table class=\"pf2e remaster\"><tbody><tr><th><p>Fouiller le bureau</p></th><td><p>@Check[perception|dc:16]{Chercher}</p></td></tr></tbody></table><p></p></article></section><p>@UUID[Macro.48F5GIp5e17zIopL]{Lettre gobeline}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": "JournalEntry.5WpPj4tCqGHmBP3k.JournalEntryPage.ceQvEGhcJC136goQ",
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952459099,
+        "modifiedTime": 1781952459099
+      },
+      "_id": "PYQ8O4BRKUfJRhk8",
+      "_key": "!journal.pages!TIwnIHspVKEU1A6s.PYQ8O4BRKUfJRhk8"
+    },
+    {
+      "sort": 40625,
+      "name": "Salle 5 - Le gisement de fer trompeur",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p></p><div class=\"box-text narrative\"><p>Au-delà de la crevasse, la grotte s'élargit en une grande cavité brisée par des éboulis.</p><p>Les parois sont rayées de veines noires, nombreuses, épaisses.</p><p>Des fragments d'artefacts sont pris dans la roche : une arête de métal aux angles trop parfaits, une plaque fissurée couverte de motifs presque géométriques, un anneau tordu que la pierre n'a pas réussi à avaler.</p><p>Plus vous avancez, plus l'air semble « charger » vos pensées. Les ombres ne suivent pas vos mouvements. Vous avez la sensation absurde qu'il y a des silhouettes juste derrière vous.</p></div><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": "JournalEntry.5WpPj4tCqGHmBP3k.JournalEntryPage.PYQ8O4BRKUfJRhk8",
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952459099,
+        "modifiedTime": 1781952459099
+      },
+      "_id": "7szBQnwGVqV81XLb",
+      "_key": "!journal.pages!TIwnIHspVKEU1A6s.7szBQnwGVqV81XLb"
+    }
+  ],
+  "categories": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "JournalEntry.5WpPj4tCqGHmBP3k",
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952459099,
+    "modifiedTime": 1781952459099,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "TIwnIHspVKEU1A6s",
+  "_key": "!journal!TIwnIHspVKEU1A6s"
+}

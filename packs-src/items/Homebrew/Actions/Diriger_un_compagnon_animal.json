@@ -1,0 +1,65 @@
+{
+  "folder": "P2VqJybmTwC9RcLb",
+  "img": "systems/pf2e/icons/actions/OneAction.webp",
+  "name": "Diriger un compagnon animal",
+  "system": {
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": "interaction",
+    "description": {
+      "value": "<p><strong>Pré-requis</strong> don Compagnon animal</p><p>Vous donnez un ordre à votre compagnon animal.</p><p>La plupart des animaux savent accomplir les actions basiques @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Bondir}, @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Chercher}, @UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Marcher rapidement}, @UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Frapper}, @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Se relever} et @UUID[Compendium.pf2e.actionspf2e.Item.HYNhdaPtF1QmQbR3]{Se mettre à terre}. Si un animal connaît une activité, telle que le Galop pour un cheval, vous pouvez Diriger un animal pour qu'il accomplisse cette activité mais vous devez dépenser autant d'actions Diriger un animal que le nombre d'actions correspondant à l'activité. Vous pouvez également consacrer plusieurs actions pour Diriger un animal afin que l'animal accomplisse ce même nombre d'actions lors de son prochain tour. Par exemple, vous pourriez consacrer trois actions pour Diriger un animal afin qu'il Marche rapidement trois fois ou qu'il Marche rapidement deux fois puis Frappe.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "license": "ORC",
+      "remaster": true,
+      "title": "Pathfinder Player Core",
+      "authors": ""
+    },
+    "rules": [],
+    "traits": {
+      "value": [
+        "auditory",
+        "concentrate"
+      ],
+      "otherTags": []
+    },
+    "slug": "command-an-animal",
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "deathNote": false
+  },
+  "type": "action",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1768694365167,
+    "modifiedTime": 1768694522704,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "babele": {
+      "translated": true,
+      "hasTranslation": true,
+      "originalName": "Command an Animal"
+    }
+  },
+  "_id": "urez0QY7dvMW3EK9",
+  "sort": 0,
+  "_key": "!items!urez0QY7dvMW3EK9"
+}

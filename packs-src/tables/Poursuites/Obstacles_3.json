@@ -1,0 +1,300 @@
+{
+  "name": "Obstacles 3",
+  "description": "<p>A random table created from the contents of the Forêt Folder.</p>",
+  "results": [
+    {
+      "name": "Pont écroulé",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.1WCAoTfE8oBHWbM5",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/pont-ecroule.webp",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "_id": "7NseeWTs4ZHXeKpZ",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781959982876,
+        "modifiedTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.7NseeWTs4ZHXeKpZ"
+    },
+    {
+      "name": "Cours d’eau",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.FnSI0ZvNBvGFIzla",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/cours-d-eau.webp",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "_id": "x3UXfT9AaaMSW1ko",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781959982876,
+        "modifiedTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.x3UXfT9AaaMSW1ko"
+    },
+    {
+      "name": "Friche de ronces",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.N3bS5BNZIBKbtVu9",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/friche-de-ronces.webp",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "_id": "s1wnRKTuiUWpLSNP",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781959982876,
+        "modifiedTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.s1wnRKTuiUWpLSNP"
+    },
+    {
+      "name": "Racines noueuses",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.QL8b50tNOIydYQRM",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/racines-noueuses.webp",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "_id": "S4prMszHsC3e2FbX",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781959982876,
+        "modifiedTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.S4prMszHsC3e2FbX"
+    },
+    {
+      "name": "Pont de singe",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.RWicpoQgTEGv6zYx",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/pont-de-singe.webp",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "_id": "8M3IyoD9pIOvl5wu",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781959982876,
+        "modifiedTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.8M3IyoD9pIOvl5wu"
+    },
+    {
+      "name": "Gang de bandits",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.XGxA0ziWLjkLNUGE",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/gang-de-bandits.webp",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "_id": "F1O6bEXIQ8VfLAfI",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781959982876,
+        "modifiedTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.F1O6bEXIQ8VfLAfI"
+    },
+    {
+      "name": "Animal sauvage",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.cojieUVBUlFh68Y4",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/animal-sauvage.webp",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "_id": "klFgeoP5acWdZywo",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781959982876,
+        "modifiedTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.klFgeoP5acWdZywo"
+    },
+    {
+      "name": "Animal sauvage endormi",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.dPz6XivnwGpDMtSK",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/animal-endormi.webp",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "_id": "GKn0Lum2DBU0XjBa",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781959982876,
+        "modifiedTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.GKn0Lum2DBU0XjBa"
+    },
+    {
+      "name": "Fumée épaisse",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.js5Opbu0PDCnXdJQ",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/fumee-epaisse.webp",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "_id": "5D2E6PNOCqY7npmI",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "modifiedTime": 1781959982876,
+        "createdTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.5D2E6PNOCqY7npmI"
+    },
+    {
+      "name": "Bifurcation",
+      "type": "document",
+      "documentUuid": "Compendium.lazybobcat-generic-content.pnj.Actor.mH0nB44M8WTiKxJn",
+      "img": "modules/lazybobcat-generic-content/artwork/cards/chase/bifurcation.webp",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "_id": "K1IBM96dmzJbG1Oc",
+      "description": "",
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781959982876,
+        "modifiedTime": 1781959982876,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!VB60YI8a23DVNWvI.K1IBM96dmzJbG1Oc"
+    }
+  ],
+  "formula": "1d10",
+  "_id": "VB60YI8a23DVNWvI",
+  "img": "icons/svg/trap.svg",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "bTyy6zqyBH4vbqAu",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781959982876,
+    "modifiedTime": 1781959982876,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!tables!VB60YI8a23DVNWvI"
+}

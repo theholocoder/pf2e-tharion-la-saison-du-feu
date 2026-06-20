@@ -1,0 +1,86 @@
+{
+  "name": "Synode Mechanis",
+  "flags": {
+    "campaign-codex": {
+      "type": "tag",
+      "data": {
+        "linkedActor": null,
+        "description": "",
+        "linkedLocations": [],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.DjPTUv1IuojPHvk3"
+        ],
+        "notes": "",
+        "tagMode": true,
+        "tags": [
+          "faction",
+          "synode-mechanis"
+        ]
+      }
+    },
+    "core": {
+      "sheetClass": "campaign-codex.TagSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Synode Mechanis</h1><p>Faction details...</p>",
+        "format": 1
+      },
+      "_id": "iA6bZJj3x6yLmZdf",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463885,
+        "modifiedTime": 1781952463885
+      },
+      "_key": "!journal.pages!xGlIKRu0MguRfoMk.iA6bZJj3x6yLmZdf"
+    }
+  ],
+  "_id": "xGlIKRu0MguRfoMk",
+  "folder": "dJUxAkCzyNimYCar",
+  "categories": [],
+  "sort": 81250,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463885,
+    "modifiedTime": 1781952463885,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!xGlIKRu0MguRfoMk"
+}

@@ -1,0 +1,215 @@
+{
+  "name": "Zoug'Sel",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Zoug’Sel est un Kroass-Goll à la peau luisante vert sombre, ponctuée de tatouages à la tourbe (petits points et lignes comme des traces de moustiques). Il porte un collier de roseaux tressés et de vieux anneaux de cuivre ternis, et un sac ventral en toile goudronnée qui sent le marais.</p><h2>Informations</h2><p></p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>Kroass-Goll</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.2aL2rdX5TPUpIsiO"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.1bau2s8mORbupevk"
+        ],
+        "notes": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><p>Il parle à la troisième personne, jure “Vase-vrai” quand il veut être cru, et rit en coassant dès qu’un Peau-Sèche fait mine de mentir.</p><p>Sur le Marché Secret, il tient un stand bas : une natte sur des caisses, des bocaux d’argile scellés à la cire, des bottes de roseaux séchés. Il est ici pour échanger sans guerre : du sel et du métal contre des choses qui se mangent, qui soignent, ou qui tiennent dans la brume.</p></div></div>",
+        "tagMode": false,
+        "inventory": [
+          {
+            "itemUuid": "Compendium.pf2e.equipment-srd.Item.eQjibJl41aQpQ47d",
+            "itemId": "eQjibJl41aQpQ47d",
+            "name": "Lingot de fer froid",
+            "img": "systems/pf2e/icons/equipment/materials/cold-iron-ingot.webp",
+            "type": "equipment",
+            "inventoryCategory": "equipment",
+            "ownership": {
+              "default": 2
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 100,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.1HP1chLpRifMnyo0",
+            "itemId": "1HP1chLpRifMnyo0",
+            "name": "Sel",
+            "img": "modules/kctg-2e/images/Sea%20Salt.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "4aaH8Ynb1RGRYofG": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 10,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.5,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.8lTNWKLmX1jekjUT",
+            "itemId": "8lTNWKLmX1jekjUT",
+            "name": "Poison de grenouille-lance",
+            "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-poisons/spear-frog-poison.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.2,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.K8MbLkJNlZCeMd7I",
+            "itemId": "K8MbLkJNlZCeMd7I",
+            "name": "Marmelade de Champignons",
+            "img": "modules/kctg-2e/images/Fruit%20Jam.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "4aaH8Ynb1RGRYofG": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 5,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.05,
+            "currency": "gp",
+            "weight": null
+          }
+        ],
+        "markup": 5,
+        "inventoryCash": 0,
+        "widgets": {
+          "actordropper": {
+            "0WHc5y7ysq9eZNbz": {
+              "actors": [
+                {
+                  "uuid": "Actor.tJLJoeIrqAzYiDpu",
+                  "quantity": 1
+                }
+              ]
+            }
+          }
+        },
+        "tags": [
+          "kroass-goll"
+        ],
+        "inventoryCacheVersion": 1
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/zoug-sel.webp",
+      "tab-overrides": [
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        }
+      ],
+      "sheet-widgets": [
+        {
+          "id": "0WHc5y7ysq9eZNbz",
+          "widgetName": "Actor Dropper",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Zoug'Sel</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "Cx2668NoHlTkpi4w",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463922,
+        "modifiedTime": 1781952463922
+      },
+      "_key": "!journal.pages!KjI7DMzIo96rK0w1.Cx2668NoHlTkpi4w"
+    }
+  ],
+  "_id": "KjI7DMzIo96rK0w1",
+  "folder": "e1m25fqlCRSFBL3t",
+  "categories": [],
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463922,
+    "modifiedTime": 1781952463922,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!KjI7DMzIo96rK0w1"
+}

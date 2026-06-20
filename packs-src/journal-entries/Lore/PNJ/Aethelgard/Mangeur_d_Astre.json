@@ -1,0 +1,84 @@
+{
+  "name": "Mangeur d'Astre",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "",
+        "linkedLocations": [],
+        "linkedShops": [],
+        "associates": [],
+        "notes": "",
+        "tagMode": false,
+        "tags": [
+          "aethelgard"
+        ]
+      },
+      "icon-override": "fa-solid fa-lock"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Mangeur d'Astre</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "r1JNxqtQQ9S1r9Ni",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463905,
+        "modifiedTime": 1781952463905
+      },
+      "_key": "!journal.pages!AOEi20rgCIF59yXx.r1JNxqtQQ9S1r9Ni"
+    }
+  ],
+  "_id": "AOEi20rgCIF59yXx",
+  "folder": "oOmGegoWH4ZHcYDp",
+  "categories": [],
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463905,
+    "modifiedTime": 1781952463905,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!AOEi20rgCIF59yXx"
+}

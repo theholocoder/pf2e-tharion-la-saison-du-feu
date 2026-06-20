@@ -1,0 +1,84 @@
+{
+  "folder": "LooHfTBuBP6OxnPP",
+  "name": "Movrax",
+  "type": "deity",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<h2>Le Dragon des Abysses</h2><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Nés du même souffle lors du premier lever de soleil, Aurelion et Movrax se partageaient jadis les cieux. Mais là où Aurelion offrit la flamme pour forger et éclairer, Movrax voulut la garder pour régner et brûler. Il est guidé par la convoitise et la vengeance, amassant des trésors et répondant au mal par le sang versé.</span></p><p><strong>Préoccupations</strong> <span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">domination, convoitise, dragons</span></p><p><strong>Edits.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Amasser tout ce qui brille, peu importe le sang versé</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Venger son peuple ou ses proches du mal qui leur a été fait</span></p></li></ul><p><strong>Anathèmes.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Laisser une offense impunie</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Épargner un ennemi par compassion</span></p></li></ul>"
+    },
+    "rules": [],
+    "slug": null,
+    "_migration": {
+      "version": 0.943,
+      "lastMigration": null
+    },
+    "traits": {
+      "otherTags": []
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "category": "deity",
+    "sanctification": {
+      "modal": "can",
+      "what": [
+        "unholy"
+      ]
+    },
+    "domains": {
+      "primary": [
+        "wyrmkin",
+        "void",
+        "destruction",
+        "darkness"
+      ],
+      "alternate": [
+        "trickery",
+        "plague"
+      ]
+    },
+    "font": [
+      "harm"
+    ],
+    "attribute": [
+      "str",
+      "cha"
+    ],
+    "skill": [
+      "intimidation"
+    ],
+    "weapons": [
+      "longsword"
+    ],
+    "spells": {
+      "1": "Compendium.pf2e.spells-srd.Item.r8g7oSumKOHDqJsd",
+      "4": "Compendium.pf2e.spells-srd.Item.Hb8GdAhP0zBCv3zU",
+      "6": "Compendium.pf2e.spells-srd.Item.0XP2XOxT9VSiXFDr"
+    }
+  },
+  "_id": "p4gIfS0MJnNLnPKl",
+  "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pantheon/movrax.webp",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "pf2e",
+    "systemVersion": "7.5.1",
+    "createdTime": 1761569713615,
+    "modifiedTime": 1761569863933,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!p4gIfS0MJnNLnPKl"
+}

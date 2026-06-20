@@ -1,0 +1,943 @@
+{
+  "name": "Aldren Var",
+  "type": "npc",
+  "img": "tokenizer/npc-images/aldren_var.avatar.webp?1775576784350",
+  "_id": "L8ae8sGqRYls0v0W",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 18,
+        "temp": 0,
+        "max": 75,
+        "details": ""
+      },
+      "ac": {
+        "value": 21,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 35,
+        "otherSpeeds": [],
+        "details": "",
+        "total": 25,
+        "breakdown": "Vitesse Terrestre 25 pieds"
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [
+          "common"
+        ],
+        "details": ""
+      },
+      "level": {
+        "value": 5
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": null,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "abilities": {
+      "str": {
+        "mod": 2
+      },
+      "dex": {
+        "mod": 5
+      },
+      "con": {
+        "mod": 4
+      },
+      "int": {
+        "mod": 2
+      },
+      "wis": {
+        "mod": 2
+      },
+      "cha": {
+        "mod": 2
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 12,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 9,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 15,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 12,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "acrobatics": {
+        "mod": 12,
+        "base": 12,
+        "special": []
+      },
+      "deception": {
+        "mod": 12,
+        "base": 12,
+        "special": []
+      },
+      "intimidation": {
+        "mod": 10,
+        "base": 10,
+        "special": []
+      },
+      "society": {
+        "mod": 10,
+        "base": 10,
+        "special": []
+      },
+      "stealth": {
+        "mod": 13,
+        "base": 13,
+        "special": []
+      },
+      "thievery": {
+        "mod": 13,
+        "base": 13,
+        "special": []
+      }
+    },
+    "traits": {
+      "value": [
+        "human",
+        "humanoid"
+      ],
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Aldren Var",
+    "displayName": 0,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/aldren_var.token.webp?1775576784350",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Charges d'éther liquide",
+      "type": "action",
+      "system": {
+        "description": {
+          "value": "<p>Aldren Var possède 3 charges d'éther liquide sur son armure, prêtes à être utilisées.</p>",
+          "gm": ""
+        },
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "actions": {
+          "value": null
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "3b9RD6dHYU9x62KU",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951545493,
+        "modifiedTime": 1781951545493,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!L8ae8sGqRYls0v0W.3b9RD6dHYU9x62KU"
+    },
+    {
+      "name": "Doubles d'ether",
+      "type": "action",
+      "system": {
+        "description": {
+          "value": "<p><span class=\"action-glyph\">a</span> à <span class=\"action-glyph\">3</span> et 1 <strong>charge d'éther liquide</strong>.</p><hr><p>Dépense de 1 à 3 actions afin de créer 1 à 3 <strong>Aldren Var d'éther</strong> dans un emplacement libre à 20 feet de Aldren Var. Un <strong>Aldren Var d'éther</strong> est une créature niveau 1 (roadmap Squirmisher) avec les mêmes armes que Aldren Var et le trait <em>convoqué</em>. Chaque double dure 1 tour, jusqu'à ce qu'il soit réduit à 0HP ou qu'il se retrouve à plus de 120 feet de Aldren Var, selon ce qui arrive en premier. A chaque tour, Aldren Var peut Maintenir cet effet afin d'étendre la durée des doubles d'un tour jusqu'à un maximum de 1 minute.</p>",
+          "gm": ""
+        },
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "actions": {
+          "value": 1
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "exOy3I6t7siC7KR8",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951545493,
+        "modifiedTime": 1781951545493,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!L8ae8sGqRYls0v0W.exOy3I6t7siC7KR8"
+    },
+    {
+      "folder": "dfRpdU8Efsenms12",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Maintenir",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Choisissez un de vos effets qui a une durée <em>maintenue...</em> ou qui indique un avantage spécial lorsque vous le Maintenez. La plupart de ces effets proviennent des sorts ou de l'activation d'objets magiques. Si l'effet possède une durée maintenue, sa durée se prolonge jusqu'à la fin de votre prochain tour (Maintenir plusieurs fois au cours du même round n'a pas pour effet d'étendre les effets lors des tours subséquents). Si une capacité peut être maintenue mais n'indique pas combien de temps, elle peut être maintenue pendant 10 minutes.</p>\n<p>Un effet pourrait indiquer un avantage supplémentaire qui se produit si vous le Maintenez et cela peut même arriver avec des effets qui n'ont pas une durée maintenue. Si l'effet dispose à la fois d'un effet spécial et d'une durée maintenue, votre action Maintenir étend la durée et vous permet de bénéficier de l'avantage spécifique.</p>\n<p>Si votre action Maintenir est interrompue, la capacité se termine.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "concentrate"
+          ],
+          "otherTags": []
+        },
+        "slug": "sustain",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951545493,
+        "modifiedTime": 1781951545493,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Sustain"
+        }
+      },
+      "_id": "Gd0YOfIhS30oemFa",
+      "_key": "!actors.items!L8ae8sGqRYls0v0W.Gd0YOfIhS30oemFa"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Attaque sournoise",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Les Frappes de la créature infligent 1d6 dégâts de précision supplémentaires aux créatures @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Prises au dépourvu}.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "OGL",
+          "remaster": false,
+          "title": "Pathfinder Bestiary",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "category": "precision",
+            "diceNumber": 1,
+            "dieSize": "d6",
+            "key": "DamageDice",
+            "predicate": [
+              "target:condition:off-guard"
+            ],
+            "selector": "strike-damage"
+          },
+          {
+            "key": "RollOption",
+            "label": "PF2E.SpecificRule.TOTMToggle.OffGuard",
+            "option": "target:condition:off-guard",
+            "toggleable": "totm"
+          }
+        ],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "sneak-attack",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951545493,
+        "modifiedTime": 1781951545493,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Sneak Attack"
+        }
+      },
+      "_id": "XjDrxNgbHZevA5ZH",
+      "_key": "!actors.items!L8ae8sGqRYls0v0W.XjDrxNgbHZevA5ZH"
+    },
+    {
+      "_id": "DixySnieLfhEOlnr",
+      "name": "Épée courte",
+      "type": "melee",
+      "system": {
+        "slug": "shortsword",
+        "bonus": {
+          "value": 13
+        },
+        "damageRolls": {
+          "nEQIJCcUQ9ut2wii": {
+            "damage": "2d6+6",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "traits": {
+          "value": [
+            "agile",
+            "finesse",
+            "versatile-s"
+          ],
+          "otherTags": [],
+          "config": {}
+        },
+        "rules": [],
+        "range": null,
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "subjectToMAP": true
+      },
+      "flags": {
+        "pf2e": {}
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951545493,
+        "modifiedTime": 1781951545493,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!L8ae8sGqRYls0v0W.DixySnieLfhEOlnr"
+    },
+    {
+      "_id": "ymTCmTCwCH5OgOk1",
+      "name": "Dague",
+      "type": "melee",
+      "system": {
+        "slug": "dagger",
+        "bonus": {
+          "value": 13
+        },
+        "damageRolls": {
+          "e9FFB26rXeaR753C": {
+            "damage": "2d4+4",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "traits": {
+          "value": [
+            "agile",
+            "finesse",
+            "versatile-s"
+          ],
+          "otherTags": [],
+          "config": {}
+        },
+        "rules": [],
+        "range": null,
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "subjectToMAP": true
+      },
+      "flags": {
+        "pf2e": {}
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951545493,
+        "modifiedTime": 1781951545493,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!L8ae8sGqRYls0v0W.ymTCmTCwCH5OgOk1"
+    },
+    {
+      "_id": "r0WVIv6wRIgboIoz",
+      "name": "Dague",
+      "type": "melee",
+      "system": {
+        "slug": "dagger",
+        "bonus": {
+          "value": 13
+        },
+        "damageRolls": {
+          "A8eCjLKnQqE1GNeo": {
+            "damage": "2d4+4",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "traits": {
+          "value": [
+            "agile",
+            "thrown-10",
+            "versatile-s"
+          ],
+          "otherTags": [],
+          "config": {}
+        },
+        "rules": [],
+        "range": null,
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "subjectToMAP": true
+      },
+      "flags": {
+        "pf2e": {}
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951545493,
+        "modifiedTime": 1781951545493,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!L8ae8sGqRYls0v0W.r0WVIv6wRIgboIoz"
+    },
+    {
+      "folder": "dfRpdU8Efsenms12",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Lever un bouclier",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p><strong>Conditions</strong> Vous maniez un bouclier.</p>\n<hr>\n<p>Vous positionnez votre bouclier pour vous protéger. Quand vous avez Levé un bouclier, vous ajoutez son bonus de circonstances indiqué à votre CA. Votre bouclier reste levé jusqu'au début de votre prochain tour.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "selfEffect": {
+          "name": "Effect: Raise a Shield",
+          "uuid": "Compendium.pf2e.equipment-effects.Item.2YgXoHvJfrDHucMr"
+        },
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "raise-a-shield",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951545493,
+        "modifiedTime": 1781951545493,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Raise a Shield"
+        }
+      },
+      "_id": "eYdVMJFCJ5s1uruZ",
+      "_key": "!actors.items!L8ae8sGqRYls0v0W.eYdVMJFCJ5s1uruZ"
+    },
+    {
+      "img": "icons/sundries/survival/rope-coiled-brown.webp",
+      "name": "Corde d'escalade inférieure",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Cette corde en soie mesure 15 mètres de long et est capable de supporter jusqu'à 1,5 tonnes. Si la corde est coupée, seule la partie la plus longue conserve sa magie.</p>\n<p><strong>Activation</strong> <span class=\"action-glyph\">1</span> (manipulation)</p>\n<p><strong>Fréquence</strong> Une fois par jour</p>\n<hr>\n<p><strong>Effet</strong> Vous tenez une extrémité de la corde et indiquez une destination. La corde s'anime pendant 1 minute, se déplaçant de 4,50 mètres par round jusqu'à ce qu'elle atteigne sa destination ou qu'elle n'ait plus de longueur. La corde peut se déplacer sur toute surface horizontale ou verticale non endommagée, mais elle ne peut pas s'étendre vers le haut sans une surface pour la soutenir. À tout moment, tant que la corde est animée, vous pouvez utiliser une action interagir pour faire bouger la corde, en lui donnant l'un des ordres suivants : s'arrêter sur place, s'attacher solidement à l'objet disponible le plus proche, se détacher d'un objet, se nouer ou se dénouer.</p>"
+        },
+        "rules": [],
+        "slug": "rope-of-climbing-lesser",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Advanced Player's Guide",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 3
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 15
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "unidentified",
+          "unidentified": {
+            "name": "Corde en tisse-soie durcie",
+            "img": "icons/sundries/survival/rope-coiled-brown.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand"
+        },
+        "subitems": []
+      },
+      "type": "equipment",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951545493,
+        "modifiedTime": 1781951545493,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": "8rHlzQzgzO2KzH3J",
+      "sort": 125000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Rope of Climbing (Lesser)"
+        }
+      },
+      "_id": "1mypxTg8Es0AmAUW",
+      "_key": "!actors.items!L8ae8sGqRYls0v0W.1mypxTg8Es0AmAUW"
+    }
+  ],
+  "effects": [],
+  "folder": "90qeN7NOA3LIGydM",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "sequencer": {
+      "effects": []
+    },
+    "pf2e-threat-tracker": {}
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951545493,
+    "modifiedTime": 1781951545493,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0,
+  "_key": "!actors!L8ae8sGqRYls0v0W"
+}

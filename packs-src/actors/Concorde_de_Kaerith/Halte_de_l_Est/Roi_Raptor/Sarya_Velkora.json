@@ -1,0 +1,850 @@
+{
+  "name": "Sarya Velkora",
+  "type": "npc",
+  "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/sarya-velkora.webp",
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      },
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "fa-nexus": {
+        "eyeLevelHeightFt": null
+      },
+      "tokenflip": {
+        "tokenfaces": [
+          {
+            "actorId": "QAcC8DQMrwkkTpWD",
+            "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/sarya-velkora.token.webp",
+            "id": "SzBv9dFzHtdB0vRbbXtb",
+            "scaleX": 1,
+            "scaleY": 1,
+            "width": 1,
+            "height": 1,
+            "model3d": "",
+            "subject": "",
+            "autoFlip": 0,
+            "transition": "flip",
+            "autoFlipMacro": null
+          },
+          {
+            "actorId": "QAcC8DQMrwkkTpWD",
+            "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/sarya-velkora-raptor.token.webp",
+            "id": "lYXv8EBdeR6pOb5toblh",
+            "scaleX": 1,
+            "scaleY": 1,
+            "width": 1,
+            "height": 1,
+            "model3d": "",
+            "subject": "",
+            "autoFlip": 0,
+            "transition": "morph",
+            "autoFlipMacro": null
+          }
+        ]
+      },
+      "wall-height": {
+        "tokenHeight": 0
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "name": "Sarya Velkora",
+    "displayName": 0,
+    "actorLink": false,
+    "depth": 1,
+    "texture": {
+      "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/sarya-velkora.token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 119,
+        "temp": 0,
+        "max": 119,
+        "details": ""
+      },
+      "ac": {
+        "value": 21,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 6
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.959,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 7
+      },
+      "dex": {
+        "mod": 2
+      },
+      "con": {
+        "mod": 5
+      },
+      "int": {
+        "mod": 2
+      },
+      "wis": {
+        "mod": 2
+      },
+      "cha": {
+        "mod": 2
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 11,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 17,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 11,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 11,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "athletics": {
+        "base": 15
+      },
+      "diplomacy": {
+        "base": 15
+      },
+      "society": {
+        "base": 13
+      }
+    },
+    "traits": {
+      "value": [
+        "beastkin",
+        "dinosaur",
+        "humanoid"
+      ],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "_id": "QAcC8DQMrwkkTpWD",
+  "items": [
+    {
+      "type": "melee",
+      "name": "Griffes",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.959,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "unarmed"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "LgZWYZPUZUqjcnag": {
+            "damage": "2d4+7",
+            "damageType": "slashing",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 15
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": null,
+        "subjectToMAP": true
+      },
+      "_id": "AsXGCmJq5Z6uOvPC",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952117831,
+        "modifiedTime": 1781952117831,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QAcC8DQMrwkkTpWD.AsXGCmJq5Z6uOvPC"
+    },
+    {
+      "type": "melee",
+      "name": "Morsure",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.959,
+          "previous": null
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "unarmed"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "Fak1p5I8bi6UVigX": {
+            "damage": "2d6+6",
+            "damageType": "piercing",
+            "category": null
+          },
+          "lYobyErDS90ps40J": {
+            "damage": "1d4",
+            "damageType": "bleed",
+            "category": "persistent"
+          }
+        },
+        "bonus": {
+          "value": 15
+        },
+        "attackEffects": {
+          "value": []
+        },
+        "range": null,
+        "subjectToMAP": true
+      },
+      "_id": "eFVcVEHXHQ8Jt25U",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952117831,
+        "modifiedTime": 1781952117831,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QAcC8DQMrwkkTpWD.eFVcVEHXHQ8Jt25U"
+    },
+    {
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952117831,
+        "modifiedTime": 1781952117831,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "img": "systems/pf2e/icons/actions/Reaction.webp",
+      "name": "Frappe réactive",
+      "sort": 200000,
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "reactive-strike",
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": null
+        }
+      },
+      "type": "action",
+      "effects": [],
+      "folder": null,
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Reactive Strike",
+          "originalPayload": {
+            "name": "Reactive Strike",
+            "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>",
+            "gm": ""
+          },
+          "lang": "fr"
+        }
+      },
+      "_id": "YIJT9ZPPLrTLiw1B",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QAcC8DQMrwkkTpWD.YIJT9ZPPLrTLiw1B"
+    },
+    {
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952117831,
+        "modifiedTime": 1781952117831,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Éventration",
+      "sort": 700000,
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Griffe</p>\n<hr>\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Rend]</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "rend",
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": null
+        }
+      },
+      "type": "action",
+      "effects": [],
+      "folder": null,
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Rend",
+          "originalPayload": {
+            "name": "Rend",
+            "description": "<p>Claw</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Rend]</p>",
+            "gm": ""
+          },
+          "lang": "fr"
+        }
+      },
+      "_id": "4iA6WSxr9322ma5i",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QAcC8DQMrwkkTpWD.4iA6WSxr9322ma5i"
+    },
+    {
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952117831,
+        "modifiedTime": 1781952117831,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Frénésie lunaire",
+      "sort": 500000,
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Quand la pleine lune se lève dans le ciel nocturne, le garou doit revêtir sa forme hybride, ne peut plus ensuite Changer de forme, grandit d'une catégorie de taille, augmente son allonge de 1,50 mètre et accroît les dégâts de ses mâchoires de 2.</p>\n<p>Quand la lune se couche ou que le soleil se lève, le garou reprend sa forme humanoïde et est @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigué} pendant [[/gmr 2d4 #heures]]{2d4 heures}.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.dRe8n1nBWMIXd8jh]{Effet : Frénésie lunaire}</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "werecreature-moon-frenzy",
+        "traits": {
+          "value": [
+            "polymorph",
+            "primal"
+          ],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": null
+        },
+        "deathNote": false
+      },
+      "type": "action",
+      "effects": [],
+      "folder": null,
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Moon Frenzy",
+          "originalPayload": {
+            "name": "(Werecreature) Moon Frenzy",
+            "description": "<p>When a full moon appears in the night sky, the werecreature must enter hybrid form, can't Change Shape thereafter, becomes one size larger, increases its reach by 5 feet, and increases the damage of its jaws by 2.</p>\n<p>When the moon sets or the sun rises, the werecreature returns to humanoid form and is @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigued} for [[/br 2d4 #hours]]{2d4 hours}.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.dRe8n1nBWMIXd8jh]{Effect: Moon Frenzy}</p>",
+            "gm": ""
+          },
+          "lang": "fr"
+        }
+      },
+      "_id": "94dE3mzP11WBv2A0",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QAcC8DQMrwkkTpWD.94dE3mzP11WBv2A0"
+    },
+    {
+      "folder": "7HMJ6QQwb1kqupMP",
+      "img": "systems/pf2e/icons/actions/TwoActions.webp",
+      "name": "Charme captivant",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Vous concentrez votre attention sur une créature dans les 9 mètres, ce qui sature ses sens. La créature doit réussir un jet de @Check[will|against:exemplar] contre votre DD de classe ou être @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinée} par vous jusqu'au début de votre prochain tour. Cet état disparaît si vous effectuez une action hostile contre la cible, mais pas si vous utilisez une action hostile contre ses alliés.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder War of Immortals",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "concentrate",
+            "emotion",
+            "mental",
+            "transcendence",
+            "visual"
+          ],
+          "otherTags": []
+        },
+        "slug": "captivating-charm",
+        "_migration": {
+          "version": 0.959,
+          "previous": null
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952117831,
+        "modifiedTime": 1781952117831,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Captivating Charm",
+          "originalPayload": {
+            "name": "Captivating Charm",
+            "description": "<p>You focus your attention on a creature within 30 feet, overwhelming its senses. The creature must succeed at a @Check[will|against:exemplar] save against your class DC or be @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinated} by you until the start of your next turn. The condition ends if you use a hostile action against the target, but not if you use a hostile action against its allies.</p>",
+            "gm": ""
+          },
+          "lang": "fr"
+        }
+      },
+      "_id": "uJoqSwn8iYzoAcub",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QAcC8DQMrwkkTpWD.uJoqSwn8iYzoAcub"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Charge bondissante",
+      "sort": 300000,
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Le vélociraptor Marche rapidement jusqu'à une distance de 3 mètres, en ignorant le terrain difficile en sautant par-dessus les obstacles. Il effectue alors une Frappe avec ses serres, en obtenant un bonus de circonstances de +1 à son jet d'attaque.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "predicate": [
+              "leaping-charge"
+            ],
+            "selector": "talon-attack",
+            "type": "circumstance",
+            "value": 1
+          },
+          {
+            "domain": "attack-roll",
+            "key": "RollOption",
+            "option": "leaping-charge",
+            "toggleable": true
+          }
+        ],
+        "slug": "leaping-charge",
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": null
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952117831,
+        "modifiedTime": 1781952117831,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Leaping Charge"
+        }
+      },
+      "_id": "RC5nfWfdQekMKOFE",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QAcC8DQMrwkkTpWD.RC5nfWfdQekMKOFE"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Attaque en meute",
+      "sort": 400000,
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Un vélociraptor inflige 1d4 dégâts supplémentaires à toute créature dans l'allonge d'au moins deux de ses alliés.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "diceNumber": 1,
+            "dieSize": "d4",
+            "key": "DamageDice",
+            "predicate": [
+              "pack-attack"
+            ],
+            "selector": "strike-damage"
+          },
+          {
+            "domain": "damage",
+            "key": "RollOption",
+            "option": "pack-attack",
+            "toggleable": true
+          }
+        ],
+        "slug": "pack-attack",
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": null
+        },
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952117831,
+        "modifiedTime": 1781952117831,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Pack Attack"
+        }
+      },
+      "_id": "pUHzl7rOgZfpvgm2",
+      "ownership": {
+        "default": 0
+      },
+      "_key": "!actors.items!QAcC8DQMrwkkTpWD.pUHzl7rOgZfpvgm2"
+    }
+  ],
+  "folder": "tHu4ehXaDxoamUaE",
+  "flags": {
+    "lazybobcat-generic-content": {
+      "journalUuid": "JournalEntry.evCtAtXAAA4e48pt"
+    },
+    "tokenflip": {
+      "unfuck": false
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952117831,
+    "modifiedTime": 1781952117831,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "sort": 0,
+  "_key": "!actors!QAcC8DQMrwkkTpWD"
+}

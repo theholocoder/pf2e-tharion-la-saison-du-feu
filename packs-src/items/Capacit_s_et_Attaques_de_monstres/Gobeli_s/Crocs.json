@@ -1,0 +1,81 @@
+{
+  "folder": "2EYQ0SljEA8f04Qd",
+  "name": "Crocs",
+  "type": "melee",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.955,
+      "previous": null
+    },
+    "description": {
+      "value": "",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "value": "max(@actor.system.abilities.dex.mod,@actor.system.abilities.str.mod)",
+        "selector": [
+          "crocs-damage"
+        ]
+      },
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "crocs-attack"
+        ],
+        "value": "3+@actor.level+max(@actor.system.abilities.dex.mod,@actor.system.abilities.str.mod)"
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "finesse"
+      ],
+      "config": {}
+    },
+    "action": "strike",
+    "area": null,
+    "damageRolls": {
+      "guQri3I3uf6AHcuL": {
+        "damage": "1d6",
+        "damageType": "piercing"
+      }
+    },
+    "bonus": {
+      "value": 0
+    },
+    "attackEffects": {
+      "value": []
+    },
+    "range": null
+  },
+  "_id": "lVU2SvDNuNxtoEwj",
+  "img": "icons/creatures/abilities/fang-tooth-poison-green.webp",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.1",
+    "createdTime": 1773574761663,
+    "modifiedTime": 1773576713318,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!lVU2SvDNuNxtoEwj"
+}

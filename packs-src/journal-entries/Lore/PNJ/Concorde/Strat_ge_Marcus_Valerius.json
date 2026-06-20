@@ -1,0 +1,107 @@
+{
+  "name": "Stratège Marcus Valerius",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><p>Vétéran cicatrisé, ancien instructeur à l'académie de guerre. Discipliné jusqu'à l'excès, parle toujours en termes tactiques.</p></div><div style=\"flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 1rem;\"><div style=\"background: #0000001a; padding: 1rem; border-radius: 5px; border: 1px solid #0000003b;\"><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Rôle</strong><br>Commandant suprême des forces de Port-Lointain</p><p></p></div></div><div style=\"background: #0000001a; padding: 1rem; border-radius: 5px; border: 1px solid #0000003b;\"><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Age</strong> <span>58</span></p><p></p></div></div></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [
+          "JournalEntry.yFJlaXDYOZLxEKw2"
+        ],
+        "associates": [
+          "JournalEntry.Ii7vjNJSkPUDPQJO"
+        ],
+        "notes": "",
+        "tagMode": false
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/archistratege-adjoint-marcus-valerius.webp",
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Stratège Marcus Valerius</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "kbRq3IeIqyZrTdxp",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463918,
+        "modifiedTime": 1781952463918
+      },
+      "_key": "!journal.pages!mCe7qHiEiaTLY8Qu.kbRq3IeIqyZrTdxp"
+    }
+  ],
+  "_id": "mCe7qHiEiaTLY8Qu",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 185938,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463918,
+    "modifiedTime": 1781952463918,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!mCe7qHiEiaTLY8Qu"
+}

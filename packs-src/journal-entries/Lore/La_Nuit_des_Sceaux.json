@@ -1,0 +1,210 @@
+{
+  "name": "La Nuit des Sceaux",
+  "flags": {
+    "campaign-codex": {
+      "type": "shop",
+      "data": {
+        "description": "",
+        "linkedNPCs": [],
+        "linkedLocation": null,
+        "inventory": [
+          {
+            "itemUuid": "Item.6oz07I7M0NAMb7hE",
+            "itemId": "6oz07I7M0NAMb7hE",
+            "name": "Cachet de la Ligue de Veyra",
+            "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-veyra.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 5,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.tNAMBeU1FClcN5qB",
+            "itemId": "tNAMBeU1FClcN5qB",
+            "name": "Cachet de l'Ordre de Myrr",
+            "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-myrr.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 2,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.lA97FXC44AlVCVsj",
+            "itemId": "lA97FXC44AlVCVsj",
+            "name": "Cachet du Royaume d'Halvorn",
+            "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-halvorn.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 3,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.HeWo49F8bBdhdIMI",
+            "itemId": "HeWo49F8bBdhdIMI",
+            "name": "Cachet de la République de Thaldris",
+            "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-thaldris.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 5,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0,
+            "currency": "gp",
+            "weight": null
+          }
+        ],
+        "linkedScene": null,
+        "markup": 1,
+        "notes": "",
+        "widgets": {
+          "trade-in counter": {},
+          "tradein": {
+            "LjCft088cL25uidH": {
+              "payoutMultiplier": 1,
+              "unlimitedFunds": true,
+              "allowedTypes": [],
+              "excludedTypes": [],
+              "nameFilter": "",
+              "maxBaseValue": null,
+              "flagFilters": [
+                {
+                  "id": "lEv5H3QcoNgBaUQO",
+                  "filterEnabled": true,
+                  "itemType": "",
+                  "path": "",
+                  "operator": "eq",
+                  "value": ""
+                }
+              ]
+            }
+          }
+        },
+        "inventoryCash": 20,
+        "inventoryCacheVersion": 1
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/lieux/nuit-des-sceaux.webp",
+      "tab-overrides": [
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ],
+      "sheet-widgets": [
+        {
+          "id": "96Psd6QKZ0Ok9StU",
+          "widgetName": "Transaction Viewer",
+          "counter": 1,
+          "active": true,
+          "tab": "widgets"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.ShopSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>La Nuit des Sceaux</h1><p>Entry overview...</p>",
+        "format": 1
+      },
+      "_id": "UkLEcwOhdFXgJ2y9",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463857,
+        "modifiedTime": 1781952463857
+      },
+      "_key": "!journal.pages!JpUUJtj1cYTwY7zx.UkLEcwOhdFXgJ2y9"
+    }
+  ],
+  "_id": "JpUUJtj1cYTwY7zx",
+  "folder": "nMAfIWHinl0u65sC",
+  "categories": [],
+  "sort": 550000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463857,
+    "modifiedTime": 1781952463857,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!JpUUJtj1cYTwY7zx"
+}

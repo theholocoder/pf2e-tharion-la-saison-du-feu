@@ -1,0 +1,21 @@
+{
+  "type": "Item",
+  "folder": "MJIKyWvNcbt9rAoH",
+  "name": "Héritage",
+  "color": null,
+  "sorting": "a",
+  "_id": "MMCCtMMkMdW0DJFu",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "lastModifiedBy": null
+  },
+  "_key": "!folders!MMCCtMMkMdW0DJFu"
+}

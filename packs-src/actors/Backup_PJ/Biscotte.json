@@ -1,0 +1,1526 @@
+{
+  "folder": "sMTwy2Cephlqmm1r",
+  "name": "Biscotte",
+  "type": "character",
+  "ownership": {
+    "default": 1,
+    "cmVdgkCvP47fJwWP": 3,
+    "n3fOUmEoVChhtSC7": 3
+  },
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": false
+      },
+      "monks-tokenbar": {
+        "include": [
+          "default",
+          "default"
+        ]
+      },
+      "wall-height": {
+        "tokenHeight": 0
+      },
+      "fa-nexus": {
+        "eyeLevelHeightFt": null
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "actorLink": true,
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "name": "Biscotte",
+    "displayName": 30,
+    "texture": {
+      "src": "worlds/la-saison-du-feu/tokens/biscotte.token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 0.9,
+      "scaleY": 0.9,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": "#2852cc"
+      },
+      "effects": 2,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 30,
+        "temp": 0
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 3
+      },
+      "biography": {
+        "appearance": "",
+        "backstory": "",
+        "birthPlace": "",
+        "attitude": "",
+        "beliefs": "",
+        "anathema": [],
+        "edicts": [],
+        "likes": "",
+        "dislikes": "",
+        "catchphrases": "",
+        "campaignNotes": "",
+        "allies": "",
+        "enemies": "",
+        "organizations": "",
+        "visibility": {
+          "appearance": true,
+          "backstory": false,
+          "personality": false,
+          "campaign": false
+        }
+      },
+      "keyability": {
+        "value": "str"
+      },
+      "xp": {
+        "value": 0,
+        "min": 0,
+        "max": 1000
+      },
+      "age": {
+        "value": ""
+      },
+      "height": {
+        "value": ""
+      },
+      "weight": {
+        "value": ""
+      },
+      "gender": {
+        "value": ""
+      },
+      "ethnicity": {
+        "value": ""
+      },
+      "nationality": {
+        "value": ""
+      },
+      "alliance": "party"
+    },
+    "resources": {
+      "heroPoints": {
+        "value": 1,
+        "max": 3
+      }
+    },
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": 0.955,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "abilities": null,
+    "skills": {},
+    "pfs": {
+      "playerNumber": null,
+      "characterNumber": null,
+      "levelBump": false,
+      "currentFaction": "EA",
+      "school": null,
+      "reputation": {
+        "EA": null,
+        "GA": null,
+        "HH": null,
+        "VS": null,
+        "RO": null,
+        "VW": null
+      }
+    },
+    "exploration": []
+  },
+  "_id": "5YzIiMtxAdWmeLGM",
+  "img": "worlds/la-saison-du-feu/tokens/biscotte.webp",
+  "items": [
+    {
+      "name": "Loup",
+      "type": "ancestry",
+      "img": "systems/pf2e/icons/default-icons/ancestry.svg",
+      "effects": [],
+      "folder": "Rn81F1uZdgYGoXoS",
+      "sort": 8200000,
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Wolf"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "animalCompanion": {
+              "id": "V6To5jJqnFSKVirt",
+              "onDelete": "detach"
+            },
+            "wolfSupportBenefit": {
+              "id": "Kqtsdaj3KQZV38S5",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Votre compagnon est un loup ou un autre canidé tel qu'un chien.</p>\n<p><strong>Taille</strong> Petite</p>\n<p><strong>Corps-à-corps</strong> <span class=\"action-glyph\">1</span> mâchoires (finesse), <strong>Dégâts</strong> 1d8 perforants</p>\n<p><strong>For</strong> +2, <strong>Dex</strong> +3, <strong>Con</strong> +2, <strong>Int</strong> -4, <strong>Sag</strong> +1, <strong>Cha</strong> +0</p>\n<p><strong>Points de vie</strong> 6</p>\n<p><strong>Compétence</strong> Survie</p>\n<p><strong>Sens</strong> vision nocturne, odorat 9 m (imprécis)</p>\n<p><strong>Vitesse</strong> 12 mètres</p>\n<p><strong>Avantage de soutien</strong> Votre loup déchire les tendons à chaque ouverture. Jusqu'au début de votre prochain tour, vos frappes qui blessent les créatures dans l'allonge de votre loup infligent à la cible une pénalité de statut de -1,50 mètre à ses Vitesses pendant 1 minute (-3 mètres en cas de coup critique).</p>\n<p><strong>Manœuvre avancée</strong> @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.xssFjTXqGlsaddvl]{Renversement}</p>"
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.KKOgokqHa7RjVDN6",
+            "flag": "animalCompanion"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 2,
+            "mode": "add",
+            "path": "system.abilities.str.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 3,
+            "mode": "add",
+            "path": "system.abilities.dex.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 2,
+            "mode": "add",
+            "path": "system.abilities.con.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": -4,
+            "mode": "add",
+            "path": "system.abilities.int.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 1,
+            "mode": "add",
+            "path": "system.abilities.wis.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 1,
+            "mode": "add",
+            "path": "system.skills.survival.rank"
+          },
+          {
+            "acuity": "imprecise",
+            "key": "Sense",
+            "range": 30,
+            "selector": "scent"
+          },
+          {
+            "category": "unarmed",
+            "damage": {
+              "base": {
+                "damageType": "piercing",
+                "dice": 1,
+                "die": "d8"
+              }
+            },
+            "group": "brawling",
+            "key": "Strike",
+            "label": "PF2E.Weapon.Base.jaws",
+            "range": null,
+            "traits": [
+              "unarmed",
+              "finesse"
+            ],
+            "img": "systems/pf2e/icons/unarmed-attacks/jaws.webp",
+            "replaceBasicUnarmed": true
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e-animal-companions.AC-Support.Item.5HnWXmOp8qNjfhdU",
+            "flag": "wolfSupportBenefit"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "override",
+            "path": "flags.pf2e.companionCompendia.advancedManeuver",
+            "value": "Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.xssFjTXqGlsaddvl"
+          }
+        ],
+        "slug": "wolf",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "animal"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "hp": 6,
+        "size": "med",
+        "hands": 2,
+        "reach": 5,
+        "speed": 40,
+        "boosts": {
+          "0": {
+            "value": []
+          },
+          "1": {
+            "value": []
+          },
+          "2": {
+            "value": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ]
+          }
+        },
+        "flaws": {
+          "0": {
+            "value": []
+          }
+        },
+        "languages": {
+          "value": [],
+          "custom": ""
+        },
+        "additionalLanguages": {
+          "count": 0,
+          "value": [],
+          "custom": ""
+        },
+        "items": {},
+        "vision": "low-light-vision",
+        "rarity": {
+          "value": "common"
+        }
+      },
+      "ownership": {
+        "default": 0,
+        "rDxs69lNqIFN75Bl": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "OopqdkmL5cuLYceJ",
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.OopqdkmL5cuLYceJ"
+    },
+    {
+      "name": "Compagnon animal",
+      "type": "class",
+      "img": "systems/pf2e/icons/default-icons/class.svg",
+      "effects": [],
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Animal Companion"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "OopqdkmL5cuLYceJ",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Les statistiques suivantes sont les statistiques de base pour un jeune compagnon animal, le premier compagnon animal que la plupart des personnages obtiennent. Vous ajustez ces statistiques en fonction du type d'animal que vous choisissez. Les compagnons animaux calculent leurs modificateurs et leur DD de la même manière que vous, avec une différence : les seuls bonus d'objet dont ils peuvent bénéficier sont ceux qui s'appliquent à la Vitesse et à la CA (leur bonus d'objet maximum à la CA est de +3). À mesure que vous gagnez des niveaux, vous pourrez peut-être rendre votre compagnon plus fort en le faisant progresser.</p>\n<p>Les statistiques de départ d'un compagnon animal sont les suivantes :</p>\n<ul>\n  <li><strong>Niveau</strong> Le niveau de votre compagnon animal est égal au vôtre.</li>\n  <li><strong>Maîtrises</strong> Votre compagnon animal est qualifié avec ses attaques à mains nues, la défense sans armure, ses bardes (un type d'armure pour animaux), tous les jets de sauvegarde, en Perception, en Acrobaties et en Athlétisme. Les compagnons animaux ne peuvent pas utiliser les capacités nécessitant une intelligence supérieure, comme @UUID[Compendium.pf2e.actionspf2e.Item.tHCqgwjtQtzNqVvd]{Contraindre} ou Déchiffrer l'écriture, même s'ils sont qualifiés dans la compétence appropriée, à moins qu'ils n'aient une spécialisation qui le permet.</li>\n  <li><strong>Modificateurs d'attributs</strong> Un compagnon animal commence avec les modificateurs d'attributs de base indiqués dans son bloc de statistiques.</li>\n  <li><strong>Points de vie</strong> Votre compagnon animal possède des Points de vie d'ascendance de son type, plus un nombre de Points de vie égal à 6 plus son modificateur de Constitution pour chaque niveau que vous avez.</li>\n</ul>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "override",
+            "path": "flags.pf2e.disableABP",
+            "value": true,
+            "priority": 10
+          },
+          {
+            "key": "ActorTraits",
+            "add": [
+              "minion"
+            ]
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.proficiencies.defenses.light-barding.rank",
+            "priority": 41,
+            "value": 1
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.proficiencies.defenses.heavy-barding.rank",
+            "priority": 41,
+            "value": 1
+          },
+          {
+            "key": "AdjustModifier",
+            "predicate": [
+              "bonus:type:item"
+            ],
+            "selectors": [
+              "attack",
+              "damage",
+              "skill-check",
+              "saving-throw"
+            ],
+            "suppress": true
+          },
+          {
+            "key": "AdjustModifier",
+            "predicate": [
+              "bonus:type:item"
+            ],
+            "selectors": [
+              "ac"
+            ],
+            "mode": "downgrade",
+            "value": 3
+          }
+        ],
+        "slug": "animal-companion",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "keyAbility": {
+          "value": [],
+          "selected": null
+        },
+        "items": {},
+        "hp": 6,
+        "trainedSkills": {
+          "value": [
+            "acrobatics",
+            "athletics"
+          ],
+          "additional": 0
+        },
+        "perception": 1,
+        "savingThrows": {
+          "fortitude": 1,
+          "reflex": 1,
+          "will": 1
+        },
+        "attacks": {
+          "simple": 0,
+          "martial": 0,
+          "advanced": 0,
+          "unarmed": 1,
+          "other": {
+            "name": "",
+            "rank": 0
+          }
+        },
+        "defenses": {
+          "unarmored": 1,
+          "light": 0,
+          "medium": 0,
+          "heavy": 0
+        },
+        "spellcasting": 0,
+        "ancestryFeatLevels": {
+          "value": []
+        },
+        "classFeatLevels": {
+          "value": []
+        },
+        "generalFeatLevels": {
+          "value": []
+        },
+        "skillFeatLevels": {
+          "value": []
+        },
+        "skillIncreaseLevels": {
+          "value": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 3600000,
+      "ownership": {
+        "default": 0,
+        "thw0Ox3kKEThnAFP": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_id": "V6To5jJqnFSKVirt",
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.V6To5jJqnFSKVirt"
+    },
+    {
+      "name": "Avantage de soutien du loup",
+      "type": "action",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "effects": [],
+      "folder": null,
+      "sort": 5100000,
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Wolf Support Benefit"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "OopqdkmL5cuLYceJ",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Votre loup déchire les tendons à chaque attaque. Jusqu'au début de votre prochain tour, vos Frappes qui blessent les créatures dans l'allonge de votre loup et qui sont menacées par celui-ci, infligent à la cible une pénalité de statut de -1,50 mètre à ses Vitesses pendant 1 minute (-3 mètres en cas de succès critique).</p>\n<p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.zDFmtmfZfAvIVF93]{Effet : Avantage de soutien du loup}</p>"
+        },
+        "rules": [],
+        "slug": "wolf-support-benefit",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "category": "offensive",
+        "actions": {
+          "value": 1
+        },
+        "deathNote": false
+      },
+      "ownership": {
+        "default": 0,
+        "WG8TaxGEQOxXBO1S": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "Kqtsdaj3KQZV38S5",
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.Kqtsdaj3KQZV38S5"
+    },
+    {
+      "folder": "cdFhacZYm9mqtN8q",
+      "name": "Collier de Strangulot",
+      "type": "equipment",
+      "effects": [],
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Ce collier pour compagnon animal fait de dents de requins permet à votre compagnon d'obtenir un bonus d'objet de +1 en Athlétisme.</p>"
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "value": 1,
+            "selector": [
+              "athletics"
+            ]
+          }
+        ],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "companion",
+            "invested",
+            "magical"
+          ],
+          "rarity": "uncommon"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 2
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 34
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": true,
+          "inSlot": true,
+          "handsHeld": 0
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Objet inhabituel",
+            "img": "icons/equipment/neck/choker-simple-teeth.webp",
+            "data": {
+              "description": {
+                "value": "collier dont la nature n'est pas claire."
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "worncollar"
+        },
+        "subitems": []
+      },
+      "img": "icons/equipment/neck/choker-simple-teeth.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "n3fOUmEoVChhtSC7": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "CD1Fd4x0NZer2HBq",
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.CD1Fd4x0NZer2HBq"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Trip",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p><strong>Requirements</strong> You have at least one hand free. Your target can't be more than one size larger than you.</p><hr><p>You try to knock a creature to the ground. Attempt an [[/act trip]]{Athletics} check against the target's Reflex DC.</p><hr><p><strong>Critical Success</strong> The target falls, lands @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}, and takes @Damage[1d6[bludgeoning]] damage.</p>\n<p><strong>Success</strong> The target falls and lands prone.</p>\n<p><strong>Critical Failure</strong> You lose your balance, fall, and land prone.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "attack"
+          ],
+          "otherTags": []
+        },
+        "slug": "trip",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "selfEffect": null,
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "n3fOUmEoVChhtSC7": 3
+      },
+      "flags": {
+        "pf2e-toolbelt": {
+          "actionable": {
+            "linked": "Macro.6nnWt53Id5rLszUd"
+          }
+        }
+      },
+      "_id": "otWaApbWU2FZJk1U",
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.otWaApbWU2FZJk1U"
+    },
+    {
+      "_id": "MTNyS1GYH3HQ9HyF",
+      "img": "icons/magic/symbols/question-stone-yellow.webp",
+      "name": "Spécialité du chasseur",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "classfeature",
+        "description": {
+          "value": "<p>Vous vous êtes entraîné à devenir un chasseur et un pisteur expérimenté, en obtenant un avantage supplémentaire lorsque vous Chassez une proie, en fonction de la spécialité à laquelle vous vous êtes entraîné. Choisissez une spécialité de chasseur.</p>\n<p>Choisissez une des spécialités du chasseur suivantes :</p>\n<ul>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.6v4Rj7wWfOH1882r]{Déluge}</li>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.u6cBjqz2fiRBadBt]{Précision}</li>\n<li>@UUID[Compendium.pf2e.classfeatures.Item.NBHyoTrI8q62uDsU]{Ruse}</li>\n</ul>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1,
+          "taken": 2
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "adjustName": false,
+            "choices": {
+              "filter": [
+                "item:tag:ranger-hunters-edge"
+              ]
+            },
+            "flag": "huntersEdge",
+            "key": "ChoiceSet",
+            "prompt": "PF2E.SpecificRule.Ranger.HuntersEdge.Prompt",
+            "selection": "Compendium.pf2e.classfeatures.Item.u6cBjqz2fiRBadBt"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "{item|flags.system.rulesSelections.huntersEdge}",
+            "flag": "precision"
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "ranger"
+          ],
+          "otherTags": []
+        },
+        "slug": "hunters-edge",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "classfeature"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Hunter's Edge"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "precision": {
+              "id": "uhQqIdBbnBTbD1Wi",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.MTNyS1GYH3HQ9HyF"
+    },
+    {
+      "img": "icons/skills/ranged/target-bullseye-archer-orange.webp",
+      "name": "Précision",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "classfeature",
+        "description": {
+          "value": "<p>Vous vous êtes entraîné à viser les points faibles de votre proie. La première fois que vous touchez votre proie lors d'un round, vous infligez aussi 1d8 dégâts de précision supplémentaires (les dégâts de précision augmentent les dégâts que vous avez déjà infligés et sont du même type que ceux de base mais restent inefficaces contre des créatures qui n'ont pas d'organes vitaux ou de points faibles). Au niveau 11, les dégâts de précision supplémentaires passent à 2d8 et à 3d8 au niveau 19.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "precision",
+            "label": "pf2e-ranged-combat.huntPrey.precision.attackNumber",
+            "toggleable": true,
+            "alwaysActive": true,
+            "suboptions": [
+              {
+                "label": "pf2e-ranged-combat.huntPrey.precision.first",
+                "value": "first-attack"
+              },
+              {
+                "label": "pf2e-ranged-combat.huntPrey.precision.second",
+                "value": "second-attack"
+              },
+              {
+                "label": "pf2e-ranged-combat.huntPrey.precision.third",
+                "value": "third-attack"
+              },
+              {
+                "label": "pf2e-ranged-combat.huntPrey.precision.subsequent",
+                "value": "subsequent-attack"
+              }
+            ],
+            "selection": "second-attack"
+          },
+          {
+            "key": "DamageDice",
+            "selector": "strike-damage",
+            "category": "precision",
+            "dieSize": "d8",
+            "diceNumber": "ternary(gte(@actor.level, 19), 3, ternary(gte(@actor.level, 11), 2, 1))",
+            "predicate": [
+              "hunted-prey",
+              "precision:first-attack"
+            ]
+          }
+        ],
+        "traits": {
+          "otherTags": [
+            "ranger-hunters-edge"
+          ],
+          "rarity": "common",
+          "value": [
+            "ranger"
+          ]
+        },
+        "slug": "precision",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": null
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Precision"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "MTNyS1GYH3HQ9HyF",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "uhQqIdBbnBTbD1Wi",
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.uhQqIdBbnBTbD1Wi"
+    },
+    {
+      "_id": "M2FN4lVHq4DpXzMQ",
+      "img": "icons/creatures/eyes/humanoid-single-red-brown.webp",
+      "name": "Chasser une proie",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "classfeature",
+        "description": {
+          "value": "<p>Quand vous concentrez votre attention sur un unique adversaire, plus rien ne peut vous empêcher de le traquer. Vous obtenez l'action @UUID[Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm]{Chasser une proie}.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1,
+          "taken": 2
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "allowDuplicate": false,
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.actionspf2e.Item.JYi4MnsdFu618hPm",
+            "flag": "huntPrey"
+          },
+          {
+            "count": true,
+            "key": "RollOption",
+            "option": "grants-hunt-prey",
+            "priority": 99
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "ranger"
+          ],
+          "otherTags": []
+        },
+        "slug": "hunt-prey",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "classfeature"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Hunt Prey"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "huntPrey": {
+              "id": "uuvHcjNqDXnJ8JvP",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.M2FN4lVHq4DpXzMQ"
+    },
+    {
+      "folder": "uHxlgOK7MByeLIda",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Chasser une proie",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Vous désignez une unique créature qui devient votre proie et vous concentrez vos attaques sur celle-ci. Vous devez voir ou entendre la proie ou vous devez être en train de la pister pendant l'exploration.</p>\n<p>Vous bénéficiez d'un bonus de circonstances de +2 aux tests de Perception quand vous @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Cherchez} votre proie et aux tests de Survie quand vous la @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Pistez}. Vous ignorez également la pénalité si la proie que vous chassez se trouve dans le deuxième facteur de portée de votre arme à distance.</p>\n<p>Vous ne pouvez désigner qu'une créature comme proie à la fois. Si vous utilisez Chasser une proie pour désigner une autre créature alors que vous avez déjà une créature désignée comme proie, la précédente est remplacée par la dernière qui devient votre nouvelle proie. Cette désignation dure jusqu'à vos prochains préparatifs quotidiens.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "RollOption",
+            "domain": "all",
+            "option": "hunted-prey",
+            "label": "PF2E.SpecificRule.HuntPrey.TargetHuntedPrey",
+            "toggleable": true,
+            "priority": 49
+          },
+          {
+            "key": "FlatModifier",
+            "label": "PF2E.SpecificRule.HuntPrey.SeekHuntedPrey",
+            "selector": "perception",
+            "type": "circumstance",
+            "value": 2,
+            "predicate": [
+              "action:seek",
+              "hunted-prey"
+            ]
+          },
+          {
+            "key": "FlatModifier",
+            "label": "PF2E.SpecificRule.HuntPrey.TrackHuntedPrey",
+            "selector": "survival",
+            "type": "circumstance",
+            "value": 2,
+            "predicate": [
+              "action:track",
+              "hunted-prey"
+            ]
+          },
+          {
+            "key": "RollOption",
+            "domain": "ranged-attack-roll",
+            "option": "ignore-range-penalty:2",
+            "predicate": [
+              {
+                "or": [
+                  "hunted-prey",
+                  "target:mark:hunted-prey"
+                ]
+              }
+            ]
+          }
+        ],
+        "selfEffect": {
+          "name": "Effect: Hunt Prey",
+          "uuid": "Compendium.pf2e.feat-effects.Item.MeXyXqWY9qN42bSQ"
+        },
+        "traits": {
+          "value": [
+            "concentrate",
+            "ranger"
+          ],
+          "otherTags": []
+        },
+        "slug": "hunt-prey",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Hunt Prey"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "M2FN4lVHq4DpXzMQ",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "uuvHcjNqDXnJ8JvP",
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.uuvHcjNqDXnJ8JvP"
+    },
+    {
+      "folder": "oXh7vYe3QCiSJflW",
+      "name": "Saisie",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "description": {
+          "value": "<p><span class=\"text-pre\"><strong class=\"font-normal\">Conditions</strong> La dernière action de la créature était une Frappe réussie qui indique @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.PACNEIttkTDO13fc]{Saisie} dans ses dégâts, ou elle a une créature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agrippé} en utilisant cette action.</span></p><div class=\"hanging-indent\"><p><span class=\"text-pre\"><strong class=\"font-normal\">Effet</strong> La créature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agrippe} automatiquement la cible jusqu'à la fin de son prochain tour. La créature est agrippée par la partie du corps avec laquelle le monstre a attaqué, et cette partie du corps ne peut pas être utilisée pour Frapper des créatures autres que la créature agrippée. Le monstre n'a pas besoin d'avoir une main libre pour effectuer une Saisie.</span></p></div>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cisarelle",
+            "manipulate"
+          ]
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "icons/creatures/abilities/stinger-poison-green.webp",
+      "sort": 500000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "QaJCQihtko5lxcXR",
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.QaJCQihtko5lxcXR"
+    },
+    {
+      "_id": "Oe9Jj4PN9NVcVBEM",
+      "img": "systems/pf2e/icons/equipment/armor/heavy-barding.webp",
+      "name": "Bardes lourdes en cuir de Fenn",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [],
+        "slug": "heavy-barding-large",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "barding",
+            "companion"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 3
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 3
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 25
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null,
+          "inSlot": true,
+          "handsHeld": 0
+        },
+        "containerId": null,
+        "size": "lg",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Armure inhabituel",
+            "img": "systems/pf2e/icons/equipment/armor/heavy-barding.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "category": "heavy-barding",
+        "group": null,
+        "acBonus": 3,
+        "strength": 5,
+        "dexCap": 3,
+        "checkPenalty": -3,
+        "speedPenalty": -10,
+        "grade": null,
+        "runes": {
+          "potency": 0,
+          "resilient": 0,
+          "property": []
+        },
+        "subitems": []
+      },
+      "type": "armor",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951030368,
+        "modifiedTime": 1781951030368,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "n3fOUmEoVChhtSC7": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Heavy Barding (Large)"
+        }
+      },
+      "_key": "!actors.items!5YzIiMtxAdWmeLGM.Oe9Jj4PN9NVcVBEM"
+    }
+  ],
+  "flags": {
+    "pf2e": {
+      "sheetTabs": {
+        "pfs": false,
+        "biography": false,
+        "crafting": false,
+        "spellcasting": false
+      },
+      "dailyCraftingComplete": false
+    },
+    "pf2e-creature-sounds": {
+      "soundset": "Dog"
+    },
+    "sequencer": {
+      "effects": []
+    },
+    "pf2e-threat-tracker": {},
+    "pf2e-dailies": {
+      "rested": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951030368,
+    "modifiedTime": 1781951051143,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 300000,
+  "_key": "!actors!5YzIiMtxAdWmeLGM"
+}

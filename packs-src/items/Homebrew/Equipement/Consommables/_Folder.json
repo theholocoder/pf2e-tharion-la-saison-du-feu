@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "oBeqXnUBL4TgLCul",
+  "name": "Consommables",
+  "color": null,
+  "sorting": "a",
+  "_id": "w7Rd82yKlZnLTRJU",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781953929799,
+    "modifiedTime": 1781953929799,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!w7Rd82yKlZnLTRJU"
+}

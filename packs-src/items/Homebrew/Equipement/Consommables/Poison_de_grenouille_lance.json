@@ -1,0 +1,112 @@
+{
+  "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-poisons/spear-frog-poison.webp",
+  "name": "Poison de grenouille-lance",
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>Soigneusement récolté sur la peau d'une grenouille-lance empoisonnée, cette toxine provoque une éruption cutanée brûlante et une faiblesse des membres. Chaque grenouille permet de récupérer suffisamment de toxine pour Fabriquer une dose de poison de grenouille-lance.</p>\n<hr />\n<p><strong>Activation</strong> <span class=\"action-glyph\">2</span> (manipulation)</p>\n<p><strong>Jet de sauvegarde</strong> @Check[fortitude|dc:15]</p>\n<p><strong>Durée maximale</strong> 6 rounds</p>\n<p><strong>Stade 1</strong> @Damage[1d4[poison]]{1d4 dégâts de poison} (1 round)</p>\n<p><strong>Stade 2</strong> @Damage[1d6[poison]]{1d6 dégâts de poison} et @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaibli 1} (1 round)</p>"
+    },
+    "rules": [],
+    "slug": "spear-frog-poison",
+    "_migration": {
+      "version": 0.955,
+      "lastMigration": null,
+      "previous": null
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "alchemical",
+        "consumable",
+        "injury",
+        "poison"
+      ],
+      "rarity": "common"
+    },
+    "publication": {
+      "title": "Pathfinder Treasure Vault (Remastered)",
+      "authors": "",
+      "license": "ORC",
+      "remaster": true
+    },
+    "level": {
+      "value": 1
+    },
+    "quantity": 1,
+    "baseItem": null,
+    "bulk": {
+      "value": 0.1
+    },
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "hardness": 0,
+    "price": {
+      "value": {
+        "sp": 2
+      },
+      "per": 1
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "containerId": null,
+    "size": "med",
+    "material": {
+      "type": null,
+      "grade": null
+    },
+    "identification": {
+      "status": "identified",
+      "unidentified": {
+        "name": "Liqueur du Boutou",
+        "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-poisons/spear-frog-poison.webp",
+        "data": {
+          "description": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "category": "poison",
+    "uses": {
+      "value": 1,
+      "max": 1,
+      "autoDestroy": true
+    },
+    "damage": null,
+    "usage": {
+      "value": "held-in-two-hands"
+    },
+    "spell": null
+  },
+  "type": "consumable",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1774362497654,
+    "modifiedTime": 1781953943926,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "effects": [],
+  "folder": "w7Rd82yKlZnLTRJU",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "babele": {
+      "translated": true,
+      "hasTranslation": true,
+      "originalName": "Spear Frog Poison"
+    }
+  },
+  "_id": "3mKaa2Pqqpp7MksZ",
+  "sort": 100000,
+  "_key": "!items!3mKaa2Pqqpp7MksZ"
+}

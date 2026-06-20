@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "ZN2JG4BAJLC46KA0",
+  "name": "Tharumar",
+  "color": null,
+  "sorting": "a",
+  "_id": "HDJQiTdwPMiWeAUx",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952031506,
+    "modifiedTime": 1781952031506,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!HDJQiTdwPMiWeAUx"
+}

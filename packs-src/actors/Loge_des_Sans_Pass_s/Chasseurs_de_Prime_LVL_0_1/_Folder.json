@@ -1,0 +1,22 @@
+{
+  "type": "Actor",
+  "folder": "5BJ5faxw6szCJEoi",
+  "name": "Chasseurs de Prime LVL 0-1",
+  "color": null,
+  "sorting": "a",
+  "_id": "NUIqb6ogFIrV2p3e",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "lastModifiedBy": "PvPjXusFjWDUZTa6",
+    "modifiedTime": 1770488829183
+  },
+  "_key": "!folders!NUIqb6ogFIrV2p3e"
+}

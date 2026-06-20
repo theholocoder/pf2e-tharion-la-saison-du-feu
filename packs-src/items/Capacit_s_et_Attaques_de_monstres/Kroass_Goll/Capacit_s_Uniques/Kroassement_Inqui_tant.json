@@ -1,0 +1,56 @@
+{
+  "folder": "5MaLhOL5fBUNbyh9",
+  "name": "Kroassement Inquiétant",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>Le Kroass Goll émet un croassement terrifiant. Tout non-Kroass Goll situé dans une @Template[emanation|distance:30]{émanation de 9 mètres} est @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Effrayé 1} à moins de réussir un jet de @Check[will|dc:18].</p><p>Ceux qui obtiennent un succès critique sont temporairement immunisés pendant une minute.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": null,
+    "deathNote": false
+  },
+  "_id": "B9LhpLGPFoBgxCMP",
+  "img": "systems/pf2e/icons/default-icons/action.svg",
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1769268553462,
+    "modifiedTime": 1769339385696,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!items!B9LhpLGPFoBgxCMP"
+}

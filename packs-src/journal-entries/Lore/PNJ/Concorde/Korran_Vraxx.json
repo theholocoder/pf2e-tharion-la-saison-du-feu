@@ -1,0 +1,86 @@
+{
+  "name": "Korran Vraxx",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><h1>Korran Vraxx</h1><h2>Apparence</h2><p>Un minotaure massif aux cornes épaisses, limées et polies pour éviter les accrocs. Son museau porte des cicatrices nettes, anciennes. Il reste immobile derrière ses protégés, épaules carrées, souffle lent. Son équipement est simple mais de qualité : cuir sombre renforcé, ceinture utilitaire, et une arme courte à portée de main. Il ne fixe pas les yeux : il surveille les mains.</p><h2>Roleplaying</h2><p>Parle peu. Quand il parle, c'est en constats simples. Craque parfois ses doigts avant de se placer.</p><h2>Background</h2><p>Mercenaire de longue date, Korran a travaillé pour des caravanes, des banques et des négociateurs. À Port-Lointain, la Main de Platine l'emploie comme dissuasion : présence, contrôle de l'espace, intervention rapide si un “entretien” dégénère.</p></div><div style=\"flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 1rem;\"><div style=\"background: #0000000d; padding: 1rem; border-radius: 5px; border: 1px solid #0000001a;\"><h3 style=\"margin-top: 0; border-bottom: 1px solid #0000001a; padding-bottom: 0.5rem;\">Bio</h3><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Ascendance</strong> <span>Minotaure</span></p></div><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Statut</strong> <span>Vivant</span></p></div></div><div style=\"background: #0000000d; padding: 1rem; border-radius: 5px; border: 1px solid #0000001a;\"><h3 style=\"margin-top: 0; border-bottom: 1px solid #0000001a; padding-bottom: 0.5rem;\">Social</h3><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Attitude</strong> <span style=\"color: #2E7D32;\">Friendly</span></p></div><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Faction</strong> <span style=\"color: #B71C1C;\">Ligue de Veyra</span></p></div><div style=\"display: flex; justify-content: space-between; margin-bottom: 0;\"><p><strong>Vocation</strong> <span>Garde du corps</span></p></div></div></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.TCWqCSk2ZgjlefTy",
+          "JournalEntry.ad2brn6sbeCqozVG"
+        ],
+        "notes": "<h2>Buts, motivations</h2><p>Être payé à l'heure, rester en vie, respecter les termes du contrat. Korran ne croit pas aux causes : il croit aux clauses.</p><p></p><p>Korran Vraxx est l'outil idéal de la Main de Platine : il impressionne sans parler, impose une distance sans frapper, et laisse toujours une porte à la désescalade.</p><p>Il n'est pas loyal à une faction, seulement à la continuité du contrat. Il se place toujours pour voir les mains, couper les angles, et empêcher qu'un entretien ne se transforme en “incident”.</p><p></p><details><summary><strong>Secret</strong></summary><p>Sous l'apparence du garde “bête de somme”, il a une mémoire exceptionnelle des visages et des gestes. Il tient un petit carnet de comptes (mental) et revend parfois des détails à qui paie — tant que cela ne viole pas la lettre du contrat.</p></details><p></p><p>Enlevé par les cisarelles sur le raid 2</p><p></p>",
+        "tagMode": false
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/korran-vraxx.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Korran Vraxx</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "gpzv56IiMPHdPtIm",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463919,
+        "modifiedTime": 1781952463919
+      },
+      "_key": "!journal.pages!rIV10kl4ZXoGCAS2.gpzv56IiMPHdPtIm"
+    }
+  ],
+  "_id": "rIV10kl4ZXoGCAS2",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 125000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463919,
+    "modifiedTime": 1781952463919,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!rIV10kl4ZXoGCAS2"
+}

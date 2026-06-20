@@ -1,0 +1,1362 @@
+{
+  "name": "Gobe'lié Mutant (fileur)",
+  "type": "npc",
+  "img": "tokenizer/npc-images/gobe_li_mutant_fileur_.avatar.webp?1779380571930",
+  "_id": "MTMz0mZ7T2lsfVC6",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 0,
+        "temp": 0,
+        "max": 52,
+        "details": ""
+      },
+      "ac": {
+        "value": 22,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [
+          {
+            "type": "climb",
+            "value": 30
+          }
+        ],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 5
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": null,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "abilities": {
+      "str": {
+        "mod": 5
+      },
+      "dex": {
+        "mod": 4
+      },
+      "con": {
+        "mod": 5
+      },
+      "int": {
+        "mod": 2
+      },
+      "wis": {
+        "mod": 2
+      },
+      "cha": {
+        "mod": 2
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 12,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 15,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 12,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 12,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "acrobatics": {
+        "base": 12,
+        "special": []
+      },
+      "athletics": {
+        "base": 13,
+        "special": []
+      },
+      "stealth": {
+        "base": 12,
+        "special": []
+      }
+    },
+    "traits": {
+      "value": [
+        "gobelié",
+        "humanoid",
+        "mutant"
+      ],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Gobe'lié Mutant",
+    "displayName": 0,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/gobe_li_mutant_fileur_.token.webp?1779380571930",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e-visioner": {
+        "coverOverride": "auto",
+        "encounterMasterTokenId": "",
+        "visionMasterTokenId": ""
+      },
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Venin",
+      "sort": 500000,
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p><strong>Jet de sauvegarde</strong> @Check[fortitude|dc:20]</p><p><strong>Durée maximale</strong> 6 rounds</p><p><strong>Stade 1</strong> @Damage[1d6[poison]]{1d6 dégâts de poison} (1 round)</p><p><strong>Stade 2</strong> @Damage[1d6[poison]]{1d6 dégâts de poison}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Maladroit 1}, et @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaibli 1} (1 round)</p><p><strong>Stade 3</strong> @Damage[2d6[poison]]{2d6 dégâts de poison}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Maladroit 1}, et @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaibli 1} (1 round)</p><p><strong>Stade 4</strong> @Damage[2d6[poison]]{2d6 dégâts de poison}, @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Maladroit 2}, et @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaibli 2} (1 round)</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "OGL",
+          "remaster": false,
+          "title": "",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "ogre-spider-venom",
+        "traits": {
+          "value": [
+            "poison"
+          ],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Ogre Spider Venom"
+        }
+      },
+      "_id": "tQtY5PCT3bMpvmaA",
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.tQtY5PCT3bMpvmaA"
+    },
+    {
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "name": "Crocs",
+      "sort": 100000,
+      "system": {
+        "attackEffects": {
+          "value": [
+            "ogre-spider-venom"
+          ]
+        },
+        "bonus": {
+          "value": 15
+        },
+        "damageRolls": {
+          "0": {
+            "damage": "2d8+8",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "license": "OGL",
+          "remaster": false,
+          "title": "",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "fangs",
+        "traits": {
+          "value": [],
+          "otherTags": [],
+          "config": {}
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "range": null,
+        "subjectToMAP": true
+      },
+      "type": "melee",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Fangs"
+        }
+      },
+      "_id": "mwEQKPlZZu0sIIHZ",
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.mwEQKPlZZu0sIIHZ"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Perception sur les toiles",
+      "sort": 300000,
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Possède la @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.j2wsK6IsW5yMW1jW]{Perception des vibrations} imprécise pour ce qui est de détecter les vibrations engendrées par des créatures en contact avec sa toile</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "OGL",
+          "remaster": false,
+          "title": "",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "web-sense",
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Web Sense"
+        }
+      },
+      "_id": "m6FyeJ3zoOS3AaFE",
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.m6FyeJ3zoOS3AaFE"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Piège de toile",
+      "sort": 600000,
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Une créature touchée par l'attaque est @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilisée} et collée à la surface la plus proche (DD 20 pour @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{S'Échapper}).</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "OGL",
+          "remaster": false,
+          "title": "",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "web-trap",
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Web Trap"
+        }
+      },
+      "_id": "sG2cTu1cLx0Wsi7e",
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.sG2cTu1cLx0Wsi7e"
+    },
+    {
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "name": "Crocs",
+      "sort": 100000,
+      "system": {
+        "attackEffects": {
+          "value": [
+            "web-trap"
+          ]
+        },
+        "bonus": {
+          "value": 15
+        },
+        "damageRolls": {
+          "0": {
+            "damage": "2d8+8",
+            "damageType": "piercing",
+            "category": null
+          }
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "license": "OGL",
+          "remaster": false,
+          "title": "",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "fangs",
+        "traits": {
+          "value": [],
+          "otherTags": [],
+          "config": {}
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "range": null,
+        "subjectToMAP": true
+      },
+      "type": "melee",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Fangs"
+        }
+      },
+      "_id": "EZq7UV9KfggXYaAl",
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.EZq7UV9KfggXYaAl"
+    },
+    {
+      "type": "action",
+      "name": "Envelopper dans la soie",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "description": {
+          "value": "<p>Une créature touchée par la Frappe de toile ou Convergence de Soie est @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Entravée} et reliée à l'araignée, ce qui l'empêche de s'en éloigner.</p><p>Ne peut Envelopper qu'une seule créature en même temps. Le DD pour @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{S'Échapper} ou pour @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Ouvrir de force} la toile s'élève à 20. Une Frappe permet de trancher l'enveloppe (CA 15, Solidité 5, 15 PV) mais ne libère pas la créature de l'immobilisation.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "EkeZVYWlECpKUpKJ",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.EkeZVYWlECpKUpKJ"
+    },
+    {
+      "type": "action",
+      "name": "Convergence de Soie",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "description": {
+          "value": "<p>Le Gobe'lié désigne un point à 60 ft et projette des fils dans une @Template[type:burst|distance:25] autour de ce point. Toutes les créatures dans la zone effectuent un jet de @Check[reflex|dc:22].</p><p><strong>Succès critique</strong> Aucun effet.</p><p><strong>Succès</strong> La créature est tirée de 5 ft vers le point central. Aucun dégât.</p><p><strong>Échec</strong> La créature est tirée de 10 ft vers le point central et subit @Damage[2d6[piercing]]{2d6 dégâts perforants}. Elle est jusqu'à la fin de son prochain tour.</p><p><strong>Échec critique</strong> La créature est tirée de 20 ft vers le point central et subit @Damage[2d6[piercing]]{2d6 dégâts perforants}. Elle est @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilisé} jusqu'à la fin de son prochain tour.</p><hr><p>Il ne peut plus utiliser cette capacité pendant [[/gmr 1d4 #Recharge de Convergence de Soie]]{1d4 rounds}.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "offensive",
+        "deathNote": false,
+        "frequency": null
+      },
+      "effects": [],
+      "_id": "a2VnDVaP6zNHSgxG",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.a2VnDVaP6zNHSgxG"
+    },
+    {
+      "type": "action",
+      "name": "Soie sacrificielle",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "description": {
+          "value": "<p><strong>Déclencheur</strong> Le Gobe'lié Fileur est ciblé par une attaque ; il a au moins une créature @UUID[Compendium.pf2e.conditionitems.eIcWbB5o3pP6OIMe]{Immobilisée} ou @UUID[Compendium.pf2e.conditionitems.VcDeM8A5oI6VqhbM]{Entravée}.</p><p></p><p>Le Gobe'lié projette une créature @UUID[Compendium.pf2e.conditionitems.eIcWbB5o3pP6OIMe]{Immobilisée} ou @UUID[Compendium.pf2e.conditionitems.VcDeM8A5oI6VqhbM]{Entravée} entre lui et l'attaque. L'attaque cible cette créature à la place. Si l'attaque touche, la créature <strong>n'est plus @UUID[Compendium.pf2e.conditionitems.eIcWbB5o3pP6OIMe]{Immobilisée} ni @UUID[Compendium.pf2e.conditionitems.VcDeM8A5oI6VqhbM]{Entravée}</strong> (la soie se déchire) mais ne subit aucun dégât supplémentaire. Si l'attaque rate, la créature conserve son état.</p><p></p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "xe6CZIqVMqAe7GVx",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.xe6CZIqVMqAe7GVx"
+    },
+    {
+      "type": "action",
+      "name": "Cocon de Mue",
+      "system": {
+        "actionType": {
+          "value": "free"
+        },
+        "description": {
+          "value": "<p><strong>Déclencheur</strong>. Le Gobe'lié tombe à 0 PV ou moins.</p><p>Le Gobe'lié s'enroule instantanément dans un épais cocon de soie. Il devient @UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg]{Pris au dépourvu} et ne peut plus agir.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "4tjjYJlDxxRjWJHu",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.4tjjYJlDxxRjWJHu"
+    },
+    {
+      "name": "Prey (Chiro Kono)",
+      "type": "effect",
+      "effects": [],
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>You have been designated as a hunted prey.</p>"
+        },
+        "rules": [
+          {
+            "key": "RollOption",
+            "option": "self:prey:{item|flags.pf2e-ranged-combat.hunter-signature}"
+          }
+        ],
+        "slug": "prey-4jjx19wx3ke-kt-wc3",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 1
+        },
+        "duration": {
+          "value": -1,
+          "unit": "unlimited",
+          "expiry": null,
+          "sustained": false
+        },
+        "start": {
+          "value": 90218504915,
+          "initiative": 19
+        },
+        "tokenIcon": {
+          "show": true
+        },
+        "badge": null,
+        "context": null,
+        "unidentified": false,
+        "fromSpell": false
+      },
+      "img": "modules/pf2e-ranged-combat/art/hunted-prey.webp",
+      "ownership": {
+        "default": 0,
+        "6cYJNd43VitcuYqD": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "core": {
+          "sourceId": "Compendium.pf2e-ranged-combat.effects.Item.mVYwtEeIaI6AW9jK"
+        },
+        "pf2e-ranged-combat": {
+          "sourceEffectId": "wDiscpm5Z7ciiWbN",
+          "hunter-signature": "267ab4f8-6e02-5381-9b17-1ca6b6fec20c"
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": "5tG5TrQ3S7xcPKsc",
+      "sort": 200000,
+      "_id": "6JKZ00NwbStEXOCH",
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.6JKZ00NwbStEXOCH"
+    },
+    {
+      "img": "systems/pf2e/icons/conditions/unconscious.webp",
+      "name": "Inconscient",
+      "system": {
+        "description": {
+          "value": "<p>Vous dormez ou avez été assommé. Vous ne pouvez pas agir. Vous subissez une pénalité de -4 à votre CA, à votre Perception et à vos jets de Réflexes et vous vous trouvez dans les états Aveugle et Pris au dépourvu. Quand vous souffrez de cet état, vous tombez À terre et lâchez les objets que vous tenez en main, sauf si l'effet précise le contraire ou que le MJ détermine que vous êtes dans une situation qui ne s'y prête pas.</p>\n<p>Si vous êtes Inconscient parce que vous êtes Mourant, vous ne pouvez pas vous réveiller tant que vous êtes réduit à 0 point de vie. Si vous regagnez 1 point de vie ou plus grâce à des soins, vous perdez les états mourant et inconscient et vous pouvez agir normalement lors de votre prochain tour.</p>\n<p>Si vous êtes Inconscient et avez 0 point de vie mais n'êtes pas mourant, vous regagnez naturellement 1 point de vie et vous éveillez au bout d'un certain temps. Le MJ détermine alors combien de temps vous êtes inconscient : un intervalle allant de 10 minutes à plusieurs heures. Si vous recevez des soins pendant cet intervalle de temps, vous perdez l'état Inconscient et pouvez agir normalement lors de votre prochain tour.</p>\n<p>Si vous êtes inconscient et avez plus de 1 point de vie (généralement parce qu'un effet vous a endormi ou rendu inconscient), vous pouvez vous réveiller pour l'une des raisons suivantes. Chacune vous fait perdre l'état inconscient.</p><ul><li>Vous subissez des dégâts qui ne vous réduisent pas à 0 point de vie. Si ces dégâts vous réduisent à 0 point de vie, vous restez Inconscient et obtenez également l'état Mourant.</li><li>Vous êtes soumis à un effet de guérison, autre que la guérison naturelle dont vous bénéficiez en vous reposant.</li><li>Quelqu'un vous secoue pour vous réveiller avec une action Interagir.</li><li>Un bruit fort se produit alentour. Vous ne vous réveillez cependant pas automatiquement. Au début de votre tour, vous faites automatiquement un test de Perception contre le DD du bruit (ou, s'il s'agit de plusieurs bruits, le DD le moins élevé). Sur un succès, vous vous réveillez. Si des créatures se trouvent autour de vous et tentent de rester discrètes, ce test de Perception est fait contre leur DD de Discrétion. Certains effets magiques vous font sombrer dans un sommeil si profond que vous ne pouvez pas faire ce test de Perception.</li><li>Si vous êtes simplement endormi, le MJ peut décider que vous vous réveillez parce que vous avez assez dormi ou parce que quelque chose a troublé votre sommeil.</li></ul><p></p>",
+          "gm": ""
+        },
+        "group": "death",
+        "overrides": [],
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "references": {
+          "children": [],
+          "overriddenBy": [],
+          "overrides": [],
+          "parent": null
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "selector": [
+              "ac",
+              "perception",
+              "reflex"
+            ],
+            "slug": "unconscious",
+            "type": "status",
+            "value": -4
+          },
+          {
+            "key": "GrantItem",
+            "onDeleteActions": {
+              "grantee": "restrict"
+            },
+            "uuid": "Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2",
+            "flag": "blinded"
+          },
+          {
+            "inMemoryOnly": true,
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg"
+          },
+          {
+            "allowDuplicate": false,
+            "key": "GrantItem",
+            "onDeleteActions": {
+              "grantee": "restrict",
+              "granter": "detach"
+            },
+            "uuid": "Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60",
+            "flag": "prone"
+          }
+        ],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "value": {
+          "isValued": false,
+          "value": null
+        },
+        "slug": "unconscious",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "fromSpell": false,
+        "persistent": null
+      },
+      "type": "condition",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e": {
+          "itemGrants": {
+            "blinded": {
+              "id": "CzYOPsAmizS2CcKL",
+              "onDelete": "restrict"
+            },
+            "prone": {
+              "id": "t4qcMvV8Yo0bumOI",
+              "onDelete": "restrict"
+            }
+          }
+        }
+      },
+      "_id": "IA1KFFPCyKGX3VGK",
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.IA1KFFPCyKGX3VGK"
+    },
+    {
+      "img": "systems/pf2e/icons/conditions/blinded.webp",
+      "name": "Aveuglé",
+      "system": {
+        "description": {
+          "value": "<p>Vous ne pouvez voir. Tous les terrains normaux vous sont des terrains difficiles. Vous ne pouvez rien détecter en utilisant votre vision. Vous obtenez automatiquement un échec critique sur les tests de Perception qui nécessitent que vous soyez capable de voir et, si votre vision est votre seul sens précis, vous subissez une pénalité de statut de -4 à vos tests de Perception. Vous êtes immunisé contre les effets visuels. Aveuglé est prépondérant sur @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ébloui}.</p>",
+          "gm": ""
+        },
+        "group": "senses",
+        "overrides": [
+          "dazzled"
+        ],
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "references": {
+          "children": [],
+          "overriddenBy": [],
+          "overrides": [],
+          "parent": null
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "selector": "perception",
+            "slug": "blinded",
+            "type": "status",
+            "value": -4
+          },
+          {
+            "key": "Immunity",
+            "type": "visual"
+          }
+        ],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "value": {
+          "isValued": false,
+          "value": null
+        },
+        "slug": "blinded",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "fromSpell": false,
+        "persistent": null
+      },
+      "type": "condition",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Blinded"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "IA1KFFPCyKGX3VGK",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "CzYOPsAmizS2CcKL",
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.CzYOPsAmizS2CcKL"
+    },
+    {
+      "img": "systems/pf2e/icons/conditions/prone.webp",
+      "name": "À terre",
+      "system": {
+        "description": {
+          "value": "<p>Vous êtes étendu au sol. Vous êtes @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Pris au dépourvu} et subissez une pénalité de circonstances de -2 à vos jets d'attaque. Les seules actions de mouvement que vous pouvez utiliser lorsque vous êtes à terre sont @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Ramper} et @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Vous relever}. Se relever met un terme à l'état À terre. Vous pouvez vous @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Mettre à l'abri} lorsque vous êtes à terre pour vous accroupir et bénéficier d'un abri contre les attaques à distance, même si vous ne vous abritez pas derrière un objet, vous faisant bénéficier d'un bonus de circonstances de +4 à votre CA contre les attaques à distance (mais restez Pris au dépourvu).</p>\n<p>Si vous devriez tomber à terre alors que vous @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escaladez} ou @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Volez}, vous chutez. Vous ne pouvez pas être À terre quand vous @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Nagez}.</p>",
+          "gm": ""
+        },
+        "group": null,
+        "overrides": [],
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "references": {
+          "children": [],
+          "overriddenBy": [],
+          "overrides": [],
+          "parent": null
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "selector": "attack-roll",
+            "slug": "prone",
+            "type": "circumstance",
+            "value": -2
+          },
+          {
+            "inMemoryOnly": true,
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg"
+          }
+        ],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "value": {
+          "isValued": false,
+          "value": null
+        },
+        "slug": "prone",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "fromSpell": false,
+        "persistent": null
+      },
+      "type": "condition",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951934397,
+        "modifiedTime": 1781951934397,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Prone"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "IA1KFFPCyKGX3VGK",
+            "onDelete": "detach"
+          }
+        }
+      },
+      "_id": "t4qcMvV8Yo0bumOI",
+      "_key": "!actors.items!MTMz0mZ7T2lsfVC6.t4qcMvV8Yo0bumOI"
+    }
+  ],
+  "effects": [],
+  "folder": "OirViFYB6gZ7YCRz",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "pf2e-rpg-numbers": {
+      "critical": {
+        "success": {
+          "default": {
+            "enabled": "default",
+            "type": "default",
+            "art": "",
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "rotation": 0,
+            "sfx": "",
+            "volume": 100,
+            "scale": 1
+          },
+          "checks": {
+            "enabled": "default",
+            "type": "default",
+            "art": "",
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "rotation": 0,
+            "sfx": "",
+            "volume": 100,
+            "scale": 1
+          },
+          "saves": {
+            "enabled": "default",
+            "type": "default",
+            "art": "",
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "rotation": 0,
+            "sfx": "",
+            "volume": 100,
+            "scale": 1
+          },
+          "strikes": {
+            "enabled": "default",
+            "type": "default",
+            "art": "",
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "rotation": 0,
+            "sfx": "",
+            "volume": 100,
+            "scale": 1
+          }
+        },
+        "failure": {
+          "default": {
+            "enabled": "default",
+            "type": "default",
+            "art": "",
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "rotation": 0,
+            "sfx": "",
+            "volume": 100,
+            "scale": 1
+          },
+          "checks": {
+            "enabled": "default",
+            "type": "default",
+            "art": "",
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "rotation": 0,
+            "sfx": "",
+            "volume": 100,
+            "scale": 1
+          },
+          "saves": {
+            "enabled": "default",
+            "type": "default",
+            "art": "",
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "rotation": 0,
+            "sfx": "",
+            "volume": 100,
+            "scale": 1
+          },
+          "strikes": {
+            "enabled": "default",
+            "type": "default",
+            "art": "",
+            "offset": {
+              "x": 0,
+              "y": 0
+            },
+            "rotation": 0,
+            "sfx": "",
+            "volume": 100,
+            "scale": 1
+          }
+        }
+      },
+      "token": {
+        "rotation": {
+          "offset": 90
+        },
+        "dodgeOnMiss": {
+          "type": "default"
+        }
+      }
+    },
+    "pf2e-creature-sounds": {
+      "soundset": "Goblin"
+    },
+    "pf2e-threat-tracker": {
+      "ignoreThreat": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951934397,
+    "modifiedTime": 1781951934397,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0,
+  "_key": "!actors!MTMz0mZ7T2lsfVC6"
+}

@@ -1,0 +1,112 @@
+{
+  "name": "Les tubes de métal",
+  "flags": {
+    "campaign-codex": {
+      "type": "quest",
+      "data": {
+        "description": "",
+        "notes": "<p>Cette quête suit une intrigue complexe concernant de la contrebande de matériel incluant des \"tube de métal\" (catalyseurs) trouvés lors de la première session dans un entrepôt.</p><p>Eliror a parlé aux PJ d'une personne habillée de vert et encapuchonée : @UUID[JournalEntry.d24yWSYOeeYePyZY]{Aldren Var}.</p><h2>Intrigue</h2><h3>Commanditaire (au sens strict : celui qui paie et donne les ordres)</h3><ul><li><p>Intendant @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.journal-entries.aCz4zhXfTDtxlJDd]{Intendant Sébastien Valerion} (@UUID[JournalEntry.yFJlaXDYOZLxEKw2]{Conseil de la Brèche}) : il pilote une filière parallèle (cf. sa “double loyauté” et ses accords hors Concorde). Il ne signe rien officiellement, mais il finance et couvre.</p></li><li><p>Bras opératif : guilde L’Œil de Verre (Veyra, “ressources rares”). C’est eux qui “possèdent” l’opération au quotidien.</p></li><li><p>Supérieur direct d’Aldren Var (handler Œil de Verre) : Maître-factor Lyris Auvéline (couverture : acheteuse de gemmes/composants, toujours “en visite d’inventaire”). C’est elle qui fixe les rendez-vous, les prix, et les consignes de sécurité. Aldren ne connaît qu’elle.</p></li></ul><h3>Pour qui Aldren Var travaille</h3><ul><li><p>Aldren Var travaille pour Lyris Auvéline (Œil de Verre), point.</p></li><li><p>Il est payé en prime de contrat + effacement de dettes (Main de Platine non impliquée ici) + droit de garder “1 objet sur 10” de faible valeur.</p></li><li><p>Son rôle : convoyeur/acheteur au [[Le Marché Secret]], et surtout “visage jetable” si la filière brûle.</p></li></ul><h3>Qui fabrique les tubes (et sur quel plan)</h3><ul><li><p>Fabricant : Les Forges de Valmorne (Kaerith, Veyra, métallurgie). Les tubes sortent comme “pièces industrielles” banales.</p></li><li><p>Plans : fournis par un ingénieur anonyme via la Loge (c’est @UUID[JournalEntry.nUJTCuJVi0IGhx3I]{Kaelen, l'Architecte de Fer}, ex-Synode, mais ce nom n’est pas sur les plans). Les plans décrivent des “tubes d’accord” capables de stabiliser/catalyser l’énergie des Cristaux d’Ether.</p></li><li><p>Acheminement : la guilde Les Mille Voiles transporte jusqu’aux docks ; puis une partie est détournée via double traçage (cf. @UUID[JournalEntry.uLRv6S5RHlYYdz2M]{Maren Kestrel}).</p></li></ul><h3>Qu’est-ce qu’ils reçoivent en échange (et comment)</h3><ul><li><p>Ce que l’Œil de Verre récupère au Marché Secret :</p><ul><li><p>Cristaux d’Éther bruts (bleus) en lots.</p></li><li><p>Parfois des pièces technomagiques “Aethelgard” (lentilles, plaques gravées, alliages) quand il y en a.</p></li></ul></li></ul><h3>Objectifs à long terme (des commanditaires)</h3><ul><li><p>Valerion : bâtir un portefeuille de ressources hors contrôle du Conseil (levier politique + assurance si la Concorde éclate). Il veut pouvoir dire : “Sans moi, pas d’Éther, pas de prototypes, pas de routes.”</p></li><li><p>Œil de Verre : obtenir un monopole de fait sur l’Éther/artefacts de Nyssor avant tout vote du Conseil des Cinq Clés, puis :</p><ul><li><p>vendre l’accès aux autres guildes à prix d’or,</p></li><li><p>imposer ses juristes et clauses (“le contrat fait loi”),</p></li><li><p>financer des expéditions privées qui ne doivent rien à la Concorde.</p></li></ul></li><li><p>Kaelen (client final, via intermédiaires) : accumuler assez d’Éther + composants pour ses chantiers (Acte 2 : propulsion/armure du vide, techno interdite). Il ne veut pas un marché stable : il veut une filière discrète et continue.</p></li></ul>",
+        "quests": [
+          {
+            "id": "TCUkMDuL1N6E0f88",
+            "title": "Les tubes de métal",
+            "description": "",
+            "inactive": false,
+            "completed": false,
+            "failed": false,
+            "visible": false,
+            "pinned": false,
+            "hideRewards": false,
+            "notifyPlayers": false,
+            "messageOnCompleted": false,
+            "urgency": "medium",
+            "boardColumn": "active",
+            "questGiverUuid": "JournalEntry.ad2brn6sbeCqozVG",
+            "relatedUuids": [
+              "JournalEntry.DjPTUv1IuojPHvk3",
+              "JournalEntry.d24yWSYOeeYePyZY",
+              "JournalEntry.bhWy3Ii5n8EQHf6y",
+              "JournalEntry.2aL2rdX5TPUpIsiO",
+              "JournalEntry.NJGXB4Xv2ceKZNK0"
+            ],
+            "dependencies": [],
+            "unlocks": [],
+            "checkIns": [],
+            "linkedMacros": [],
+            "rewardXP": 0,
+            "rewardCurrency": 0,
+            "rewardReputation": 0,
+            "rewardClaimed": false,
+            "updatedAt": 1775643379913,
+            "objectives": [],
+            "inventory": []
+          }
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/ui_icon_map.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.QuestSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Les tubes de métal</h1><p>Quest details...</p>",
+        "format": 1
+      },
+      "_id": "hV1HTSgasxcVTWDh",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952474186,
+        "modifiedTime": 1781952474186
+      },
+      "_key": "!journal.pages!0Wg1amYyVGFqZ3FM.hV1HTSgasxcVTWDh"
+    }
+  ],
+  "_id": "0Wg1amYyVGFqZ3FM",
+  "folder": "9XJDfS3tJ5QyqQpe",
+  "categories": [],
+  "sort": 149219,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952474186,
+    "modifiedTime": 1781952474186,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!0Wg1amYyVGFqZ3FM"
+}

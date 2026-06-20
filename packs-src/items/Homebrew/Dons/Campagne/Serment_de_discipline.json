@@ -1,0 +1,73 @@
+{
+  "folder": "ZjholY5m0dq3NMZk",
+  "name": "Serment de discipline",
+  "type": "feat",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p><strong>Prérequis</strong> faction <em>République de Thaldris</em></p><p>Tu as reçu une formation militaire standardisée.</p><p>Les figures d’autorité te traiteront avec plus de sérieux. Une fois par session et si aucune action hostile n'a été entreprise, tu peux tenter un <em>test de Diplomatie</em> dont la difficulté sera réduite, afin d'apaiser une situation chaotique par ton calme et ton autorité.</p><p>Vous devenez également qualifié en <strong>Connaissance de la Guerre</strong>.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "general",
+        "thaldris"
+      ],
+      "rarity": "common"
+    },
+    "level": {
+      "value": 1
+    },
+    "category": "bonus",
+    "onlyLevel1": true,
+    "maxTakable": 1,
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "location": null
+  },
+  "_id": "MIcHxQQZ0c3pVaau",
+  "img": "systems/pf2e/icons/equipment/shields/specific-shields/amaranthine-pavise.webp",
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.11.3",
+    "createdTime": 1767543236924,
+    "modifiedTime": 1775123554455,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!MIcHxQQZ0c3pVaau"
+}

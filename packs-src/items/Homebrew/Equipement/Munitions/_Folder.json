@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "oBeqXnUBL4TgLCul",
+  "name": "Munitions",
+  "color": null,
+  "sorting": "a",
+  "_id": "CnP99jEilDq5n3rp",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781953534711,
+    "modifiedTime": 1781953534711,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!CnP99jEilDq5n3rp"
+}

@@ -1,0 +1,1177 @@
+{
+  "name": "Aide MJ: Journal Enricher",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Welcome",
+      "type": "text",
+      "_id": "8a6BFEraX5UkQjDu",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>What is More Journal Enrichers?</h1><p>More Journal Enrichers extends the Foundry internal Journal Enricher functionality with some useful automations.</p><h2>What is a Journal Enricher?</h2><p>FoundryVTT offeres the possibility to create automatic changes to Journal entries. Foundry itself only uses this functionality to create links to resources in your world.</p><p>You might have used that when dragging Items/Actors/Scenes/... into a journal page. Foundry adds the @<span style=\"font-family:sans-serif\">​</span>UUID[Scene.uEthTdrT7ADjIcvx] Journal Enricher, which renders as a clickable and draggable box.</p><p>More Journal Enrichers adds a bunch of further automations, which you can use while planning a session or writing your adventure.</p><h2>What can i find in this journal?</h2><p>In this journal you can find a complete list of all Journal Enrichers that got added by the module. In the corresponding wiki page you can also find explanations on how to use the Journal Enricher and what its possible limits are.</p><p>@OrderedToC[Compendium.lyynix-more-journal-enrichers.lmje-introduction.JournalEntry.wvfPeq7yDZ57u7bO](medium)</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.8a6BFEraX5UkQjDu"
+    },
+    {
+      "sort": 200000,
+      "name": "Journals",
+      "type": "text",
+      "_id": "MaqAkyKdk13mNS6V",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.MaqAkyKdk13mNS6V"
+    },
+    {
+      "sort": 375000,
+      "name": "@​ToC - Table of contents",
+      "type": "text",
+      "_id": "D8cZRejU9kw6WDgP",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@</code><span style=\"font-family:sans-serif\">​</span><code>ToC</code></p><p><code>@</code><span style=\"font-family:sans-serif\">​</span><code>ToC[journalID]</code></p><p><code>@</code><span style=\"font-family:sans-serif\">​</span><code>ToC(size)</code></p><p><code>@</code><span style=\"font-family:sans-serif\">​</span><code>ToC[journalID](size)</code></p><h2>Usage</h2><p>Using the <code>@</code><span style=\"font-family:sans-serif\"><code>​</code></span><code>ToC</code> adds the journal pages as a table of contents with linked headers. The Level of the journal page is translated into size and indentation of the table of contents links.</p><p><code>@</code><span style=\"font-family:sans-serif\"><code>​</code></span><code>Toc[journalID]</code> essentially does the same, but references another journals pages.</p><p>Adding a size in <code>()</code> changes the font size of the entries procedurally in five steps:</p><p><code>big, bigger, medium, smaller, small</code></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.D8cZRejU9kw6WDgP"
+    },
+    {
+      "sort": 400000,
+      "name": "@​OrderedToC - Numbered table of contents",
+      "type": "text",
+      "_id": "XdadHv7Gi87vJ6TB",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​OrderedToC</code></p><p><code>@​OrderedToC[journalID]</code></p><p><code>@​OrderedToC(size)</code></p><p><code>@​OrderedToC[journalID](size)</code></p><h2>Usage</h2><p>Using the <code>@​OrderedToC</code> adds the journal pages as a table of contents with linked headers. The Level of the journal page is translated into size and indentation of the table of contents links.</p><p><code>@​OrderedToc[journalID]</code> essentially does the same, but references another journals pages.</p><p>Adding a size in <code>()</code> changes the font size of the entries procedurally in five steps:</p><p><code>big, bigger, medium, smaller, small</code></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.XdadHv7Gi87vJ6TB"
+    },
+    {
+      "sort": 500000,
+      "name": "Scenes",
+      "type": "text",
+      "_id": "DTQ8SM2jX0FGRZV5",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.DTQ8SM2jX0FGRZV5"
+    },
+    {
+      "sort": 600000,
+      "name": "@​SceneMenu - List of multiple scenes",
+      "type": "text",
+      "_id": "rXdKdnPjzsqkShBs",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​SceneMenu[sceneID1; sceneID2; ...]</code></p><p><code>@​SceneMenu[sceneID1; sceneID2; ...]{label}</code></p><h2>Usage</h2><p>You can use the SceneMenu enricher to insert a list of scenes into your journal. There will be buttons on the right of the list for each scene, where you can view, activate, edit the scene and toggle whether the scene is visible in the navigation bar.</p><p>There can be as many scenes as you wish, however for now the enricher does not recognize multiline as a valid input. Automatic line breaks work normally.</p><p>As an example, this text would be converted into a menu with 3 entries:</p><pre><code>@​SceneMenu[Name of a scene; kreNpzlbgvHR5MDJ; Scene.YSaTsSZr58Nd75UE]</code></pre><p>This text would not be converted:</p><pre><code>@​SceneMenu[\n    Name of a scene; \n    kreNpzlbgvHR5MDJ; \n    Scene.YSaTsSZr58Nd75UE;\n]</code></pre>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.rXdKdnPjzsqkShBs"
+    },
+    {
+      "sort": 700000,
+      "name": "@​SceneFull - Single scene with image",
+      "type": "text",
+      "_id": "ziiCqpVPyJe5W2d1",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​SceneFull[sceneID]</code></p><p><code>@​SceneFull[sceneID]{alias}</code></p><h2>Usage</h2><p>You can use the <code>@S​ceneFull</code> enricher to insert a reference to a scene. This reference will have all the functionality as the <code>@SceneInline</code> enricher and additionally shows a preview of the scenes background.</p><p>If you add <code>{alias}</code> with an alternative name for your scene, that name will overwrite the title of the enricher.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.ziiCqpVPyJe5W2d1"
+    },
+    {
+      "sort": 800000,
+      "name": "@​SceneInline - Single scene to be used in text",
+      "type": "text",
+      "_id": "FsTjWjykMUGV2ars",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​SceneInline[sceneID]</code></p><p><code>@​SceneInline[sceneID]{alias}</code></p><h2>Usage</h2><p>You can use the <code>@​SceneInline</code> enricher to insert an inline reference into your journal.</p><p>If you add <code>{alias}</code> with an alternative name for your scene, that name will overwrite the text inside the insertion.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.FsTjWjykMUGV2ars"
+    },
+    {
+      "sort": 900000,
+      "name": "RollTable",
+      "type": "text",
+      "_id": "TiRXK1dZTXL9V1vl",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.TiRXK1dZTXL9V1vl"
+    },
+    {
+      "sort": 1000000,
+      "name": "@​RollTableMenu - List of multiple rolltables",
+      "type": "text",
+      "_id": "naQ9rmqYFq6FupP8",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​RollTableMenu[rolltableID1; rolltableID2; ...]</code></p><p><code>@​RollTableMenu[rolltableID1; rolltableID2; ...]{label}</code></p><h2>Usage</h2><p>You can use the <code>@​RollTableMenu</code> enricher to insert a list of rolltables into your journal. There will be buttons on the right of the list for each rolltable, where you can draw a result from the rolltable and open the configuration.</p><p>There can be as many rolltables as you wish, however for now the enricher does not recognize multiline as a valid input. Automatic line breaks work normally.</p><p>As an example, this text would be converted into a menu with 3 entries:</p><pre><code>@​RollTableMenu[Name of a rolltable; kreNpzlbgvHR5MDJ; RollTable.YSaTsSZr58Nd75UE]</code></pre><p>This text would not be converted:</p><pre><code>@​RollTableMenu[\n    Name of a rolltable; \n    kreNpzlbgvHR5MDJ; \n    RollTable.YSaTsSZr58Nd75UE;\n]</code></pre>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.naQ9rmqYFq6FupP8"
+    },
+    {
+      "sort": 1200000,
+      "name": "@​RollTableInline - Single rolltable to be used in text",
+      "type": "text",
+      "_id": "aNcV5U5mQzfg9Q5b",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​RollTableInline[rolltableID]</code></p><p><code>@​RollTableInline[rolltableID]{alias}</code></p><h2>Usage</h2><p>You can use the <code>@​RollTableInline</code> enricher to insert an inline reference into your journal.</p><p>If you add <code>{alias}</code> with an alternative name for your scene, that name will overwrite the text inside the insertion.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.aNcV5U5mQzfg9Q5b"
+    },
+    {
+      "sort": 1100000,
+      "name": "@​RollTableFull - Detailed view of a rolltable",
+      "type": "text",
+      "_id": "JqvRwBtJyEAVVzan",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​RollTableFull[rolltableID]</code></p><p><code>@​RollTableFull[rolltableID]{alias}</code></p><h2>Usage</h2><p>You can use the <code>@​RollTableFull</code> enricher to insert a reference to a rolltable. This reference will have all the functionality as the <code>@​RollTableInline</code> enricher and additionally lists all the possible results, their range and the formula of the rolltable.</p><p>If you add <code>{alias}</code> with an alternative name for your scene, that name will overwrite the title of the enricher.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.JqvRwBtJyEAVVzan"
+    },
+    {
+      "sort": 1300000,
+      "name": "Compendium Packs",
+      "type": "text",
+      "_id": "jZtmi31DcAHBvXmM",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>How to identify a compendium pack</h2><p>A compendium pack can be referenced by the Name it has. If you take a look at the \"Compendium Packs\" tab on the right sidebar in your Foundry world, every compendium pack has its name written in the center of the element.</p><p>If there are multiple packs that have the same name (this can happen since the name isn't unique) you need to add the module/system ID of the compendium pack.</p><p>This ID can be found in the same tab of the right sidebar. Each pack has its module/system ID written in the lower left of the element.</p><img src=\"modules/lyynix-more-journal-enrichers/assets/LMJE-CompendiumPacksExplanation.jpg\"><p>As an example, if you want to reference the Monster pack from the dnd5e system, you would have to write <code>@​CompendiumInline[Monsters (SRD)]</code> to reference it. If there are multiple packs called \"Monsters (SRD)\" in your world, the enricher would need the addition of the system id: <code>@​CompendiumInline[Monsters (SRD)](dnd5e)</code></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.jZtmi31DcAHBvXmM"
+    },
+    {
+      "sort": 1400000,
+      "name": "@​CompendiumFull - Detailed view of a compendium pack",
+      "type": "text",
+      "_id": "aWFAleeuQ4gEpvcW",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​CompendiumFull[compendiumID]</code></p><p><code>@​CompendiumFull[compendiumID]{alias}</code></p><p><code>@​CompendiumFull[compendiumID](moduleID)</code></p><p><code>@​CompendiumFull[compendiumID](moduleID){alias}</code></p><h2>Usage</h2><p>You can use the <code>@​CompendiumFull</code> enricher to insert a reference to a compendium pack. This reference will have all the functionality as the <code>@​CompendiumInline</code> enricher and additionally lists all the items inside of the compendium. These items will also be linked for easy access.</p><p>For the <code>(moduleID)</code>, please read @UUID[.jZtmi31DcAHBvXmM]{\"How to identify a compendium pack\"}</p><p>If you add <code>{alias}</code> with an alternative name for your scene, that name will overwrite the title of the enricher.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.aWFAleeuQ4gEpvcW"
+    },
+    {
+      "sort": 1500000,
+      "name": "@​CompendiumInline - Single compendium pack to be used in text",
+      "type": "text",
+      "_id": "YDgbPTv36AVc3dei",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​CompendiumInline[compendiumID]</code></p><p><code>@​CompendiumInline[compendiumID]{alias}</code></p><p><code>@​CompendiumInline[compendiumID](moduleID)</code></p><p><code>@​CompendiumInline[compendiumID](moduleID){alias}</code></p><h2>Usage</h2><p>You can use the <code>@​CompendiumInline</code> enricher to insert an inline reference into your journal.</p><p>For the <code>(moduleID)</code>, please read @UUID[.jZtmi31DcAHBvXmM]{\"How to identify a compendium pack\"}</p><p>If you add <code>{alias}</code> with an alternative name for your scene, that name will overwrite the text inside the insertion.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.YDgbPTv36AVc3dei"
+    },
+    {
+      "sort": 1600000,
+      "name": "Playlists",
+      "type": "text",
+      "_id": "9FeGf0x2pT4lqZua",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.9FeGf0x2pT4lqZua"
+    },
+    {
+      "sort": 1700000,
+      "name": "@​PlaylistMenu - List of multiple playlists",
+      "type": "text",
+      "_id": "axqVsDeuYgqonKLB",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​PlaylistMenu[playlistID1; playlistID2; ...]</code></p><p><code>@​PlaylistMenu[playlistID1; playlistID2; ...]{alias}</code></p><h2>Usage</h2><p>You can use the <code>@​PlaylistMenu</code> enricher to insert a list of playlists into your journal. There will be buttons on the right of the list for each playlist, where you can play the next sound, skip the sound and edit the playlist.</p><p>There can be as many playlists as you wish, however for now the enricher does not recognize multiline as a valid input. Automatic line breaks work normally.</p><p>As an example, this text would be converted into a menu with 3 entries:</p><pre><code>@​PlaylistMenu[Name of a Playlist; kreNpzlbgvHR5MDJ; Playlist.YSaTsSZr58Nd75UE]</code></pre><p>This text would not be converted:</p><pre><code>@​PlaylistMenu[\n    Name of a Playlist; \n    kreNpzlbgvHR5MDJ; \n    Playlist.YSaTsSZr58Nd75UE\n]</code></pre><p></p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.axqVsDeuYgqonKLB"
+    },
+    {
+      "sort": 1800000,
+      "name": "@​PlaylistInline - Single playlist to be used in text",
+      "type": "text",
+      "_id": "O069XYqBjvTa8ARv",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​PlaylistInline[playlistID]</code></p><p><code>@​PlaylistInline[playlistID]{alias}</code></p><h2>Usage</h2><p>You can use the <code>@​PlaylistInline</code> enricher to insert an inline controller for a playlist into your journal.</p><p>If you add <code>{alias}</code> with an alternative name for your playlist, that name will overwrite the text inside the insertion.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.O069XYqBjvTa8ARv"
+    },
+    {
+      "sort": 1550000,
+      "name": "Examples",
+      "type": "text",
+      "_id": "5SFkPJ8VgXku2LLh",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>@CompendiumFull</h2><p>@​CompendiumFull[Introduction](lyynix-more-journal-enrichers)</p><p>@CompendiumFull[Introduction](lyynix-more-journal-enrichers)</p><p></p><h2>@​CompendiumInline</h2><p>@​CompendiumInline[Introduction](lyynix-more-journal-enrichers)</p><p>@CompendiumInline[Introduction](lyynix-more-journal-enrichers)</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.5SFkPJ8VgXku2LLh"
+    },
+    {
+      "sort": 1900000,
+      "name": "Chat",
+      "type": "text",
+      "_id": "DaiC48edvfgBUggN",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.DaiC48edvfgBUggN"
+    },
+    {
+      "sort": 2000000,
+      "name": "@ChatPost - Text that can be postet in Chat",
+      "type": "text",
+      "_id": "QygIyplvb9AbNqa3",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​ChatPost{text}</code></p><h2>Usage</h2><p>You can use the <code>@ChatPost</code> enricher to insert a text section into your journal, that can be clicked to send a message to all other players.</p><p>The <code>{text}</code> addition is non-optional and can't contain line breaks. This will be the message that gets sent to the players.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.QygIyplvb9AbNqa3"
+    },
+    {
+      "sort": 2000000,
+      "name": "@ChatWhisper - Text that can be whispered to a player",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​ChatWhisper{text}</code></p><h2>Usage</h2><p>You can use the <code>@ChatWhisper</code> enricher to insert a text section into your journal, that can be clicked to whisper the message to another player.</p><p>The <code>{text}</code> addition is non-optional and can't contain line breaks. This will be the message that gets whispered to the players.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "_id": "AsCIwpIBuIx5H0wp",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.AsCIwpIBuIx5H0wp"
+    },
+    {
+      "sort": 2100000,
+      "name": "Examples",
+      "type": "text",
+      "_id": "FJvPOW4b1fimKaQp",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>@​ChatPost</h2><p><span style=\"font-family:monospace\">@​ChatPost{This Text will be sent to all players in chat}</span></p><p>@ChatPost{This Text will be sent to all players in chat}</p><h2>@​ChatWhisper</h2><p><span style=\"font-family:monospace\">@​ChatWhisper{This Text will be whispered to individual players}</span></p><p>@ChatWhisper{This Text will be whispered to individual players}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.FJvPOW4b1fimKaQp"
+    },
+    {
+      "sort": 150000,
+      "name": "How do I reference a document?",
+      "type": "text",
+      "_id": "o1vv5ODbL2o7bAmi",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>ID</h2><p>Each document (what i mean are scenes, actors, items, journals, etc) in your Foundry world has an ID. This ID is used internally to access data.</p><p>You can access the ID by opening a documents configuration menu.</p><p>In the topmost bar you find the name of the document. To the right of the name, there is an icon with a little grid-sphere on a book.</p><img src=\"modules/lyynix-more-journal-enrichers/assets/LMJE-LinkDocuments-ID.jpg\"><p>When you click the icon, Foundry alerts you that the ID has been copied to your clipboard.</p><p>Now you can paste the ID by using Ctrl+V.</p><h2>UUID</h2><p>Another way to reference a document is by its UUID. The UUID is a combination of what a document is and the documents ID. For example, a scenes UUID might be <code>Scene.sceneID</code> with the sceneID being the same ID that you can copy to clipboard earlier</p><p>An easy way to access the UUID is, by dragging an element into you texteditor and dropping it there. Foundry then generates the <code>@​UUID</code> enricher like this: <code>@​UUID[uuid]{name of the document}</code></p><p>In this case you just need to exchange the <code>@​UUID</code> with the enricher you want to use.</p><p>Note, that documents stored in a compendium pack can only be referenced by their UUID</p><h2>Name</h2><p>The third option that is implemented for referencing a document is by its name. This is a very easy method, because the name is just written on the right sidebar.</p><p>Note that this only works for documents not in a compendium pack. Also using the name can cause unwanted documents to be referenced, if there is more than one with the given name.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.o1vv5ODbL2o7bAmi"
+    },
+    {
+      "sort": 350000,
+      "name": "@​Var - insert custom text",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@</code><span style=\"font-family:sans-serif\"><code>​</code></span><code>Var[key]</code></p><p><code>@</code><span style=\"font-family:sans-serif\"><code>​</code></span><code>Replace[key]</code></p><h2>Usage</h2><p>You can use the <code>@</code><span style=\"font-family:sans-serif\"><code>​Var</code></span> enricher, to insert text automatically. Use the button in the header with the \"<code>&lt;/&gt;</code>\" icon to open the \"Edit Variables\" Dialog.</p><p>There you can add new Variables by setting a key and a value. In the Dropdown menu, you can find all previously set <code>keys</code>. If you select a <code>key</code>, you can edit its value or delete the variable completely.</p><p>Variables are stored in a world context. You cannot use a variable in different worlds without adding it in both seperately.</p><h2>Example</h2><p>This module comes with one predefined variable. By writing <code>@</code><span style=\"font-family:sans-serif\"><code>​Var[Author]</code></span> Foundry will replace the enricher with my name: @​Var[Author] -&gt; @Var[Author]</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "_id": "mZdGH72QNcmq5uZz",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.mZdGH72QNcmq5uZz"
+    },
+    {
+      "sort": 350000,
+      "name": "@​Page - insert another Page",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@</code><span style=\"font-family:sans-serif\">​</span><code>Page[pageID]</code></p><p><code>@</code><span style=\"font-family:sans-serif\">​</span><code>Page[pageID](journalID)</code></p><h2>Usage</h2><p>The <code>@</code><span style=\"font-family:sans-serif\"><code>​Page</code></span> enricher can be used to insert the content of a page directly into another page. The <code>pageID</code> can ether be the name or the ID of the page you want to insert.</p><p>When using the name to insert a page, make sure that there is only one page with that name in your world.</p><p>You can avoid confilcts, by further specifying the journal, your page is from. This can be done by adding <code>(journalID)</code> with the <code>journalID</code> being the Name, ID or UUID of the journal.</p><h2>Example</h2><p>By using the <code>@</code><span style=\"font-family:sans-serif\"><code>​Page</code></span> enricher, you can insert the @UUID[.o1vv5ODbL2o7bAmi]{How do I reference a document?} Page by writing @<span style=\"font-family:sans-serif\"><code>​</code></span>Page[How do I reference a document?] and specifying the journal @<span style=\"font-family:sans-serif\"><code>​</code></span>Page[How do I reference a document?](Compendium.lyynix-more-journal-enrichers.introduction.JournalEntry.wvfPeq7yDZ57u7bO):</p><p>@Page[How do I reference a document?](Compendium.lyynix-more-journal-enrichers.introduction.JournalEntry.wvfPeq7yDZ57u7bO)</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {
+        "core": {}
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.lyynix-more-journal-enrichers.introduction.JournalEntry.wvfPeq7yDZ57u7bO.JournalEntryPage.mZdGH72QNcmq5uZz",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "_id": "kS7EWyTS8FQnXaJm",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.kS7EWyTS8FQnXaJm"
+    },
+    {
+      "sort": 350000,
+      "name": "@​Checkbox - Working Checkbox",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​Checkbox[checkboxID]</code></p><p><code>@​Checkbox[checkboxID]{Label}</code></p><p><code>@​CB[checkboxID]</code></p><p><code>@​CB[checkboxID]{Label}</code></p><p></p><h2>Usage</h2><p>The Checkbox enricher can be used to create a checkbox in your journal. The checkbox can have an optional label, by adding the label text in curly brackets <code>{}</code> at the end of the ernicher.</p><p>The <code>checkboxID</code> can be any combination of letters or numbers, but needs to be without whitespaces. The <code>checkboxID</code> is used, to connect the value of different checkboxes, and is used to access the value through the @IfChecked enricher</p><p>If checkboxes are connected through having the same <code>checkboxID</code>, then these checkboxes have the same value. The are either both checked or both unchecked.</p><p>In case of two linked checkboxes having different values, please report the bug and tell me how you got there. This should be resolved by reopening the journal.</p><p></p><h2>Example</h2><table><tbody><tr><td><p>@Checkbox[lmje-intro-1]</p></td><td><p>Checkbox without label</p></td></tr><tr><td><p>@Checkbox[lmje-intro-2]{Testlabel}</p></td><td><p>Checkbox with label</p></td></tr><tr><td><p>@Checkbox[lmje-intro-1]{Same value as row 1}</p></td><td><p>Checkbox with same ID as row 1</p></td></tr></tbody></table>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {
+        "core": {}
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.lyynix-more-journal-enrichers.introduction.JournalEntry.wvfPeq7yDZ57u7bO.JournalEntryPage.mZdGH72QNcmq5uZz",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "_id": "anSpipDm8TYr73T1",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.anSpipDm8TYr73T1"
+    },
+    {
+      "sort": 350000,
+      "name": "@​IfChecked - Conditional",
+      "type": "text",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@​IfChecked[checkboxID]{Content to insert}</code></p><p></p><h2>Usage</h2><p>The Checkbox enricher can be used to create a checkbox in your journal. The checkbox can have an optional label, by adding the label text in curly brackets <code>{}</code> at the end of the ernicher.</p><p>The <code>checkboxID</code> can be any combination of letters or numbers, but needs to be without whitespaces. The <code>checkboxID</code> is used, to connect the value of different checkboxes, and is used to access the value through the @IfChecked enricher</p><p>If checkboxes are connected through having the same <code>checkboxID</code>, then these checkboxes have the same value. The are either both checked or both unchecked.</p><p>In case of two linked checkboxes having different values, please report the bug and tell me how you got there. This should be resolved by reopening the journal.</p><p></p><h2>Example</h2><table><tbody><tr><td data-colwidth=\"260\"><p>@CB[lmje-intro-3]{Checkbox for testing}</p></td><td><p></p></td></tr><tr><td data-colwidth=\"260\"><p>Only Visible, if checkbox in row 1 is active:</p></td><td><p>@IfChecked[lmje-intro-3]{Checkbox in row 1 is now active}</p></td></tr><tr><td data-colwidth=\"260\"><p>Nur Sichtbar, if checkbox in row 1 from @UUID[.anSpipDm8TYr73T1]{@Checkbox - Working Checkbox} is active:</p></td><td><p>@IfChecked[lmje-intro-1]{Checkbox in row 1 from other page is now active}</p></td></tr></tbody></table>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {
+        "core": {}
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.lyynix-more-journal-enrichers.introduction.JournalEntry.wvfPeq7yDZ57u7bO.JournalEntryPage.mZdGH72QNcmq5uZz",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "_id": "U0IpyaN63sjdAnW4",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.U0IpyaN63sjdAnW4"
+    },
+    {
+      "sort": 2200000,
+      "name": "Module Integrations",
+      "type": "text",
+      "_id": "FCz7H9Dpi1Fv0jLT",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.FCz7H9Dpi1Fv0jLT"
+    },
+    {
+      "sort": 2300000,
+      "name": "Polyglot",
+      "type": "text",
+      "_id": "09A1mCipdzuQVgG6",
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Enricher</h2><p><code>@</code><span style=\"font-family:monospace\"><strong>​</strong></span><code>Polyglot[Language]{Paragraph 1; Paragraph 2; …}</code></p><p><code>@</code><span style=\"font-family:monospace\"><strong>​</strong></span><code>Translate[Language]{Paragraph 1; Paragraph 2; …}</code></p><h2>Usage</h2><p>The <code>@</code><span style=\"font-family:monospace\"><strong>​</strong></span><code>Polyglot</code> journal enricher adds a card, thats similar to the card from the <code>@</code><span style=\"font-family:monospace\"><strong>​</strong></span><code>ChatPost</code>. If the character of the user can understand the specified language, they can read the text clearly. If they can't, the text gets scrambled by the Plyglot module.</p><p>The gamemaster can always see the scrambled text and the original text. Additionally, the gamemaster can post the text to the chat with a single click. The text in the chat again gets individually scrambled by Polyglot</p><p>There can be multiple paragraphs, separated by \";\". The enricher itself can't be separated through a new line though.</p><p></p><p>Polyglot must be installed, for this enricher to work. If Polyglot isn't installed, the paragraphs will be inserted as plain text.</p><p></p><p><code>@</code><span style=\"font-family:monospace\"><strong>​</strong></span><code>Polyglot[Dwarvish]{Paragraph 1; Paragraph 2; …}</code></p><p>@Polyglot[Dwarvish]{Paragraph 1; Paragraph 2; …}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952287543,
+        "modifiedTime": 1781952287543
+      },
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "_key": "!journal.pages!4JW63awJhMXPmpve.09A1mCipdzuQVgG6"
+    }
+  ],
+  "folder": "62UEuBt6cMUW6435",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Compendium.lyynix-more-journal-enrichers.lmje-introduction.JournalEntry.5HxMwKHnyXOC1Xtg",
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952287543,
+    "modifiedTime": 1781952287543,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "categories": [],
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_id": "4JW63awJhMXPmpve",
+  "sort": 300000,
+  "_key": "!journal!4JW63awJhMXPmpve"
+}

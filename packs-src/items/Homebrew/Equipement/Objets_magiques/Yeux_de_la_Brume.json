@@ -1,0 +1,105 @@
+{
+  "folder": "y3fnfog0i80zp3VN",
+  "name": "Yeux de la Brume",
+  "type": "equipment",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>Lunettes aux verres laiteux qui “accrochent” les silhouettes dans la brume et la pénombre. Ces lunettes permettent à son porteur d'obtenir un bonus d'objet de +1 aux tests de Perception.</p>"
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "perception"
+        ],
+        "value": 1,
+        "type": "item"
+      }
+    ],
+    "slug": null,
+    "_migration": {
+      "version": 0.955,
+      "lastMigration": null
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "invested",
+        "magical"
+      ],
+      "rarity": "rare"
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "level": {
+      "value": 3
+    },
+    "quantity": 1,
+    "baseItem": null,
+    "bulk": {
+      "value": 0.1
+    },
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "hardness": 0,
+    "price": {
+      "value": {
+        "gp": 50
+      }
+    },
+    "equipped": {
+      "carryType": "worn",
+      "invested": null
+    },
+    "containerId": null,
+    "size": "med",
+    "material": {
+      "type": null,
+      "grade": null
+    },
+    "identification": {
+      "status": "identified",
+      "unidentified": {
+        "name": "Objet inhabituel",
+        "img": "systems/pf2e/icons/equipment/worn-items/apex-items/archivists-gaze.webp",
+        "data": {
+          "description": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "usage": {
+      "value": "worneyeglasses"
+    },
+    "subitems": []
+  },
+  "img": "systems/pf2e/icons/equipment/worn-items/apex-items/archivists-gaze.webp",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.12.2",
+    "createdTime": 1771452262100,
+    "modifiedTime": 1781953892852,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "NWkTHHgHr14ZRg9e",
+  "sort": 100000,
+  "_key": "!items!NWkTHHgHr14ZRg9e"
+}

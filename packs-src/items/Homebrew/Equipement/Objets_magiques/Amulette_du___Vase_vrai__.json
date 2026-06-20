@@ -1,0 +1,106 @@
+{
+  "folder": "y3fnfog0i80zp3VN",
+  "name": "Amulette du « Vase-vrai »",
+  "type": "equipment",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>Amulette de glaise sombre qui donne une “saveur de vase” quand on te ment en face.</p><p><strong>Effet</strong> (passif) +1 bonus d’objet à @UUID[Compendium.pf2e.actionspf2e.1xRFPTFtWtGJ9ELw]{Deviner les intentions}.</p><hr /><p><strong>Activer</strong> <span class=\"action-glyph\">r</span> (concentrate) • Fréquence 1/j<br /><strong>Déclencheur</strong> Vous avez @UUID[Compendium.pf2e.actionspf2e.1xRFPTFtWtGJ9ELw]{Deviné les intentions} d'une créature qui vous ment directement (à l’appréciation du MJ).<br /><strong>Effet</strong> Tu perçois une brève “saveur de vase” confirmant l’intention mensongère ; Deviner les intentions vous permet de déceler un aperçu de la vérité se cachant derrière le mensonge (à l'appréciation du MJ).</p>"
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": "perception",
+        "type": "item",
+        "value": 1,
+        "predicate": [
+          "action:sense-motive"
+        ]
+      }
+    ],
+    "slug": null,
+    "_migration": {
+      "version": 0.955,
+      "lastMigration": null
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "invested",
+        "magical"
+      ],
+      "rarity": "uncommon"
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "level": {
+      "value": 3
+    },
+    "quantity": 1,
+    "baseItem": null,
+    "bulk": {
+      "value": 0.1
+    },
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "hardness": 0,
+    "price": {
+      "value": {
+        "gp": 40
+      }
+    },
+    "equipped": {
+      "carryType": "worn",
+      "invested": null
+    },
+    "containerId": null,
+    "size": "med",
+    "material": {
+      "type": null,
+      "grade": null
+    },
+    "identification": {
+      "status": "identified",
+      "unidentified": {
+        "name": "Objet inhabituel",
+        "img": "icons/commodities/treasure/figurine-owl.webp",
+        "data": {
+          "description": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "usage": {
+      "value": "worn"
+    },
+    "subitems": []
+  },
+  "img": "icons/commodities/treasure/figurine-owl.webp",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.12.2",
+    "createdTime": 1771452254639,
+    "modifiedTime": 1781955438079,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "APl9ZNncGjmoo79f",
+  "sort": 300000,
+  "_key": "!items!APl9ZNncGjmoo79f"
+}

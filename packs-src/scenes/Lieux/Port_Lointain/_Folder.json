@@ -1,0 +1,23 @@
+{
+  "type": "Scene",
+  "folder": "uvNCs9PBejTATYkR",
+  "name": "Port-Lointain",
+  "color": null,
+  "sorting": "a",
+  "_id": "UolKw5udJByNBKLA",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781955810032,
+    "modifiedTime": 1781955810032,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!UolKw5udJByNBKLA"
+}

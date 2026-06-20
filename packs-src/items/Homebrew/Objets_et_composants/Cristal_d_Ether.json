@@ -1,0 +1,96 @@
+{
+  "folder": "7ptZMEjqxOc8MELx",
+  "name": "Cristal d'Ether",
+  "type": "treasure",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>Le cristal émet une légère lumière bleue. Lorsqu'on y colle l'oreille il semble émettre un son de vibration presque imperceptible en continu.</p><p></p>"
+    },
+    "rules": [],
+    "slug": null,
+    "_migration": {
+      "version": 0.955,
+      "previous": {
+        "schema": 0.953,
+        "foundry": "13.351",
+        "system": "7.11.3"
+      }
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [],
+      "rarity": "uncommon"
+    },
+    "publication": {
+      "title": "Kris's Compendium of Trade Goods",
+      "authors": "kristkos",
+      "license": "OGL",
+      "remaster": false
+    },
+    "level": {
+      "value": 0
+    },
+    "quantity": 1,
+    "baseItem": null,
+    "bulk": {
+      "value": 0
+    },
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "hardness": 0,
+    "price": {
+      "value": {
+        "gp": 125
+      },
+      "per": 1
+    },
+    "equipped": {
+      "carryType": "worn"
+    },
+    "containerId": null,
+    "size": "tiny",
+    "material": {
+      "type": null,
+      "grade": null
+    },
+    "identification": {
+      "status": "identified",
+      "unidentified": {
+        "name": "Unusual Treasure",
+        "img": "modules/kctg-2e/images/gemstones/Satin%20Spar.webp",
+        "data": {
+          "description": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "category": "gem",
+    "temporary": false
+  },
+  "img": "modules/kctg-2e/images/gemstones/Satin%20Spar.webp",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1774362426546,
+    "modifiedTime": 1781954902673,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "ownership": {
+    "default": 0,
+    "4aaH8Ynb1RGRYofG": 3,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_id": "XhOiHLOB3q9DQ68N",
+  "sort": 200000,
+  "_key": "!items!XhOiHLOB3q9DQ68N"
+}

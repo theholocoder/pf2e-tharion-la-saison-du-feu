@@ -1,5 +1,6 @@
 import { randomEncounterPrompt } from "./macros/random-encounter.js";
 
+import "./styles/global.css";
 import "./styles/journal.css";
 
 /**
@@ -11,4 +12,14 @@ Hooks.once("init", () => {
   globalThis.Lazybobcat = {
     randomEncounterPrompt,
   };
+});
+
+// Local only warning
+Hooks.once("ready", () => {
+  if (location.hostname !== "localhost") return;
+
+  const banner = document.createElement("div");
+  banner.textContent = "🛠 Local development only";
+  banner.className = "local-banner";
+  document.body.appendChild(banner);
 });

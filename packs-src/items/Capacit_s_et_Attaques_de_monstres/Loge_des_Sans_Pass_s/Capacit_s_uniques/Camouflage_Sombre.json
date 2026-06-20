@@ -1,0 +1,56 @@
+{
+  "folder": "ooD0d1LOIJSNQnzl",
+  "name": "Camouflage Sombre",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>Quand un personnage est @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Masqué} par une lumière faible, le test nu pour le prendre pour cible a un DD de 7 au lieu de 5. @Check[flat|dc:7]</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": null,
+    "deathNote": false
+  },
+  "_id": "pmdWTyx6GHSTobPw",
+  "img": "systems/pf2e/icons/default-icons/action.svg",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1769338574884,
+    "modifiedTime": 1769340089882,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!items!pmdWTyx6GHSTobPw"
+}

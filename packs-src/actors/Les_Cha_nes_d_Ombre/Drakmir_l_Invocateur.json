@@ -1,0 +1,3187 @@
+{
+  "folder": "ZN2JG4BAJLC46KA0",
+  "img": "tokenizer/npc-images/drakmir_l_invocateur.avatar.webp?1777403854265",
+  "items": [
+    {
+      "_id": "sDz2pTgrdn7OJC6y",
+      "img": "systems/pf2e/icons/default-icons/spellcastingEntry.svg",
+      "name": "Sorts occultes spontanés",
+      "sort": 100000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [],
+        "slug": "occult-spontaneous-spells",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": []
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "ability": {
+          "value": "cha"
+        },
+        "spelldc": {
+          "value": 18,
+          "dc": 26,
+          "mod": 0
+        },
+        "tradition": {
+          "value": "occult"
+        },
+        "prepared": {
+          "value": "spontaneous",
+          "flexible": false
+        },
+        "showSlotlessLevels": {
+          "value": true
+        },
+        "proficiency": {
+          "value": 0
+        },
+        "slots": {
+          "slot0": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot1": {
+            "prepared": [],
+            "value": 4,
+            "max": 4
+          },
+          "slot2": {
+            "prepared": [],
+            "value": 4,
+            "max": 4
+          },
+          "slot3": {
+            "prepared": [],
+            "value": 4,
+            "max": 4
+          },
+          "slot4": {
+            "prepared": [],
+            "value": 3,
+            "max": 3
+          },
+          "slot5": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot6": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot7": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot8": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot9": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot10": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot11": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          }
+        },
+        "autoHeightenLevel": {
+          "value": null
+        }
+      },
+      "type": "spellcastingEntry",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Occult Spontaneous Spells"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.sDz2pTgrdn7OJC6y"
+    },
+    {
+      "_id": "ywjNMTGbUV3PYl76",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/glibness.webp",
+      "name": "Paroles mielleuses",
+      "sort": 200000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Les mensonges passent vos lèvres aussi doucement que de la soie. Vous bénéficiez d'un bonus de statut de +4 aux tests de Duperie pour @UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir} et contre les tests de Perception pour discerner si vous dites la vérité et vous ajoutez votre niveau même si vous êtes inexpérimenté. Si l'invraisemblance de vos mensonges entraîne une pénalité de circonstances ou une augmentation du DD, réduisez-la ou augmentez-le de moitié respectivement.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.6vodhSeI3ClMfOGd]{Effet : Paroles mielleuses}</p>"
+        },
+        "rules": [],
+        "slug": "honeyed-words",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "manipulate",
+            "mental"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 4
+        },
+        "requirements": "",
+        "target": {
+          "value": ""
+        },
+        "range": {
+          "value": ""
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "10 minutes",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 4
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Honeyed Words"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.ywjNMTGbUV3PYl76"
+    },
+    {
+      "_id": "WJSOatDvCqcvR2E5",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "icons/creatures/slimes/slime-face-melting-green.webp",
+      "name": "Malédiction du paria",
+      "sort": 300000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous maudissez la cible pour que sa présence devienne déplaisante, voire rebutante. La cible doit faire un jet de Volonté.</p>\n<hr />\n<p><strong>Succès critique</strong> La cible n'est pas affectée.</p>\n<p><strong>Succès</strong> Pendant dix minutes, la cible doit faire deux jets et garder le moins bon résultat chaque fois qu'elle effectue un test de Duperie, de Diplomatie, d'Intimidation ou de Représentation et les créatures qu'elle rencontre voient leur attitude initiale envers elle dégradée d'un cran (elles sont @UUID[Compendium.pf2e.conditionitems.Item.I1ffBVISxLr2gC4u]{Inamicales} au lieu d'@UUID[Compendium.pf2e.conditionitems.Item.fuG8dgthlDWfWjIA]{Indifférentes}, par exemple).</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.hlgCesYXXHG8r9X4]{Effet : Malédiction du paria (Succès)}</p>\n<p><strong>Échec</strong> Comme en cas de succès mais l'effet est permanent.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QccOlLHtnVEmD67m]{Effet : Malédiction du paria (Échec)}</p>\n<p><strong>Échec critique</strong> Comme en cas d'échec et les créatures que la cible rencontre voient leur attitude initiale envers elle dégradée de deux crans.</p>"
+        },
+        "rules": [],
+        "slug": "outcasts-curse",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "curse",
+            "manipulate",
+            "mental",
+            "misfortune"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 4
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "contact"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "will"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 4
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Outcast's Curse"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.WJSOatDvCqcvR2E5"
+    },
+    {
+      "_id": "9PQM2UeVKJ7cbAjg",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/suggestion.webp",
+      "name": "Suggestion",
+      "sort": 400000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Les créatures résistent difficilement à vos paroles mielleuses. Vous suggérez un plan d'action à la cible, lequel doit être formulé de façon à sembler être un plan d'action logique à la cible et il ne peut pas être autodestructeur ou contre ses propres intérêts propres de manière évidente. La cible doit tenter un jet de Volonté.</p>\n<hr />\n<p><strong>Succès critique</strong> La cible n'est pas affectée et sait que vous avez tenté de la contrôler.</p>\n<p><strong>Succès</strong> La cible n'est pas affectée.</p>\n<p><strong>Échec</strong> La cible suit immédiatement votre suggestion. Le sort a une durée d'1 minute ou jusqu'à ce que la cible a terminé une suggestion définie ou lorsque la suggestion devient autodestructrice ou a d'autres effets néfastes évidents.</p>\n<p><strong>Échec critique</strong> Comme en cas d'échec, mais la durée de base est de 1 heure.</p>\n<hr />\n<p><strong>Intensifié (8e)</strong> Vous pouvez cibler jusqu'à 10 créatures.</p>"
+        },
+        "rules": [],
+        "slug": "suggestion",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "incapacitation",
+            "linguistic",
+            "manipulate",
+            "mental",
+            "subtle"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 4
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "variable",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "will"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 4
+        },
+        "counteraction": false,
+        "heightening": {
+          "levels": {
+            "8": {
+              "target": {
+                "value": "10 créatures"
+              }
+            }
+          },
+          "type": "fixed"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Suggestion"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.9PQM2UeVKJ7cbAjg"
+    },
+    {
+      "_id": "Bq8QoVRWT0wWWNwI",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/enthrall.webp",
+      "name": "Discours captivant",
+      "sort": 500000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vos paroles fascinent vos cibles. Vous parlez ou chantez sans interruption pendant l'incantation et la durée du sort. Les cibles qui perçoivent votre discours ou votre chant doivent lui consacrer toute leur attention. Chacune fait un jet de Volonté. Le MJ peut accorder un bonus de circonstances (+4 au maximum) si la cible est d'une religion, d'une ascendance ou d'un camp politique opposé ou s'il y a peu de chance qu'elle soit naturellement d'accord avec vos paroles.</p>\n<p>Chaque créature qui vient dans la portée du sort doit faire un jet de sauvegarde lorsque vous Maintenez le sort. Si vous parlez, <em>Discours captivant</em> obtient le trait linguistique.</p>\n<hr />\n<p><strong>Succès critique</strong> La cible n'est pas affectée et sait que vous avez recouru à la magie.</p>\n<p><strong>Succès</strong> La cible n'est pas obligée de vous prêter attention, mais n'a pas remarqué que vous aviez utilisé la magie (elle peut remarquer que les autres sont captivés).</p>\n<p><strong>Échec</strong> La cible est @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinée} par vous. Elle a droit à un autre jet de Volonté si elle assiste à des actions ou des paroles avec lesquelles elle est en désaccord. En cas de succès, vous ne la fascinez plus et elle est temporairement immunisée pendant 1 heure. Si la cible est sujette à une action hostile ou si une autre créature réussit un test de Diplomatie ou d'Intimidation contre elle, la fascination se termine immédiatement.</p>\n<p><strong>Échec critique</strong> Comme en cas d'échec, mais la cible n'a pas droit à un jet de sauvegarde pour mettre un terme à la fascination si elle n'est pas d'accord avec vous.</p>"
+        },
+        "rules": [],
+        "slug": "enthrall",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "auditory",
+            "concentrate",
+            "emotion",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 3
+        },
+        "requirements": "",
+        "target": {
+          "value": "toutes les créatures à portée"
+        },
+        "range": {
+          "value": "36 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": true
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "will"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 3
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Enthrall"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.Bq8QoVRWT0wWWNwI"
+    },
+    {
+      "_id": "wUWPHksApjbqZQrm",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/haste.webp",
+      "name": "Rapidité",
+      "sort": 600000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>La magie permet à la cible d'agir plus rapidement. Elle obtient l'état @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Accéléré} et ne peut utiliser l'action supplémentaire chaque round que pour effectuer les actions Frapper et Marcher rapidement.</p>\n<hr />\n<p><strong>Intensifié (7e)</strong> Vous pouvez cibler jusqu'à 6 créatures.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.ElkXovNrHB0Doi6O]{Effet : Rapidité}</p>"
+        },
+        "rules": [],
+        "slug": "haste",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult",
+            "primal"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 3
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "1 minute",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 3
+        },
+        "counteraction": false,
+        "heightening": {
+          "levels": {
+            "7": {
+              "target": {
+                "value": "6 créatures"
+              }
+            }
+          },
+          "type": "fixed"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Haste"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.wUWPHksApjbqZQrm"
+    },
+    {
+      "_id": "9KO9gWUlJNRSt2HA",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/mind-reading.webp",
+      "name": "Lecture des pensées",
+      "sort": 700000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous tentez de lire les pensées de la cible en entrant brièvement en contact avec son esprit. Elle doit faire un jet de Volonté. La cible est ensuite temporairement immunisée contre votre lecture des pensées pendant une heure.</p>\n<hr />\n<p><strong>Succès critique</strong> La cible perçoit vos vagues pensées superficielles quand vous Lancez le sort.</p>\n<p><strong>Succès</strong> Vous savez si le modificateur d'Intelligence de la cible est supérieur, égal ou inférieur au vôtre.</p>\n<p><strong>Échec</strong> Vous percevez les vagues pensées superficielles de la cible quand vous Lancez le sort et savez si son modificateur d'Intelligence est supérieur, égal ou inférieur au vôtre.</p>\n<p><strong>Échec critique</strong> Comme en cas d'échec et pendant toute la durée du sort, vous pouvez Maintenir le sort pour détecter à nouveau les pensées superficielles de la cible. La cible ne bénéficie pas d'un jet de sauvegarde supplémentaire.</p>"
+        },
+        "rules": [],
+        "slug": "mind-reading",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "detection",
+            "manipulate",
+            "mental"
+          ],
+          "rarity": "uncommon",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 3
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "1 round ou maintenue 1 minute maximum",
+          "sustained": true
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "will"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 3
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Mind Reading"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.9KO9gWUlJNRSt2HA"
+    },
+    {
+      "_id": "OZCardLPy2J4016X",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/augury.webp",
+      "name": "Augure",
+      "sort": 800000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous obtenez un vague aperçu du futur. Au cours de l'incantation de ce sort, vous demandez quel sera le résultat d'un certain plan d'action. Le sort peut donner des résultats pour des actions ayant lieu jusqu'à 30 minutes plus tard et révèle ce que le MJ pense être l'issue la plus probable entre bon, mauvais, mélangé (Le résultat sera un mélange entre du bon et du mauvais) ou rien (il n'y aura ni résultat particulièrement bon ou mauvais).</p>\n<p>Le MJ effectue un @Check[flat|dc:6|showDC:all|traits:secret] secret. En cas d'échec, le résultat est toujours « rien ». Il est donc impossible de savoir si le résultat « rien » est ou non exact. Si quiconque pose une question sur le même sujet que lors de la première incantation d'<em>Augure</em> lors d'une autre incantation du sort, le MJ utilise le résultat secret de la première incantation. Si les circonstances changent, il est alors possible d'obtenir un résultat différent.</p>"
+        },
+        "rules": [],
+        "slug": "augury",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "manipulate",
+            "prediction"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 2
+        },
+        "requirements": "",
+        "target": {
+          "value": ""
+        },
+        "range": {
+          "value": ""
+        },
+        "area": null,
+        "time": {
+          "value": "10 minutes"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y"
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Augury"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.OZCardLPy2J4016X"
+    },
+    {
+      "_id": "gnqCZEMkykq1ukbI",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "icons/creatures/abilities/wolf-heads-swirl-purple.webp",
+      "name": "Apaisement",
+      "sort": 900000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous forcez les créatures dans la zone à se calmer, les apaisant jusqu'à obtenir un état de non-violence. Chaque créature doit tenter un jet de Volonté.</p>\n<hr />\n<p><strong>Succès critique</strong> La créature n'est pas affectée.</p>\n<p><strong>Succès</strong> L'envie de calme impose une pénalité de statut de -1 aux jets d'attaques de la créature. @UUID[Compendium.pf2e.spell-effects.Item.Qr5rgoZvI4KmFY0N]{Effet : Apaisement}</p>\n<p><strong>Échec</strong> Tout effet d'émotion qui devrait affecter la créature est réprimé et la créature ne peut pas utiliser d'action hostile. Si la cible est sujette à l'hostilité d'une autre créature, elle cesse d'être affectée par <em>Apaisement</em>.</p>\n<p><strong>Échec critique</strong> Comme en cas d'échec mais l'hostilité ne met pas un terme à l'effet.</p>"
+        },
+        "rules": [],
+        "slug": "calm",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "emotion",
+            "incapacitation",
+            "manipulate",
+            "mental"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 2
+        },
+        "requirements": "",
+        "target": {
+          "value": ""
+        },
+        "range": {
+          "value": "36 mètres"
+        },
+        "area": {
+          "type": "burst",
+          "value": 10
+        },
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "1 minute",
+          "sustained": true
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "will"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 2
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Calm"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.gnqCZEMkykq1ukbI"
+    },
+    {
+      "_id": "jjDjecr6CngMky6N",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/hideous-laughter.webp",
+      "name": "Accès de rigolade",
+      "sort": 1000000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>La cible part d'un éclat de rire incontrôlable. Elle doit tenter un jet de Volonté.</p>\n<hr />\n<p><strong>Succès critique</strong> La cible n'est pas affectée.</p>\n<p><strong>Succès</strong> La cible est affligée d'un fou rire incontrôlable. Elle ne peut utiliser de réactions.</p>\n<p><strong>Échec</strong> La cible est @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Ralentie 1} et ne peut plus utiliser de réactions.</p>\n<p><strong>Échec critique</strong> La cible tombe @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{À terre} et ne peut utiliser d'actions ou de réactions pendant un round. Puis elle subit les effets d'un échec.</p>"
+        },
+        "rules": [],
+        "slug": "laughing-fit",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "emotion",
+            "manipulate",
+            "mental"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 2
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature vivante"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": true
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "will"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 2
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Laughing Fit"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.jjDjecr6CngMky6N"
+    },
+    {
+      "_id": "XXwisx4KUBD70nnM",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/feeblemind.webp",
+      "name": "Abrutir",
+      "sort": 1100000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous engourdissez l'esprit de la cible en fonction de son jet de Volonté.</p>\n<hr />\n<p><strong>Succès critique</strong> La cible n'est pas affectée.</p>\n<p><strong>Succès</strong> La cible est @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupéfiée 1} jusqu'au début de votre prochain tour.</p>\n<p><strong>Échec</strong> La cible est @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupéfiée 2} pendant 1 minute.</p>\n<p><strong>Échec critique</strong> La cible est @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupéfiée 3} pendant 1 minute.</p>"
+        },
+        "rules": [],
+        "slug": "stupefy",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "manipulate",
+            "mental"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 2
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "variable",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "will"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 2
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Stupefy"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.XXwisx4KUBD70nnM"
+    },
+    {
+      "_id": "xs71vxEAdkb43WRn",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/bless.webp",
+      "name": "Bénédiction offensive",
+      "sort": 1200000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Les bienfaits de l'au-delà aident vos compagnons à frapper juste. Vous et vos alliés obtenez un bonus de statut de +1 aux jets d'attaque tant que vous êtes dans l'émanation. Une fois par round, lors des rounds suivants, vous pouvez Maintenir le sort pour augmenter le rayon de l'émanation de 3 mètres.</p>\n<p><em>Bénédiction offensive</em> peut contrer @UUID[Compendium.pf2e.spells-srd.Item.7ZinJNzxq0XF0oMx]{Imprécation}.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.RfCEHpMoEAZvB9IZ]{Aura : Bénédiction}</p>"
+        },
+        "rules": [],
+        "slug": "bless",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "aura",
+            "concentrate",
+            "manipulate",
+            "mental"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "vous et les alliés dans la zone"
+        },
+        "range": {
+          "value": ""
+        },
+        "area": {
+          "type": "emanation",
+          "value": 15
+        },
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "1 minute",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 1
+        },
+        "counteraction": true
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Bless"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.xs71vxEAdkb43WRn"
+    },
+    {
+      "_id": "wK2iZjhHynWPEfkz",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/daze.webp",
+      "name": "Hébétement",
+      "sort": 1300000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous obscurcissez l'esprit de la cible et l'hébétez d'une décharge mentale. La décharge inflige 1d6 dégâts mentaux, avec un jet de Volonté basique. En cas d'échec critique, elle est également @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Étourdie 1}.</p>\n<hr />\n<p><strong>Intensifié (+2)</strong> Les dégâts augmentent de 1d6.</p>"
+        },
+        "rules": [],
+        "slug": "daze",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cantrip",
+            "concentrate",
+            "manipulate",
+            "mental",
+            "nonlethal"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "18 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "1 round",
+          "sustained": false
+        },
+        "damage": {
+          "0": {
+            "applyMod": false,
+            "category": null,
+            "formula": "1d6",
+            "kinds": [
+              "damage"
+            ],
+            "materials": [],
+            "type": "mental"
+          }
+        },
+        "defense": {
+          "save": {
+            "basic": true,
+            "statistic": "will"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y"
+        },
+        "counteraction": false,
+        "heightening": {
+          "damage": {
+            "0": "1d6"
+          },
+          "interval": 2,
+          "type": "interval"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Daze"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.wK2iZjhHynWPEfkz"
+    },
+    {
+      "_id": "haPvwMMP0sLRdY1b",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/detect-magic.webp",
+      "name": "Détection de la magie",
+      "sort": 1400000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous envoyez une pulsation qui enregistre la présence de magie. Vous ne recevez aucune information au-delà de la présence ou de l'absence de magie. Vous pouvez choisir d'ignorer la magie dont vous avez déjà pleinement conscience, tels que les objets magiques et les sorts actifs appartenant à vos alliés et vous.</p>\n<p>Vous ne détectez la magie d'illusion que si cet effet de magie possède un rang inférieur au rang de votre sort de <em>Détection de la magie</em>. Quoi qu'il en soit, les objets qui possèdent une aura d'illusion mais qui n'ont pas une apparence trompeuse (telle qu'une <em>Potion d'invisibilité</em>) se détectent comme à l'ordinaire.</p>\n<hr />\n<p><strong>Intensifié (3e)</strong> Vous apprenez le rang ou le niveau du plus puissant effet magique, à l'appréciation du MJ.</p>\n<p><strong>Intensifié (4e)</strong> Comme pour le rang 3 mais vous localisez aussi la source de la magie de plus haut rang. Comme pour un sens imprécis, vous n'apprenez pas son emplacement exact mais vous réduisez sa source à un cube de 1,50 mètre de côté (ou la plus proche de ça si la source est de plus grande taille).</p>"
+        },
+        "rules": [],
+        "slug": "detect-magic",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cantrip",
+            "concentrate",
+            "detection",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult",
+            "primal"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": ""
+        },
+        "range": {
+          "value": ""
+        },
+        "area": {
+          "type": "emanation",
+          "value": 30
+        },
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y"
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Detect Magic"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.haPvwMMP0sLRdY1b"
+    },
+    {
+      "_id": "e8fVkcWzv7IG923R",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/grim-tendrils.webp",
+      "name": "Sinistres volutes",
+      "sort": 1500000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Des filaments de ténèbres sortent du bout de vos doigts en vrillant et traversent l'air à toute vitesse. Vous infligez 2d4 dégâts de vide et [[/r (@item.level)[bleed]]]{1 dégât de saignement} aux créatures vivantes sur la ligne. Chaque créature vivante dans la ligne doit tenter un jet de Vigueur.</p>\n<hr />\n<p><strong>Succès critique</strong> La créature n'est pas affectée.</p>\n<p><strong>Succès</strong> La créature ne subit que la moitié des dégâts de vide et aucun dégât de saignement.</p>\n<p><strong>Échec</strong> La créature subit la totalité des dégâts.</p>\n<p><strong>Échec critique</strong> La créature subit le double des dégâts de vide et des dégâts de saignement.</p>\n<hr />\n<p><strong>Intensifié (+1)</strong> Les dégâts de vide augmentent de 2d4 et les dégâts de saignement de 1.</p>"
+        },
+        "rules": [],
+        "slug": "grim-tendrils",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "manipulate",
+            "void"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": ""
+        },
+        "range": {
+          "value": ""
+        },
+        "area": {
+          "type": "line",
+          "value": 30
+        },
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {
+          "0": {
+            "applyMod": false,
+            "category": null,
+            "formula": "2d4",
+            "kinds": [
+              "damage"
+            ],
+            "materials": [],
+            "type": "void"
+          }
+        },
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "fortitude"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 3
+        },
+        "counteraction": false,
+        "heightening": {
+          "damage": {
+            "0": "2d4"
+          },
+          "interval": 1,
+          "type": "interval"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Grim Tendrils"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.e8fVkcWzv7IG923R"
+    },
+    {
+      "_id": "l34M0e9imWDDKZmk",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/guidance.webp",
+      "name": "Assistance surnaturelle",
+      "sort": 1600000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous sollicitez une assistance d'entités surnaturelles, ce qui confère à la cible un bonus de statut de +1 à un jet d'attaque, un test de Perception, un jet de sauvegarde ou un test de compétence effectué avant la fin de la durée du sort.</p>\n<p>La cible choisit sur quel jet elle souhaite appliquer le bonus avant de lancer le dé. Le sort se termine si la cible utilise le bonus. Qu'elle l'utilise ou non, la cible est ensuite temporairement immunisée pendant une heure.</p>\n<hr />\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3qHKBDF7lrHw8jFK]{Effet : Assistance surnaturelle}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3LyOkV25p7wA181H]{Effet : Immunité à Assistance surnaturelle}</p>"
+        },
+        "rules": [],
+        "slug": "guidance",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cantrip",
+            "concentrate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "divine",
+            "occult",
+            "primal"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "1"
+        },
+        "duration": {
+          "value": "jusqu'au début de votre prochain tour",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y"
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Guidance"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.l34M0e9imWDDKZmk"
+    },
+    {
+      "_id": "RNEnP1paV6GuwxlR",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/illusory-disguise.webp",
+      "name": "Déguisement illusoire",
+      "sort": 1700000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous créez une illusion qui permet à la cible de prendre l'apparence d'une créature dont la forme du corps est identique et dont la taille et le poids sont à peu près équivalents aux vôtres (à 15 cm et à 25 kg près). Le déguisement est généralement assez bon pour dissimuler son identité mais pas assez pour se faire passer pour une personne en particulier. Le sort change son apparence et sa voix, mais pas ses manières. Vous pouvez changer l'apparence de ses vêtements et des objets portés, comme faire en sorte que son armure ressemble à une robe. Les objets tenus en main ne sont pas affectés et tout objet porté qui n'est plus sur la créature reprend sa véritable apparence.</p>\n<p><em>Déguisement illusoire</em> vous permet de considérer que vous portez un déguisement lorsque vous utilisez l'action @UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Se faire passer pour} de la compétence Duperie. La cible ignore les pénalités de circonstances appliquées en se déguisant en une créature dissemblable, confère un bonus de statut de +4 aux tests de Duperie pour empêcher autrui de percer votre déguisement et permet à la cible d'ajouter son niveau à de tels tests de Duperie même si elle est inexpérimentée. Vous pouvez Révoquer ce sort.</p>\n<hr />\n<p><strong>Intensifié (3e)</strong> La cible peut prendre l'apparence de n'importe quelle créature de la même taille et même d'un individu en particulier. Vous devez avoir vu un individu pour répliquer son apparence et devez avoir entendu sa voix pour la répliquer.</p>\n<p><strong>Intensifié (4e)</strong> Vous pouvez cibler jusqu'à 10 créatures consentantes. Si vous ciblez plusieurs créatures, vous pouvez choisir un déguisement différent pour chaque cible, mais aucune ne peut Se faire passer pour un individu spécifique. Vous pouvez Révoquer chaque déguisement individuellement ou tous de manière collective.</p>\n<p><strong>Intensifié (7e)</strong> comme au niveau 4, mais vous pouvez choisir des déguisements qui Vous font passer pour des individus spécifiques. Vous devez avoir vu un individu pour répliquer son apparence et devez avoir entendu sa voix pour répliquer sa voix.</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.3Ktyd5F9lOPo4myk]{Effet : Déguisement illusoire}</p>"
+        },
+        "rules": [],
+        "slug": "illusory-disguise",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "illusion",
+            "manipulate",
+            "visual"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature consentante"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "1 heure",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 1
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Illusory Disguise"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.RNEnP1paV6GuwxlR"
+    },
+    {
+      "_id": "lYBAMLDLK3eOo6OO",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/lock.webp",
+      "name": "Verrouillage",
+      "sort": 1800000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Le mécanisme de fermeture de la cible se verrouille, maintenu en place par des protections magiques invisibles. Quand vous verrouillez magiquement une cible, vous fixes le DD d'Athlétisme et de Vol pour l'ouvrir au plus élevé entre votre DD de sorts ou le DD de base de la serrure avec un bonus de statut de +4. L'éventuelle clé ou combinaison qui permettaient d'ouvrir la serrure affectée par ce sort ne fonctionnent plus pendant toute la durée du sort mais elles confèrent un bonus de circonstances de +4 aux tests effectués pour ouvrir la porte. Si la cible est ouverte, le sort se termine. En supposant que la cible ne soit pas barrée ou verrouillée par un dispositif supplémentaire, vous pouvez la déverrouiller et l'ouvrir avec une action Interagir durant laquelle vous touchez la cible. Ceci ne met pas fin au sort. Vous pouvez Révoquer ce sort quand vous le souhaitez et de n'importe quelle distance.</p>\n<hr />\n<p><strong>Intensifié (2e)</strong> La durée est illimitée mais vous devez dépenser 6 po de métaux précieux comme coût supplémentaire.</p>"
+        },
+        "rules": [],
+        "slug": "lock",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 porte ou 1 porte ou un contenant avec un loquet"
+        },
+        "range": {
+          "value": "contact"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "jusqu'à vos prochains préparatifs quotidiens",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 1
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Lock"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.lYBAMLDLK3eOo6OO"
+    },
+    {
+      "_id": "3GWEZoBUbuCVbyYB",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "icons/magic/control/silhouette-hold-change-blue.webp",
+      "name": "Sbire fantasmagorique",
+      "sort": 1900000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous convoquez un @UUID[Compendium.pf2e.pathfinder-bestiary.Actor.j7NNPfZwD19BwSEZ]{Sbire fantasmagorique}. Le sbire possède la forme approximative d'un humanoïde. Vous pouvez choisir de le rendre @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{invisible} ou de lui donner une apparence éphémère, mais il s'agit visiblement d'un effet magique, pas d'une créature réelle.</p>"
+        },
+        "rules": [],
+        "slug": "phantasmal-minion",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "concentrate",
+            "manipulate",
+            "summon"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": ""
+        },
+        "range": {
+          "value": "18 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "3"
+        },
+        "duration": {
+          "value": "",
+          "sustained": true
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y",
+          "heightenedLevel": 1
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Phantasmal Minion"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.3GWEZoBUbuCVbyYB"
+    },
+    {
+      "_id": "QSVYX3aazgWE3DMo",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/shield.webp",
+      "name": "Bouclier",
+      "sort": 2000000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous levez un bouclier de force magique. Ceci compte comme si vous utilisiez Lever un bouclier, vous octroyant un bonus de circonstances de +1 à la CA jusqu'au début de votre prochain tour, mais cela ne nécessite aucune main pour l'utiliser.</p>\n<p>Tant que le sort est actif, vous pouvez utiliser la réaction @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blocage au bouclier} avec votre bouclier magique. Le bouclier possède une Solidité de 5. Vous pouvez utiliser la réaction du sort pour réduire les dégâts de tout sort ou effet magique, même s'il n'inflige pas des dégâts physiques. Après avoir effectué Blocage au bouclier, le sort se termine et vous ne pouvez plus le lancer de nouveau pendant 10 minutes.</p>\n<hr />\n<p>@UUID[Compendium.pf2e.spell-effects.Item.Jemq5UknGdMO7b73]{Effet : Bouclier}</p>\n<p>@UUID[Compendium.pf2e.spell-effects.Item.QF6RDlCoTvkVHRo4]{Effet : Immunité à bouclier}</p>\n<hr />\n<p><strong>Intensifié (+2)</strong> La Solidité du bouclier augmente de 5.</p>"
+        },
+        "rules": [],
+        "slug": "shield",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cantrip",
+            "concentrate",
+            "force"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": ""
+        },
+        "range": {
+          "value": ""
+        },
+        "area": null,
+        "time": {
+          "value": "1"
+        },
+        "duration": {
+          "value": "jusqu'au début de votre prochain tour",
+          "sustained": false
+        },
+        "damage": {},
+        "defense": null,
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y"
+        },
+        "counteraction": false
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Shield"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.QSVYX3aazgWE3DMo"
+    },
+    {
+      "_id": "3E0ewbO9BfQitZGL",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/spells/chill-touch.webp",
+      "name": "Distorsion du vide",
+      "sort": 2100000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous invoquez l'énergie du vide pour endommager la force vitale. La cible subit 2d4 dégâts de vide avec un jet de Vigueur basique. La cible est aussi @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaiblie 1} jusqu'au début de votre prochain tour en cas d'échec critique.</p>\n<hr />\n<p><strong>Intensifié (+1)</strong> Les dégâts de vide infligés aux créatures vivantes augmentent de 1d4.</p>"
+        },
+        "rules": [],
+        "slug": "void-warp",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cantrip",
+            "concentrate",
+            "manipulate",
+            "void"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "divine",
+            "occult"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": "1 créature vivante"
+        },
+        "range": {
+          "value": "9 mètres"
+        },
+        "area": null,
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {
+          "0": {
+            "applyMod": false,
+            "category": null,
+            "formula": "2d4",
+            "kinds": [
+              "damage"
+            ],
+            "materials": [],
+            "type": "void"
+          }
+        },
+        "defense": {
+          "save": {
+            "basic": true,
+            "statistic": "fortitude"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "sDz2pTgrdn7OJC6y"
+        },
+        "counteraction": false,
+        "heightening": {
+          "damage": {
+            "0": "1d4"
+          },
+          "interval": 1,
+          "type": "interval"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Void Warp"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.3E0ewbO9BfQitZGL"
+    },
+    {
+      "_id": "O6gOcXC1xkeICXwL",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "icons/sundries/books/book-symbol-spiral-silver-blue.webp",
+      "name": "Livre indéchiffrable de Symboles",
+      "sort": 2400000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Un grimoire contient les connaissances écrites nécessaires pour apprendre et préparer divers sorts, une nécessité pour les magiciens (qui en obtiennent généralement un gratuitement) et un luxe utile pour les autres incantateurs qui souhaitent apprendre des sorts supplémentaires. Chaque grimoire peut contenir jusqu'à 100 sorts. Le prix indiqué correspond à un grimoire vierge.</p>"
+        },
+        "rules": [],
+        "slug": "spellbook-blank",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder NPC Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 1
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null,
+          "handsHeld": 0
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand"
+        },
+        "subitems": []
+      },
+      "type": "equipment",
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Indecipherable Book of Sigils (Spellbook)"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.O6gOcXC1xkeICXwL"
+    },
+    {
+      "_id": "xnY8jJSCNYEMSEph",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "name": "Poing",
+      "sort": 2600000,
+      "system": {
+        "attackEffects": {
+          "value": []
+        },
+        "bonus": {
+          "value": 15
+        },
+        "damageRolls": {
+          "iswR188zNNz1VJHP": {
+            "damage": "1d4+6",
+            "damageType": "bludgeoning",
+            "category": null
+          }
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder NPC Core",
+          "authors": ""
+        },
+        "range": null,
+        "rules": [],
+        "slug": "fist",
+        "traits": {
+          "value": [
+            "agile",
+            "finesse",
+            "nonlethal",
+            "unarmed"
+          ],
+          "otherTags": [],
+          "config": {}
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "subjectToMAP": true
+      },
+      "type": "melee",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Fist"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.xnY8jJSCNYEMSEph"
+    },
+    {
+      "_id": "tCqd5uhyOKVs0yco",
+      "img": "systems/pf2e/icons/actions/Reaction.webp",
+      "name": "Protégez le maître !",
+      "sort": 2700000,
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p><strong>Déclencheur</strong> Le chef de culte est la cible d'une attaque et un cultiste est adjacent à lui </p>\n<hr />\n<p><strong>Effet</strong> Le chef de culte ordonne à son cultiste de bondir devant lui pour le protéger de l'attaque. Le chef de culte et le cultiste échangent leur place et ce dernier devient la cible de l'attaque. Si le cultiste possède Frénésie fanatique ou une capacité similaire, il peut l'activer en réaction à l'attaque déclenchée, s'il prend des dégâts.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "protect-the-master",
+        "traits": {
+          "value": [
+            "auditory",
+            "concentrate",
+            "emotion",
+            "linguistic",
+            "mental",
+            "move"
+          ],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Protect the Master!"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.tCqd5uhyOKVs0yco"
+    },
+    {
+      "_id": "H8PMiZFsy2MQfLN2",
+      "img": "systems/pf2e/icons/actions/ThreeActions.webp",
+      "name": "Rassembler les fidèles",
+      "sort": 2800000,
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 3
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Le chef de culte tente de persuader le public de faire ce qu'il demande grâce à une courte phrase émotionnelle. Le chef de culte tente de convaincre jusqu'à quatre spectateurs dans une foule de provoquer un esclandre, de se retourner contre une personne ou un groupe, de quitter la zone, de le protéger ou de se calmer.</p>\n<p>Le chef de culte tente un unique test de @Check[deception|against:perception]{Duperie} contre le DD de Perception le plus haut parmi les cibles.</p>\n<hr />\n<p><strong>Succès critique</strong> Les cibles croient à son mensonge et agissent comme demandé pendant une minute. Par ailleurs, un spectateur va être convaincu par le discours du chef de culte et rester à ses côtés pour rejoindre sa secte.</p>\n<p>Toutes les autres cibles comprennent ce qu'a fait le chef de culte une minute plus tard. À ce moment-là, leur attitude envers le chef va se détériorer d'un cran.</p>\n<p><strong>Succès</strong> Comme en cas de succès critique, mais aucun spectateur ne rejoint la secte de façon permanente.</p>\n<p><strong>Échec critique</strong> La foule est insensible et dépitée. Son attitude envers le chef de culte se détériore d'un cran.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "",
+          "authors": ""
+        },
+        "rules": [],
+        "slug": "gather-converts",
+        "traits": {
+          "value": [
+            "auditory",
+            "concentrate",
+            "emotion",
+            "linguistic",
+            "mental"
+          ],
+          "otherTags": []
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Gather Converts"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.H8PMiZFsy2MQfLN2"
+    },
+    {
+      "_id": "ZtSXv2TmdsOEyaIw",
+      "img": "systems/pf2e/icons/default-icons/lore.svg",
+      "name": "Connaissance du culte (s'applique à son propre culte)",
+      "sort": 2900000,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [],
+        "slug": "cult-lore-applies-to-the-leaders-own-cult",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": []
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "mod": {
+          "value": 19
+        },
+        "proficient": {
+          "value": 0
+        }
+      },
+      "type": "lore",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Cult Lore (applies to the leader's own cult)"
+        }
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.ZtSXv2TmdsOEyaIw"
+    },
+    {
+      "_id": "hBaMBgCK7lFvcgre",
+      "name": "Chaîne d'âme liée au démon",
+      "type": "melee",
+      "system": {
+        "slug": "soul-chain",
+        "bonus": {
+          "value": 16
+        },
+        "damageRolls": {
+          "YM41GFGEQ6DOfEMK": {
+            "damage": "2d8+2",
+            "damageType": "slashing",
+            "category": null
+          },
+          "84c6kepAqptdzSpI": {
+            "damage": "1d6",
+            "damageType": "fire",
+            "category": null
+          },
+          "oFOLEsVX5iYE9IUb": {
+            "damage": "1d10",
+            "damageType": "fire",
+            "category": "persistent"
+          }
+        },
+        "traits": {
+          "value": [
+            "disarm",
+            "finesse",
+            "magical",
+            "trip"
+          ],
+          "otherTags": [],
+          "config": {}
+        },
+        "rules": [],
+        "range": null,
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.12.2"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "subjectToMAP": true
+      },
+      "flags": {
+        "pf2e": {}
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.hBaMBgCK7lFvcgre"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/weapons/specific-magic-weapons/soul-chain.webp",
+      "name": "Chaîne d'âme liée au démon",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Une <em>chaîne d'âme</em> est une <em>Chaîne cloutée</em> qui a été maudite après qu'un invocateur l'ait utilisée pour se lier à un démon. Une chaîne d'âme fusionne avec son porteur la première fois que celui qui la manie en frappant une créature vivante avec l'arme. Un personnage qui meurt alors qu'il transporte une <em>chaîne d'âme</em> doit tenter un jet de @Check[will|dc:20]. En cas d'échec, il est immédiatement transformé en un tas de cendre sans possible de le rescuciter.</p>"
+        },
+        "rules": [],
+        "slug": "soul-chain",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cursed",
+            "disarm",
+            "finesse",
+            "fire",
+            "trip"
+          ],
+          "rarity": "rare"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 6
+        },
+        "quantity": 1,
+        "baseItem": "spiked-chain",
+        "bulk": {
+          "value": 1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 200
+          }
+        },
+        "equipped": {
+          "carryType": "held",
+          "invested": null,
+          "handsHeld": 1
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Chaîne cloutée inhabituel",
+            "img": "systems/pf2e/icons/equipment/weapons/specific-magic-weapons/soul-chain.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand"
+        },
+        "category": "martial",
+        "group": "flail",
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d8",
+          "damageType": "slashing",
+          "persistent": null
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": null,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": null
+        },
+        "grade": null,
+        "runes": {
+          "potency": 1,
+          "striking": 0,
+          "property": [
+            "flaming"
+          ]
+        },
+        "specific": {
+          "material": {
+            "type": null,
+            "grade": null
+          },
+          "runes": {
+            "potency": 1,
+            "striking": 0,
+            "property": [
+              "flaming"
+            ]
+          }
+        },
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        }
+      },
+      "type": "weapon",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": "8kQMUeuEOWYVqvSb",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Soul Chain"
+        }
+      },
+      "_id": "XqNphDjgjEwjjDgp",
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.XqNphDjgjEwjjDgp"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/treasure/currency/copper-pieces.webp",
+      "name": "Pièces de cuivre",
+      "system": {
+        "baseItem": null,
+        "bulk": {
+          "value": 1
+        },
+        "category": "coin",
+        "containerId": null,
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "hardness": 0,
+        "hp": {
+          "max": 0,
+          "value": 0
+        },
+        "level": {
+          "value": 0
+        },
+        "material": {
+          "grade": null,
+          "type": null
+        },
+        "price": {
+          "value": {
+            "cp": 1
+          },
+          "per": 1
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "quantity": 5,
+        "rules": [],
+        "size": "med",
+        "traits": {
+          "rarity": "common",
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "copper-pieces",
+        "_migration": {
+          "version": 0.955,
+          "previous": null
+        },
+        "equipped": {
+          "carryType": "worn"
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "img": "systems/pf2e/icons/equipment/treasure/currency/copper-pieces.webp",
+            "name": "",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "temporary": false
+      },
+      "type": "treasure",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Copper Pieces"
+        }
+      },
+      "_id": "qMyhoxBwN3Klan4M",
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.qMyhoxBwN3Klan4M"
+    },
+    {
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "img": "systems/pf2e/icons/equipment/worn-items/other-worn-items/robe-of-eyes.webp",
+      "name": "Robes de cérémonie",
+      "sort": 187500,
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Les vêtements d'explorateur sont suffisamment résistants pour être renforcés et vous protéger, bien qu'ils ne constituent pas une armure. Ils existent sous de nombreuses formes, les plus courantes ressemblant à des vêtements sacerdotaux, des tenues de moine ou des robes de mage, les membres de ces trois classes évitant généralement de porter une armure.</p>"
+        },
+        "rules": [],
+        "slug": "explorers-clothing",
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "comfort"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder NPC Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": "explorers-clothing",
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "sp": 1
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null,
+          "handsHeld": 0,
+          "inSlot": true
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/worn-items/other-worn-items/robe-of-eyes.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "category": "unarmored",
+        "group": "cloth",
+        "acBonus": 0,
+        "strength": null,
+        "dexCap": 5,
+        "checkPenalty": 0,
+        "speedPenalty": 0,
+        "grade": null,
+        "runes": {
+          "potency": 0,
+          "resilient": 0,
+          "property": []
+        },
+        "subitems": []
+      },
+      "type": "armor",
+      "effects": [],
+      "folder": "8kQMUeuEOWYVqvSb",
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Ceremonial Robes"
+        }
+      },
+      "_id": "SESPQ7k8kIZYGn0U",
+      "_key": "!actors.items!FQNgmdSBlPNEHlcg.SESPQ7k8kIZYGn0U"
+    }
+  ],
+  "name": "Drakmir l'Invocateur",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 95,
+        "temp": 0,
+        "max": 95,
+        "details": ""
+      },
+      "ac": {
+        "value": 23,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      },
+      "adjustment": null
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [
+          "common"
+        ],
+        "details": ""
+      },
+      "level": {
+        "value": 7
+      },
+      "blurb": "",
+      "publicNotes": "<p>Une carrière de réalisations mystiques combinée à une vie de subterfuge et d'intimidation a élevé cet occultiste à une position de pouvoir.</p>\n<hr />\n<p>Les secrets cachés et les pouvoirs occultes exercent une attraction irrésistible sur beaucoup. Comme la majorité de ces PNJ sont des lanceurs de sorts, envisagez d'utiliser des listes de sorts alternatives pour ajuster leurs thèmes.</p>",
+      "privateNotes": "",
+      "publication": {
+        "title": "Pathfinder NPC Core",
+        "authors": "",
+        "license": "ORC",
+        "remaster": true
+      }
+    },
+    "resources": {
+      "focus": {
+        "max": 1,
+        "value": 1
+      }
+    },
+    "_migration": {
+      "version": 0.955,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 0
+      },
+      "dex": {
+        "mod": 4
+      },
+      "con": {
+        "mod": 1
+      },
+      "int": {
+        "mod": 4
+      },
+      "wis": {
+        "mod": 3
+      },
+      "cha": {
+        "mod": 5
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 14,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 12,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 15,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 18,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "arcana": {
+        "base": 13
+      },
+      "deception": {
+        "base": 16
+      },
+      "diplomacy": {
+        "base": 14
+      },
+      "intimidation": {
+        "base": 16
+      },
+      "occultism": {
+        "base": 17
+      },
+      "society": {
+        "base": 13
+      }
+    },
+    "traits": {
+      "value": [
+        "human",
+        "humanoid"
+      ],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "type": "npc",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1777412112359,
+    "modifiedTime": 1781951862109,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "effects": [],
+  "prototypeToken": {
+    "name": "Chef de culte",
+    "displayName": 0,
+    "actorLink": true,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/drakmir_l_invocateur.token.webp?1777403854265",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      },
+      "monks-tokenbar": {
+        "include": "default"
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "babele": {
+      "translated": true,
+      "hasTranslation": true,
+      "originalName": "Cult Leader"
+    }
+  },
+  "_id": "FQNgmdSBlPNEHlcg",
+  "sort": 0,
+  "_key": "!actors!FQNgmdSBlPNEHlcg"
+}

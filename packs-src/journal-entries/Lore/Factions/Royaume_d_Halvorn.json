@@ -1,0 +1,139 @@
+{
+  "name": "Royaume d'Halvorn",
+  "flags": {
+    "campaign-codex": {
+      "type": "tag",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"cc-enriched\"><div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><blockquote><p>« Le fer ne ment jamais, et la mer ne pardonne pas aux faibles. Nous sommes l'ancre qui retient ce monde à la dérive. Tant que la Reine de Fer tiendra debout, Halvorn ne pliera pas. »</p><p>— Amiral Kaelen Var, lors du lancement de la Flotte de l'Exode.</p></blockquote><p></p><h3>Informations</h3><p>Monarchie féodale dirigée par la Reine Ydris Halvorn Reine de Fer et de Sel), puissance navale et métallurgique cherchant à sécuriser ports et routes maritimes.</p></div><div style=\"flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 1rem;\"><div style=\"background: #0000001a; padding: 1rem; border-radius: 5px; border: 1px solid #0000003b;\"><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Dirigeant</strong> <span>12/12/2021</span></p></div><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Capitale</strong> <span>Hulgard (Kaerith)</span></p><p></p></div></div><div class=\"style=&quot;background:\"><h3></h3></div></div></div><div style=\"margin-top: 2rem;\"><hr><h3></h3></div></div>",
+        "linkedLocations": [],
+        "linkedShops": [
+          "JournalEntry.cvXCuWvWdIFnojqK"
+        ],
+        "associates": [
+          "JournalEntry.bUjjZ0pqLBqhSqBk",
+          "JournalEntry.0YenFSrLIymjTea7",
+          "JournalEntry.fcVdkjccUMtwhRdd",
+          "JournalEntry.MxpZyi68k7vKedLl",
+          "JournalEntry.Wb5qjncuQ7Lx037n"
+        ],
+        "notes": "",
+        "tagMode": true,
+        "widgets": {
+          "relationshiptrackerscale": {
+            "wXNZLBZ4kC4FyBZw": {
+              "relationships": []
+            }
+          },
+          "relationship tracker scale": {},
+          "relationshiptrackerextended": {
+            "cp1b5J4AcgMucRsr": {
+              "relationships": [
+                {
+                  "uuid": "Actor.hddpIHWkOkoG8R8J",
+                  "value": 2
+                },
+                {
+                  "uuid": "Actor.vnbxV9V5uO9VtNpf",
+                  "value": 3
+                }
+              ]
+            }
+          },
+          "reputationtracker": {
+            "qk6KKvNCxb6GYHsd": {
+              "reputationValue": 3
+            }
+          },
+          "services": {}
+        },
+        "tags": [
+          "faction"
+        ],
+        "linkedGroups": []
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-halvorn.webp",
+      "sheet-widgets": [
+        {
+          "id": "cp1b5J4AcgMucRsr",
+          "widgetName": "Relationship Tracker Extended",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        },
+        {
+          "id": "qk6KKvNCxb6GYHsd",
+          "widgetName": "Reputation Tracker",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ],
+      "widgets-position": false,
+      "icon-override": "fa-solid fa-anchor"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.TagSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Royaume d'Halvorn</h1><p>Faction details...</p>",
+        "format": 1
+      },
+      "_id": "dSReuSHeCIsUokip",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463871,
+        "modifiedTime": 1781952463871
+      },
+      "_key": "!journal.pages!3jrb3WVSpExKQDXy.dSReuSHeCIsUokip"
+    }
+  ],
+  "_id": "3jrb3WVSpExKQDXy",
+  "folder": "dJUxAkCzyNimYCar",
+  "categories": [],
+  "sort": 25000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463871,
+    "modifiedTime": 1781952463871,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!3jrb3WVSpExKQDXy"
+}

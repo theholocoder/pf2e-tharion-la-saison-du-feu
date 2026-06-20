@@ -1,0 +1,4882 @@
+{
+  "name": "Titus Peganes",
+  "type": "character",
+  "ownership": {
+    "default": 1,
+    "PvPjXusFjWDUZTa6": 3,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": false,
+        "autoscale": true
+      },
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e-visioner": {
+        "coverOverride": "auto",
+        "encounterMasterTokenId": "",
+        "visionMasterTokenId": ""
+      }
+    },
+    "height": 2,
+    "width": 2,
+    "actorLink": true,
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "name": "Titus Peganes",
+    "displayName": 30,
+    "texture": {
+      "src": "tokenizer/pc-images/centaur.token.webp?1778958762147",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 2
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 53,
+        "temp": 0
+      }
+    },
+    "initiative": {
+      "statistic": "stealth"
+    },
+    "details": {
+      "languages": {
+        "value": [
+          "common",
+          "fey",
+          "dwarven"
+        ],
+        "details": ""
+      },
+      "level": {
+        "value": 3
+      },
+      "biography": {
+        "appearance": "<ul><li><p>Centaure à la carrure massive ;</p></li><li><p>Crâne rasé sur les côtés, tresses soignées, barbe courte ;</p></li><li><p>Tatouages runiques bleus lumineux ;</p></li><li><p>Armure de plaque en acier noir et reflets dorés ;</p></li><li><p>Amulette modeste : pierre semi précieuse (Covelline) cerclée de fer ; </p></li><li><p>Bouclier à tête de licorne, lance de joute ;</p></li><li><p>Casque à crinière bleue.</p></li></ul>",
+        "backstory": "",
+        "birthPlace": "",
+        "attitude": "",
+        "beliefs": "",
+        "anathema": [],
+        "edicts": [],
+        "likes": "",
+        "dislikes": "",
+        "catchphrases": "",
+        "campaignNotes": "",
+        "allies": "",
+        "enemies": "",
+        "organizations": "",
+        "visibility": {
+          "appearance": true,
+          "backstory": false,
+          "personality": false,
+          "campaign": false
+        }
+      },
+      "keyability": {
+        "value": "str"
+      },
+      "xp": {
+        "value": 0,
+        "min": 0,
+        "max": 1000
+      },
+      "age": {
+        "value": ""
+      },
+      "height": {
+        "value": ""
+      },
+      "weight": {
+        "value": ""
+      },
+      "gender": {
+        "value": ""
+      },
+      "ethnicity": {
+        "value": ""
+      },
+      "nationality": {
+        "value": ""
+      },
+      "alliance": "party"
+    },
+    "resources": {
+      "heroPoints": {
+        "value": 1,
+        "max": 3
+      }
+    },
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": 0.955,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "abilities": null,
+    "skills": {
+      "religion": {
+        "rank": 2
+      },
+      "diplomacy": {
+        "rank": 0
+      },
+      "stealth": {
+        "rank": 0
+      },
+      "nature": {
+        "rank": 1
+      },
+      "acrobatics": {
+        "rank": 1
+      },
+      "athletics": {
+        "rank": 2
+      },
+      "medicine": {
+        "rank": 2
+      },
+      "crafting": {
+        "rank": 1
+      }
+    },
+    "pfs": {
+      "playerNumber": null,
+      "characterNumber": null,
+      "levelBump": false,
+      "currentFaction": "EA",
+      "school": null,
+      "reputation": {
+        "EA": null,
+        "GA": null,
+        "HH": null,
+        "VS": null,
+        "RO": null,
+        "VW": null
+      }
+    },
+    "exploration": [],
+    "build": {
+      "attributes": {
+        "boosts": {
+          "1": [
+            "con",
+            "str",
+            "wis",
+            "int"
+          ]
+        }
+      }
+    }
+  },
+  "_id": "GGHCRGJmVxwEvMuL",
+  "img": "tokenizer/pc-images/centaur.avatar.webp?1778958762147",
+  "items": [
+    {
+      "_id": "LjiCXR81HFXBQ54c",
+      "img": "systems/pf2e/icons/ancestries/centaur.webp",
+      "name": "Centaure",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p><em>Les centaures sont de fiers nomades qui parcourent leurs territoires ancestraux de long en large, protégeant leurs terres de l'exploitation et contre les intrusions. Ce sont des survivalistes qui tissent des liens étroits avec leur famille et leur communauté et qui restent fermes face au danger. Nombre d'entre eux sont des chasseurs, des pisteurs et des guerriers habiles qui se battent avec un arc, de l'acier et leurs sabots. Courageux et têtus, ils sont prêts à défier les ennemis les plus féroces et les forces les plus importantes pour protéger leur foyer, leurs proches et la terre au sein de leur domaine.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.45SK8rdbbxvEHfMn.JournalEntryPage.AhKqWjsodDXRUelE]{Centaur}</p>"
+        },
+        "rules": [],
+        "slug": "centaur",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "beast",
+            "centaur",
+            "humanoid"
+          ],
+          "rarity": "uncommon"
+        },
+        "publication": {
+          "title": "Pathfinder Howl of the Wild",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "hp": 8,
+        "size": "lg",
+        "hands": 2,
+        "reach": 5,
+        "speed": 30,
+        "boosts": {
+          "0": {
+            "value": [
+              "str"
+            ]
+          },
+          "1": {
+            "value": [
+              "wis"
+            ]
+          },
+          "2": {
+            "value": [
+              "str",
+              "dex",
+              "con",
+              "int",
+              "wis",
+              "cha"
+            ],
+            "selected": "con"
+          }
+        },
+        "flaws": {
+          "0": {
+            "value": [
+              "cha"
+            ]
+          }
+        },
+        "languages": {
+          "value": [
+            "common",
+            "fey"
+          ],
+          "custom": ""
+        },
+        "additionalLanguages": {
+          "count": 0,
+          "value": [
+            "arboreal",
+            "cyclops",
+            "dwarven",
+            "elven",
+            "gnomish",
+            "halfling",
+            "jotun"
+          ],
+          "custom": ""
+        },
+        "items": {
+          "TaKbB": {
+            "img": "icons/environment/people/cavalry.webp",
+            "level": 1,
+            "name": "Mount",
+            "uuid": "Compendium.pf2e.ancestryfeatures.Item.VX267tc1uwocRu39"
+          },
+          "fRFKM": {
+            "img": "icons/skills/movement/arrows-up-trio-red.webp",
+            "level": 1,
+            "name": "Robust",
+            "uuid": "Compendium.pf2e.ancestryfeatures.Item.S5XriNcxiVvqZEu0"
+          }
+        },
+        "vision": "darkvision"
+      },
+      "type": "ancestry",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Centaur"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.LjiCXR81HFXBQ54c"
+    },
+    {
+      "folder": "J5Yl2JgTn4Nvg39I",
+      "img": "icons/environment/people/cavalry.webp",
+      "name": "Monture",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "ancestryfeature",
+        "description": {
+          "value": "<p>Votre corps d'équidé est parfaitement adapté pour transporter vos alliés de confiance. Un PJ peut vous chevaucher s'il est d'au moins une catégorie de taille inférieure à la vôtre (de taille Moyenne pour la plupart des centaures), au lieu d'avoir besoin d'être de deux catégories inférieures.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Howl of the Wild",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "centaur"
+          ],
+          "otherTags": []
+        },
+        "slug": "mount",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "LjiCXR81HFXBQ54c"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Mount"
+        }
+      },
+      "_id": "OKFNjTLAA6e9rnn9",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.OKFNjTLAA6e9rnn9"
+    },
+    {
+      "folder": "J5Yl2JgTn4Nvg39I",
+      "img": "icons/skills/movement/arrows-up-trio-red.webp",
+      "name": "Robuste",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "ancestryfeature",
+        "description": {
+          "value": "<p>Vous augmentez les limites maximum d'Encombrement et de surcharge de 2.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Howl of the Wild",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "inventory.bulk.encumberedAfterAddend",
+            "value": 2
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "inventory.bulk.maxAddend",
+            "value": 2
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "centaur"
+          ],
+          "otherTags": []
+        },
+        "slug": "robust",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "LjiCXR81HFXBQ54c"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Robust"
+        }
+      },
+      "_id": "j97oZswNV9ECKCGH",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.j97oZswNV9ECKCGH"
+    },
+    {
+      "_id": "IENRvesKqrGS4SEJ",
+      "img": "systems/pf2e/icons/default-icons/class.svg",
+      "name": "Gardien",
+      "system": {
+        "ancestryFeatLevels": {
+          "value": [
+            1,
+            5,
+            9,
+            13,
+            17
+          ]
+        },
+        "attacks": {
+          "advanced": 0,
+          "martial": 1,
+          "other": {
+            "name": "",
+            "rank": 0
+          },
+          "simple": 1,
+          "unarmed": 1
+        },
+        "classFeatLevels": {
+          "value": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20
+          ]
+        },
+        "defenses": {
+          "heavy": 1,
+          "light": 1,
+          "medium": 1,
+          "unarmored": 1
+        },
+        "description": {
+          "value": "<p><em>La mort et le danger venant de toutes sortes d'ennemis menacent tout ce qui vous est cher, à vous comme à vos compagnons. Mais vous êtes le bouclier, le mur d'acier qui contient la marée de vos adversaires. Vous êtes vêtu d'une armure que vous portez comme une seconde peau et que vous pouvez orienter pour vous protéger, vous et vos alliés, des dégâts et tenir les ennemis à distance. Vos alliés comptent sur vous pour les protéger, qu'ils soient à vos côtés sur le champ de bataille ou à l'arrière-garde et vos opposants vous perçoivent comme la menace imposante que vous représentez. Que ce soit pour vos amis ou vos ennemis, votre présence est difficile à ignorer.</em></p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.kzxu2dI7tFxv6Ix6.JournalEntryPage.SUwUvef7khs2ZlrK]{Gardien}</p>",
+          "gm": ""
+        },
+        "generalFeatLevels": {
+          "value": [
+            3,
+            7,
+            11,
+            15,
+            19
+          ]
+        },
+        "hp": 12,
+        "items": {
+          "2Ur8k": {
+            "img": "icons/equipment/head/helm-barbute-white.webp",
+            "level": 11,
+            "name": "Unbreakable Mastery",
+            "uuid": "Compendium.pf2e.classfeatures.Item.tgh1l7cWQtdpkJvC"
+          },
+          "2tPnm": {
+            "img": "icons/magic/time/arrows-circling-pink.webp",
+            "level": 7,
+            "name": "Reaction Time",
+            "uuid": "Compendium.pf2e.classfeatures.Item.qgEIQPhtEV6d1zB2"
+          },
+          "7bBfA": {
+            "img": "icons/skills/melee/shield-block-gray-yellow.webp",
+            "level": 19,
+            "name": "Guardian Mastery",
+            "uuid": "Compendium.pf2e.classfeatures.Item.CdDcUXv9J3aEo9HR"
+          },
+          "8JFr0": {
+            "img": "icons/magic/control/silhouette-hold-beam-blue.webp",
+            "level": 17,
+            "name": "Unyielding Resolve",
+            "uuid": "Compendium.pf2e.classfeatures.Item.4nFnYNPMXIaI7KiY"
+          },
+          "9IQk9": {
+            "img": "icons/creatures/magical/construct-iron-stomping-yellow.webp",
+            "level": 1,
+            "name": "Taunt",
+            "uuid": "Compendium.pf2e.classfeatures.Item.e6PhXRpuyZkVoCQb"
+          },
+          "FuOWN": {
+            "img": "icons/magic/symbols/symbol-lightning-bolt.webp",
+            "level": 7,
+            "name": "Reflex Expertise",
+            "uuid": "Compendium.pf2e.classfeatures.Item.TUOeATt52P43r5W0"
+          },
+          "HlMjU": {
+            "img": "icons/skills/wounds/injury-eyes-blood-red-pink.webp",
+            "level": 3,
+            "name": "Tough To Kill",
+            "uuid": "Compendium.pf2e.classfeatures.Item.U9t3cmF4eXFiF7oI"
+          },
+          "JA1lH": {
+            "img": "icons/equipment/head/helm-barbute-brown-tan.webp",
+            "level": 5,
+            "name": "Unbreakable Expertise",
+            "uuid": "Compendium.pf2e.classfeatures.Item.2mVEzA3OtfLMBNRm"
+          },
+          "QMRps": {
+            "img": "icons/skills/melee/shield-block-bash-yellow.webp",
+            "level": 1,
+            "name": "Guardian's Techniques",
+            "uuid": "Compendium.pf2e.classfeatures.Item.uSRq2tneVCknhI0P"
+          },
+          "TEGsM": {
+            "img": "icons/skills/melee/hand-grip-sword-red.webp",
+            "level": 5,
+            "name": "Weapon Expertise",
+            "uuid": "Compendium.pf2e.classfeatures.Item.9XLUh9iMepZesdmc"
+          },
+          "bRaJT": {
+            "img": "systems/pf2e/icons/features/classes/weapon-specialization.webp",
+            "level": 11,
+            "name": "Weapon Specialization",
+            "uuid": "Compendium.pf2e.classfeatures.Item.9EqIasqfI8YIM3Pt"
+          },
+          "dKx3l": {
+            "img": "icons/magic/control/buff-strength-muscle-damage-red.webp",
+            "level": 9,
+            "name": "Battle Hardened",
+            "uuid": "Compendium.pf2e.classfeatures.Item.gdSmSTaGDxf4g2d8"
+          },
+          "eQFUE": {
+            "img": "icons/skills/melee/shield-block-gray-orange.webp",
+            "level": 9,
+            "name": "Guardian Expertise",
+            "uuid": "Compendium.pf2e.classfeatures.Item.Ak646ZUtxhQdYEi9"
+          },
+          "imvIA": {
+            "img": "icons/equipment/shield/round-wooden-boss-gold-brown.webp",
+            "level": 1,
+            "name": "Shield Block",
+            "uuid": "Compendium.pf2e.classfeatures.Item.eZNCckLzbH3GyncH"
+          },
+          "mAmxz": {
+            "img": "icons/equipment/chest/breastplate-helmet-metal.webp",
+            "level": 1,
+            "name": "Guardian's Armor",
+            "uuid": "Compendium.pf2e.classfeatures.Item.qbTwR81TKsv4fOHk"
+          },
+          "n96dR": {
+            "img": "icons/equipment/head/helm-barbute-horned-tan.webp",
+            "level": 15,
+            "name": "Unbreakable Legend",
+            "uuid": "Compendium.pf2e.classfeatures.Item.QqgWFjBWbiK2fS1A"
+          },
+          "nWDhx": {
+            "img": "icons/skills/melee/blade-tip-chipped-blood-red.webp",
+            "level": 13,
+            "name": "Weapon Mastery",
+            "uuid": "Compendium.pf2e.classfeatures.Item.ejP4jVQkS48uKRFz"
+          },
+          "v713d": {
+            "img": "icons/skills/melee/hand-grip-sword-orange.webp",
+            "level": 17,
+            "name": "Greater Weapon Specialization",
+            "uuid": "Compendium.pf2e.classfeatures.Item.Z7HX6TeFsaup7Dx9"
+          }
+        },
+        "keyAbility": {
+          "selected": "str",
+          "value": [
+            "str"
+          ]
+        },
+        "perception": 1,
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Battlecry!",
+          "authors": ""
+        },
+        "rules": [],
+        "savingThrows": {
+          "fortitude": 2,
+          "reflex": 1,
+          "will": 2
+        },
+        "skillFeatLevels": {
+          "value": [
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20
+          ]
+        },
+        "skillIncreaseLevels": {
+          "value": [
+            3,
+            5,
+            7,
+            9,
+            11,
+            13,
+            15,
+            17,
+            19
+          ]
+        },
+        "spellcasting": 0,
+        "trainedSkills": {
+          "additional": 3,
+          "value": [
+            "athletics"
+          ]
+        },
+        "traits": {
+          "rarity": "common",
+          "otherTags": []
+        },
+        "slug": "guardian",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "class",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Guardian"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.IENRvesKqrGS4SEJ"
+    },
+    {
+      "img": "icons/creatures/magical/construct-iron-stomping-yellow.webp",
+      "name": "Provocation",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "classfeature",
+        "description": {
+          "value": "<p>Souvent, le meilleur moyen de protéger vos alliés consiste à faire en sorte que l'ennemi veuille vous attaquer. Vous obtenez l'action @UUID[Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb]{Provocation}.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Battlecry!",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.actionspf2e.Item.4DYFJ4TUsNkgFBDb",
+            "flag": "taunt"
+          }
+        ],
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "guardian"
+          ],
+          "otherTags": []
+        },
+        "slug": "taunt",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "location": "IENRvesKqrGS4SEJ"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Taunt"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "taunt": {
+              "id": "1ZPuqXoLA47qBjvJ",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_id": "9woUBrYgMnTlE9RK",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.9woUBrYgMnTlE9RK"
+    },
+    {
+      "img": "icons/skills/melee/shield-block-bash-yellow.webp",
+      "name": "Techniques du gardien",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "classfeature",
+        "description": {
+          "value": "<p>En tant que gardien, vous avez appris certaines techniques pour aider à assurer la sécurité de vos alliés.</p>\n<h3>Toujours prêt</h3>\n<p>Vous obtenez toujours une réaction lorsque vous déterminez l'initiative lors d'un combat mais vous ne pouvez l'utiliser que pour les réactions issues de dons de gardien ou de capacités de cette classe. Le MJ peut néanmoins décider que vous pouvez utiliser d'autres réactions avant votre premier tour, en fonction de la situation, comme à l'ordinaire.</p>\n<h3>Interception</h3>\n<p>Vous maintenez vos protégés hors de tout danger, même si cela implique de vous blesser vous-même. Vous obtenez la réaction @UUID[Compendium.pf2e.actionspf2e.Item.vhO1f7oTD2s3Ncg9]{Intercepter une attaque}.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Battlecry!",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.actionspf2e.Item.vhO1f7oTD2s3Ncg9",
+            "flag": "interceptAttack"
+          }
+        ],
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "guardian"
+          ],
+          "otherTags": []
+        },
+        "slug": "guardians-techniques",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "location": "IENRvesKqrGS4SEJ"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 100,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Guardian's Techniques"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "interceptAttack": {
+              "id": "oN5BkFPysxruKD1A",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_id": "lAB1royd2F3GCSbe",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.lAB1royd2F3GCSbe"
+    },
+    {
+      "img": "icons/equipment/shield/round-wooden-boss-gold-brown.webp",
+      "name": "Blocage au bouclier",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "classfeature",
+        "description": {
+          "value": "<p>Vous obtenez le don général @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blocage au bouclier}, une réaction qui vous permet de réduire les dégâts avec votre bouclier.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8",
+            "flag": "shieldBlock"
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "champion",
+            "commander",
+            "druid",
+            "exemplar",
+            "fighter",
+            "guardian",
+            "inventor"
+          ],
+          "otherTags": []
+        },
+        "slug": "shield-block",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "IENRvesKqrGS4SEJ"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 200,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Shield Block"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "shieldBlock": {
+              "id": "2ybVE1o6yCNRgvhs",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_id": "ui3FQMPFegpBqjiG",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.ui3FQMPFegpBqjiG"
+    },
+    {
+      "folder": "BgXgJCfraKMwN76i",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Provocation",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Par un geste attirant l'attention, un bruit, une remarque acerbe ou un cri menaçant, vous tentez de pousser un ennemi à s'en prendre à vous plutôt qu'à vos alliés. Provocation acquiert le trait auditif, le trait visuel ou les deux, selon la manière dont vous avez attiré l'attention de la cible. Même les créatures dénuées d'intelligence sont affectées par vos provocations. Choisissez un ennemi dans un rayon de 9 mètres qui devient votre ennemi provoqué. Si votre ennemi provoqué effectue une action hostile incluant au moins un de vos alliés, mais pas vous, il subit une pénalité de circonstances de -1 à ses jets d'attaque et à son DD pour cette action et il est également @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Pris au dépourvu} jusqu'au début de son prochain tour.</p>\n<p>Votre ennemi reste provoqué jusqu'au début de votre prochain tour et vous ne pouvez avoir qu'une seule Provocation active à la fois. Provoquer un nouvel ennemi met fin à cet effet sur n'importe quelle cible actuelle.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.FlyWq9znOHvpISNW]{Effet : Provocation}</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Battlecry!",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "concentrate",
+            "guardian"
+          ],
+          "otherTags": []
+        },
+        "slug": "taunt",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Taunt"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "9woUBrYgMnTlE9RK",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "1ZPuqXoLA47qBjvJ",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.1ZPuqXoLA47qBjvJ"
+    },
+    {
+      "folder": "BgXgJCfraKMwN76i",
+      "img": "systems/pf2e/icons/actions/Reaction.webp",
+      "name": "Intercepter une attaque",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p><strong>Déclencheur</strong> un allié à 3 mètres ou moins de vous subit des dégâts physiques.</p>\n<hr>\n<p>Vous vous élancez pour vous mettre en travers du danger pour protéger un allié. Vous pouvez Faire un pas, mais vous devez terminer votre déplacement à côté de l'allié déclencheur. Vous subissez les dégâts à la place de l'allié déclencheur. Appliquez vos propres immunités, faiblesses et résistances aux dégâts et non celles de l'allié.</p>\n<hr>\n<p><strong>Spécial</strong> Vous pouvez étendre cette capacité à un allié situé à moins de 4,50 mètres de vous si les dégâts proviennent de l'ennemi que vous avez provoqué. Si cet allié est trop loin pour l'atteindre après avoir Fait un pas, vous pouvez Marcher rapidement au lieu de Faire un pas. Vous devez toujours néanmoins terminer votre déplacement adjacent à votre allié.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Battlecry!",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "guardian"
+          ],
+          "otherTags": []
+        },
+        "slug": "intercept-attack",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Intercept Attack"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "lAB1royd2F3GCSbe",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "oN5BkFPysxruKD1A",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.oN5BkFPysxruKD1A"
+    },
+    {
+      "folder": "68m1OED3fDU3fIfR",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Blocage au bouclier",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "general",
+        "description": {
+          "value": "<p><strong>Déclencheur</strong> Alors que votre bouclier est levé, vous devriez subir des dégâts physiques (contondants, perforants ou tranchants) d'une attaque</p>\n<hr>\n<p>Vous interposez votre bouclier pour vous protéger du coup. Votre bouclier vous empêche de subir un nombre de dégâts égal à la Solidité du bouclier. Vous et le bouclier subissez chacun les dégâts restants, brisant ou détruisant éventuellement le bouclier.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "general"
+          ],
+          "otherTags": []
+        },
+        "slug": "shield-block",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": null
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Shield Block"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "ui3FQMPFegpBqjiG",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "2ybVE1o6yCNRgvhs",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.2ybVE1o6yCNRgvhs"
+    },
+    {
+      "img": "icons/equipment/chest/breastplate-helmet-metal.webp",
+      "name": "Armure du gardien",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "classfeature",
+        "description": {
+          "value": "<p>Même lorsque vous êtes touché, votre armure vous protège de certains dégâts. Lorsque vous portez une armure intermédiaire ou lourde, vous obtenez une résistance contre les dégâts physiques égale à 1 + la moitié de votre niveau. De plus, vous pouvez dormir sans pénalité en portant une armure intermédiaire ou lourde.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Battlecry!",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "Resistance",
+            "predicate": [
+              {
+                "or": [
+                  "armor:category:heavy",
+                  "armor:category:medium"
+                ]
+              }
+            ],
+            "type": "physical",
+            "value": "1 + floor(@actor.level / 2)"
+          }
+        ],
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "guardian"
+          ],
+          "otherTags": []
+        },
+        "slug": "guardians-armor",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "location": "IENRvesKqrGS4SEJ"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 300,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Guardian's Armor"
+        }
+      },
+      "_id": "hj0n9AgWPeXTe59n",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.hj0n9AgWPeXTe59n"
+    },
+    {
+      "name": "Connaissance du travail",
+      "type": "lore",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": []
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "mod": {
+          "value": 0
+        },
+        "proficient": {
+          "value": 1
+        }
+      },
+      "effects": [],
+      "_id": "QW1W5Cxp3NMfnWI9",
+      "img": "systems/pf2e/icons/default-icons/lore.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.QW1W5Cxp3NMfnWI9"
+    },
+    {
+      "_id": "kUAk3hyovPlQDIrx",
+      "folder": "Cic6ZlYRhKDqmNy7",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Force musculaire entraînée",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "ancestry",
+        "description": {
+          "value": "<p>Vous êtes accoutumé aux longues journées de labeur physique intense. Vous obtenez un bonus de circonstances de +1 aux tests d'Athlétisme pour @UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Ouvrir de force} et @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pousser} et aux jets de Vigueur pour résister à l'état @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigué}. Lorsque vous obtenez un succès sur un test d'Athlétisme pour Pousser, il devient un succès critique.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1,
+          "taken": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Howl of the Wild",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "predicate": [
+              {
+                "or": [
+                  "action:shove",
+                  "action:force-open"
+                ]
+              }
+            ],
+            "selector": "athletics",
+            "type": "circumstance",
+            "value": 1
+          },
+          {
+            "key": "FlatModifier",
+            "predicate": [
+              "inflicts:fatigued"
+            ],
+            "selector": "fortitude",
+            "type": "circumstance",
+            "value": 1
+          },
+          {
+            "adjustment": {
+              "success": "one-degree-better"
+            },
+            "key": "AdjustDegreeOfSuccess",
+            "predicate": [
+              "action:shove"
+            ],
+            "selector": "athletics"
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "centaur"
+          ],
+          "otherTags": []
+        },
+        "slug": "practiced-brawn",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "ancestry-1"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Practiced Brawn"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.kUAk3hyovPlQDIrx"
+    },
+    {
+      "_id": "71tsN3hGS52UzF7b",
+      "folder": "jD7qXzi8vqZyCyGl",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Posture gênante",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "class",
+        "description": {
+          "value": "<p>Vous faites en sorte de rendre difficile le passage de vos ennemis à proximité de vous. Tant que vous êtes dans cette posture, les cases dans une @Template[type:emanation|distance:5]{émanation de 1,50 mètres} autour de vous, sont considérées comme du terrain difficile pour vos ennemis.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 2,
+          "taken": 2
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Battlecry!",
+          "authors": ""
+        },
+        "rules": [],
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "aura",
+            "guardian",
+            "stance"
+          ],
+          "otherTags": []
+        },
+        "slug": "hampering-stance",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "location": "class-2"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Hampering Stance"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.71tsN3hGS52UzF7b"
+    },
+    {
+      "_id": "VF3WezsHY49Rxjcj",
+      "folder": "KW2DgPiGHpnsrbtp",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Dévouement : Invocateur du Rivethun",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "class",
+        "description": {
+          "value": "<p><strong>Accès</strong> Les fidèles du Rivethun ont accès à ce don.</p>\n<hr>\n<p>Vous êtes un invocateur pratiquant du Rivethun, capable de prendre une posture qui vous relie physiquement et mentalement aux esprits environnants. Vous devenez expert en Athlétisme et en Religion. Vous obtenez aussi le don général @UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg]{Dur à cuire} et la capacité @UUID[Compendium.pf2e.actionspf2e.Item.djULKW76BbSoN3zb]{Entrer en transe spirituelle}.</p>\n<p>@UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.Svy85xtvHZaSsGaI]{Invocateur du Rivethun}</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 2,
+          "taken": 2
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "qualifié en Athlétisme et en Religion"
+            }
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Lost Omens Divine Mysteries",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.actionspf2e.Item.djULKW76BbSoN3zb",
+            "flag": "enterSpiritTrance"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg",
+            "flag": "diehard"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.athletics.rank",
+            "value": 2
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.religion.rank",
+            "value": 2
+          }
+        ],
+        "traits": {
+          "rarity": "uncommon",
+          "value": [
+            "archetype",
+            "dedication"
+          ],
+          "otherTags": []
+        },
+        "slug": "rivethun-invoker-dedication",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "archetype-2"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Rivethun Invoker Dedication"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "enterSpiritTrance": {
+              "id": "mujc2pTw55puCRfV",
+              "onDelete": "detach"
+            },
+            "diehard": {
+              "id": "zzc8yjcMcwnbdbzn",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.VF3WezsHY49Rxjcj"
+    },
+    {
+      "folder": "K2auPuNOpPCG0RaS",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Entrer en transe spirituelle",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Vous entrez dans une transe que vous vous imposez et qui vous aide à repousser les limites physiques de votre corps. Vous obtenez un nombre de Points de vie temporaires égal à votre niveau plus votre modificateur de Constitution. La transe dure pendant 1 minute, jusqu'à ce que vous deveniez @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Inconscient} ou jusqu'à ce que vous la Révoquiez selon ce qui se termine en premier.</p>\n<p>Durant cette transe, vous obtenez un bonus de statut de +1 aux jets de Vigueur et de Volonté, et vos Frappes au corps-à-corps infligent 1 dégât spirituel supplémentaire. D'autres capacités pourraient nécessiter que vous soyez en transe spirituelle. Lorsque la transe se termine, vous perdez tous Point de vie temporaires restants provenant d'Entrer en transe spirituelle et vous ne pouvez pas de nouveau Entrer en transe spirituelle pendant 1 minute.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Lost Omens Divine Mysteries",
+          "authors": ""
+        },
+        "rules": [],
+        "selfEffect": {
+          "name": "Effect: Enter Spirit Trance",
+          "uuid": "Compendium.pf2e.feat-effects.Item.2O1MmFvLdGZodvVc"
+        },
+        "traits": {
+          "value": [
+            "concentrate",
+            "divine",
+            "mental"
+          ],
+          "otherTags": []
+        },
+        "slug": "enter-spirit-trance",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Enter Spirit Trance"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "VF3WezsHY49Rxjcj",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "mujc2pTw55puCRfV",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.mujc2pTw55puCRfV"
+    },
+    {
+      "folder": "68m1OED3fDU3fIfR",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Dur à cuire (réentrainé - doublon feature classe difficile à tuer)",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "general",
+        "description": {
+          "value": "<p>Il en faut plus pour vous tuer que la plupart des gens. Vous mourez de l'état @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{mourant} à mourant 5 plutôt qu'à mourant 4.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.attributes.dying.max",
+            "value": 5
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "general"
+          ],
+          "otherTags": []
+        },
+        "slug": "diehard",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": null
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Diehard"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "VF3WezsHY49Rxjcj",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "zzc8yjcMcwnbdbzn",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.zzc8yjcMcwnbdbzn"
+    },
+    {
+      "_id": "LsWnXIsplsLgbeqX",
+      "folder": "QhHpEbq98ZJAyDiH",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Médecine militaire",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "skill",
+        "description": {
+          "value": "<p><strong>Conditions</strong> Vous portez ou transportez du Matériel de guérisseur.</p>\n<hr>\n<p>Vous pouvez vous rafistoler ou rafistoler un allié adjacent, même en combat. Faites un test de Médecine avec le même DD que pour @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Soigner les blessures} et restaurez un montant de Points de vie correspondant. Cela ne retire pas l'état @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Blessé}. Comme avec Soigner les blessures, vous pouvez tenter des tests contre des DD plus élevés si vous avez le degré de maîtrise minimum. La cible est alors temporairement @UUID[Compendium.pf2e.feat-effects.Item.2XEYQNZTCGpdkyR6]{immunisée} à votre Médecine militaire pendant 1 journée. Cela ne la rend pas immunisée, ni ne compte, comme Soigner les blessures.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1,
+          "taken": 2
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "qualifié en Médecine"
+            }
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "general",
+            "healing",
+            "manipulate",
+            "skill"
+          ],
+          "otherTags": []
+        },
+        "slug": "battle-medicine",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "skill-2"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Battle Medicine"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.LsWnXIsplsLgbeqX"
+    },
+    {
+      "type": "lore",
+      "name": "Connaissance du Rivethun (des esprits)",
+      "effects": [],
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": []
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "mod": {
+          "value": 0
+        },
+        "proficient": {
+          "value": 2
+        }
+      },
+      "_id": "ogyuufODnpaWzXuC",
+      "img": "systems/pf2e/icons/default-icons/lore.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.ogyuufODnpaWzXuC"
+    },
+    {
+      "_id": "tQdsa6ciUJ4LYPDA",
+      "img": "systems/pf2e/icons/default-icons/background.svg",
+      "name": "Manoeuvre",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Vous avez passé des années à exercer un pénible travail physique. C'était une période difficile, mais vous avez réussi à survivre. Vous vous êtes peut-être tourné vers l'aventure car vous y voyez une méthode plus simple de vous faire une place dans le monde, ou bien vous accompagnez quelqu'un dont vous êtes sous les ordres.</p>\n<p>Choisissez deux primes d'attributs. Une de ces primes doit être de <strong>Force</strong> ou de <strong>Constitution</strong> et l'autre est une prime d'attribut libre.</p>\n<p>Vous êtes qualifié en Athlétisme et en Connaissance du travail. Vous obtenez le don de compétence @UUID[Compendium.pf2e.feats-srd.Item.C0Tcelg3BAPhML6J]{Portefaix}.</p>"
+        },
+        "rules": [],
+        "slug": "laborer",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "boosts": {
+          "0": {
+            "value": [
+              "con",
+              "str"
+            ],
+            "selected": "str"
+          },
+          "1": {
+            "value": [
+              "cha",
+              "con",
+              "dex",
+              "int",
+              "str",
+              "wis"
+            ],
+            "selected": "con"
+          }
+        },
+        "items": {
+          "zqm3y": {
+            "img": "icons/sundries/books/book-red-exclamation.webp",
+            "level": 1,
+            "name": "Hefty Hauler",
+            "uuid": "Compendium.pf2e.feats-srd.Item.C0Tcelg3BAPhML6J"
+          }
+        },
+        "trainedSkills": {
+          "value": [
+            "athletics"
+          ],
+          "lore": [
+            "Connaissance du travail"
+          ]
+        }
+      },
+      "type": "background",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Laborer"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.tQdsa6ciUJ4LYPDA"
+    },
+    {
+      "folder": "QhHpEbq98ZJAyDiH",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Portefaix",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "skill",
+        "description": {
+          "value": "<p>Vous pouvez transporter plus que ne le suggère votre carrure. Augmentez vos limites d'Encombrement et Surchargé de 2.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": [
+            {
+              "value": "qualifié en Athlétisme"
+            }
+          ]
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "inventory.bulk.encumberedAfterAddend",
+            "value": 2
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "add",
+            "path": "inventory.bulk.maxAddend",
+            "value": 2
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "general",
+            "skill"
+          ],
+          "otherTags": []
+        },
+        "slug": "hefty-hauler",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "tQdsa6ciUJ4LYPDA"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Hefty Hauler"
+        }
+      },
+      "_id": "6Td9Dn5NtlWeaOej",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.6Td9Dn5NtlWeaOej"
+    },
+    {
+      "_id": "Vch0O6NhXGZK5jAc",
+      "folder": "MORwBv0P0zPrX27k",
+      "img": "icons/skills/movement/arrow-upward-yellow.webp",
+      "name": "Ascendance Mixte (naine)",
+      "system": {
+        "ancestry": {
+          "name": "Centaur",
+          "slug": "centaur",
+          "uuid": "Compendium.pf2e.ancestries.Item.pJkQlFTvpQ5GjZ5e"
+        },
+        "description": {
+          "value": "<p>Vous êtes élancé et capable d'atteindre des vitesses incroyables grâce à vos seuls sabots. Votre vitesse augmente de 1,50 mètre.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Howl of the Wild",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "dwarf"
+          ],
+          "otherTags": []
+        },
+        "slug": "fleetwind-centaur",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "heritage",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Fleetwind Centaur"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.Vch0O6NhXGZK5jAc"
+    },
+    {
+      "folder": "ZjholY5m0dq3NMZk",
+      "name": "Lecteur des Vers",
+      "type": "feat",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "description": {
+          "value": "<p><strong>Prérequis</strong> faction <em>Ordre de Myrr</em></p><p>Tu connais des fragments des textes sacrés.</p><p>Tu peux reconnaître une référence religieuse ou prophétique.</p><p>Le MJ peut t’accorder une interprétation symbolique d’un événement étrange.</p><p>Vous devenez également expert en <strong>Connaissance d'une divinité à choisir</strong>.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "campagne",
+            "myrr"
+          ],
+          "rarity": "common"
+        },
+        "level": {
+          "value": 1,
+          "taken": 2
+        },
+        "category": "bonus",
+        "onlyLevel1": true,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "campaign"
+      },
+      "_id": "1mE8LRVsJK2BRd7N",
+      "img": "systems/pf2e/icons/deities/aroden.webp",
+      "sort": 200000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.1mE8LRVsJK2BRd7N"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Soigner les blessures",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p><strong>Conditions</strong> Vous maniez ou transportez du @UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Matériel de guérisseur}</p>\n<hr>\n<p>Vous passez dix minutes à soigner les blessures d'une créature vivante (y compris vous-même si vous le souhaitez). La cible est ensuite temporairement @UUID[Compendium.pf2e.feat-effects.Item.Lb4q2bBAgxamtix5]{immunisée} aux actions Soigner les blessures pendant une heure mais cette durée comprend le temps du soin (un patient peut donc être soigné une fois par heure et non une fois toutes les 70 minutes).</p>\n<p>Le DD du test de Médecine est le plus souvent de 15 mais le MJ peut le modifier en fonction des circonstances, si un patient est soigné dehors en pleine tempête ou s'il est victime de blessures maudites par magie. Si vous êtes un expert en Médecine, vous pouvez faire à la place un test DD 20 pour augmenter de 10 les Points de vie récupérés. Si vous êtes un maître en Médecine, vous pouvez faire à la place un test DD 30 pour augmenter de 30 les Points de vie récupérés. Si vous êtes légendaire, vous pouvez faire à la place un test DD 40 pour augmenter de 50 les Points de vie récupérés. Les dégâts infligés en cas d'échec critique restent les mêmes.</p>\n<p>Si vous réussissez votre test, vous pouvez continuer de soigner la cible pour lui prodiguer des soins supplémentaires. Si vous les soignez pendant un total d'une heure, doublez les Points de vie qu'elle regagne en Soignant ses blessures.</p>\n<p>Le résultat de votre test de Médecine détermine le nombre de Points de vie que la cible récupère.</p>\n<p>@UUID[Compendium.pf2e.pf2e-macros.Macro.6duZj0Ygiqv712rq]{Soigner les blessures}</p>\n<hr>\n<p><strong>Succès critique</strong> La cible récupère [[/r 4d8[healing] #Soigner les blessures]]{4d8 Points de vie} et perd l'état @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Blessé}.</p>\n<p><strong>Succès</strong> La cible récupère [[/r 2d8[healing] #Soigner les blessures]]{2d8 Points de vie} et perd l'état Blessé.</p>\n<p><strong>Échec critique</strong> La cible subit [[/r 1d8[damage] #Soigner les blessures (Échec critique)]]{1d8 dégâts}.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration",
+            "healing",
+            "manipulate"
+          ],
+          "otherTags": []
+        },
+        "slug": "treat-wounds",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Treat Wounds"
+        }
+      },
+      "_id": "shRk6sD88mjUuO0C",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.shRk6sD88mjUuO0C"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Se faufiler",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Vous vous contorsionnez pour vous [[/act squeeze]]{Faufiler} dans un espace si petit que vous pouvez à peine passer à travers. Cette action s'applique aux espaces exceptionnellement étroits. Nombre d'espaces étroits sont considérés comme du terrain difficile que vous pouvez traverser plus rapidement sans avoir à effectuer un test.</p>\n<hr>\n<p><strong>Succès critique</strong> Vous vous Faufilez dans l'espace étroit et il vous faut 1 minute pour franchir 3 mètres en vous faufilant.</p>\n<p><strong>Succès</strong> Vous vous Faufilez et il vous faut 1 minute pour franchir 1,50 mètre en vous faufilant.</p>\n<p><strong>Échec critique</strong> Vous restez coincé dans l'espace étroit. Tant que vous êtes coincé de la sorte, vous pouvez passer 1 minute à tenter un autre test d'Acrobaties contre le même DD. Tout résultat autre qu'un échec critique sur ce test permet de vous décoincer.</p>\n<hr>\n<section class=\"sample-tasks\">\n<h2>Se faufiler : exemples de tâches</h2>\n<ul>\n<li><strong>Qualifié</strong> un espace à peine suffisant pour passer vos épaules</li>\n<li><strong>Maître</strong> un espace à peine suffisant pour passer votre tête</li>\n</ul>\n</section>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration",
+            "move"
+          ],
+          "otherTags": []
+        },
+        "slug": "squeeze",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Squeeze"
+        }
+      },
+      "_id": "ztGtqwmnT9PenrbP",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.ztGtqwmnT9PenrbP"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "S'orienter",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>En utilisant les étoiles, la position du soleil, les caractéristiques géographiques ou de la flore ou le comportement des animaux, vous pouvez conserver votre sens de l'orientation dans la nature. Typiquement, vous faites un test de [[/act sense-direction]]{Survie} une fois par jour seulement mais certains environnements ou changements pourraient conduire à faire d'autres tests. Le MJ détermine le DD et le temps que prend cette activité (habituellement, à peu près une minute). Dans des lieux inhabituels ou avec lesquels vous n'êtes pas familier, il pourrait vous être demandé de posséder un degré de maîtrise minimum pour Vous orienter. Sans une @UUID[Compendium.pf2e.equipment-srd.Item.wob6DB1FFdWs0mbp]{Boussole}, vous subissez une pénalité d'objet de -2 aux tests pour Vous orienter.</p>\n<hr>\n<p><strong>Succès critique</strong> Vous obtenez une idée exacte sur votre position. Si vous êtes dans un environnement où existent les points cardinaux, vous les déterminez précisément.</p>\n<p><strong>Succès</strong> Vous obtenez assez d'éléments d'orientation pour éviter de vous perdre irrémédiablement. Si vous êtes dans un environnement où existent les points cardinaux, vous avez une idée de leur direction.</p>\n<hr>\n<section class=\"sample-tasks\">\n<h2>S'orienter : exemples de tâches</h2>\n<ul>\n<li><strong>Inexpérimenté</strong> déterminer un point cardinal en utilisant le soleil</li>\n<li><strong>Qualifié</strong> trouver un chemin envahi par la végétation dans une forêt</li>\n<li><strong>Expert</strong> trouver son chemin dans un labyrinthe de haies</li>\n<li><strong>Maître</strong> naviguer dans un labyrinthe excessivement compliqué ou un désert relativement dépourvu de caractéristiques</li>\n<li><strong>Légendaire</strong> naviguer dans un royaume imaginaire en constante évolution</li>\n</ul>\n</section>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration",
+            "secret"
+          ],
+          "otherTags": []
+        },
+        "slug": "sense-direction",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Sense Direction"
+        }
+      },
+      "_id": "7yHYL1HTcKTIoN4l",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.7yHYL1HTcKTIoN4l"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Réparer",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p><strong>Conditions</strong> Vous transportez ou maniez une @UUID[Compendium.pf2e.equipment-srd.Item.vLGDUFrg4yGzpTQX]{Trousse de réparation}</p>\n<hr>\n<p>Vous passez dix minutes à tenter de réparer un objet endommagé, en le plaçant sur une surface stable et en utilisant la trousse de réparation avec vos deux mains. Le MJ détermine le DD, sachant que le DD pour Réparer un objet donné est généralement similaire à celui pour le Fabriquer. Vous ne pouvez pas Réparer un objet détruit.</p>\n<hr>\n<p><strong>Succès critique</strong> L'objet réparé récupère 10 Points de vie et 10 Points de vie supplémentaires par degré de maîtrise dont vous disposez en Artisanat (pour un total de 20 PV si vous êtes qualifié, 30 PV si vous êtes expert, 40 PV si vous êtes maître ou 50 PV si vous êtes légendaire).</p>\n<p><strong>Succès</strong> L'objet réparé récupère 5 Points de vie et 5 Points de vie supplémentaires par degré de maîtrise dont vous disposez en Artisanat (pour un total de 10 PV si vous êtes qualifié, 15 PV si vous êtes expert, 20 PV si vous êtes maître ou 25 PV si vous êtes légendaire).</p>\n<p><strong>Échec critique</strong> Vous infligez [[/r {2d6}]]{2d6 dégâts} à l'objet. Appliquez la Solidité de l'objet à ces dégâts.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration",
+            "manipulate"
+          ],
+          "otherTags": []
+        },
+        "slug": "repair",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Repair"
+        }
+      },
+      "_id": "tq2zkCTTMBv3XiAI",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.tq2zkCTTMBv3XiAI"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Recueillir des informations",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Vous sondez les marchés, les tavernes et les lieux de rassemblements locaux afin de tenter de recueillir des informations sur un individu ou un sujet particulier. Le MJ détermine le DD du test de [[/act gather-information]]{Diplomatie} et le temps que cela prend (typiquement 2 heures, mais parfois davantage), ainsi que de tout avantage dont vous pouvez bénéficier en dépensant de l'argent en pots-de-vin, en boissons ou en cadeaux.</p>\n<hr>\n<p><strong>Succès</strong> Vous recueillez des informations sur l'individu ou le sujet. Le MJ en détermine le contenu.</p>\n<p><strong>Échec critique</strong> Vous recueillez des informations erronées sur l'individu ou le sujet.</p>\n<hr>\n<section class=\"sample-tasks\">\n<h2>Recueillir des informations : exemples de tâches</h2>\n<ul>\n<li><strong>Inexpérimenté</strong> ce dont tout le monde parle en ville</li>\n<li><strong>Qualifié</strong> rumeur connue</li>\n<li><strong>Expert</strong> rumeur obscure, secret mal gardé</li>\n<li><strong>Maître</strong> information ésotérique ou bien gardée</li>\n<li><strong>Légendaire</strong> information connue par un nombre d'élus réduits ou seulement par des êtres extraordinaires</li>\n</ul>\n</section>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration",
+            "secret"
+          ],
+          "otherTags": []
+        },
+        "slug": "gather-information",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Gather Information"
+        }
+      },
+      "_id": "PjkfE7lPhZlrGuBX",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.PjkfE7lPhZlrGuBX"
+    },
+    {
+      "folder": "NnWkuvbKXtwc0nEt",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Reconnaître",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Vous partez en reconnaissance devant et derrière votre groupe afin d'observer le danger en vous déplaçant à la moitié de votre vitesse. Au début de la prochaine rencontre, toutes les créatures de votre groupe bénéficient d'un bonus de circonstances de +1 à leur jet d'initiative.</p>\n<p>@UUID[Compendium.pf2e.other-effects.Item.EMqGwUi3VMhCjTlF]{Effet : Reconnaître}</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "concentrate",
+            "exploration"
+          ],
+          "otherTags": []
+        },
+        "slug": "scout",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Scout"
+        }
+      },
+      "_id": "CjceSjOM7kSxuemk",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.CjceSjOM7kSxuemk"
+    },
+    {
+      "folder": "NnWkuvbKXtwc0nEt",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Échapper aux regards",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p>Vous faites un test de [[/act avoid-notice]]{Discrétion} pour Échapper aux regards en voyageant à mi-vitesse. Si vous Échappez aux regards au début d'une rencontre, vous faites généralement un test de Discrétion au lieu d'un test de Perception afin de déterminer à la fois votre initiative et si vos adversaires vous remarquent (en fonction de leurs DD de Perception, comme c'est le cas normalement pour @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Être furtif}, peu importe le résultat de leur test d'initiative).</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration"
+          ],
+          "otherTags": []
+        },
+        "slug": "avoid-notice",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Avoid Notice"
+        }
+      },
+      "_id": "fyTcw5fWGoHsVG41",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.fyTcw5fWGoHsVG41"
+    },
+    {
+      "folder": "NnWkuvbKXtwc0nEt",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Défendre",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p>Vous vous déplacez de la moitié de votre vitesse de voyage avec votre bouclier levé. Si un combat éclate, vous profitez des avantages de @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Lever un bouclier} avant le début de votre premier tour.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration"
+          ],
+          "otherTags": []
+        },
+        "slug": "defend",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Defend"
+        }
+      },
+      "_id": "BG0ZPyIXF76XAXSQ",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.BG0ZPyIXF76XAXSQ"
+    },
+    {
+      "img": "icons/skills/wounds/injury-eyes-blood-red-pink.webp",
+      "name": "Difficile à tuer",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "classfeature",
+        "description": {
+          "value": "<p>La protection de votre armure garantit que même si vous tombez, il faudra plus de temps pour que vous mourriez. Vous obtenez le don général @UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg]{Dur à cuire}. Si vous possédez déjà ce don, vous pouvez utiliser le réapprentissage lorsque vous obtenez Difficile à tuer. De plus, la première fois de la journée où vous devriez être réduit à l'état @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{Mourant} 3 ou plus, vous restez Mourant 2 à la place.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 3
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Battlecry!",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg",
+            "flag": "diehard"
+          }
+        ],
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "guardian"
+          ],
+          "otherTags": []
+        },
+        "slug": "tough-to-kill",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "location": "IENRvesKqrGS4SEJ"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Tough To Kill"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "diehard": {
+              "id": "EFen23qltQihzsSl",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_id": "CLKqLyQO9LMYLSFQ",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.CLKqLyQO9LMYLSFQ"
+    },
+    {
+      "folder": "68m1OED3fDU3fIfR",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Dur à cuire",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "general",
+        "description": {
+          "value": "<p>Il en faut plus pour vous tuer que la plupart des gens. Vous mourez de l'état @UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{mourant} à mourant 5 plutôt qu'à mourant 4.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.attributes.dying.max",
+            "value": 5
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "general"
+          ],
+          "otherTags": []
+        },
+        "slug": "diehard",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": null
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Diehard"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "CLKqLyQO9LMYLSFQ",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "EFen23qltQihzsSl",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.EFen23qltQihzsSl"
+    },
+    {
+      "_id": "WG17rmcSknbanp21",
+      "folder": "Ak9gc6BXJUsrBm7q",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Parangon ancestral",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "general",
+        "description": {
+          "value": "<p>Que ce soit par instinct, apprentissage ou magie, vous ressentez une connexion plus profonde avec votre ascendance. Vous gagnez un don ancestral de niveau 1.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 3,
+          "taken": 3
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "adjustName": false,
+            "choices": {
+              "filter": [
+                "item:level:1",
+                "item:category:ancestry",
+                {
+                  "or": [
+                    "item:trait:{actor|system.details.ancestry.trait}",
+                    "item:trait:{actor|system.details.ancestry.adopted}",
+                    "item:trait:{actor|system.details.ancestry.versatile}",
+                    "item:trait:{actor|system.details.heritage.trait}"
+                  ]
+                },
+                {
+                  "not": "item:trait:lineage"
+                }
+              ],
+              "itemType": "feat"
+            },
+            "flag": "ancestralParagon",
+            "key": "ChoiceSet",
+            "prompt": "PF2E.SpecificRule.AncestralParagon.Prompt",
+            "ignored": true
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "{item|flags.system.rulesSelections.ancestralParagon}"
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "general"
+          ],
+          "otherTags": []
+        },
+        "slug": "ancestral-paragon",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "general-3"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Ancestral Paragon"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.WG17rmcSknbanp21"
+    },
+    {
+      "_id": "1va0odnAkzLTxo1p",
+      "folder": "kTu1AMjR6p5abNSc",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Fer allégé (parangon ancestral)",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "ancestry",
+        "description": {
+          "value": "<p>Vous avez appris des techniques découvertes par vos ancêtres au cours de leurs anciennes guerres, qui vous permettent de porter plus facilement de lourdes armures. Vous ignorez la réduction de Vitesse de l'armure que vous portez.</p>\n<p>De plus, à chaque fois que vous subissez une pénalité de vitesse pour une autre raison (tel que celle découlant de l'état @UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{Surchargé} ou provenant d'un sort), vous réduisez cette pénalité de 1,50 mètre. Par exemple, l'état surchargé vous inflige normalement une pénalité de Vitesse de -3 mètres, mais ce don la réduira à une pénalité de -1,50 mètre. Si votre Vitesse est affectée de plusieurs pénalités, seule celle que vous choisissez sera réduite.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1,
+          "taken": 3
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "AdjustModifier",
+            "selectors": [
+              "land-speed"
+            ],
+            "slug": "armor-speed-penalty",
+            "suppress": true
+          },
+          {
+            "key": "AdjustModifier",
+            "maxApplications": 1,
+            "mode": "add",
+            "predicate": [
+              {
+                "not": "penalty:slug:armor-speed-penalty"
+              },
+              {
+                "lte": [
+                  "penalty:value",
+                  -5
+                ]
+              }
+            ],
+            "selectors": [
+              "land-speed"
+            ],
+            "value": 5
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "dwarf"
+          ],
+          "otherTags": []
+        },
+        "slug": "unburdened-iron",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "campaign"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Unburdened Iron"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.1va0odnAkzLTxo1p"
+    },
+    {
+      "_id": "RUJrBDnRRcHEhNTe",
+      "folder": "68m1OED3fDU3fIfR",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Perspicacité astucieuse (Réflexes) (réentrainement de dur à cuir)",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "general",
+        "description": {
+          "value": "<p>Les précautions que vous prenez ou votre sens de l'observation sont hors de portée de la plupart des membres de votre profession. Choisissez les jets de Vigueur, de Réflexes, de Volonté ou les tests de Perception. Vous devenez expert dans ce que vous avez choisi. Au niveau 17, vous devenez maître dans ce même choix.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1,
+          "taken": 3
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "choices": [
+              {
+                "label": "PF2E.SavesFortitude",
+                "value": "system.saves.fortitude.rank"
+              },
+              {
+                "label": "PF2E.SavesReflex",
+                "value": "system.saves.reflex.rank"
+              },
+              {
+                "label": "PF2E.SavesWill",
+                "value": "system.saves.will.rank"
+              },
+              {
+                "label": "PF2E.PerceptionLabel",
+                "value": "system.perception.rank"
+              }
+            ],
+            "flag": "cannyAcumen",
+            "key": "ChoiceSet",
+            "selection": "system.saves.reflex.rank"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "{item|flags.system.rulesSelections.cannyAcumen}",
+            "value": "ternary(gte(@actor.level,17),3,2)"
+          }
+        ],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "general"
+          ],
+          "otherTags": []
+        },
+        "slug": "canny-acumen",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "campaign"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Canny Acumen"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.RUJrBDnRRcHEhNTe"
+    },
+    {
+      "_id": "84wbF27j5K9VQGAv",
+      "folder": "F3ue3RXoxcXCoqfP",
+      "img": "icons/sundries/books/book-red-exclamation.webp",
+      "name": "Avance défensive",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "class",
+        "description": {
+          "value": "<p>Sous la protection de votre bouclier, vous plongez dans la bataille ! Vous Levez votre bouclier et Marchez rapidement. Si vous terminez votre déplacement avec au moins un ennemi dans votre allonge au corps-à-corps, vous pouvez effectuer une Frappe au corps-à-corps contre cet ennemi.</p>\n<p>Vous pouvez utiliser Avance défensive en Creusant, Grimpant, Volant ou Nageant au lieu de Marcher rapidement si vous disposez du type de déplacement correspondant.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 1,
+          "taken": 1
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core 2",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "champion",
+            "flourish",
+            "guardian"
+          ],
+          "otherTags": []
+        },
+        "slug": "defensive-advance",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "location": "class-1"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Defensive Advance"
+        }
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.84wbF27j5K9VQGAv"
+    },
+    {
+      "img": "systems/pf2e/icons/conditions/prone.webp",
+      "name": "À terre",
+      "system": {
+        "description": {
+          "value": "<p>Vous êtes étendu au sol. Vous êtes @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Pris au dépourvu} et subissez une pénalité de circonstances de -2 à vos jets d'attaque. Les seules actions de mouvement que vous pouvez utiliser lorsque vous êtes à terre sont @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Ramper} et @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Vous relever}. Se relever met un terme à l'état À terre. Vous pouvez vous @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Mettre à l'abri} lorsque vous êtes à terre pour vous accroupir et bénéficier d'un abri contre les attaques à distance, même si vous ne vous abritez pas derrière un objet, vous faisant bénéficier d'un bonus de circonstances de +4 à votre CA contre les attaques à distance (mais restez Pris au dépourvu).</p>\n<p>Si vous devriez tomber à terre alors que vous @UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escaladez} ou @UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Volez}, vous chutez. Vous ne pouvez pas être À terre quand vous @UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Nagez}.</p>",
+          "gm": ""
+        },
+        "group": null,
+        "overrides": [],
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "references": {
+          "children": [],
+          "overriddenBy": [],
+          "overrides": [],
+          "parent": null
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "selector": "attack-roll",
+            "slug": "prone",
+            "type": "circumstance",
+            "value": -2
+          },
+          {
+            "inMemoryOnly": true,
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg"
+          }
+        ],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "value": {
+          "isValued": false,
+          "value": null
+        },
+        "slug": "prone",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "fromSpell": false,
+        "persistent": null
+      },
+      "type": "condition",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Prone"
+        },
+        "pf2e": {}
+      },
+      "_id": "nF4r2DneOqThZWJ0",
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.nF4r2DneOqThZWJ0"
+    },
+    {
+      "name": "Amulette de fer du Rivethun",
+      "type": "equipment",
+      "effects": [],
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {}
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/default-icons/equipment.svg",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand"
+        },
+        "subitems": []
+      },
+      "_id": "IZLXFMtQsY76lKWA",
+      "img": "systems/pf2e/icons/default-icons/equipment.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "kRrsM5lNzz4djOXr": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951081943,
+        "modifiedTime": 1781951081943,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!GGHCRGJmVxwEvMuL.IZLXFMtQsY76lKWA"
+    }
+  ],
+  "folder": "sMTwy2Cephlqmm1r",
+  "flags": {
+    "pf2e-leveler": {
+      "creation": {
+        "version": 1,
+        "ancestry": {
+          "uuid": "Compendium.pf2e.ancestries.Item.pJkQlFTvpQ5GjZ5e",
+          "name": "Centaure",
+          "img": "systems/pf2e/icons/ancestries/centaur.webp",
+          "slug": "centaur",
+          "traits": [
+            "beast",
+            "centaur",
+            "humanoid"
+          ]
+        },
+        "heritage": {
+          "uuid": "Compendium.pf2e.heritages.Item.z16zRyLCeTXan0Ae",
+          "name": "Centaure file au vent",
+          "img": "icons/skills/movement/arrow-upward-yellow.webp",
+          "slug": "fleetwind-centaur",
+          "traits": [],
+          "grantedSkills": []
+        },
+        "mixedAncestry": null,
+        "background": {
+          "uuid": "Compendium.pf2e.backgrounds.Item.2bzqI0D4J3LUi8nq",
+          "name": "Manoeuvre",
+          "img": "systems/pf2e/icons/default-icons/background.svg",
+          "slug": "laborer"
+        },
+        "class": {
+          "uuid": "Compendium.pf2e.classes.Item.1L7geK3aoosye3Xj",
+          "name": "Gardien",
+          "img": "systems/pf2e/icons/default-icons/class.svg",
+          "slug": "guardian",
+          "sourcePack": null,
+          "sourcePackage": null,
+          "keyAbility": [
+            "str"
+          ],
+          "subclassTag": null
+        },
+        "dualClass": null,
+        "subclass": null,
+        "dualSubclass": null,
+        "classSelections": {
+          "class": {
+            "implement": null,
+            "tactics": [],
+            "ikons": [],
+            "innovationItem": null,
+            "innovationModification": null,
+            "kineticGateMode": null,
+            "secondElement": null,
+            "kineticImpulses": [],
+            "subconsciousMind": null,
+            "thesis": null,
+            "apparitions": [],
+            "primaryApparition": null,
+            "deity": null,
+            "sanctification": null,
+            "divineFont": null,
+            "devotionSpell": null
+          },
+          "dualClass": {
+            "implement": null,
+            "tactics": [],
+            "ikons": [],
+            "innovationItem": null,
+            "innovationModification": null,
+            "kineticGateMode": null,
+            "secondElement": null,
+            "kineticImpulses": [],
+            "subconsciousMind": null,
+            "thesis": null,
+            "apparitions": [],
+            "primaryApparition": null,
+            "deity": null,
+            "sanctification": null,
+            "divineFont": null,
+            "devotionSpell": null
+          }
+        },
+        "implement": null,
+        "tactics": [],
+        "ikons": [],
+        "innovationItem": null,
+        "innovationModification": null,
+        "kineticGateMode": null,
+        "secondElement": null,
+        "kineticImpulses": [],
+        "subconsciousMind": null,
+        "thesis": null,
+        "apparitions": [],
+        "primaryApparition": null,
+        "deity": null,
+        "sanctification": null,
+        "divineFont": null,
+        "devotionSpell": null,
+        "alternateAncestryBoosts": false,
+        "boosts": {
+          "free": [
+            "con",
+            "str",
+            "wis",
+            "int"
+          ],
+          "class": [
+            "str"
+          ],
+          "ancestry": [
+            "con"
+          ],
+          "background": [
+            "con",
+            "str"
+          ]
+        },
+        "languages": [
+          "dwarven"
+        ],
+        "lores": [
+          "Connaissance du travail"
+        ],
+        "selectedLoreSkills": [],
+        "skills": [
+          "religion",
+          "diplomacy",
+          "stealth",
+          "nature",
+          "acrobatics"
+        ],
+        "ancestryFeat": {
+          "uuid": "Compendium.pf2e.feats-srd.Item.jABl7ROkV1tsX87g",
+          "name": "Force musculaire entraînée",
+          "slug": "practiced-brawn",
+          "img": "icons/sundries/books/book-red-exclamation.webp",
+          "choiceSets": [],
+          "grantedSkills": [],
+          "grantedLores": [],
+          "choices": {},
+          "grantedItems": []
+        },
+        "ancestryParagonFeat": null,
+        "classFeat": {
+          "uuid": "Compendium.pf2e.feats-srd.Item.3cE56QOhylFdM8UD",
+          "name": "Poussée punitive",
+          "slug": "punishing-shove",
+          "img": "icons/sundries/books/book-red-exclamation.webp",
+          "choiceSets": [],
+          "grantedSkills": [],
+          "grantedLores": [],
+          "choices": {},
+          "grantedItems": []
+        },
+        "dualClassFeat": null,
+        "skillFeat": null,
+        "grantedFeatSections": [],
+        "grantedFeatChoices": {},
+        "featGrants": [],
+        "spells": {
+          "cantrips": [],
+          "rank1": []
+        },
+        "dualSpells": {
+          "cantrips": [],
+          "rank1": []
+        },
+        "curriculumSpells": {
+          "cantrips": [],
+          "rank1": []
+        },
+        "dualCurriculumSpells": {
+          "cantrips": [],
+          "rank1": []
+        },
+        "equipment": []
+      },
+      "plan": {
+        "version": 1,
+        "classSlug": "guardian",
+        "dualClassSlug": null,
+        "levels": {
+          "2": {
+            "classFeats": [],
+            "skillFeats": [
+              {
+                "uuid": "Compendium.pf2e.feats-srd.Item.WC4xLBGmBsdOdHWu",
+                "name": "Médecine naturelle",
+                "slug": "natural-medicine",
+                "img": "icons/sundries/books/book-red-exclamation.webp",
+                "level": 1,
+                "traits": [
+                  "general",
+                  "skill"
+                ],
+                "system": {
+                  "prerequisites": {
+                    "value": [
+                      {
+                        "value": "qualifié en Nature"
+                      }
+                    ]
+                  }
+                },
+                "coreMetadataVersion": 1,
+                "choices": {},
+                "aliases": [],
+                "aliasesResolved": true,
+                "aliasesVersion": 1,
+                "spellcastingMetadata": null,
+                "spellcastingMetadataVersion": 1,
+                "skillRules": [],
+                "skillRulesResolved": true,
+                "skillRulesVersion": 3,
+                "grantedItems": [],
+                "grantChoiceSets": [],
+                "grantRequirements": [],
+                "dynamicSkillRules": [],
+                "dynamicLoreRules": []
+              }
+            ],
+            "archetypeFeats": [
+              {
+                "uuid": "Compendium.pf2e.feats-srd.Item.U3W2T3kOWPdMt3Rv",
+                "name": "Dévouement : Invocateur du Rivethun",
+                "slug": "rivethun-invoker-dedication",
+                "img": "icons/sundries/books/book-red-exclamation.webp",
+                "level": 2,
+                "traits": [
+                  "archetype",
+                  "dedication"
+                ],
+                "system": {
+                  "prerequisites": {
+                    "value": [
+                      {
+                        "value": "qualifié en Athlétisme et en Religion"
+                      }
+                    ]
+                  }
+                },
+                "coreMetadataVersion": 1,
+                "choices": {},
+                "aliases": [],
+                "aliasesResolved": true,
+                "aliasesVersion": 1,
+                "grantedItems": [
+                  {
+                    "uuid": "Compendium.pf2e.actionspf2e.Item.djULKW76BbSoN3zb",
+                    "name": "Entrer en transe spirituelle",
+                    "img": "systems/pf2e/icons/actions/OneAction.webp",
+                    "type": "action",
+                    "slug": "enter-spirit-trance",
+                    "traits": [
+                      "concentrate",
+                      "divine",
+                      "mental"
+                    ],
+                    "sourceName": "Dévouement : Invocateur du Rivethun"
+                  },
+                  {
+                    "uuid": "Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg",
+                    "name": "Dur à cuire",
+                    "img": "icons/sundries/books/book-red-exclamation.webp",
+                    "type": "feat",
+                    "slug": "diehard",
+                    "traits": [
+                      "general"
+                    ],
+                    "sourceName": "Dévouement : Invocateur du Rivethun"
+                  }
+                ],
+                "spellcastingMetadata": null,
+                "spellcastingMetadataVersion": 1,
+                "skillRules": [
+                  {
+                    "skill": "athletics",
+                    "value": 2,
+                    "predicate": null
+                  },
+                  {
+                    "skill": "religion",
+                    "value": 2,
+                    "predicate": null
+                  }
+                ],
+                "skillRulesResolved": true,
+                "skillRulesVersion": 3,
+                "grantChoiceSets": [],
+                "grantRequirements": [],
+                "dynamicSkillRules": [],
+                "dynamicLoreRules": []
+              }
+            ],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "3": {
+            "generalFeats": [
+              {
+                "uuid": "Compendium.pf2e.feats-srd.Item.m7KjpkAAh9PptJsY",
+                "name": "Parangon ancestral",
+                "slug": "ancestral-paragon",
+                "img": "icons/sundries/books/book-red-exclamation.webp",
+                "level": 3,
+                "traits": [
+                  "general"
+                ],
+                "coreMetadataVersion": 1,
+                "choices": {},
+                "aliases": [],
+                "aliasesResolved": true,
+                "aliasesVersion": 1,
+                "spellcastingMetadata": null,
+                "spellcastingMetadataVersion": 1,
+                "skillRules": [],
+                "skillRulesResolved": true,
+                "skillRulesVersion": 3,
+                "grantedItems": [],
+                "grantChoiceSets": [],
+                "grantRequirements": [],
+                "dynamicSkillRules": [],
+                "dynamicLoreRules": []
+              }
+            ],
+            "skillIncreases": [
+              {
+                "skill": "medicine",
+                "toRank": 2
+              }
+            ],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [
+              {
+                "fromLevel": 2,
+                "category": "generalFeats",
+                "original": {
+                  "actorItemId": "zzc8yjcMcwnbdbzn",
+                  "uuid": "Actor.GGHCRGJmVxwEvMuL.Item.zzc8yjcMcwnbdbzn",
+                  "sourceId": "Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg",
+                  "name": "Dur à cuire",
+                  "slug": "diehard",
+                  "img": "icons/sundries/books/book-red-exclamation.webp",
+                  "location": null
+                },
+                "replacement": {
+                  "uuid": "Compendium.pf2e.feats-srd.Item.ihN8gkHSdPG9Trte",
+                  "name": "Ascendance adoptive",
+                  "slug": "adopted-ancestry",
+                  "img": "icons/sundries/books/book-red-exclamation.webp",
+                  "level": 1,
+                  "traits": [
+                    "general"
+                  ],
+                  "coreMetadataVersion": 1,
+                  "choices": {},
+                  "aliases": [],
+                  "aliasesResolved": true,
+                  "aliasesVersion": 1,
+                  "spellcastingMetadata": null,
+                  "spellcastingMetadataVersion": 1,
+                  "skillRules": [],
+                  "skillRulesResolved": true,
+                  "skillRulesVersion": 3
+                }
+              }
+            ],
+            "retrainedSkillIncreases": []
+          },
+          "4": {
+            "classFeats": [
+              {
+                "uuid": "Compendium.pf2e.feats-srd.Item.46mkvetP7cdi7LO0",
+                "name": "Pas si vite !",
+                "slug": "not-so-fast",
+                "img": "icons/sundries/books/book-red-exclamation.webp",
+                "level": 4,
+                "traits": [
+                  "guardian"
+                ],
+                "system": {
+                  "prerequisites": {
+                    "value": [
+                      {
+                        "value": "Posture gênante"
+                      }
+                    ]
+                  }
+                },
+                "coreMetadataVersion": 1,
+                "choices": {},
+                "aliases": [],
+                "aliasesResolved": true,
+                "aliasesVersion": 1,
+                "spellcastingMetadata": null,
+                "spellcastingMetadataVersion": 1,
+                "skillRules": [],
+                "skillRulesResolved": true,
+                "skillRulesVersion": 3,
+                "grantedItems": [],
+                "grantChoiceSets": [],
+                "grantRequirements": [],
+                "dynamicSkillRules": [],
+                "dynamicLoreRules": []
+              }
+            ],
+            "skillFeats": [
+              {
+                "uuid": "Compendium.pf2e.feats-srd.Item.5YlHrBCZJmb6Q4Lz",
+                "name": "Proie fuyante",
+                "slug": "slippery-prey",
+                "img": "icons/sundries/books/book-red-exclamation.webp",
+                "level": 2,
+                "traits": [
+                  "general",
+                  "skill"
+                ],
+                "system": {
+                  "prerequisites": {
+                    "value": [
+                      {
+                        "value": "qualifié en Acrobaties ou en Athlétisme"
+                      }
+                    ]
+                  }
+                },
+                "coreMetadataVersion": 1,
+                "choices": {},
+                "aliases": [],
+                "aliasesResolved": true,
+                "aliasesVersion": 1,
+                "spellcastingMetadata": null,
+                "spellcastingMetadataVersion": 1,
+                "skillRules": [],
+                "skillRulesResolved": true,
+                "skillRulesVersion": 3,
+                "grantedItems": [],
+                "grantChoiceSets": [],
+                "grantRequirements": [],
+                "dynamicSkillRules": [],
+                "dynamicLoreRules": []
+              }
+            ],
+            "archetypeFeats": [
+              {
+                "uuid": "Compendium.pf2e.feats-srd.Item.EEtezGRTZSHayQDR",
+                "name": "Invoquer une offense",
+                "slug": "invoke-offense",
+                "img": "icons/sundries/books/book-red-exclamation.webp",
+                "level": 4,
+                "traits": [
+                  "archetype",
+                  "morph",
+                  "spirit"
+                ],
+                "system": {
+                  "prerequisites": {
+                    "value": [
+                      {
+                        "value": "Dévouement : Invocateur du Rivethun"
+                      }
+                    ]
+                  }
+                },
+                "coreMetadataVersion": 1,
+                "choices": {},
+                "aliases": [],
+                "aliasesResolved": true,
+                "aliasesVersion": 1,
+                "spellcastingMetadata": null,
+                "spellcastingMetadataVersion": 1,
+                "skillRules": [],
+                "skillRulesResolved": true,
+                "skillRulesVersion": 3,
+                "grantedItems": [],
+                "grantChoiceSets": [],
+                "grantRequirements": [],
+                "dynamicSkillRules": [],
+                "dynamicLoreRules": []
+              }
+            ],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "5": {
+            "abilityBoosts": [
+              "str",
+              "con",
+              "wis",
+              "int"
+            ],
+            "intBonusSkills": [
+              "diplomacy"
+            ],
+            "intBonusLanguages": [
+              "necril"
+            ],
+            "ancestryFeats": [],
+            "skillIncreases": [
+              {
+                "skill": "crafting",
+                "toRank": 2
+              }
+            ],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [
+              {
+                "fromLevel": 3,
+                "category": "generalFeats",
+                "original": {
+                  "actorItemId": "WG17rmcSknbanp21",
+                  "uuid": "Actor.GGHCRGJmVxwEvMuL.Item.WG17rmcSknbanp21",
+                  "sourceId": "Compendium.pf2e.feats-srd.Item.m7KjpkAAh9PptJsY",
+                  "name": "Parangon ancestral",
+                  "slug": "ancestral-paragon",
+                  "img": "icons/sundries/books/book-red-exclamation.webp",
+                  "location": "general-3"
+                },
+                "replacement": {
+                  "uuid": "Compendium.pf2e.feats-srd.Item.AmP0qu7c5dlBSath",
+                  "name": "Robustesse",
+                  "slug": "toughness",
+                  "img": "icons/sundries/books/book-red-exclamation.webp",
+                  "level": 1,
+                  "traits": [
+                    "general"
+                  ],
+                  "coreMetadataVersion": 1,
+                  "choices": {},
+                  "aliases": [],
+                  "aliasesResolved": true,
+                  "aliasesVersion": 1,
+                  "spellcastingMetadata": null,
+                  "spellcastingMetadataVersion": 1,
+                  "skillRules": [],
+                  "skillRulesResolved": true,
+                  "skillRulesVersion": 3
+                }
+              }
+            ],
+            "retrainedSkillIncreases": []
+          },
+          "6": {
+            "classFeats": [
+              {
+                "uuid": "Compendium.pf2e.feats-srd.Item.NMRBes7gGfGldOrn",
+                "name": "Leur sonner les cloches",
+                "slug": "ring-their-bell",
+                "img": "icons/sundries/books/book-red-exclamation.webp",
+                "level": 6,
+                "traits": [
+                  "flourish",
+                  "guardian",
+                  "incapacitation"
+                ],
+                "coreMetadataVersion": 1,
+                "choices": {},
+                "aliases": [],
+                "aliasesResolved": true,
+                "aliasesVersion": 1,
+                "spellcastingMetadata": null,
+                "spellcastingMetadataVersion": 1,
+                "skillRules": [],
+                "skillRulesResolved": true,
+                "skillRulesVersion": 3,
+                "grantedItems": [],
+                "grantChoiceSets": [],
+                "grantRequirements": [],
+                "dynamicSkillRules": [],
+                "dynamicLoreRules": []
+              }
+            ],
+            "skillFeats": [],
+            "archetypeFeats": [
+              {
+                "uuid": "Compendium.pf2e.feats-srd.Item.7OXTqBA6QgCatNwZ",
+                "name": "Tirer parti de l'angoisse",
+                "slug": "leverage-anguish",
+                "img": "icons/sundries/books/book-red-exclamation.webp",
+                "level": 6,
+                "traits": [
+                  "archetype",
+                  "healing"
+                ],
+                "system": {
+                  "prerequisites": {
+                    "value": [
+                      {
+                        "value": "Dévouement : Invocateur du Rivethun"
+                      }
+                    ]
+                  }
+                },
+                "coreMetadataVersion": 1,
+                "choices": {},
+                "aliases": [],
+                "aliasesResolved": true,
+                "aliasesVersion": 1,
+                "spellcastingMetadata": null,
+                "spellcastingMetadataVersion": 1,
+                "skillRules": [],
+                "skillRulesResolved": true,
+                "skillRulesVersion": 3
+              }
+            ],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "7": {
+            "generalFeats": [],
+            "skillIncreases": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "8": {
+            "classFeats": [],
+            "skillFeats": [],
+            "archetypeFeats": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "9": {
+            "ancestryFeats": [],
+            "skillIncreases": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "10": {
+            "abilityBoosts": [],
+            "intBonusSkills": [],
+            "intBonusLanguages": [],
+            "classFeats": [],
+            "skillFeats": [],
+            "archetypeFeats": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "11": {
+            "generalFeats": [],
+            "skillIncreases": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "12": {
+            "classFeats": [],
+            "skillFeats": [],
+            "archetypeFeats": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "13": {
+            "ancestryFeats": [],
+            "skillIncreases": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "14": {
+            "classFeats": [],
+            "skillFeats": [],
+            "archetypeFeats": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "15": {
+            "abilityBoosts": [],
+            "intBonusSkills": [],
+            "intBonusLanguages": [],
+            "generalFeats": [],
+            "skillIncreases": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "16": {
+            "classFeats": [],
+            "skillFeats": [],
+            "archetypeFeats": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "17": {
+            "ancestryFeats": [],
+            "skillIncreases": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "18": {
+            "classFeats": [],
+            "skillFeats": [],
+            "archetypeFeats": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "19": {
+            "generalFeats": [],
+            "skillIncreases": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          },
+          "20": {
+            "abilityBoosts": [],
+            "intBonusSkills": [],
+            "intBonusLanguages": [],
+            "classFeats": [],
+            "skillFeats": [],
+            "archetypeFeats": [],
+            "classFeatureChoices": {},
+            "customFeats": [],
+            "customSkillIncreases": [],
+            "customSpells": [],
+            "customSpellEntries": [],
+            "customEquipment": [],
+            "featGrants": [],
+            "retrainedFeats": [],
+            "retrainedSkillIncreases": []
+          }
+        },
+        "archetypeDedicationProgress": {
+          "version": 1,
+          "atLevel": 20,
+          "canTakeNewDedication": true,
+          "dedications": [
+            {
+              "slug": "rivethun-invoker-dedication",
+              "name": "Dévouement : Invocateur du Rivethun",
+              "count": 2,
+              "complete": true,
+              "specialSecondDedication": false
+            }
+          ]
+        }
+      }
+    },
+    "pf2e-hud": {
+      "shortcuts": {
+        "kRrsM5lNzz4djOXr": {
+          "1": [
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/equipment/weapons/lance.webp",
+              "name": "Lance d'arçon",
+              "type": "strike",
+              "itemId": "k0zBy61dKb4xhYAj",
+              "attachment": false,
+              "slug": "lance"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/equipment/weapons/lance.webp",
+              "name": "Lance d'arçon (charge >= 3m)",
+              "type": "strike",
+              "itemId": "JmocG6lOQoAxCSDe",
+              "attachment": false,
+              "slug": "lance"
+            },
+            {
+              "custom": {},
+              "img": "icons/magic/light/explosion-star-glow-silhouette.webp",
+              "name": "Entrer en transe spirituelle",
+              "type": "action",
+              "itemId": "mujc2pTw55puCRfV"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/TwoActions.webp",
+              "name": "Avance défensive",
+              "type": "action",
+              "itemId": "84wbF27j5K9VQGAv"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/OneAction.webp",
+              "name": "Posture gênante",
+              "type": "action",
+              "itemId": "71tsN3hGS52UzF7b"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/OneAction.webp",
+              "name": "Provocation",
+              "type": "action",
+              "itemId": "1ZPuqXoLA47qBjvJ"
+            },
+            null,
+            null,
+            null,
+            null,
+            null,
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/OneAction.webp",
+              "name": "Provocation",
+              "type": "action",
+              "itemId": "1ZPuqXoLA47qBjvJ"
+            },
+            {
+              "custom": {},
+              "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+              "name": "Croc-en-jambe",
+              "type": "skillAction",
+              "key": "trip",
+              "override": {},
+              "sourceId": "Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP",
+              "statistic": "athletics"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/OneAction.webp",
+              "name": "Médecine militaire",
+              "type": "action",
+              "itemId": "LsWnXIsplsLgbeqX"
+            },
+            {
+              "custom": {},
+              "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+              "name": "Pousser",
+              "type": "skillAction",
+              "key": "shove",
+              "override": {},
+              "sourceId": "Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731",
+              "statistic": "athletics"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/Reaction.webp",
+              "name": "Blocage au bouclier",
+              "type": "action",
+              "itemId": "2ybVE1o6yCNRgvhs"
+            },
+            {
+              "custom": {},
+              "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+              "name": "Ouvrir de force",
+              "type": "skillAction",
+              "key": "force-open",
+              "override": {},
+              "sourceId": "Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx",
+              "statistic": "athletics"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/Reaction.webp",
+              "name": "Intercepter une attaque",
+              "type": "action",
+              "itemId": "oN5BkFPysxruKD1A"
+            }
+          ]
+        }
+      }
+    },
+    "pf2e-threat-tracker": {
+      "ignoreThreat": true
+    },
+    "xdy-pf2e-workbench": {},
+    "lazybobcat-generic-content": {
+      "downtime": {
+        "lastActiveTime": 90218448000,
+        "missingHpAtStart": 31,
+        "endTime": 90218620800,
+        "activities": [
+          {
+            "id": "hxG1A3cPC5OrfO1B",
+            "type": "Acheter et vendre des objets",
+            "days": 1,
+            "notes": "Recherche auprès des marchands d'un objet à acheter : Pierre d'éternité (fuseau blanc perle)",
+            "formula": "1d20+@skills.diplomacy.mod",
+            "rollCount": 1,
+            "status": "completed",
+            "outcome": "failure",
+            "rolls": [
+              {
+                "formula": "1d20+@skills.diplomacy.mod",
+                "result": 13,
+                "timestamp": 90218687845
+              }
+            ]
+          },
+          {
+            "id": "qJSdEYLf2DXXIJ3N",
+            "type": "Reccueillir des informations",
+            "days": 1,
+            "notes": "tentative de communion avec les esprits du coin : l'objectif est de trouver des informations/rumeurs sur des potentiels troubles les concernant (...et organiser une expédition future, si besoin) ; RESULTAT = 19",
+            "formula": "1d20+@skills.religion.mod",
+            "rollCount": 1,
+            "status": "completed",
+            "outcome": "success",
+            "rolls": []
+          }
+        ]
+      }
+    },
+    "pf2e": {
+      "dailyCraftingComplete": false
+    },
+    "pf2e-dailies": {
+      "rested": true
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951081943,
+    "modifiedTime": 1781951090044,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 1700000,
+  "_key": "!actors!GGHCRGJmVxwEvMuL"
+}

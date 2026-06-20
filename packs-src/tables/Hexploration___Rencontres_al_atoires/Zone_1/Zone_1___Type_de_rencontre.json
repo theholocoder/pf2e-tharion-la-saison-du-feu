@@ -1,0 +1,183 @@
+{
+  "folder": "wbKRwlRQ3zU8n2B4",
+  "name": "Zone 1 - Type de rencontre",
+  "_id": "z1SaU4LBpxR8bwk5",
+  "img": "icons/svg/acid.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "_id": "SQkC8lP3nZlauG3V",
+      "name": "Sauvetage",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Un allié potentiel a été capturé par des ennemis. Le groupe peut choisir de le sauver par la force, de négocier avec les ravisseurs ou de passer cette rencontre.</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.4.3",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!z1SaU4LBpxR8bwk5.SQkC8lP3nZlauG3V"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "_id": "ADmXlMYtCR5HYp3n",
+      "name": "Tout vient à point",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Sur un jet de @Check[type:perception|dc:15] le groupe voit arriver un groupe ennemi et choisir de leur tendre une embuscade, se cacher ou fuir. Autrement, c'est le groupe ennemi qui tend une embuscade.</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.4.3",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!z1SaU4LBpxR8bwk5.ADmXlMYtCR5HYp3n"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "_id": "f5rjZQAqtHq4WQEl",
+      "name": "Loot",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Le groupe tombe sur un cairn en pierre ou un monticule de terre. Les joueurs qui creusent cette tombe trouvent le squelette d'une créature humanoïde portant une cote de mailles complètement rouillée.</p><p>Les joueurs qui réussissent un @Check[type:perception|dc:15]{Fouiller les restes} trouvent également, au choix :</p><ul><li><p>Une carte pointant vers un donjon proche</p></li><li><p>Un objet qui n'est pas rouillé, @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.tables.RollTable.W68Yo2g9aodX1EhR]{Butin d'exploration aléatoire}</p></li><li><p>[[/r 2d6 #Pièces d'or]] Pièces d'or</p></li></ul>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.4.3",
+        "lastModifiedBy": "JPl9inaylrdkMdME",
+        "modifiedTime": 1757974927520
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!z1SaU4LBpxR8bwk5.f5rjZQAqtHq4WQEl"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "_id": "vmGOy4p7Fic7iCEh",
+      "name": "Cadavre",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<blockquote><p>Vous entendez des sifflements rauques ainsi que des grognements dans une clairière un peu plus loin. En levant les yeux vous voyez des vautours tourner dans le ciel.</p></blockquote><p>Si les joueurs veulent investiguer, l'un d'entre eux qui part devant doit effectuer un @Check[type:survival|dc:18|traits:secret].</p><p>En cas de succès, il parvient à déjouer la surveillance d'un ennemi tentant de tendre une embuscade.</p><hr /><h4>Carcasse ou cadavre</h4><p>Les joueurs peuvent receuillir des indices et rumeurs.</p><ul><li><p>Un jet de @Check[type:medecine|dc:16] comment il a été abattu.</p></li><li><p>Un jet de @Check[type:survival|dc:17] révèle d'où venaient les attaquants (indiquer une direction vers un hexagone peuplé par la faction proche)</p></li></ul>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.4.3",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "modifiedTime": 1761579041811
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!z1SaU4LBpxR8bwk5.vmGOy4p7Fic7iCEh"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "_id": "qmZ4gfwwYLIkwXsM",
+      "name": "Rumeur",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Consulter le journal de l'hexagone exploré et donner l'une des rumeurs disponibles aux joueurs.</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.4.3",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!z1SaU4LBpxR8bwk5.qmZ4gfwwYLIkwXsM"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "_id": "dvWYURGBwwDkM5I8",
+      "name": "Histoire",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Un élément caché de l'histoire de Nyssor apparaît aux joueurs. Il peut prendre la forme d'un texte gravé sur une ruine, d'une interaction avec un esprit ou d'une révélation mystique.</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "pf2e",
+        "systemVersion": "7.4.3",
+        "lastModifiedBy": "JPl9inaylrdkMdME",
+        "modifiedTime": 1757974665700
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!z1SaU4LBpxR8bwk5.dvWYURGBwwDkM5I8"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": false,
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "JPl9inaylrdkMdME": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "pf2e",
+    "systemVersion": "7.4.3",
+    "createdTime": 1757973097814,
+    "modifiedTime": 1757975129551,
+    "lastModifiedBy": "JPl9inaylrdkMdME"
+  },
+  "formula": "1d6",
+  "_key": "!tables!z1SaU4LBpxR8bwk5"
+}

@@ -1,0 +1,125 @@
+{
+  "name": "L'Epave de la Clef d'Ecumé",
+  "flags": {
+    "campaign-codex": {
+      "type": "quest",
+      "data": {
+        "description": "<p>Un navire a coulé lors de l'attaque de Port-Lointain. </p>",
+        "notes": "",
+        "quests": [
+          {
+            "id": "FGaJcq4knFeu3sbJ",
+            "title": "L'Epave de la Clef d'Ecumé",
+            "description": "",
+            "completed": true,
+            "visible": true,
+            "pinned": false,
+            "objectives": [
+              {
+                "id": "dFn4E4WjA0lj4oVR",
+                "text": "Récupérer les caisses d'armement",
+                "completed": true,
+                "visible": true,
+                "objectives": [],
+                "failed": false
+              },
+              {
+                "id": "u5OWhxwe4SSnu5Hk",
+                "text": "Récolter des indices sur le naufrage",
+                "completed": true,
+                "visible": true,
+                "objectives": [],
+                "failed": false
+              }
+            ],
+            "enrichedDescription": "",
+            "dependencies": [],
+            "unlocks": [],
+            "relatedUuids": [
+              "JournalEntry.7t012fCFcyTbGlUI"
+            ],
+            "checkIns": [],
+            "failed": false,
+            "hideRewards": true,
+            "notifyPlayers": false,
+            "urgency": "medium",
+            "updatedAt": 1774140663952,
+            "inventory": [],
+            "boardColumn": "completed",
+            "rewardCurrency": 20,
+            "rewardXP": 500,
+            "inactive": true,
+            "questGiverUuid": "JournalEntry.yFJlaXDYOZLxEKw2",
+            "messageOnCompleted": false,
+            "sidebarOrder": 4
+          }
+        ],
+        "inventory": []
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/ui_icon_map.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.QuestSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>L'Epave de la Clef d'Ecumé</h1><p>Quest details...</p>",
+        "format": 1
+      },
+      "_id": "Q93XqmyOecpw0uCu",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952474191,
+        "modifiedTime": 1781952474191
+      },
+      "_key": "!journal.pages!7WIur5lm208uPpKf.Q93XqmyOecpw0uCu"
+    }
+  ],
+  "_id": "7WIur5lm208uPpKf",
+  "folder": "9XJDfS3tJ5QyqQpe",
+  "categories": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952474191,
+    "modifiedTime": 1781952474191,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!7WIur5lm208uPpKf"
+}

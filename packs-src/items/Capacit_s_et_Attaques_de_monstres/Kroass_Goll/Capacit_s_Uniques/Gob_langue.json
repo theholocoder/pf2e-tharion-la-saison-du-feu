@@ -1,0 +1,84 @@
+{
+  "folder": "5MaLhOL5fBUNbyh9",
+  "name": "Gob'langue",
+  "type": "melee",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>La langue du kroass-goll est couverte de toxines du marais. Une créature touchée par cette attaque subit les dégâts normaux de l’attaque, ainsi que des <strong data-start=\"1346\" data-end=\"1378\">dégâts de poison persistants</strong>.</p><p></p><p>Si l'attaque est réussie, avec une action supplémentaire, le personnage peut tenter de @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Saisir} SANS pénalité d'attaque multiple. <br />(voir @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.csPqCOfS6u6WSfIB]{Agrippement Kroass} pour plus de détails). <br /><br /></p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "label": "Gob'Langue",
+        "value": "3+@actor.level+max(@actor.system.abilities.dex.mod,@actor.system.abilities.str.mod)",
+        "selector": [
+          "goblangue-attack"
+        ]
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "agile",
+        "finesse",
+        "grapple",
+        "reach-10"
+      ]
+    },
+    "action": "strike",
+    "area": null,
+    "damageRolls": {
+      "p7eJPxELMLUGyn7V": {
+        "damage": "1d4",
+        "damageType": "bludgeoning"
+      },
+      "cLDrDLu7vfOprqek": {
+        "damage": "1",
+        "damageType": "poison",
+        "category": "persistent"
+      }
+    },
+    "bonus": {
+      "value": 0
+    },
+    "attackEffects": {
+      "value": [
+        "grab"
+      ]
+    },
+    "range": null
+  },
+  "_id": "SCVFGyK0oraxv8FV",
+  "img": "systems/pf2e/icons/default-icons/melee.svg",
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1768920746722,
+    "modifiedTime": 1769339386847,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!items!SCVFGyK0oraxv8FV"
+}

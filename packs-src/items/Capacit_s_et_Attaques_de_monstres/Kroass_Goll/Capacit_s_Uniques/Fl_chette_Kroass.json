@@ -1,0 +1,85 @@
+{
+  "folder": "5MaLhOL5fBUNbyh9",
+  "name": "Fléchette Kroass",
+  "type": "melee",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "label": "Fléchette Kroass",
+        "value": "-1+@actor.level",
+        "selector": [
+          "flechette-kroass-attack"
+        ]
+      },
+      {
+        "key": "FlatModifier",
+        "label": "Fléchette Kroass",
+        "value": "@actor.system.abilities.str.mod",
+        "selector": [
+          "fléchette-kroass-damage"
+        ]
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "agile",
+        "thrown-20"
+      ]
+    },
+    "action": "strike",
+    "area": {
+      "type": "burst"
+    },
+    "damageRolls": {
+      "CMJ6oblCaZB4BZC7": {
+        "damage": "1d4",
+        "damageType": "piercing"
+      }
+    },
+    "bonus": {
+      "value": 9
+    },
+    "attackEffects": {
+      "value": []
+    },
+    "range": null
+  },
+  "_id": "bGZZK38gJ2kGjkta",
+  "img": "systems/pf2e/icons/default-icons/melee.svg",
+  "sort": 125000,
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1769006756938,
+    "modifiedTime": 1769339387962,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!items!bGZZK38gJ2kGjkta"
+}

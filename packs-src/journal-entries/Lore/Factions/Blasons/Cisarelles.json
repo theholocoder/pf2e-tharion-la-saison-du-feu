@@ -1,0 +1,91 @@
+{
+  "name": "Cisarelles",
+  "folder": "F4yqYJjWNs0Ai8v6",
+  "flags": {
+    "core": {
+      "sheetClass": "faction-sheet.FactionSheet"
+    },
+    "conversation-hud": {
+      "type": "conversation-sheet"
+    }
+  },
+  "ownership": {
+    "cmVdgkCvP47fJwWP": 3,
+    "PvPjXusFjWDUZTa6": 0,
+    "OyUHcJsehMhxRTpo": 0,
+    "u3PFza7hHhZEU37W": 0,
+    "EckelwZm7e1WIXiF": 0,
+    "vooKnWuipDyQQJtx": 0,
+    "8RikrBelsr2f1d33": 0,
+    "MsrIddkuSKfZFDCI": 0,
+    "YJgbPhvjLwddwJBI": 0,
+    "O1IuRhezW4eDxGDn": 0,
+    "kRrsM5lNzz4djOXr": 0,
+    "n3fOUmEoVChhtSC7": 0,
+    "ZTREHfaNnzcu3CRj": 0,
+    "ytGkEmA3nM71sUQx": 0,
+    "rbJLzYqOQ5ol9p3T": 0,
+    "yjqgFJapmx6K33PV": 0,
+    "default": 0
+  },
+  "_id": "AhTVxXixKS8ZVCZb",
+  "pages": [
+    {
+      "text": {
+        "content": "{\"faction\":{\"displayFaction\":false,\"factionName\":\"\",\"factionLogo\":\"modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/blason-cisarelles.webp\",\"factionBannerEnabled\":false,\"factionBannerShape\":\"shape-1\",\"factionBannerTint\":\"#000000\"}}",
+        "format": 1
+      },
+      "name": "_chud_faction_data",
+      "flags": {
+        "conversation-hud": {
+          "type": "faction-sheet-data"
+        }
+      },
+      "_id": "NdiJ3pLDzwZ2Fezy",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952463887,
+        "modifiedTime": 1781952463887,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!AhTVxXixKS8ZVCZb.NdiJ3pLDzwZ2Fezy"
+    }
+  ],
+  "categories": [],
+  "sort": 100000,
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463887,
+    "modifiedTime": 1781952463887,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!AhTVxXixKS8ZVCZb"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "JournalEntry",
+  "folder": null,
+  "name": "Journaux de donjon",
+  "color": "#6c0094",
+  "sorting": "a",
+  "_id": "57ybdibhjohuiLOQ",
+  "description": "",
+  "sort": 900000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952459055,
+    "modifiedTime": 1781952459155,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!folders!57ybdibhjohuiLOQ"
+}

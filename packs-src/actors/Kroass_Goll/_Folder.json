@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": null,
+  "name": "Kroass-Goll",
+  "color": "#516642",
+  "sorting": "a",
+  "_id": "EwECqJC2th0qX4wQ",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "createdTime": 1770488760257,
+    "modifiedTime": 1770488760257,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!folders!EwECqJC2th0qX4wQ"
+}

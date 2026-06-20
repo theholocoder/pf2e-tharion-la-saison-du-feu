@@ -1,0 +1,137 @@
+{
+  "name": "Tisse-Chef Krux, araignée géante et fantômes",
+  "flags": {
+    "campaign-codex": {
+      "type": "quest",
+      "data": {
+        "description": "<blockquote style=\"background:#0000000d;padding:1rem;border-radius:5px;border:1px solid #0000001a\"><p>Je retourne dans la grotte au sud-est et j’ai besoin de monde fiable.</p><p>On y a laissé des choses non réglées : le tisse-chef KRUX est en place, nous pourrons clarifier sa position d'allié potentiel...</p><p>Il y a une araignée géante qui pond ces oeufs d'araignées que les gobelins montent. Si quelqu’un sait communiquer avec elle, c’est peut-être le moment de tenter une prise de contact.</p><p>Des fantômes ont été signalés. On va vérifier, comprendre d’où ils viennent et régler le problème.</p><p>Objectif : sécuriser la zone et éviter que ça remonte jusqu’à Port Lointain, tout en améliorant nos relations avec les Gobelins.</p><p><strong>— Voss Vitriox.</strong></p></blockquote>",
+        "notes": "<p>Les ingénieurs de Thaldris semblent particulièrement intéressés par le minerai trouvé.<br>Ajouter une PNJ escorté afin qu'il évalue le filon et analyse le minerai ?</p><p></p>",
+        "quests": [
+          {
+            "id": "ReSvNvN4VwvYxjcN",
+            "title": "Tisse-Chef Krux, araignée géante et fantômes",
+            "description": "",
+            "inactive": false,
+            "completed": false,
+            "failed": false,
+            "visible": true,
+            "pinned": true,
+            "hideRewards": false,
+            "notifyPlayers": false,
+            "messageOnCompleted": false,
+            "urgency": "medium",
+            "boardColumn": "active",
+            "questGiverUuid": "JournalEntry.unszTqZ36TzTNhmJ",
+            "relatedUuids": [
+              "JournalEntry.tnhO4IcAYDekbSWV",
+              "JournalEntry.YmFXJxNHGghrugRI",
+              "JournalEntry.VpdpS1nqShtTbQh2",
+              "JournalEntry.770A2pZwl9JlcTsA"
+            ],
+            "dependencies": [],
+            "unlocks": [],
+            "checkIns": [],
+            "linkedMacros": [],
+            "rewardXP": 330,
+            "rewardCurrency": 20,
+            "rewardReputation": 0,
+            "rewardClaimed": false,
+            "updatedAt": 1775830958123,
+            "objectives": [
+              {
+                "id": "1NpZyhjsKYwan8Ai",
+                "text": "Trouver le Tisse-Chef Krux",
+                "completed": false,
+                "failed": false,
+                "visible": true,
+                "objectives": []
+              },
+              {
+                "id": "bqEEBtSJ03c0MoQn",
+                "text": "Communiquer avec l'araignée géante",
+                "completed": false,
+                "failed": false,
+                "visible": true,
+                "objectives": []
+              },
+              {
+                "id": "s6tQnkfI5Ls5ithJ",
+                "text": "Régler le problème des fantômes",
+                "completed": false,
+                "failed": false,
+                "visible": true,
+                "objectives": []
+              }
+            ],
+            "inventory": [],
+            "sidebarOrder": 1
+          }
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/ui_icon_swords.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.QuestSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Tisse-Chef Krux, araignée géante et fantômes</h1><p>Quest details...</p>",
+        "format": 1
+      },
+      "_id": "d5bWNXbMdmriwuaf",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952474189,
+        "modifiedTime": 1781952474189
+      },
+      "_key": "!journal.pages!6zEXkxguJgyC0cLe.d5bWNXbMdmriwuaf"
+    }
+  ],
+  "_id": "6zEXkxguJgyC0cLe",
+  "folder": "9XJDfS3tJ5QyqQpe",
+  "categories": [],
+  "sort": 175000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952474189,
+    "modifiedTime": 1781952474189,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!6zEXkxguJgyC0cLe"
+}

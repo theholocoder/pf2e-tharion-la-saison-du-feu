@@ -1,0 +1,87 @@
+{
+  "name": "Archaeonex",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Une araignée massive. Son corps est noir et gris, est couvert d'un duvet. Huit pattes la maintiennent sur un lit de soie brute. Son abdomen est gonflé.</p><p>Ses yeux vous observent avec une intelligence calme.</p><h2>Informations</h2><p>TODO</p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>arachnomorphe</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.D7vfcu2zi9K90rZr"
+        ],
+        "notes": "<h2>RP</h2><p>Voix lente et pronfonde. Ponctue ses phrases de <em>Kkssssssststststs</em>.</p><h2>Motivations, objectifs</h2><ul><li><p>Elle a été affaiblie lors d'une attaque Cisarelles récente, n'est pas de taille à affronter les \"fantômes\" et doit de toute façon protéger sa couvée.</p></li><li><p>Son objectif est d'activer sa mémoire ADN afin d'accéder aux souvenirs de ses ancêtres. C'est même la raison précise de sa présence dans la grotte des Reflet-Suie.</p><ul><li><p>Il y a des millénaires, une reine Arachnomorphe est morte violemment à l'endroit qui est désormais le gisement de fer. Sa glande à Succus s'est cristallisée dans la roche.</p></li><li><p>Elle aura aussi besoin que les joueurs retrouvent son Fil-Mémoire. Quand elles vont mourir, les Arachnomorphes tissent un dernier fil de soie spécial contenant les dernières pensées. Archaeonex l'a tissé pensant sa fin arrivée lors du raid Cisarelle, mais en a finalement réchappé. Il faudra le récupérer pour activer sa mémoire ADN. Il est en 0515, à 2j de marche au sud-est de la grotte.</p></li></ul></li></ul>",
+        "tagMode": false,
+        "linkedQuests": [
+          "JournalEntry.6zEXkxguJgyC0cLe"
+        ]
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/archaeonex.webp",
+      "icon-override": "fa-solid fa-spider"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Archaeonex</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "H4R5DIdizSjL65By",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463904,
+        "modifiedTime": 1781952463904
+      },
+      "_key": "!journal.pages!VpdpS1nqShtTbQh2.H4R5DIdizSjL65By"
+    }
+  ],
+  "_id": "VpdpS1nqShtTbQh2",
+  "folder": "Fxj6uLNZzzmGX2hN",
+  "categories": [],
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463904,
+    "modifiedTime": 1781952463904,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!VpdpS1nqShtTbQh2"
+}

@@ -1,0 +1,25 @@
+{
+  "name": "lazybobcat-pf2e-tharion-la-saison-du-feu",
+  "version": "1.0.0",
+  "description": "FoundryVTT module: Lazybobcat's Tharion La Saison Du Feu - PF2e Adventures",
+  "scripts": {
+    "links": "node scripts/ensure-links.mjs",
+    "packs:unpack": "node scripts/packs-unpack.mjs",
+    "packs:pack": "node scripts/packs-pack.mjs --force",
+    "packs:pack:safe": "node scripts/packs-pack.mjs",
+    "packs:status": "node scripts/packs-status.mjs",
+    "dist:materialize": "node scripts/dist-materialize.mjs",
+    "build": "node scripts/ensure-links.mjs && vite build",
+    "dev": "node scripts/ensure-links.mjs && vite",
+    "check": "tsc --noEmit"
+  },
+  "author": "Lazybobcat",
+  "packageManager": "pnpm@11.8.0",
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "3.0.3",
+    "sass": "^1.97.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1",
+    "vite-plugin-foundryvtt": "^2.2.2"
+  }
+}

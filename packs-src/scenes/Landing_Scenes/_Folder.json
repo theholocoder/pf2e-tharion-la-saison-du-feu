@@ -1,0 +1,23 @@
+{
+  "type": "Scene",
+  "folder": null,
+  "name": "Landing Scenes",
+  "color": "#ef4b4b",
+  "sorting": "a",
+  "_id": "6Vz04GfWNju4ciXC",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "createdTime": 1770474216423,
+    "modifiedTime": 1770474216687,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!folders!6Vz04GfWNju4ciXC"
+}

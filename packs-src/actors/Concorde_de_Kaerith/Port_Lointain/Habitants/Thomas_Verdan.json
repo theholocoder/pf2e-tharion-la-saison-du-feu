@@ -1,0 +1,304 @@
+{
+  "name": "Thomas Verdan",
+  "type": "npc",
+  "img": "tokenizer/npc-images/jon_verdan.avatar.webp?1769939077294",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 18,
+        "temp": 0,
+        "max": 18,
+        "details": ""
+      },
+      "ac": {
+        "value": 15,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 0
+      },
+      "blurb": "",
+      "publicNotes": "<p>Charpentier et manutentionnaire, Tomas tente de garder la tête froide alors que sa famille est prise au piège.</p><hr /><p><strong>Historique</strong> Ancien ouvrier des chantiers navals d’Halvorn, il a suivi Maela par amour plus que par conviction. Il travaille désormais à la réparation des palissades et des toitures de Port-Lointain.</p><p><strong>Apparence</strong> Corpulent, épaules larges, mains calleuses. Porte une chemise rêche, un pantalon de toile épaisse et une ceinture d’outils. Une arme improvisée (maillet de charpentier) ne le quitte jamais.</p><p><strong>Personnalité</strong> Protecteur, méfiant, rancunier.</p><p><strong>Oral, signe distinctif</strong> Parle bas, mâchoire serrée. Garde toujours un œil sur Jon quand il parle à quelqu’un.</p><hr /><p><strong>Découverte</strong></p><ul><li><p><strong>Perception</strong> DD 12 : Voir qu’il se place instinctivement entre les PJ et sa famille.</p></li><li><p><strong>Société</strong> DD 13 : Deviner son origine halvornienne à son accent et à ses expressions maritimes.</p></li><li><p><strong>Artisanat</strong> (Construction) DD 12 : Reconnaître en lui un ouvrier expérimenté habitué aux structures défensives.</p></li></ul><p><strong>Compétences d'influence</strong></p><ul><li><p><strong>Diplomatie</strong> DD 16 : Le convaincre que les PJ ne sont pas une menace pour sa famille.</p></li><li><p><strong>Intimidation</strong> DD 17 : Le forcer à coopérer (il obéit mais gardera une dent contre les PJ).</p></li><li><p><strong>Société</strong> DD 14 : Se placer sur le terrain des “petits gens pris entre les décisions du Conseil”.</p></li><li><p><strong>Athlétisme</strong> DD 13 (preuve de force amicale) : Gagner son respect par une démonstration physique non agressive.</p></li></ul><p><strong>Influence 3.</strong> Il accepte de témoigner sur ce qu’il a vu dans la rue avant l’arrivée des PJ (mouvements des Cisarelles, direction de retraite).</p><p><strong>Influence 4.</strong> Il propose d’aider à renforcer ou réparer un point défensif indiqué par les PJ (barricade, porte, ponton), donnant un bonus circonstanciel lors d’un futur siège local.</p><p><strong>Influence 6.</strong> Il devient un relais fiable dans le quartier : transmet rumeurs, mouvements de troupes, humeurs populaires concernant le Conseil de la Brèche.</p><p><strong>Résistances</strong>. Menaces directes contre Maela ou Jon (+3 au DD), mépris des “civils” (+2 au DD).</p><p><strong>Faiblesses</strong>. Aide physique offerte à sa famille (soins, transport, protection) (-3 au DD), partage d’alcool fort + discussion franche (-2 au DD).</p>",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      },
+      "alliance": null
+    },
+    "resources": {},
+    "_migration": {
+      "version": null,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 2
+      },
+      "dex": {
+        "mod": 3
+      },
+      "con": {
+        "mod": 2
+      },
+      "int": {
+        "mod": 2
+      },
+      "wis": {
+        "mod": 2
+      },
+      "cha": {
+        "mod": 2
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 9,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 3,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 9,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 6,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "athletics": {
+        "base": 5,
+        "special": []
+      },
+      "crafting": {
+        "base": 4
+      }
+    },
+    "traits": {
+      "value": [
+        "human",
+        "humanoid"
+      ],
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Thomas Verdan",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/jon_verdan.token.webp?1769939077294",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Strike",
+      "type": "melee",
+      "system": {
+        "damageRolls": {
+          "strikeDamageID": {
+            "damage": "1d6+2",
+            "damageType": "bludgeoning",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 8
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "range": null
+      },
+      "_id": "ethZxxTVEt9jlfCc",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!lkRPt3GrS4X2GErK.ethZxxTVEt9jlfCc"
+    }
+  ],
+  "effects": [],
+  "folder": "beXBdJWQrl0HqFqE",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "core": {
+      "sheetClass": "pf2e.SimpleNPCSheet"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.9.1",
+    "createdTime": 1770299484140,
+    "modifiedTime": 1770419231447,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "lkRPt3GrS4X2GErK",
+  "sort": 300000,
+  "_key": "!actors!lkRPt3GrS4X2GErK"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Factions",
+  "type": "JournalEntry",
+  "color": "#634c1b",
+  "flags": {
+    "campaign-codex": {
+      "type": "tag",
+      "autoOrganize": true
+    }
+  },
+  "_id": "dJUxAkCzyNimYCar",
+  "description": "",
+  "folder": "nMAfIWHinl0u65sC",
+  "sorting": "a",
+  "sort": 200000,
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463573,
+    "modifiedTime": 1781952463573,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!folders!dJUxAkCzyNimYCar"
+}

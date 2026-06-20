@@ -1,0 +1,82 @@
+{
+  "name": "Sceau-de-Verre",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Inconnue</p><h2>Informations</h2><p>Pseudonyme. Superviseur de @UUID[JournalEntry.d24yWSYOeeYePyZY]{Aldren Var}.</p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> inconnue</p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.d24yWSYOeeYePyZY"
+        ],
+        "notes": "",
+        "tagMode": false
+      }
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Sceau-de-Verre</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "6nKw3Ht3MwflOb5q",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463924,
+        "modifiedTime": 1781952463924
+      },
+      "_key": "!journal.pages!d1p9pJaEBdfksWdM.6nKw3Ht3MwflOb5q"
+    }
+  ],
+  "_id": "d1p9pJaEBdfksWdM",
+  "folder": "osBdzL1yz7jtTgfS",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463924,
+    "modifiedTime": 1781952463924,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!d1p9pJaEBdfksWdM"
+}

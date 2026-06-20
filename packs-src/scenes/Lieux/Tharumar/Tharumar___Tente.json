@@ -1,0 +1,720 @@
+{
+  "folder": "NHVIzDAMcN6EA6M8",
+  "name": "Tharumar - Tente",
+  "_id": "isgpyQbVnWbKplEb",
+  "active": false,
+  "navigation": true,
+  "navOrder": 0,
+  "thumb": "worlds/la-saison-du-feu/assets/scenes/isgpyQbVnWbKplEb-thumb.webp",
+  "width": 1851,
+  "height": 1536,
+  "padding": 0,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "grid": {
+    "type": 1,
+    "size": 140,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": true,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 1
+  },
+  "environment": {
+    "darknessLevel": 0.6516214049317768,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0.13861386138613863,
+      "intensity": 0.3,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.634703196347032,
+      "intensity": 0.3,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [
+    {
+      "x": 1368,
+      "y": 813,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.15,
+        "angle": 360,
+        "bright": 10,
+        "color": "#e89c54",
+        "coloration": 1,
+        "dim": 20,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 3,
+          "intensity": 4,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        },
+        "tagger": {}
+      },
+      "_id": "0xoAsYsCch4SiF56",
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!isgpyQbVnWbKplEb.0xoAsYsCch4SiF56"
+    },
+    {
+      "x": 1225,
+      "y": 1116,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.15,
+        "angle": 360,
+        "bright": 10,
+        "color": "#e89c54",
+        "coloration": 1,
+        "dim": 20,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 3,
+          "intensity": 4,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        },
+        "tagger": {}
+      },
+      "_id": "hcv3fQ4xc9sfiefn",
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!isgpyQbVnWbKplEb.hcv3fQ4xc9sfiefn"
+    },
+    {
+      "x": 560,
+      "y": 1069,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.15,
+        "angle": 360,
+        "bright": 10,
+        "color": "#e89c54",
+        "coloration": 1,
+        "dim": 20,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 3,
+          "intensity": 4,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        },
+        "tagger": {}
+      },
+      "_id": "sjnxW61DXDsIbSCM",
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!isgpyQbVnWbKplEb.sjnxW61DXDsIbSCM"
+    },
+    {
+      "x": 470,
+      "y": 675,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.15,
+        "angle": 360,
+        "bright": 10,
+        "color": "#e89c54",
+        "coloration": 1,
+        "dim": 20,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 3,
+          "intensity": 4,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        },
+        "tagger": {}
+      },
+      "_id": "lLlEJmtSFbG2WWeN",
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!isgpyQbVnWbKplEb.lLlEJmtSFbG2WWeN"
+    },
+    {
+      "x": 585,
+      "y": 425,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.15,
+        "angle": 360,
+        "bright": 10,
+        "color": "#e89c54",
+        "coloration": 1,
+        "dim": 20,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 3,
+          "intensity": 4,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        },
+        "tagger": {}
+      },
+      "_id": "ZGus7w0LrBYG7aju",
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!isgpyQbVnWbKplEb.ZGus7w0LrBYG7aju"
+    },
+    {
+      "x": 1247,
+      "y": 445,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.15,
+        "angle": 360,
+        "bright": 10,
+        "color": "#e89c54",
+        "coloration": 1,
+        "dim": 20,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "flame",
+          "speed": 3,
+          "intensity": 4,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        },
+        "tagger": {}
+      },
+      "_id": "Ep8U3VnGTK5DvS21",
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!isgpyQbVnWbKplEb.Ep8U3VnGTK5DvS21"
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [
+    {
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "move": 20,
+      "c": [
+        735,
+        1313,
+        630,
+        1313
+      ],
+      "_id": "sNBkHWHBTsuPx6za",
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.walls!isgpyQbVnWbKplEb.sNBkHWHBTsuPx6za"
+    },
+    {
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "move": 20,
+      "c": [
+        630,
+        1313,
+        341,
+        936
+      ],
+      "_id": "fstWmmlUCBvDYi3s",
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.walls!isgpyQbVnWbKplEb.fstWmmlUCBvDYi3s"
+    },
+    {
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "move": 20,
+      "c": [
+        341,
+        936,
+        368,
+        473
+      ],
+      "_id": "NX5GwNBE9htS97Nx",
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.walls!isgpyQbVnWbKplEb.NX5GwNBE9htS97Nx"
+    },
+    {
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "move": 20,
+      "c": [
+        368,
+        473,
+        700,
+        210
+      ],
+      "_id": "ooG1aItXU9lYKvih",
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.walls!isgpyQbVnWbKplEb.ooG1aItXU9lYKvih"
+    },
+    {
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "move": 20,
+      "c": [
+        700,
+        210,
+        1181,
+        201
+      ],
+      "_id": "FwP98zfJCCKrRGFq",
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.walls!isgpyQbVnWbKplEb.FwP98zfJCCKrRGFq"
+    },
+    {
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "move": 20,
+      "c": [
+        1181,
+        201,
+        1444,
+        586
+      ],
+      "_id": "rycHEXp7etzBMS8n",
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.walls!isgpyQbVnWbKplEb.rycHEXp7etzBMS8n"
+    },
+    {
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "move": 20,
+      "c": [
+        1444,
+        586,
+        1444,
+        1033
+      ],
+      "_id": "8bd9hYLg2ayaRMjt",
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.walls!isgpyQbVnWbKplEb.8bd9hYLg2ayaRMjt"
+    },
+    {
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "move": 20,
+      "c": [
+        1444,
+        1033,
+        1085,
+        1321
+      ],
+      "_id": "gUMGqUsDZlYL8L88",
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.walls!isgpyQbVnWbKplEb.gUMGqUsDZlYL8L88"
+    },
+    {
+      "light": 20,
+      "sight": 20,
+      "sound": 20,
+      "move": 20,
+      "c": [
+        1085,
+        1321,
+        1006,
+        1321
+      ],
+      "_id": "V81IEqkmnuvEfED7",
+      "dir": 0,
+      "door": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.walls!isgpyQbVnWbKplEb.V81IEqkmnuvEfED7"
+    }
+  ],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": false
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "off",
+      "forceInitialView": false
+    },
+    "hexplorer": {
+      "enabled": false
+    },
+    "pf2e-visioner": {
+      "disableAVS": false,
+      "hiddenIndicatorHalf": 10,
+      "dimThreshold": 0.25,
+      "deletedEntryCache": {
+        "X0Ifud9zz7k1b3P7": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "RC7Hz7Wyje0QNNMm": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "cWd7kdWyhJ8K1OO5": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "XeSDwaJ4Yu478FYr": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        }
+      }
+    },
+    "simple-timekeeping": {
+      "darknessSync": "darknessOnly"
+    },
+    "conversation-hud": {
+      "sceneConversation": "",
+      "sceneConversationVisibilityOff": false
+    },
+    "pf2e": {
+      "rulesBasedVision": null,
+      "hearingRange": null,
+      "environmentTypes": [],
+      "syncDarkness": "default"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781959680000,
+    "modifiedTime": 1781959680000,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "navName": "",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Tharumar - Tente",
+      "background": {
+        "color": "#999999",
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/maps/tharumar-tent.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!isgpyQbVnWbKplEb.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "_key": "!scenes!isgpyQbVnWbKplEb",
+  "templates": []
+}

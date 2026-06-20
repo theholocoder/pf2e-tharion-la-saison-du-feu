@@ -1,0 +1,223 @@
+{
+  "name": "L'Hydre à Deux Choppes",
+  "flags": {
+    "campaign-codex": {
+      "type": "shop",
+      "data": {
+        "description": "<p>Située dans le quartier du Rempart, à l'angle de la Rue des Fers et de l'Impasse du Guet, <strong>L'Hydre à Deux Choppes</strong> est la taverne la plus proche de la caserne de l'Expédition des Fendeurs de Glace. C'est un établissement utilitaire, bruyant et chaleureux, servant de refuge aux soldats et aux mercenaires.</p><p>L'enseigne est une planche de chêne usée représentant grossièrement une hydre dont chaque tête tient une choppe débordante.</p>",
+        "linkedNPCs": [
+          "JournalEntry.rE65PdhWfse4CqEJ",
+          "JournalEntry.AenVMilxA9Ws8RJt"
+        ],
+        "linkedLocation": "JournalEntry.Ey55hsVDSxFI6GMn",
+        "inventory": [
+          {
+            "itemUuid": "Compendium.kctg-2e.kctg-2e.Item.OpfF7Z7Gcyjbq8Xr",
+            "itemId": "OpfF7Z7Gcyjbq8Xr",
+            "name": "Ale",
+            "img": "modules/kctg-2e/images/tavern-prepared/Ale.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 2
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.2,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Compendium.kctg-2e.kctg-2e.Item.6A7ZGCP7ijDBoVwN",
+            "itemId": "6A7ZGCP7ijDBoVwN",
+            "name": "Beer",
+            "img": "modules/kctg-2e/images/tavern-prepared/Beer.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 2
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.1,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Compendium.kctg-2e.kctg-2e.Item.QAua3lPmPfk2HEBS",
+            "itemId": "QAua3lPmPfk2HEBS",
+            "name": "Coffee",
+            "img": "modules/kctg-2e/images/tavern-prepared/Coffee.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 2
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.05,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Compendium.kctg-2e.kctg-2e.Item.mwsYn1bdm0HjxMPv",
+            "itemId": "mwsYn1bdm0HjxMPv",
+            "name": "Crimson Lady",
+            "img": "modules/kctg-2e/images/tavern-prepared/Crimson%20Lady.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 2
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.25,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Compendium.kctg-2e.kctg-2e.Item.5wMr7F8UCGaSORbE",
+            "itemId": "5wMr7F8UCGaSORbE",
+            "name": "Eggs And Sausage",
+            "img": "modules/kctg-2e/images/tavern-prepared/Eggs%20and%20Sausage.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 2
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.04,
+            "currency": "gp",
+            "weight": null
+          }
+        ],
+        "linkedScene": "Scene.X16CMW2Fw9T5zRv0",
+        "markup": 2,
+        "notes": "<h2>Ambiance</h2><p>L'intérieur est sombre et enfumé, éclairé par un immense foyer central où rôtissent des pièces de viande entières. L'air sent la graisse, la bière, le tabac froid et la sueur. Les tables en chêne massif sont couvertes de cicatrices de couteaux. Les murs sont décorés de boucliers brisés et de trophées de bêtes du nord offerts par les clients.</p><h2>Tenanciers</h2><ul><li><p>@UUID[JournalEntry.AenVMilxA9Ws8RJt]{Olgar le Borgne} (Nain, Guerrier retraité) : Ancien légionnaire, il respecte la hiérarchie militaire mais ne tolère pas la casse dans son établissement.</p></li><li><p>@UUID[JournalEntry.rE65PdhWfse4CqEJ]{Bruna} (Humaine) : Fille adoptive d'Olgar. Elle gère la salle avec une poigne de fer (littéralement) et une efficacité redoutable.</p></li></ul><h2>Spécialités</h2><ul><li><p><strong>Boisson</strong> : <em>Le Souffle du Dragon Blanc</em> (alcool de pomme de terre distillé sur place, servi glacé).</p></li><li><p><strong>Plat</strong> : <em>Le Ragoût de Boris</em> (mouton, navets, sauce brune épaisse).</p></li></ul><h2>Particularités</h2><p>Un immense tableau noir derrière le comptoir liste les noms des membres de l'Expédition des Fendeurs de Glace morts en mission. On y trinque \"À ceux qui sont tombés\" tous les soirs.</p>",
+        "tags": [
+          "taverne"
+        ],
+        "inventoryCacheVersion": 1
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/lieux/hydre-a-deux-choppes.webp",
+      "icon-override": "fas fa-beer",
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "factions",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "journals",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.ShopSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>L'Hydre à Deux Choppes</h1><p>Entry overview...</p>",
+        "format": 1
+      },
+      "_id": "sN8A3V9UxokW83xq",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463903,
+        "modifiedTime": 1781952463903
+      },
+      "_key": "!journal.pages!bkQpxVr5r3LP8xvE.sN8A3V9UxokW83xq"
+    }
+  ],
+  "_id": "bkQpxVr5r3LP8xvE",
+  "folder": "D267oVMroWiTLvDi",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463903,
+    "modifiedTime": 1781952463903,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!bkQpxVr5r3LP8xvE"
+}

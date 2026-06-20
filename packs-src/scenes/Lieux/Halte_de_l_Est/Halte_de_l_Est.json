@@ -1,0 +1,612 @@
+{
+  "folder": "A9HhIuCilIiE9yA7",
+  "name": "Halte-de-l'Est",
+  "_id": "831qDRLSllRv5clp",
+  "navigation": true,
+  "navOrder": 0,
+  "thumb": "worlds/la-saison-du-feu/assets/scenes/thumb-KxZ0MwSwTNJrO86Jdmz5VQ.webp",
+  "width": 2048,
+  "height": 1397,
+  "padding": 0,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 15,
+    "units": "ft"
+  },
+  "tokenVision": false,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 0
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Place principale",
+      "fontFamily": "Amiri",
+      "fontSize": 26,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 1175,
+      "y": 495,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "_id": "zIANmGJ8tkgnuUf8",
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "name": "label-place-principale",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.zIANmGJ8tkgnuUf8"
+    },
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Auberge",
+      "fontFamily": "Amiri",
+      "fontSize": 26,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 770,
+      "y": 174,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {}
+      },
+      "name": "label-auberge",
+      "_id": "91GOfPdWIwAFRHBY",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.91GOfPdWIwAFRHBY"
+    },
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Maison du Bourgmestre",
+      "fontFamily": "Amiri",
+      "fontSize": 26,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 1343,
+      "y": 174,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {}
+      },
+      "name": "label-hotel-de-ville",
+      "_id": "uRI60sHdlc3rxwNm",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.uRI60sHdlc3rxwNm"
+    },
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Ossuaire",
+      "fontFamily": "Amiri",
+      "fontSize": 26,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 281,
+      "y": 662,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "name": "label-ossuaire",
+      "_id": "VjvLYWVpdTqj6F2m",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.VjvLYWVpdTqj6F2m"
+    },
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Caserne",
+      "fontFamily": "Amiri",
+      "fontSize": 26,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 1808,
+      "y": 416,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "name": "label-caserne",
+      "_id": "tbfr6qnPIJa3nLp0",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.tbfr6qnPIJa3nLp0"
+    },
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Moulin à eau",
+      "fontFamily": "Amiri",
+      "fontSize": 26,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 629,
+      "y": 384,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "name": "label-moulin",
+      "_id": "zpXVHaY1Zibiv0q9",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.zpXVHaY1Zibiv0q9"
+    },
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Ferme",
+      "fontFamily": "Amiri",
+      "fontSize": 26,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 1542,
+      "y": 776,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "name": "label-ferme",
+      "_id": "wyXbNZw7S8nf4vFj",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.wyXbNZw7S8nf4vFj"
+    },
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Forge",
+      "fontFamily": "Amiri",
+      "fontSize": 26,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 1074,
+      "y": 923,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "name": "label-forge",
+      "_id": "szopB7Hkyi0NUuIs",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.szopB7Hkyi0NUuIs"
+    },
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Carrière de pierre",
+      "fontFamily": "Amiri",
+      "fontSize": 26,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 238,
+      "y": 961,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "name": "label-mine",
+      "_id": "BlEhOxWSct5ACpwV",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.BlEhOxWSct5ACpwV"
+    },
+    {
+      "strokeWidth": 0,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "bezierFactor": 0,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.1,
+      "texture": null,
+      "text": "Eglise",
+      "fontFamily": "Amiri",
+      "fontSize": 20,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "elevation": 0,
+      "levels": [
+        "defaultLevel0000"
+      ],
+      "interface": true,
+      "x": 1197,
+      "y": 326,
+      "sort": 0,
+      "shape": {
+        "type": "r",
+        "width": 200,
+        "height": 50,
+        "radius": null,
+        "points": []
+      },
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "flags": {
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "name": "label-eglise",
+      "_id": "liGjIe6TT6ADI4ql",
+      "author": "cmVdgkCvP47fJwWP",
+      "_key": "!scenes.drawings!831qDRLSllRv5clp.liGjIe6TT6ADI4ql"
+    }
+  ],
+  "tokens": [],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": "Z08mVJysJFmFGwPw",
+  "journalEntryPage": null,
+  "weather": "",
+  "sort": 100000,
+  "flags": {
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": false
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "off",
+      "forceInitialView": false
+    },
+    "hexplorer": {
+      "enabled": false
+    },
+    "pf2e": {
+      "rulesBasedVision": null,
+      "hearingRange": null,
+      "environmentTypes": [],
+      "syncDarkness": "default"
+    },
+    "wall-height": {
+      "advancedVision": true
+    },
+    "pf2e-hud": {
+      "visible": [
+        "persistent",
+        "token",
+        "tooltip",
+        "tracker"
+      ]
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "Scene.831qDRLSllRv5clp",
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781959775002,
+    "modifiedTime": 1781959775002,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "navName": "",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Halte-de-l'Est",
+      "background": {
+        "color": "#999999",
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/maps/halte-de-l%27est.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!831qDRLSllRv5clp.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": "wind",
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "active": false,
+  "_key": "!scenes!831qDRLSllRv5clp",
+  "templates": []
+}

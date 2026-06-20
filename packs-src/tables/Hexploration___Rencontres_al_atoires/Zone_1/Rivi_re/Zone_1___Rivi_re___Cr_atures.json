@@ -1,0 +1,81 @@
+{
+  "folder": "7oQNwnxEbVIkYccx",
+  "name": "Zone 1 - Rivière - Créatures",
+  "img": "icons/svg/pawprint.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "_id": "ZDhuQCV1LLU6R8U4",
+      "name": "Faction",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Rencontre aléatoire en rapport avec une faction pour l'hexagone exploré.</p><p>Voir dans le journal de l'hexagone exploré.</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!9rfuSQyCM9rRay0w.ZDhuQCV1LLU6R8U4"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "_id": "3QcncR7Fa5JNYL2u",
+      "name": "Kroass-perdu",
+      "img": "icons/svg/d20-black.svg",
+      "description": "<p>Vous tombez nez-à-nez avec une créature de la taille d'un enfant, ressemblant à une grenouille se tenant debout sur ses pattes arrières. Elle est aussi surprise que vous en vous voyant. D'une voix peu sûre, elle dit : \"Peau-sèche a pitié de ce Kroass, pas faire de mal\".</p>",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "pf2e",
+        "systemVersion": "7.11.3",
+        "lastModifiedBy": null
+      },
+      "documentUuid": null,
+      "_key": "!tables.results!9rfuSQyCM9rRay0w.3QcncR7Fa5JNYL2u"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "JPl9inaylrdkMdME": 3,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.11.3",
+    "createdTime": 1775641879266,
+    "modifiedTime": 1775641879266,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "formula": "",
+  "_id": "9rfuSQyCM9rRay0w",
+  "sort": 0,
+  "_key": "!tables!9rfuSQyCM9rRay0w"
+}

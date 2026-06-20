@@ -1,0 +1,89 @@
+{
+  "folder": null,
+  "name": "Ordre de mission spéciale",
+  "type": "treasure",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.954,
+      "previous": null
+    },
+    "description": {
+      "value": "<p><span style=\"font-family:Handlee\"><strong>RÉFÉRENCE</strong> : CB-042-1108-AG</span></p><p><span style=\"font-family:Handlee\"><strong>DATE D'ÉMISSION</strong> : 8 Grivaille, 2942</span></p><p><span style=\"font-family:Handlee\"><strong>VALIDITÉ</strong> : Jusqu'à résolution de la menace</span></p><p></p><p><span style=\"font-family:Handlee\"><strong>OBJET DE LA MISSION</strong></span></p><p><span style=\"font-family:Handlee\">Par la présente, le Conseil de la Brèche autorise une opération militaire spéciale visant l'élimination de la menace imminente représentée par les créatures désignées sous le vocable de \"Mantes Géantes\" sur le territoire de Port-Lointain et ses environs immédiats.</span></p><p><span style=\"font-family:Handlee\">Cette mission est classée PRIORITÉ ABSOLUE en raison des pertes civiles et militaires encourues lors des récentes hostilités, ainsi que de la menace directe pesant sur la sécurité du quartier gouvernemental et la survie de notre établissement colonial.</span></p><p></p><p><span style=\"font-family:Handlee\"><strong>RÉCOMPENSES ACCORDÉES</strong></span></p><p><span style=\"font-family:Handlee\">En cas de succès dans l'élimination de la menace ci-nommée, les membres de l'Expédition des Fendeurs de Glace ayant participé à cette mission se verront accorder :</span></p><p><span style=\"font-family:Handlee\">- Un droit de propriété sur une parcelle de terrain au choix dans le quartier des Hautes-Terrasses, OU</span></p><p><span style=\"font-family:Handlee\">- Un droit de propriété sur un terrain équivalent au-delà des murs de la ville, dans la zone d'expansion autorisée.</span></p><p><span style=\"font-family:Handlee\">Ces droits incluent les autorisations de construction et d'exploitation conformes aux réglementations de la Concorde de Kaerith.</span></p><p></p><img style=\"width:150px;float:left\" src=\"modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/sceau-conseil-de-la-breche.webp\" /><p><span style=\"font-family:Handlee\">Le Conseil de la Brèche assure son soutien logistique et politique à toutes les opérations menées dans le cadre de cette mission.</span></p><p></p><p><span style=\"font-family:Handlee\">SIGNÉ,</span></p><p><span style=\"font-family:Handlee\">Le Conseil de la Brèche</span></p><p><span style=\"font-family:Handlee\">Par l'autorité conjointe des quatre factions de la Concorde</span></p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "value": [],
+      "rarity": "common",
+      "otherTags": []
+    },
+    "baseItem": null,
+    "bulk": {
+      "value": 0
+    },
+    "category": null,
+    "containerId": null,
+    "equipped": {
+      "carryType": "worn"
+    },
+    "hardness": 0,
+    "hp": {
+      "max": 0,
+      "value": 0
+    },
+    "identification": {
+      "status": "identified",
+      "unidentified": {
+        "img": "modules/kctg-2e/images/documents-scrolls/Last%20Will.webp",
+        "name": "Trésor inhabituel",
+        "data": {
+          "description": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "level": {
+      "value": 0
+    },
+    "material": {
+      "type": null,
+      "grade": null
+    },
+    "price": {
+      "value": {},
+      "per": 1
+    },
+    "quantity": 1,
+    "size": "tiny",
+    "temporary": false
+  },
+  "_id": "6dJg8FIhn6anbs2i",
+  "img": "modules/kctg-2e/images/documents-scrolls/Last%20Will.webp",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1769865473880,
+    "modifiedTime": 1781953808787,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!6dJg8FIhn6anbs2i"
+}

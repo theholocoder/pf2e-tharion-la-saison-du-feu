@@ -1,0 +1,2312 @@
+{
+  "name": "Sylis",
+  "type": "character",
+  "ownership": {
+    "default": 1,
+    "cmVdgkCvP47fJwWP": 3,
+    "YJgbPhvjLwddwJBI": 3
+  },
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      },
+      "monks-tokenbar": {
+        "include": [
+          "default",
+          "default"
+        ]
+      },
+      "wall-height": {
+        "tokenHeight": 0
+      },
+      "fa-nexus": {
+        "eyeLevelHeightFt": null
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "actorLink": true,
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "name": "Sylis",
+    "displayName": 30,
+    "texture": {
+      "src": "worlds/la-saison-du-feu/tokens/sylis.token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": "#df7515"
+      },
+      "effects": 2,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "effects": [],
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 16,
+        "temp": 0
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 3
+      },
+      "biography": {
+        "appearance": "",
+        "backstory": "",
+        "birthPlace": "",
+        "attitude": "",
+        "beliefs": "",
+        "anathema": [],
+        "edicts": [],
+        "likes": "",
+        "dislikes": "",
+        "catchphrases": "",
+        "campaignNotes": "",
+        "allies": "",
+        "enemies": "",
+        "organizations": "",
+        "visibility": {
+          "appearance": true,
+          "backstory": false,
+          "personality": false,
+          "campaign": false
+        }
+      },
+      "keyability": {
+        "value": "str"
+      },
+      "xp": {
+        "value": 0,
+        "min": 0,
+        "max": 1000
+      },
+      "age": {
+        "value": ""
+      },
+      "height": {
+        "value": ""
+      },
+      "weight": {
+        "value": ""
+      },
+      "gender": {
+        "value": ""
+      },
+      "ethnicity": {
+        "value": ""
+      },
+      "nationality": {
+        "value": ""
+      },
+      "alliance": "party"
+    },
+    "resources": {
+      "heroPoints": {
+        "value": 1,
+        "max": 3
+      }
+    },
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": 0.955,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "abilities": null,
+    "skills": {
+      "athletics": {
+        "rank": 1
+      },
+      "deception": {
+        "rank": 1
+      },
+      "medicine": {
+        "rank": 2
+      },
+      "arcana": {
+        "rank": 1
+      },
+      "stealth": {
+        "rank": 1
+      },
+      "intimidation": {
+        "rank": 1
+      }
+    },
+    "pfs": {
+      "playerNumber": null,
+      "characterNumber": null,
+      "levelBump": false,
+      "currentFaction": "EA",
+      "school": null,
+      "reputation": {
+        "EA": null,
+        "GA": null,
+        "HH": null,
+        "VS": null,
+        "RO": null,
+        "VW": null
+      }
+    },
+    "exploration": [
+      "2imibLn2p40znWtu"
+    ]
+  },
+  "_id": "nXsKNe9HKm3UvlWW",
+  "img": "worlds/la-saison-du-feu/tokens/sylis.webp",
+  "items": [
+    {
+      "name": "Racine nouante",
+      "type": "weapon",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Primary (1d8, disarm)"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "bh5xOgt6udRBoevq",
+            "onDelete": "detach"
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Portée 10ft avec @UUID[Actor.nXsKNe9HKm3UvlWW.Item.Qd2yEj83NPgVIrJd]{Frappe de Liane}/Tendril Strike</p>"
+        },
+        "rules": [],
+        "slug": "primary-1d8-disarm",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "unarmed"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 1
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {}
+        },
+        "equipped": {
+          "carryType": "held",
+          "invested": null,
+          "handsHeld": 1
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Unusual Weapon",
+            "img": "systems/pf2e/icons/default-icons/melee.svg",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          },
+          "misidentified": {}
+        },
+        "usage": {
+          "value": "held-in-one-hand"
+        },
+        "category": "unarmed",
+        "group": null,
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d8",
+          "damageType": "slashing",
+          "persistent": null,
+          "value": ""
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": null,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": null
+        },
+        "grade": null,
+        "runes": {
+          "potency": 1,
+          "striking": 0,
+          "property": []
+        },
+        "specific": null,
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        },
+        "property1": {
+          "value": "",
+          "dice": 0,
+          "die": "",
+          "damageType": "",
+          "critDice": 0,
+          "critDie": "",
+          "critDamage": "",
+          "critDamageType": "",
+          "strikeConditionType": "",
+          "strikeConditionValue": null,
+          "criticalConditionType": "",
+          "criticalConditionValue": null
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 2800000,
+      "ownership": {
+        "default": 0,
+        "thw0Ox3kKEThnAFP": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_id": "p33g2CsZ8J85p974",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.p33g2CsZ8J85p974"
+    },
+    {
+      "name": "Poing d'écorce",
+      "type": "weapon",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Secondary Attack"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "bh5xOgt6udRBoevq",
+            "onDelete": "detach"
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Portée 10ft avec @UUID[Actor.nXsKNe9HKm3UvlWW.Item.Qd2yEj83NPgVIrJd]{Frappe de Liane}/Tendril Strike</p>"
+        },
+        "rules": [],
+        "slug": "secondary-attack",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "finesse",
+            "trip",
+            "unarmed"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {}
+        },
+        "equipped": {
+          "carryType": "held",
+          "invested": null,
+          "handsHeld": 1
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Unusual Weapon",
+            "img": "systems/pf2e/icons/default-icons/melee.svg",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          },
+          "misidentified": {}
+        },
+        "usage": {
+          "value": "held-in-one-hand"
+        },
+        "category": "unarmed",
+        "group": null,
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d6",
+          "damageType": "slashing",
+          "persistent": null,
+          "value": ""
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": null,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": null
+        },
+        "grade": null,
+        "runes": {
+          "potency": 1,
+          "striking": 0,
+          "property": []
+        },
+        "specific": null,
+        "subitems": [],
+        "bonusDamage": {
+          "value": 0
+        },
+        "property1": {
+          "value": "",
+          "dice": 0,
+          "die": "",
+          "damageType": "",
+          "critDice": 0,
+          "critDie": "",
+          "critDamage": "",
+          "critDamageType": "",
+          "strikeConditionType": "",
+          "strikeConditionValue": null,
+          "criticalConditionType": "",
+          "criticalConditionValue": null
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 10700000,
+      "ownership": {
+        "default": 0,
+        "thw0Ox3kKEThnAFP": 3,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_id": "ZfcJpWspqQ9TE1Yr",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.ZfcJpWspqQ9TE1Yr"
+    },
+    {
+      "name": "Eidolon végétal",
+      "type": "ancestry",
+      "img": "systems/pf2e/icons/default-icons/ancestry.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 300000,
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Plant Eidolon"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "guardianPlant": {
+              "id": "UIRPQNuD1VFl03BI",
+              "onDelete": "detach"
+            },
+            "eidolon": {
+              "id": "bh5xOgt6udRBoevq",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Your eidolon is an intelligent plant, formed from the same disembodied fragments of nature's life energy that become leshys. Plant eidolons tend to be curious and adaptable, with temperaments based on the parts of mortal culture they feel affinity toward. Despite coming from the same source, plant eidolons don't always look like leshys. Plant eidolons have forms that vary greatly and can look like almost any kind of plant creature in existence. Some even resemble plant creatures so strange they are impossible to identify.</p>\n<p><strong>Tradition</strong> primal</p>\n<p><strong>Traits</strong> eidolon, plant</p>\n<p><strong>Home Plane</strong> Material Plane</p>\n<p><strong>Size</strong> Medium</p>\n<p><strong>Suggested Attacks</strong> vine (bludgeoning), branch (bludgeoning), root (bludgeoning)</p>\n<p><strong>Guardian Plant</strong> Str 18, Dex 14, Con 16, Int 8, Wis 12, Cha 10; +2 AC (+3 Dex cap)</p>\n<p><strong>Creeping Plant</strong> Str 12, Dex 18, Con 16, Int 8, Wis 14, Cha 10; +1 AC (+4 Dex cap)</p>\n<p><strong>Skills</strong> Nature, Survival</p>\n<p><strong>Senses</strong> low-light vision</p>\n<p><strong>Language</strong> Sylvan</p>\n<p><strong>Speed</strong> 25 feet</p>\n<p><strong>Eidolon Abilities</strong> Initial @UUID[Compendium.pf2e-animal-companions.AC-Features.iunzITJGz0QUudUk]{tendril strike}; Symbiosis @UUID[Compendium.pf2e-animal-companions.AC-Features.sSfOct37bkinwW5E]{growing vines}; Transcendence @UUID[Compendium.pf2e-animal-companions.AC-Features.kpcL3Iz1KJnmEKwC]{field of roots}</p>"
+        },
+        "rules": [
+          {
+            "adjustName": false,
+            "choices": [
+              {
+                "value": "Compendium.pf2e-animal-companions.AC-Features.Item.5I9rbPGBER1gzqXT"
+              },
+              {
+                "value": "Compendium.pf2e-animal-companions.AC-Features.Item.1maDsT21my4REUEX"
+              }
+            ],
+            "flag": "eidolonType",
+            "key": "ChoiceSet",
+            "prompt": "PF2E.UI.RuleElements.ChoiceSet.Prompt",
+            "selection": "Compendium.pf2e-animal-companions.AC-Features.Item.5I9rbPGBER1gzqXT"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "{item|flags.pf2e.rulesSelections.eidolonType}",
+            "flag": "guardianPlant"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.nature.rank",
+            "value": 1
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "upgrade",
+            "path": "system.skills.survival.rank",
+            "value": 1
+          },
+          {
+            "adjustName": false,
+            "choices": [
+              {
+                "label": "PF2E.ActorSizeMedium",
+                "value": "med"
+              },
+              {
+                "label": "PF2E.ActorSizeSmall",
+                "value": "sm"
+              }
+            ],
+            "flag": "companionSize",
+            "key": "ChoiceSet",
+            "prompt": "PF2E.SpecificRule.Prompt.CreatureSize",
+            "selection": "med"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "override",
+            "path": "system.traits.size.value",
+            "value": "{item|flags.pf2e.rulesSelections.companionSize}"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.xPn27nNxcLOByTXJ",
+            "flag": "eidolon"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "mode": "override",
+            "path": "flags.pf2e.eidolon-features",
+            "value": {
+              "initial": "Compendium.pf2e-animal-companions.AC-Features.iunzITJGz0QUudUk",
+              "symbiosis": "Compendium.pf2e-animal-companions.AC-Features.sSfOct37bkinwW5E",
+              "transcendence": "Compendium.pf2e-animal-companions.AC-Features.kpcL3Iz1KJnmEKwC"
+            }
+          }
+        ],
+        "slug": "plant-eidolon",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "eidolon",
+            "plant"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Secrets of Magic",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "hp": 4,
+        "size": "med",
+        "hands": 2,
+        "reach": 5,
+        "speed": 25,
+        "boosts": {
+          "0": {
+            "value": []
+          },
+          "1": {
+            "value": []
+          },
+          "2": {
+            "value": []
+          }
+        },
+        "flaws": {
+          "0": {
+            "value": []
+          }
+        },
+        "languages": {
+          "value": [
+            "fey"
+          ],
+          "custom": ""
+        },
+        "additionalLanguages": {
+          "count": 0,
+          "value": [],
+          "custom": ""
+        },
+        "items": {
+          "safrb": {
+            "img": "systems/pf2e/icons/features/classes/eidolon.webp",
+            "name": "Eidolon Ability",
+            "level": 1,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.5E71mdImeRE9Fh1D"
+          }
+        },
+        "vision": "low-light-vision"
+      },
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "qHrHM9jP0gyM0HZG",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.qHrHM9jP0gyM0HZG"
+    },
+    {
+      "name": "Capacité d'eidolon",
+      "type": "feat",
+      "img": "systems/pf2e/icons/features/classes/eidolon.webp",
+      "effects": [],
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Eidolon Ability"
+        },
+        "pf2e": {
+          "itemGrants": {
+            "tendrilStrike": {
+              "id": "Qd2yEj83NPgVIrJd",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>L'eidolon débute avec une capacité initiale déterminée par le type d'eidolon.</p>"
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "{actor|flags.pf2e.eidolon-features.initial}",
+            "flag": "tendrilStrike"
+          }
+        ],
+        "slug": "eidolon-ability",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Secrets of Magic",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestryfeature",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": "qHrHM9jP0gyM0HZG",
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 700000,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "_id": "jbjMXGcmuOvHjmQi",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.jbjMXGcmuOvHjmQi"
+    },
+    {
+      "name": "Plante gardienne",
+      "type": "feat",
+      "img": "systems/pf2e/icons/spells/protector-tree.webp",
+      "effects": [],
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Guardian Plant"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "qHrHM9jP0gyM0HZG",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>For +4, Dex +2, Con +3, Int -1, Sag +1, Cha 0 ; CA +2 (Max Dex +3)</p>"
+        },
+        "rules": [
+          {
+            "key": "ActiveEffectLike",
+            "value": 4,
+            "mode": "upgrade",
+            "path": "system.abilities.str.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 2,
+            "mode": "upgrade",
+            "path": "system.abilities.dex.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 3,
+            "mode": "upgrade",
+            "path": "system.abilities.con.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": -1,
+            "mode": "downgrade",
+            "path": "system.abilities.int.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 1,
+            "mode": "upgrade",
+            "path": "system.abilities.wis.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": 0,
+            "mode": "upgrade",
+            "path": "system.abilities.cha.mod"
+          },
+          {
+            "key": "FlatModifier",
+            "selector": "ac",
+            "type": "item",
+            "value": 2,
+            "fromEquipment": false
+          },
+          {
+            "key": "DexterityModifierCap",
+            "value": 3
+          }
+        ],
+        "slug": "guardian-plant",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Secrets of Magic",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestryfeature",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": "scyNeaFTkdY4uIfy",
+      "sort": -50000,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "_id": "UIRPQNuD1VFl03BI",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.UIRPQNuD1VFl03BI"
+    },
+    {
+      "name": "Eidolon",
+      "type": "class",
+      "img": "systems/pf2e/icons/default-icons/class.svg",
+      "effects": [],
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Eidolon"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "qHrHM9jP0gyM0HZG",
+            "onDelete": "cascade"
+          },
+          "itemGrants": {
+            "primary1d8Disarm": {
+              "id": "p33g2CsZ8J85p974",
+              "onDelete": "detach"
+            },
+            "secondaryAttack": {
+              "id": "ZfcJpWspqQ9TE1Yr",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [
+          {
+            "adjustName": false,
+            "choices": [
+              {
+                "value": "Compendium.pf2e-animal-companions.AC-Features.Item.8dyatrsCMoIPuOlE"
+              },
+              {
+                "value": "Compendium.pf2e-animal-companions.AC-Features.Item.8IodRUpyU4nXGyAv"
+              },
+              {
+                "value": "Compendium.pf2e-animal-companions.AC-Features.Item.cIAB28BfwNA2uTQv"
+              },
+              {
+                "value": "Compendium.pf2e-animal-companions.AC-Features.Item.GEVoWzCBjidkO6DG"
+              },
+              {
+                "value": "Compendium.pf2e-animal-companions.AC-Features.Item.8EJNylotPDelRtZK"
+              },
+              {
+                "value": "Compendium.pf2e-animal-companions.AC-Features.Item.XNgPUKsnRQO2OS2O"
+              },
+              {
+                "value": "Compendium.pf2e-animal-companions.AC-Features.Item.ZXrAWVLwKxz5kovL"
+              }
+            ],
+            "flag": "primaryStrike",
+            "key": "ChoiceSet",
+            "prompt": "Sélectionnez les détails de la Frappe primaire. Cela peut être édité sur l'onglet inventaire par la suite.",
+            "selection": "Compendium.pf2e-animal-companions.AC-Features.Item.GEVoWzCBjidkO6DG"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "{item|flags.pf2e.rulesSelections.primaryStrike}",
+            "allowDuplicate": false,
+            "flag": "primary1d8Disarm"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.v5dfcKYsaD0EvvtH",
+            "allowDuplicate": false,
+            "flag": "secondaryAttack"
+          },
+          {
+            "key": "FlatModifier",
+            "selector": "hp-per-level",
+            "type": "item",
+            "value": "-@actor.system.abilities.con.mod"
+          },
+          {
+            "key": "ActiveEffectLike",
+            "value": [],
+            "mode": "override",
+            "path": "system.build.attributes.allowedBoosts"
+          }
+        ],
+        "slug": "eidolon",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Secrets of Magic",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "keyAbility": {
+          "value": [],
+          "selected": null
+        },
+        "items": {
+          "il5oe": {
+            "img": "systems/pf2e/icons/spells/devour-life.webp",
+            "name": "Eidolon Ability Boosts (5th)",
+            "level": 5,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.jQBe4yXTAcMt2kKQ"
+          },
+          "qnt39": {
+            "img": "systems/pf2e/icons/spells/devour-life.webp",
+            "name": "Eidolon Ability Boosts (20th)",
+            "level": 20,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.0i2ZSrRpjKG0KV4U"
+          },
+          "k0uzu": {
+            "img": "systems/pf2e/icons/spells/devour-life.webp",
+            "name": "Eidolon Ability Boosts (15th)",
+            "level": 15,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.GpeinpTPNrfAijp2"
+          },
+          "m99vd": {
+            "img": "systems/pf2e/icons/spells/devour-life.webp",
+            "name": "Eidolon Ability Boosts (10th)",
+            "level": 10,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.iRlcl9MOhoEL943l"
+          },
+          "46m9q": {
+            "img": "systems/pf2e/icons/features/classes/shared-vigilance.webp",
+            "name": "Shared Vigilance",
+            "level": 3,
+            "uuid": "Compendium.pf2e.classfeatures.Item.QiMlJ33kNEoyh1M0"
+          },
+          "qs3dj": {
+            "img": "systems/pf2e/icons/features/classes/resolve.webp",
+            "name": "Shared Resolve",
+            "level": 15,
+            "uuid": "Compendium.pf2e.classfeatures.Item.eZPfHVz14j42jCnS"
+          },
+          "v3p8l": {
+            "img": "systems/pf2e/icons/features/classes/lightning-reflexes.webp",
+            "name": "Shared Reflexes",
+            "level": 9,
+            "uuid": "Compendium.pf2e.classfeatures.Item.dZNAXTQovlWVvAyX"
+          },
+          "acx0x": {
+            "img": "systems/pf2e/icons/features/classes/juggerenaut.webp",
+            "name": "Twin Juggernauts",
+            "level": 11,
+            "uuid": "Compendium.pf2e.classfeatures.Item.q1Y12Pg2gQg2FJPR"
+          },
+          "o16um": {
+            "img": "systems/pf2e/icons/features/classes/eidolon-symbiosis.webp",
+            "name": "Eidolon Symbiosis",
+            "level": 7,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.RsDBv9TwwNMnofud"
+          },
+          "znxxl": {
+            "img": "systems/pf2e/icons/features/classes/eidolon-transcendence.webp",
+            "name": "Eidolon Transcendence",
+            "level": 17,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.E7DFHsVNS1xph8DT"
+          },
+          "sl284": {
+            "img": "systems/pf2e/icons/features/classes/eidolon-weapon-specialization.webp",
+            "name": "Eidolon Weapon Specialization",
+            "level": 7,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.a6supDv34hhqsktB"
+          },
+          "7hpon": {
+            "img": "systems/pf2e/icons/features/classes/weapon-specialization.webp",
+            "name": "Greater Eidolon Specialization",
+            "level": 15,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.VzJuYopRKC81GteD"
+          },
+          "njojj": {
+            "img": "systems/pf2e/icons/features/classes/eidolon-defensive-expertise.webp",
+            "name": "Eidolon Defensive Expertise",
+            "level": 11,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.8PDmjqUZ1qfVhnFx"
+          },
+          "0pcmz": {
+            "img": "systems/pf2e/icons/features/classes/eidolon-defensive-mastery.webp",
+            "name": "Eidolon Defensive Mastery",
+            "level": 19,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.bFHz5ZHKMGTDkggN"
+          },
+          "dw7ap": {
+            "img": "systems/pf2e/icons/features/classes/eidolon-unarmed-mastery.webp",
+            "name": "Eidolon Unarmed Mastery",
+            "level": 13,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.rbOOv8FqBFQlTDeu"
+          },
+          "86i1y": {
+            "img": "systems/pf2e/icons/features/classes/eidolon-unarmed-expertise.webp",
+            "name": "Eidolon Unarmed Expertise",
+            "level": 5,
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.zF6bLjVwj7Njkqan"
+          }
+        },
+        "hp": 4,
+        "trainedSkills": {
+          "value": [],
+          "additional": 0
+        },
+        "perception": 1,
+        "savingThrows": {
+          "fortitude": 2,
+          "reflex": 1,
+          "will": 2
+        },
+        "attacks": {
+          "simple": 0,
+          "martial": 0,
+          "advanced": 0,
+          "unarmed": 1,
+          "other": {
+            "name": "",
+            "rank": 0
+          }
+        },
+        "defenses": {
+          "unarmored": 1,
+          "light": 0,
+          "medium": 0,
+          "heavy": 0
+        },
+        "spellcasting": 0,
+        "ancestryFeatLevels": {
+          "value": []
+        },
+        "classFeatLevels": {
+          "value": [
+            1,
+            2,
+            4,
+            6,
+            8,
+            10,
+            12,
+            14,
+            16,
+            18,
+            20
+          ]
+        },
+        "generalFeatLevels": {
+          "value": []
+        },
+        "skillFeatLevels": {
+          "value": []
+        },
+        "skillIncreaseLevels": {
+          "value": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": null,
+      "sort": 11000000,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "_id": "bh5xOgt6udRBoevq",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.bh5xOgt6udRBoevq"
+    },
+    {
+      "name": "Frappe de liane",
+      "type": "feat",
+      "img": "systems/pf2e/icons/spells/entangle.webp",
+      "effects": [],
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Tendril Strike"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "jbjMXGcmuOvHjmQi",
+            "onDelete": "cascade"
+          },
+          "itemGrants": {
+            "tendrilStrike": {
+              "id": "ypDED7ZEMHvBbOck",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Votre eidolon peut étirer ses lianes et ses racines pour attaquer un ennemi qui serait normalement hors de sa portée. Il obtient l'action @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.iunzITJGz0QUudUk]{Frappe de liane}.</p>"
+        },
+        "rules": [
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e-animal-companions.AC-Features.Item.fNTyFkFxNCi5O5SE",
+            "flag": "tendrilStrike"
+          }
+        ],
+        "slug": "tendril-strike",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Secrets of Magic",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 1
+        },
+        "category": "ancestryfeature",
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "location": null,
+        "subfeatures": {
+          "proficiencies": {},
+          "senses": {},
+          "suppressedFeatures": []
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": "scyNeaFTkdY4uIfy",
+      "sort": -75000,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "_id": "Qd2yEj83NPgVIrJd",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.Qd2yEj83NPgVIrJd"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Défendre",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p>Vous vous déplacez de la moitié de votre vitesse de voyage avec votre bouclier levé. Si un combat éclate, vous profitez des avantages de @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Lever un bouclier} avant le début de votre premier tour.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration"
+          ],
+          "otherTags": []
+        },
+        "slug": "defend",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Defend"
+        }
+      },
+      "_id": "iHBrAQ9jh5MTcvO4",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.iHBrAQ9jh5MTcvO4"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Dissimuler des traces",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p>Vous dissimulez vos traces, en vous déplaçant à la moitié de votre vitesse de voyage en utilisant les règles de @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{Vitesse de voyage}. Vous n'avez pas besoin de faire un test de Survie pour dissimuler vos traces, mais quiconque vous piste doit obtenir un succès sur un test de Survie contre votre DD de Survie s'il est supérieur au DD normal pour @UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Pister}.</p>\n<p>Dans certains cas, vous pourriez Dissimuler des traces lors d'une rencontre. Dans ce cas, Dissimuler des traces est une action unique et n'a pas le trait exploration.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "concentrate",
+            "exploration",
+            "move"
+          ],
+          "otherTags": []
+        },
+        "slug": "cover-tracks",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Cover Tracks"
+        }
+      },
+      "_id": "f72PVAAbEXY7Uanq",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.f72PVAAbEXY7Uanq"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Échapper aux regards",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p>Vous faites un test de [[/act avoid-notice]]{Discrétion} pour Échapper aux regards en voyageant à mi-vitesse. Si vous Échappez aux regards au début d'une rencontre, vous faites généralement un test de Discrétion au lieu d'un test de Perception afin de déterminer à la fois votre initiative et si vos adversaires vous remarquent (en fonction de leurs DD de Perception, comme c'est le cas normalement pour @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Être furtif}, peu importe le résultat de leur test d'initiative).</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration"
+          ],
+          "otherTags": []
+        },
+        "slug": "avoid-notice",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Avoid Notice"
+        }
+      },
+      "_id": "2imibLn2p40znWtu",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.2imibLn2p40znWtu"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Enquêter",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Vous cherchez à obtenir des informations sur votre environnement en voyageant à la moitié de votre vitesse. Vous utilisez Se souvenir comme test secret pour découvrir des indices parmi les diverses choses que vous voyez et dont vous croisez le chemin au cours de votre voyage. Vous pouvez utiliser n'importe quelle compétence à laquelle est liée l'action Se souvenir pendant que vous Enquêtez, mais le MJ déterminera si la compétence est adaptée aux indices que vous pouvez trouver.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "concentrate",
+            "exploration"
+          ],
+          "otherTags": []
+        },
+        "slug": "investigate",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Investigate"
+        }
+      },
+      "_id": "GjPsoRT0dL4YYsR7",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.GjPsoRT0dL4YYsR7"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Fouiller",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Vous @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Cherchez} méticuleusement dans votre environnement afin de trouver des portes dissimulées, des pièges, etc. Vous avez généralement une bonne idée des endroits à vérifier et vous vous déplacez à mi-vitesse. Si vous voulez être exhaustif et sûr d'avoir tout vérifié, vous devez vous déplacer à une Vitesse inférieure ou égale à 90 m par minute ou 45 m par minute si vous voulez vous assurer d'avoir tout vérifié avant de marcher dessus. Vous pouvez toujours vous déplacer plus lentement en Fouillant afin de couvrir la zone de manière plus exhaustive et le don @UUID[Compendium.pf2e.feats-srd.Item.GdZLxDtFXaQI3Fop]{Fouille accélérée} vous permet de vous déplacer plus rapidement. Si une porte secrète, un objet ou un danger se trouve sur votre chemin alors que vous Fouillez, le MJ fait un test secret pour Chercher afin de voir si vous remarquez l'objet caché ou le danger. Dans les endroits où se trouvent de nombreux objets, vous devez vous arrêter et passer un temps significativement plus important pour fouiller minutieusement.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "concentrate",
+            "exploration"
+          ],
+          "otherTags": []
+        },
+        "slug": "search",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Search"
+        }
+      },
+      "_id": "5lOglgDG59b8TLPX",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.5lOglgDG59b8TLPX"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Pister",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Vous suivez des traces en vous déplaçant à la moitié de votre Vitesse de voyage en utilisant les règles de la @UUID[Compendium.pf2e.journals.JournalEntry.S55aqwWIzpQRFhcq.JournalEntryPage.DUOb8QrlC5t0adkL]{Vitesse de voyage}. Après un succès sur un test pour Pister, vous pouvez continuer à suivre les traces à la moitié de votre Vitesse sans effectuer de test supplémentaire pendant une heure au maximum.</p>\n<p>Dans certains cas, vous pourriez Pister lors d'une rencontre. Dans ce cas, Pister est une action unique et n'a pas le trait exploration mais vous pourriez devoir faire des tests plus souvent car vous vous trouvez dans une situation tendue. Le MJ détermine à quel fréquence vous devez faire ces tests.</p>\n<p>Vous tentez un test de [[/act track]]{Survie} lorsque vous commencez à Pister, une fois par heure lorsque vous continuez à pister et à chaque fois qu'une chose significative change dans les traces. Le MJ détermine le DD de tels tests en fonction de la fraîcheur de la trace, du climat et du type de sol.</p>\n<hr>\n<p><strong>Succès</strong> Vous trouvez la trace ou continuez à suivre celle que vous suiviez déjà.</p>\n<p><strong>Échec</strong> Vous perdez la trace mais vous pouvez essayer de nouveau passé un délai d'une heure.</p>\n<p><strong>Échec critique</strong> Vous perdez la trace et ne pouvez pas essayer de nouveau pendant 24 heures.</p>\n<section class=\"sample-tasks\">\n<h2>Exemples de tâches pour Pister</h2>\n<ul>\n<li><strong>Inexpérimenté</strong> Le chemin emprunté par une grande armée suivant une route</li>\n<li><strong>Qualifié</strong> Les traces relativement fraîches d'un ours déchaîné à travers les plaines</li>\n<li><strong>Expert</strong> La piste d'une panthère agile à travers une jungle, des traces détrempées par la pluie</li>\n<li><strong>Maître</strong> Des traces recouvertes par la neige, les traces d'une souris ou d'une créature plus petite ou des traces laissées sur des surfaces sur lesquelles on ne laisse pas d'empreintes comme de la roche nue</li>\n<li><strong>Légendaire</strong> De vieilles traces sur les sables d'un désert venteux, des traces obscurcies par un blizzard violent ou un ouragan</li>\n</ul>\n</section>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "concentrate",
+            "exploration",
+            "move"
+          ],
+          "otherTags": []
+        },
+        "slug": "track",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Track"
+        }
+      },
+      "_id": "8dLVCLFOO9j2VdwA",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.8dLVCLFOO9j2VdwA"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "Recueillir des informations",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Vous sondez les marchés, les tavernes et les lieux de rassemblements locaux afin de tenter de recueillir des informations sur un individu ou un sujet particulier. Le MJ détermine le DD du test de [[/act gather-information]]{Diplomatie} et le temps que cela prend (typiquement 2 heures, mais parfois davantage), ainsi que de tout avantage dont vous pouvez bénéficier en dépensant de l'argent en pots-de-vin, en boissons ou en cadeaux.</p>\n<hr>\n<p><strong>Succès</strong> Vous recueillez des informations sur l'individu ou le sujet. Le MJ en détermine le contenu.</p>\n<p><strong>Échec critique</strong> Vous recueillez des informations erronées sur l'individu ou le sujet.</p>\n<hr>\n<section class=\"sample-tasks\">\n<h2>Recueillir des informations : exemples de tâches</h2>\n<ul>\n<li><strong>Inexpérimenté</strong> ce dont tout le monde parle en ville</li>\n<li><strong>Qualifié</strong> rumeur connue</li>\n<li><strong>Expert</strong> rumeur obscure, secret mal gardé</li>\n<li><strong>Maître</strong> information ésotérique ou bien gardée</li>\n<li><strong>Légendaire</strong> information connue par un nombre d'élus réduits ou seulement par des êtres extraordinaires</li>\n</ul>\n</section>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "exploration",
+            "secret"
+          ],
+          "otherTags": []
+        },
+        "slug": "gather-information",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Gather Information"
+        }
+      },
+      "_id": "yuOPCHy4P2m7Nb0b",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.yuOPCHy4P2m7Nb0b"
+    },
+    {
+      "name": "Tendril Strike",
+      "type": "action",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "effects": [],
+      "flags": {
+        "core": {},
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Tendril Strike"
+        }
+      },
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Stretching to extend its body to its limits, your eidolon attacks a foe that would normally be beyond its reach. Your eidolon makes a melee unarmed Strike, increasing its reach by 5 feet for that Strike. If the unarmed attack has the disarm, shove, or trip trait, the eidolon can use the corresponding action instead of a Strike.</p>"
+        },
+        "rules": [],
+        "slug": "tendril-strike",
+        "traits": {
+          "value": [
+            "eidolon"
+          ],
+          "otherTags": []
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "category": "offensive",
+        "actions": {
+          "value": 1
+        },
+        "deathNote": false,
+        "publication": {
+          "title": "Pathfinder Secrets of Magic",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "folder": "scyNeaFTkdY4uIfy",
+      "sort": -37500,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "_id": "92Q4bTA4k92PQI6A",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.92Q4bTA4k92PQI6A"
+    },
+    {
+      "_id": "F0g3VSrNFkMms8cr",
+      "img": "icons/creatures/eyes/lizard-single-slit-pink.webp",
+      "name": "Vigilance partagée",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "classfeature",
+        "description": {
+          "value": "<p>Vous et votre eidolon travaillez ensemble pour rester vigilants sur les dangers qui vous entourent, vous permettant de percevoir bien plus ensemble que ce que vous pourriez voir individuellement. Votre degré de maîtrise en Perception et le degré de maîtrise de votre eidolon en Perception passe à expert.</p>",
+          "gm": ""
+        },
+        "level": {
+          "value": 3,
+          "taken": 2
+        },
+        "prerequisites": {
+          "value": []
+        },
+        "publication": {
+          "license": "OGL",
+          "remaster": false,
+          "title": "Pathfinder Secrets of Magic",
+          "authors": ""
+        },
+        "rules": [],
+        "subfeatures": {
+          "proficiencies": {
+            "perception": {
+              "rank": 2,
+              "attribute": null
+            }
+          },
+          "senses": {},
+          "suppressedFeatures": []
+        },
+        "traits": {
+          "rarity": "common",
+          "value": [
+            "summoner"
+          ],
+          "otherTags": []
+        },
+        "slug": "shared-vigilance",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "onlyLevel1": false,
+        "maxTakable": 1,
+        "location": "classfeature"
+      },
+      "type": "feat",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Shared Vigilance"
+        }
+      },
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.F0g3VSrNFkMms8cr"
+    },
+    {
+      "folder": "0Z6sKp3ActW2pM2e",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Croc-en-jambe",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p><strong>Conditions</strong> Vous disposez d'au moins une main libre. Votre cible ne peut pas être de plus d'une catégorie de taille supérieure à la vôtre.</p>\n<hr>\n<p>Vous tentez de faire tomber un adversaire. Faites un test d'[[/act trip]]{Athlétisme} contre le DD de Réflexes de la cible.</p>\n<hr>\n<p><strong>Succès critique</strong> La cible chute, se retrouve @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{À terre} et subit @Damage[1d6[bludgeoning]]{1d6 dégâts contondants}.</p>\n<p><strong>Succès</strong> La cible chute et se retrouve À terre.</p>\n<p><strong>Échec critique</strong> Vous perdez l'équilibre, chutez et vous retrouvez À terre.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Player Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "attack"
+          ],
+          "otherTags": []
+        },
+        "slug": "trip",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "selfEffect": null,
+        "deathNote": false
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "YJgbPhvjLwddwJBI": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Trip"
+        },
+        "pf2e-toolbelt": {
+          "actionable": {
+            "linked": "Compendium.pf2e.action-macros.Macro.gRj7xUfcpUZQLrOC"
+          }
+        }
+      },
+      "_id": "uvPK4icof7ljhiQ0",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.uvPK4icof7ljhiQ0"
+    },
+    {
+      "img": "icons/containers/bags/pouch-gold-green.webp",
+      "name": "Matériel de guérisseur",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Ce matériel contient des bandages, des herbes et des outils de suture nécessaires pour réaliser les tests de Médecine pour @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Prodiguer les premiers soins}, @UUID[Compendium.pf2e.actionspf2e.Item.TC7OcDa7JlWbqMaN]{Soigner une maladie}, @UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh]{Soigner un empoisonnement} ou @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Soigner les blessures}. Si vous portez votre matériel de guérisseur, vous pouvez retirer et ranger ces outils au cours de l'action pendant laquelle vous les utilisez.</p>"
+        },
+        "rules": [],
+        "slug": "healers-toolkit",
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 5
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "icons/containers/bags/pouch-gold-green.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "other"
+        },
+        "subitems": []
+      },
+      "type": "equipment",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951055412,
+        "modifiedTime": 1781951055412,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Healer's Toolkit"
+        }
+      },
+      "_id": "7LoSLu7W9lG9ZJXZ",
+      "_key": "!actors.items!nXsKNe9HKm3UvlWW.7LoSLu7W9lG9ZJXZ"
+    }
+  ],
+  "folder": "sMTwy2Cephlqmm1r",
+  "flags": {
+    "pf2e-eidolon-helper": {
+      "summoner": "C1S8r1yLpCJFwiVJ"
+    },
+    "pf2e-hud": {
+      "shortcuts": {
+        "YJgbPhvjLwddwJBI": {
+          "1": [
+            {
+              "custom": {
+                "img": null
+              },
+              "img": "systems/pf2e/icons/default-icons/melee.svg",
+              "name": "Racine nouante",
+              "type": "strike",
+              "itemId": "p33g2CsZ8J85p974",
+              "attachment": false,
+              "slug": "primary-1d8-disarm"
+            },
+            {
+              "custom": {
+                "img": null
+              },
+              "img": "systems/pf2e/icons/default-icons/melee.svg",
+              "name": "Poing d'écorce",
+              "type": "strike",
+              "itemId": "ZfcJpWspqQ9TE1Yr",
+              "attachment": false,
+              "slug": "secondary-attack"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/OneAction.webp",
+              "name": "Tendril Strike",
+              "type": "action",
+              "itemId": "92Q4bTA4k92PQI6A"
+            },
+            {
+              "custom": {},
+              "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+              "name": "Croc-en-jambe",
+              "type": "skillAction",
+              "key": "trip",
+              "override": {},
+              "sourceId": "Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP",
+              "statistic": "athletics"
+            },
+            {
+              "custom": {},
+              "img": "icons/skills/melee/unarmed-punch-fist-white.webp",
+              "name": "Saisir",
+              "type": "skillAction",
+              "key": "grapple",
+              "override": {},
+              "sourceId": "Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD",
+              "statistic": "athletics"
+            },
+            null,
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/Passive.webp",
+              "name": "Défendre",
+              "type": "action",
+              "itemId": "iHBrAQ9jh5MTcvO4"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/Passive.webp",
+              "name": "Échapper aux regards",
+              "type": "action",
+              "itemId": "2imibLn2p40znWtu"
+            },
+            null,
+            null,
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/OneAction.webp",
+              "name": "Signaler",
+              "type": "extraAction",
+              "key": "point-out",
+              "override": {},
+              "sourceId": "Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj"
+            },
+            {
+              "custom": {},
+              "img": "systems/pf2e/icons/actions/Reaction.webp",
+              "name": "Aider",
+              "type": "extraAction",
+              "key": "aid",
+              "override": {},
+              "sourceId": "Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW"
+            }
+          ]
+        }
+      }
+    },
+    "sequencer": {
+      "effects": []
+    },
+    "pf2e-afflictioner": {
+      "afflictions": {}
+    },
+    "pf2e": {
+      "showBasicUnarmed": false,
+      "sheetTabs": {
+        "pfs": false,
+        "biography": false,
+        "crafting": false,
+        "spellcasting": false
+      },
+      "dailyCraftingComplete": false
+    },
+    "pf2e-dailies": {
+      "rested": true
+    },
+    "pf2e-threat-tracker": {}
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951055412,
+    "modifiedTime": 1781951077120,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 1000000,
+  "_key": "!actors!nXsKNe9HKm3UvlWW"
+}

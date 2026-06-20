@@ -1,0 +1,947 @@
+{
+  "name": "Garde-Tourbe",
+  "type": "npc",
+  "img": "tokenizer/npc-images/garde_tourbe.avatar.webp?1769013313154",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 20,
+        "temp": 0,
+        "max": 20,
+        "details": ""
+      },
+      "ac": {
+        "value": 16,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 1
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.955,
+      "previous": {
+        "schema": 0.954,
+        "foundry": "13.351",
+        "system": "7.10.0"
+      }
+    },
+    "abilities": {
+      "str": {
+        "mod": 4
+      },
+      "dex": {
+        "mod": 3
+      },
+      "con": {
+        "mod": 3
+      },
+      "int": {
+        "mod": 3
+      },
+      "wis": {
+        "mod": 3
+      },
+      "cha": {
+        "mod": 3
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 7,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 10,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 7,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 7,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "acrobatics": {
+        "base": 6
+      },
+      "athletics": {
+        "base": 7
+      },
+      "intimidation": {
+        "base": 6
+      },
+      "nature": {
+        "base": 6
+      },
+      "stealth": {
+        "base": 6
+      },
+      "survival": {
+        "base": 6
+      }
+    },
+    "traits": {
+      "value": [],
+      "rarity": "common",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Garde-Tourbe",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/garde_tourbe.token.webp?1769013313154",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Lance Primitive",
+      "type": "melee",
+      "system": {
+        "damageRolls": {
+          "strikeDamageID": {
+            "damage": "1d6+3",
+            "damageType": "bludgeoning",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 9
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "config": {}
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "range": null
+      },
+      "_id": "YKQKgDVshPN3uKt7",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!3wbgoTHirKfKDYKY.YKQKgDVshPN3uKt7"
+    },
+    {
+      "folder": "d0SD2kK3MEegVd7A",
+      "name": "Capacités de Kroass-goll",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p>Rassemble l'ensemble des capacités communes de la faction des Kroass-Goll. </p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "ActorTraits",
+            "add": [
+              "kroass-goll",
+              "grippli",
+              "humanoid"
+            ]
+          },
+          {
+            "key": "CreatureSize",
+            "value": "small"
+          },
+          {
+            "key": "GrantItem",
+            "allowDuplicate": false,
+            "uuid": "Compendium.pf2e.bestiary-ability-glossary-srd.Item.HBrBrUzjfvj2gDXB",
+            "flag": "aquaticAmbush"
+          },
+          {
+            "key": "BaseSpeed",
+            "slug": "swim-speed",
+            "value": 15,
+            "label": "Vitesse de nage",
+            "selector": "swim-speed"
+          },
+          {
+            "key": "BaseSpeed",
+            "slug": "land-speed",
+            "value": 20,
+            "selector": "land-speed",
+            "label": "Vitesse Terrestre"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.BqtKas8cYUuT1S8n",
+            "allowDuplicate": false,
+            "flag": "échoDuMarais"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.lPszED3SrwSEPcWX",
+            "allowDuplicate": false,
+            "flag": "enfantDeLaBrume"
+          },
+          {
+            "key": "Sense",
+            "selector": "darkvision",
+            "label": "Vision dans le noir"
+          },
+          {
+            "key": "Weakness",
+            "type": "electricity",
+            "value": "@actor.level"
+          },
+          {
+            "key": "Resistance",
+            "type": "fire",
+            "value": "@actor.level"
+          },
+          {
+            "key": "Immunity",
+            "type": "poison"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.SCVFGyK0oraxv8FV",
+            "allowDuplicate": false,
+            "flag": "goblangue"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr",
+            "allowDuplicate": false,
+            "flag": "grab"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.ib7hzlryQmqO43Nn",
+            "flag": "filetKroass1combat"
+          },
+          {
+            "key": "GrantItem",
+            "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.dzlaRJczbevUabFy",
+            "flag": "crachatDeFumée1combat"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "kroass-goll"
+          ]
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "pf2e": {
+          "itemGrants": {
+            "aquaticAmbush": {
+              "id": "bk1nzYQCjvP2sse6",
+              "onDelete": "detach"
+            },
+            "échoDuMarais": {
+              "id": "ZgVS5x1ZiD5ItH67",
+              "onDelete": "detach"
+            },
+            "enfantDeLaBrume": {
+              "id": "03nelinCilkhEca3",
+              "onDelete": "detach"
+            },
+            "goblangue": {
+              "id": "3jbcJTkTH0Hd0dia",
+              "onDelete": "detach"
+            },
+            "grab": {
+              "id": "dDXW4pMhB1Y4uj1A",
+              "onDelete": "detach"
+            },
+            "filetKroass1combat": {
+              "id": "Kp6CTT1KeTWYPZYb",
+              "onDelete": "detach"
+            },
+            "crachatDeFumée1combat": {
+              "id": "hns4ekd7as4VqlbX",
+              "onDelete": "detach"
+            }
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "AQGwOtcAXWLLXazM",
+      "_key": "!actors.items!3wbgoTHirKfKDYKY.AQGwOtcAXWLLXazM"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "Embuscade aquatique",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.AquaticAmbush]</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [
+          {
+            "key": "RollOption",
+            "option": "aquatic-ambush",
+            "toggleable": true
+          },
+          {
+            "key": "EphemeralEffect",
+            "predicate": [
+              "aquatic-ambush"
+            ],
+            "selectors": [
+              "strike-attack-roll",
+              "strike-damage"
+            ],
+            "uuid": "Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg"
+          }
+        ],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "aquatic-ambush",
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Aquatic Ambush"
+        },
+        "pf2e": {
+          "grantedBy": {
+            "id": "AQGwOtcAXWLLXazM",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_id": "bk1nzYQCjvP2sse6",
+      "_key": "!actors.items!3wbgoTHirKfKDYKY.bk1nzYQCjvP2sse6"
+    },
+    {
+      "folder": "5MaLhOL5fBUNbyh9",
+      "name": "Écho du marais",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p><span>Ce sens permet à un monstre de ressentir les vibrations causées par un déplacement. Perception des ondes IMPRECIS, 6m, il fonctionne que si le monstre et le sujet se trouvent sur la même surface, ou dans un même environnement liquide.<br /></span></p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "Sense",
+            "selector": "tremorsense",
+            "range": 30,
+            "acuity": "imprecise",
+            "label": "Sens des vibrations"
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 200000,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "AQGwOtcAXWLLXazM",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "ZgVS5x1ZiD5ItH67",
+      "_key": "!actors.items!3wbgoTHirKfKDYKY.ZgVS5x1ZiD5ItH67"
+    },
+    {
+      "folder": "5MaLhOL5fBUNbyh9",
+      "name": "Enfant de la Brume",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p>Vous obtenez automatiquement un succès sur le test nu DD 5 pour cibler une créature @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Masquée} si cette céature est camouflée uniquement par la fumée.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "kroass-goll"
+          ]
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 100000,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "AQGwOtcAXWLLXazM",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "03nelinCilkhEca3",
+      "_key": "!actors.items!3wbgoTHirKfKDYKY.03nelinCilkhEca3"
+    },
+    {
+      "folder": "r41Ut6K1RS0joCfJ",
+      "name": "Filet Kroass (1/combat)",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p><strong>Conditions</strong> Le Kroass a une main libre</p><hr /><p><strong>Effet</strong> Le Kroass lance le filet, dans une tentative de freiner un ennemi. Il effectue une Frappe à distance (avec un modificateur de [[/r 1d20+9 #Lancer le filet]]{+9}) vers une créature de taille Moyenne ou inférieure qui se situe dans les 6 mètres de lui. S'il touche, la cible est @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Prise au dépourvu} et subit une pénalité de circonstances de -3 mètres à ses Vitesses. Sur un succès critique, la créature est à la place @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Entravée}. Le DD pour @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{S'Échapper} du filet est de 16. Une créature adjacente à la cible peut Interagir avec le filet pour l'enlever de la victime.</p><p>@UUID[Compendium.pf2e.bestiary-effects.Item.q2D1QBalqBQfKzTc]{Effet : Lancé de filet}</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 150000,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {
+        "pf2e": {
+          "grantedBy": {
+            "id": "AQGwOtcAXWLLXazM",
+            "onDelete": "cascade"
+          }
+        }
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "Kp6CTT1KeTWYPZYb",
+      "_key": "!actors.items!3wbgoTHirKfKDYKY.Kp6CTT1KeTWYPZYb"
+    },
+    {
+      "folder": "r41Ut6K1RS0joCfJ",
+      "name": "Gob'langue",
+      "type": "melee",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p>La langue du kroass-goll est couverte de toxines du marais. Une créature touchée par cette attaque subit les dégâts normaux de l’attaque, ainsi que des <strong data-start=\"1346\" data-end=\"1378\">dégâts de poison persistants</strong>.</p><p></p><p>Si l'attaque est réussie, avec une action supplémentaire, le personnage peut tenter de @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Saisir} SANS pénalité d'attaque multiple. <br />(voir @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.csPqCOfS6u6WSfIB]{Agrippement Kroass} pour plus de détails). <br /><br /></p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [
+          {
+            "key": "FlatModifier",
+            "label": "Gob'Langue",
+            "value": "3+@actor.level+max(@actor.system.abilities.dex.mod,@actor.system.abilities.str.mod)",
+            "selector": [
+              "goblangue-attack"
+            ]
+          }
+        ],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "agile",
+            "finesse",
+            "grapple",
+            "reach-10"
+          ],
+          "config": {}
+        },
+        "action": "strike",
+        "area": null,
+        "damageRolls": {
+          "p7eJPxELMLUGyn7V": {
+            "damage": "1d4",
+            "damageType": "bludgeoning",
+            "category": null
+          },
+          "cLDrDLu7vfOprqek": {
+            "damage": "1",
+            "damageType": "poison",
+            "category": "persistent"
+          }
+        },
+        "bonus": {
+          "value": 0
+        },
+        "attackEffects": {
+          "value": [
+            "grab"
+          ]
+        },
+        "range": null
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "sort": 200000,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "wVNpNyvhwrmJmm5V",
+      "_key": "!actors.items!3wbgoTHirKfKDYKY.wVNpNyvhwrmJmm5V"
+    },
+    {
+      "folder": "r41Ut6K1RS0joCfJ",
+      "name": "Agrippement kroass",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.954,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "description": {
+          "value": "<p><strong>Conditions</strong> La dernière action du monstre était une Frappe réussie de Gob'Langue, ou est déjà @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agrippée}</p><p></p><p><strong>Effet</strong> Si utilisé après une Frappe, le monstre tente de @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Saisir} la créature, sans aucune pénalité d'attaques multiples.</p><p>Le monstre peut également utiliser Agrippement Kroass, pour prolonger automatiquement cet état jusqu'à la fin de son prochain tour.</p><p><br /><strong>Note</strong> : Contrairement à un agrippement normal, la créature n'est PAS IMMOBILISEE. Mais elle ne peut s'éloigner au delà de l'allonge de la langue. <br /><br />La créature peut la <strong>trancher</strong> en touchant de CA de 15, en infligeant au moins 3 dégats TRANCHANTS. <br /><br />Ceci ne fait aucun dégats au Kroass Goll, mais cela l'empêche d'utiliser Gob'Langue pendant une semaine, le temps qu'elle repousse.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_id": "pQsDsbp5cl0119dT",
+      "_key": "!actors.items!3wbgoTHirKfKDYKY.pQsDsbp5cl0119dT"
+    }
+  ],
+  "effects": [],
+  "folder": "1344wHNd9yqdjC5h",
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "createdTime": 1770488805093,
+    "modifiedTime": 1770488807535,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_id": "3wbgoTHirKfKDYKY",
+  "sort": 500000,
+  "_key": "!actors!3wbgoTHirKfKDYKY"
+}

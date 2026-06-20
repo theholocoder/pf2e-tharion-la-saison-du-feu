@@ -1,0 +1,137 @@
+{
+  "folder": "eprZc4gbAraKkQmr",
+  "name": "Capacités de Kroass-goll",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>Rassemble l'ensemble des capacités communes de la faction des Kroass-Goll. </p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "ActorTraits",
+        "add": [
+          "kroass-goll",
+          "grippli",
+          "humanoid"
+        ]
+      },
+      {
+        "key": "CreatureSize",
+        "value": "small"
+      },
+      {
+        "key": "GrantItem",
+        "allowDuplicate": false,
+        "uuid": "Compendium.pf2e.bestiary-ability-glossary-srd.Item.HBrBrUzjfvj2gDXB"
+      },
+      {
+        "key": "BaseSpeed",
+        "slug": "swim-speed",
+        "value": 15,
+        "label": "Vitesse de nage",
+        "selector": "swim-speed"
+      },
+      {
+        "key": "BaseSpeed",
+        "slug": "land-speed",
+        "value": 20,
+        "selector": "land-speed",
+        "label": "Vitesse Terrestre"
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.BqtKas8cYUuT1S8n",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.lPszED3SrwSEPcWX",
+        "allowDuplicate": false
+      },
+      {
+        "key": "Sense",
+        "selector": "darkvision",
+        "label": "Vision dans le noir"
+      },
+      {
+        "key": "Weakness",
+        "type": "electricity",
+        "value": "@actor.level"
+      },
+      {
+        "key": "Resistance",
+        "type": "fire",
+        "value": "@actor.level"
+      },
+      {
+        "key": "Immunity",
+        "type": "poison"
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.SCVFGyK0oraxv8FV",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.csPqCOfS6u6WSfIB",
+        "allowDuplicate": false
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.ib7hzlryQmqO43Nn"
+      },
+      {
+        "key": "GrantItem",
+        "uuid": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.dzlaRJczbevUabFy"
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "kroass-goll"
+      ]
+    },
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": null,
+    "deathNote": false
+  },
+  "_id": "WP0V6lYWAh8mKWR7",
+  "img": "systems/pf2e/icons/default-icons/action.svg",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1768834047119,
+    "modifiedTime": 1769339379351,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!items!WP0V6lYWAh8mKWR7"
+}

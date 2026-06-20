@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "CdFUSxBswseJmTVd",
+  "name": "Halte-de-l'Est",
+  "color": null,
+  "sorting": "a",
+  "_id": "gLpk1X4PfyTWoyj4",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952088507,
+    "modifiedTime": 1781952088507,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!gLpk1X4PfyTWoyj4"
+}

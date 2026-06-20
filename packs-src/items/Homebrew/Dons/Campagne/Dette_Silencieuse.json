@@ -1,0 +1,73 @@
+{
+  "folder": "ZjholY5m0dq3NMZk",
+  "name": "Dette Silencieuse",
+  "type": "feat",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p><strong>Prérequis</strong> faction <em>Ligue de Veyra</em></p><p>Quelqu’un, quelque part, te doit un service.</p><p>Une fois par session, tu peux invoquer une faveur mineure (information, faux papiers, recommandation) à un PNJ lié à la Concorde de Kaerith.</p><p>Vous devenez également qualifié en <strong>Connaissance des Contrats</strong>.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "general",
+        "veyra"
+      ],
+      "rarity": "common"
+    },
+    "level": {
+      "value": 1
+    },
+    "category": "bonus",
+    "onlyLevel1": true,
+    "maxTakable": 1,
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "location": null
+  },
+  "_id": "aTCSYBe8gXrCMHUE",
+  "img": "systems/pf2e/icons/equipment/treasure/currency/silver-pieces.webp",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.11.3",
+    "createdTime": 1767543392543,
+    "modifiedTime": 1775123081041,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!aTCSYBe8gXrCMHUE"
+}

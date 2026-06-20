@@ -1,0 +1,58 @@
+{
+  "folder": "5MaLhOL5fBUNbyh9",
+  "name": "Enfant de la Brume",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>Vous obtenez automatiquement un succès sur le test nu DD 5 pour cibler une créature @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Masquée} si cette céature est camouflée uniquement par la fumée.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "kroass-goll"
+      ]
+    },
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": null,
+    "deathNote": false
+  },
+  "_id": "lPszED3SrwSEPcWX",
+  "img": "systems/pf2e/icons/default-icons/action.svg",
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1768918589227,
+    "modifiedTime": 1768918706075,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!items!lPszED3SrwSEPcWX"
+}

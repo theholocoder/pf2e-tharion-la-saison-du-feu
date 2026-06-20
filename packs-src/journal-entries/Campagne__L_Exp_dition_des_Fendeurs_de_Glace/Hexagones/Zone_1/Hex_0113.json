@@ -1,0 +1,145 @@
+{
+  "name": "Hex 0113",
+  "flags": {
+    "campaign-codex": {
+      "type": "region",
+      "data": {
+        "description": "<table border=\"1\" class=\"pf2e remaster\"><thead><tr><th><p><strong>Terrain</strong></p></th><th><p><strong>Statut</strong></p></th><th><p><strong>Dernière visite</strong></p></th></tr></thead><tbody><tr><td><p>Forêt</p></td><td><p>☑ Inconnu ☐ Exploré ☐ Plan ☐ Colonisé</p></td><td><p></p></td></tr></tbody></table><p></p><h2>Ressources et éléments particuliers découverts.</h2><table border=\"1\" class=\"pf2e remaster\"><thead><tr><th><p><strong>Date</strong></p></th><th><p><strong>Découverte</strong></p></th></tr></thead><tbody><tr><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td></tr></tbody></table><p></p><h2>Liste des constructions entreprises sur cet hexagone.</h2><table border=\"1\" class=\"pf2e remaster\"><thead><tr><th><p><strong>Construction</strong></p></th><th><p><strong>Date de début</strong></p></th><th><p><strong>Date de fin</strong></p></th></tr></thead><tbody><tr><td><p>Camp</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Route</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p>Pont</p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr><tr><td><p></p></td><td><p></p></td><td><p></p></td></tr></tbody></table><p></p>",
+        "linkedLocations": [
+          "JournalEntry.3VVp47QiyZ2GW0co"
+        ],
+        "linkedScene": null,
+        "notes": "",
+        "linkedQuests": [],
+        "linkedStandardJournals": [
+          "JournalEntry.HgyHZ3XzoqCnWz9O"
+        ]
+      },
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "regions",
+          "label": "",
+          "visible": false,
+          "hidden": true
+        },
+        {
+          "key": "parentregions",
+          "label": "",
+          "visible": false,
+          "hidden": true
+        },
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": false,
+          "hidden": true
+        },
+        {
+          "key": "widgets",
+          "label": "Scenes, Tables & Ressources",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ],
+      "sheet-widgets": [
+        {
+          "id": "fW8Mts11H6CnRZVc",
+          "widgetName": "Roll Table",
+          "counter": 1,
+          "active": true,
+          "tab": "widgets"
+        },
+        {
+          "id": "zEqmJJLt8TgwEsfY",
+          "widgetName": "Scenes",
+          "counter": 1,
+          "active": true,
+          "tab": "widgets"
+        },
+        {
+          "id": "Pm9ojTzcKbf34D8Z",
+          "widgetName": "Journal Sheets",
+          "counter": 1,
+          "active": true,
+          "tab": "widgets"
+        }
+      ],
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/biomes/biome-foret.webp"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.RegionSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Hex 0213</h1><p>Region overview...</p>",
+        "format": 1
+      },
+      "_id": "eWhZbN0VanpGC1tr",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453967,
+        "modifiedTime": 1781952453967
+      },
+      "_key": "!journal.pages!3v791SJGTpOmUrbz.eWhZbN0VanpGC1tr"
+    }
+  ],
+  "folder": "MtcBEGO1Vl4oAVDc",
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": "JournalEntry.NJGXB4Xv2ceKZNK0",
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453967,
+    "modifiedTime": 1781952453967,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "3v791SJGTpOmUrbz",
+  "_key": "!journal!3v791SJGTpOmUrbz"
+}

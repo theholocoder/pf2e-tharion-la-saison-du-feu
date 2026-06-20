@@ -1,0 +1,224 @@
+{
+  "name": "Laboratoire d'Archaeonex",
+  "flags": {
+    "campaign-codex": {
+      "type": "location",
+      "data": {
+        "description": "",
+        "linkedNPCs": [
+          "JournalEntry.D7vfcu2zi9K90rZr"
+        ],
+        "linkedScene": "Scene.ewMvy8kAC5LKTU7s",
+        "linkedShops": [],
+        "notes": "",
+        "widgets": {
+          "mapnote": {
+            "Xt0nBFBvFRasdPnY": {
+              "notes": [
+                {
+                  "id": "hmpfDyI5PSPFHDr8",
+                  "content": "<blockquote class=\"lgc-box-text narrative\"><p>La couvée est un charnier silencieux : œufs brisés, membranes déchirées, traces nettes de lutte et de prélèvements. Quelque chose ici a été défendu jusqu'au bout, puis arraché.</p></blockquote>",
+                  "title": "La couvée détruite",
+                  "mapId": "C1",
+                  "visible": false
+                },
+                {
+                  "id": "hmAxpXgeL1PGAIRt",
+                  "content": "<p>Un fil de soie d'aspect différent et légèrement scintillant.</p>",
+                  "title": "Fil-mémoire",
+                  "mapId": "C2",
+                  "visible": false
+                },
+                {
+                  "id": "bTmzX6YoEPe3nBfG",
+                  "content": "<p>Passage vers le laboratoire @Check[type:perception]</p>",
+                  "title": "Passage vers le laboratoire",
+                  "mapId": "C3",
+                  "visible": false
+                },
+                {
+                  "id": "oIgR8KevLm9V5OrO",
+                  "content": "<p>Passage vers le laboratoire @Check[type:perception]</p>",
+                  "title": "Passage vers le laboratoire",
+                  "mapId": "E1",
+                  "visible": false
+                },
+                {
+                  "id": "bx1LV8UvMS7njw4Q",
+                  "content": "<p>@Check[type:perception]</p><p><span style=\"color: rgb(239, 230, 216); font-family: Signika, sans-serif; font-size: 14.4px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgba(11, 10, 19, 0.5); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; display: inline !important; float: none\">Repérer le mécanisme près de la cuve qui la relie avec une sorte de tuyau. Repérer les cristaux d'Ether, les mêmes que dans la grotte du Havre des Sans-Visage.</span></p>",
+                  "title": "Cuve et mécanisme",
+                  "mapId": "L1",
+                  "visible": false
+                },
+                {
+                  "id": "WGQAoYzYdTtpo8ev",
+                  "content": "<p>Cristal d'Ether contenant la mémoire de recherche. Voir @UUID[JournalEntry.m6wN3Kq3c8i8fVij]{Beat 4 - Le laboratoire caché}.</p>",
+                  "title": "Cristal d'Ether",
+                  "mapId": "L2",
+                  "visible": false
+                }
+              ]
+            }
+          }
+        },
+        "isLoot": true,
+        "inventory": [
+          {
+            "itemUuid": "Item.cZFxXEO8MMAVM4AB",
+            "itemId": "cZFxXEO8MMAVM4AB",
+            "name": "Objet inhabituel",
+            "img": "modules/kctg-2e/images/Spider%20Silk.webp",
+            "type": "equipment",
+            "inventoryCategory": "equipment",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.5igB45nuGlp3H9Vk",
+            "itemId": "5igB45nuGlp3H9Vk",
+            "name": "Objet inhabituel",
+            "img": "icons/consumables/mushrooms/ovate-thin-blue.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 2,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.yarqJayZTM0qol0c",
+            "itemId": "yarqJayZTM0qol0c",
+            "name": "Flèche anti-psylith",
+            "img": "systems/pf2e/icons/equipment/consumables/ammunition/blindpepper-bolt.webp",
+            "type": "ammo",
+            "inventoryCategory": "ammo",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 1,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Item.EmICZpdB9dyCOkJt",
+            "itemId": "EmICZpdB9dyCOkJt",
+            "name": "Bombe anti-psylith",
+            "img": "systems/pf2e/icons/equipment/alchemical-items/alchemical-bombs/necrotic-bomb.webp",
+            "type": "weapon",
+            "inventoryCategory": "weapon",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 10,
+            "currency": "gp",
+            "weight": null
+          }
+        ],
+        "inventoryCacheVersion": 1
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/lieux/laboratoire-labo-secret.webp",
+      "sheet-widgets": [
+        {
+          "id": "Xt0nBFBvFRasdPnY",
+          "widgetName": "Map Notes",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.LocationSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Laboratoire d'Archaeonex</h1><p>Location overview...</p>",
+        "format": 1
+      },
+      "_id": "I3i76vrNwS6WDyKY",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463899,
+        "modifiedTime": 1781952463899
+      },
+      "_key": "!journal.pages!sq0XfXxRs2ul4Yz2.I3i76vrNwS6WDyKY"
+    }
+  ],
+  "_id": "sq0XfXxRs2ul4Yz2",
+  "folder": "TuTSeGebEfNxojXG",
+  "categories": [],
+  "sort": 175000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463899,
+    "modifiedTime": 1781952463899,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!sq0XfXxRs2ul4Yz2"
+}

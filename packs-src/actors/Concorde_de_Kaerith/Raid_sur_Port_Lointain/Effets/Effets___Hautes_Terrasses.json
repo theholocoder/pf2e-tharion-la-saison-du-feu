@@ -1,0 +1,256 @@
+{
+  "folder": "K3wnQS8XJFrnMhEw",
+  "name": "Effets - Hautes Terrasses",
+  "type": "loot",
+  "ownership": {
+    "default": 1,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": false,
+        "autoscale": false
+      },
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e-visioner": {
+        "coverOverride": "auto",
+        "stealthDC": 0,
+        "minPerceptionRank": "0"
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "actorLink": true,
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "name": "Effets - Hautes Terrasses",
+    "displayName": 50,
+    "texture": {
+      "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/UI/raid/raid_ui_icon_combat.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": null
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": 0.955,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "details": {
+      "description": "",
+      "level": {
+        "value": 0
+      }
+    },
+    "lootSheetType": "Loot",
+    "hiddenWhenEmpty": false
+  },
+  "img": "systems/pf2e/icons/default-icons/loot.svg",
+  "items": [
+    {
+      "folder": "aOHoMRZHsnWuIYym",
+      "name": "Barricades de fortune",
+      "type": "consumable",
+      "effects": [],
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p><strong>1pt. de commandement.</strong></p><p><strong>Prochaine vague.</strong></p><p>Une zone ciblée ne devient pas Affaiblie sur un échec simple pendant cette vague.</p>"
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "lastMigration": null,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "consumable"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {},
+          "per": 1
+        },
+        "equipped": {
+          "carryType": "worn"
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Objet inhabituel",
+            "img": "icons/environment/traps/spiked-wall.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "category": "other",
+        "uses": {
+          "value": 1,
+          "max": 1,
+          "autoDestroy": true
+        },
+        "damage": null,
+        "usage": {
+          "value": "other"
+        },
+        "spell": null
+      },
+      "img": "icons/environment/traps/spiked-wall.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Item.k74WHmUwuEP2KN6B",
+        "duplicateSource": "Item.uX82pCENr7sZNFEN",
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951986593,
+        "modifiedTime": 1781951986593,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "GLgfviKI4yQbvmYT",
+      "_key": "!actors.items!gtqjvqU1Gz7yxCTz.GLgfviKI4yQbvmYT"
+    }
+  ],
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Actor.VF3FrZXIj6GuyL7o",
+    "duplicateSource": "Actor.VF3FrZXIj6GuyL7o",
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951986593,
+    "modifiedTime": 1781951986593,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "gtqjvqU1Gz7yxCTz",
+  "_key": "!actors!gtqjvqU1Gz7yxCTz"
+}

@@ -1,0 +1,338 @@
+{
+  "name": "Aide MJ: Hexploration et Camping",
+  "_id": "HgyHZ3XzoqCnWz9O",
+  "pages": [
+    {
+      "sort": 500000,
+      "name": "Préparer le camp",
+      "type": "text",
+      "_id": "8uWqIfuPUTpPCXcY",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul><li><p>Définir la région</p></li><li><p>ajuster le DC (expliquer que plus il est bas, plus y'a de chance d'une rencontre)</p></li><li><p>placer les joueurs (mais pas les compagnons ou sbires)</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287568,
+        "modifiedTime": 1781952287568,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!HgyHZ3XzoqCnWz9O.8uWqIfuPUTpPCXcY"
+    },
+    {
+      "sort": 600000,
+      "name": "Règles de Rencontres aléatoires",
+      "type": "text",
+      "_id": "jgnMjqGM2hjCccri",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Réf. https://2e.aonprd.com/Rules.aspx?ID=3114&amp;Redirected=1</p><hr><section class=\"box-text fvtt\"><header><img src=\"icons/vtt-512.png\" width=\"100\"><h2>Risque de rencontre aléatoire</h2></header><article><p>Lors d'une exploration, il y a toujours un risque que les PJ se heurtent à une rencontre aléatoire dépendant du terrain. A l'aube de chaque journée d'hexploration, effectuez un test nu et vonsultez le type de terrain approprié dans le tableau <strong>Risque de rencontre aléatoire</strong>. Si le test nu est un succès, les PJ font une rencontre aléatoire, sur un succès critique ils en font deux.</p><p><strong style=\"text-transform:uppercase\">Risque de rencontre aléatoire</strong></p><table border=\"1\" class=\"pf2e remaster\"><thead><tr><th>Type de terrain</th><th>DD du test nu*</th></tr></thead><tbody><tr><td>Aquatique</td><td>17</td></tr><tr><td>Arctique</td><td>17</td></tr><tr><td>Désert</td><td>17</td></tr><tr><td>Forêt</td><td>14</td></tr><tr><td>Marais</td><td>14</td></tr><tr><td>Montagne</td><td>16</td></tr><tr><td>Plaines</td><td>12</td></tr></tbody></table><p> *Sur une route ou une rivière, réduisez le DD de 2. Si les PJ volent, augmentez le DD de 3, mais choisissez un type de danger ou de monstre adapté à des PJ en vol.</p></article></section><h2>Mes pratiques concernant les rencontres aléatoires</h2><div data-visibility=\"gm\"><p><em>Une rencontre aléatoire complètement aléatoire n'apporte aucune plus-value à la campagne.</em></p></div><p>Le plus souvent possible, il faut planifier ses rencontres aléatoire en amont afin qu'elles apportent quelque chose à l'aventure et il faut aussi qu'elles soient de plusieurs types différents. Par exemple éviter les simples bandits sur la route, non ce sont des pilleurs de donjons d'une faction peuplant le territoire traversé et ils vont au même endroit que les PJ. Les rencontres peuvent être :</p><ul><li><p>une rencontre de combat</p></li><li><p>une rencontre RP</p></li><li><p>un trésor caché</p></li><li><p>un lieu qui apporte des réponses sur le lore</p></li></ul><p>Il est même possible de fudger le DD de rencontre ou de tricher sur le résultat pour intégrer pleinement une rencontre \"aléatoire\" dans une session (mais faut pas le faire trop souvent sinon les joueurs vont vite le découvrir).</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287568,
+        "modifiedTime": 1781952287568,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!HgyHZ3XzoqCnWz9O.jgnMjqGM2hjCccri"
+    },
+    {
+      "sort": 300000,
+      "name": "Règles d'Hexploration",
+      "type": "text",
+      "_id": "GiLBGF75QU1rr4Cz",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>Référence</strong>: <a href=\"https://2e.aonprd.com/Rules.aspx?ID=3103\" title=\"Hexploration - Rules - Archives of Nethys: Pathfinder 2nd Edition Database\">Hexploration - Rules - Archives of Nethys: Pathfinder 2nd Edition Database</a></p><hr><p>La carte est constituée d'hexagones où voyager et à explorer.</p><section class=\"box-text fvtt\"><header><img src=\"icons/vtt-512.png\" width=\"100\"><h2>Règles officielles</h2></header><article><p>Chaque jour, les PJ décident de leur manière d'explorer, soit en apprenant davantage sur leur hexagone actuel, soit en traversant un nouvel hexagone. Ils le font en déclarant une ou plusieurs activités d'hexploration pour la journée. Ces activités prennent deux formes : de groupe ou individuelles. Le nombre d'activités d'hexploration qu'un groupe peut accomplir chaque jour est basé sur la Vitesse de son membre le plus lent. Si un groupe est prêt à se séparer, les membres les plus rapides peuvent effectuer davantage d'activités d'hexploration en fonction de leur propre Vitesse, mais une telle décision peut être mortelle étant donné la menace des rencontres aléatoires.</p><p>Ce rythme suppose que les PJ prennent le temps de camper et de se reposer à intervalles sains. Lorsqu'un nouveau jour d'hexploration commence, le groupe peut décider d'effectuer une marche forcée tant qu'aucun membre du groupe n'est fatigué. Cela leur permet de gagner une activité de Voyage supplémentaire, mais c'est la seule activité qu'ils peuvent effectuer ce jour-là. Un personnage peut participer à une marche forcée en toute sécurité pendant un nombre de jours égal au modificateur de Constitution du personnage (minimum 1 jour). Tout jour supplémentaire de marche forcée rend le personnage fatigué jusqu'à ce qu'il passe une journée entière d'intermède à se reposer.</p></article></section>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287568,
+        "modifiedTime": 1781952287568,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!HgyHZ3XzoqCnWz9O.GiLBGF75QU1rr4Cz"
+    },
+    {
+      "sort": 400000,
+      "name": "Module d'Hexploration et de Camping",
+      "type": "text",
+      "_id": "KCyfh9ONUSLO6tSB",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Dans cette campagne nous utiliserons une version \"homebrew\" simplifiée des règles de camping de la campagne Kingmaker (Paizo).</p><p>Afin d'aider, un module est installé et permet :</p><ul><li><p>le calcul et suivi simple des activités d'hexploration,</p></li><li><p>aux joueurs d'effectuer les différentes actions de campement,</p></li><li><p>au MJ de déterminer les rencontres aléatoires sur le chemin ou la nuit.</p></li></ul><hr><h2>En début de session</h2><p>Pour ouvrir l'interface de camping, cliquer sur l'icône de <strong>tente</strong> sur le groupe d'aventuriers :</p><img src=\"worlds/la-saison-du-feu/assets/pages/HgyHZ3XzoqCnWz9O-pages-KCyfh9ONUSLO6tSB-image-bjqCP9RzUYIfBXxR.webp\"><p>Assurez-vous que le temps d'aventure (\"Adventuring\") est à zéro en début de session, sinon, cliquez sur le bouton de reset :</p><img src=\"worlds/la-saison-du-feu/assets/pages/HgyHZ3XzoqCnWz9O-pages-KCyfh9ONUSLO6tSB-image-1Giw4IJDuSqXDJ8V.webp\"><p>Placez les PJ dans la barre en dessous en les glissant-déposant sur le bouton \"+\". <strong>Attention: ne pas inclure les compagnons ou les sbires.</strong></p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287568,
+        "modifiedTime": 1781952287568,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!HgyHZ3XzoqCnWz9O.KCyfh9ONUSLO6tSB"
+    },
+    {
+      "sort": 100000,
+      "name": "Sommaire",
+      "type": "text",
+      "_id": "73c68IEFZ1iVFX0C",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@OrderedToC(medium)</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287568,
+        "modifiedTime": 1781952287568,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!HgyHZ3XzoqCnWz9O.73c68IEFZ1iVFX0C"
+    },
+    {
+      "sort": 350000,
+      "name": "Montures",
+      "type": "text",
+      "_id": "Gx8eiEIGApmT8Spn",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Les montures permettent aux PJ de se déplacer plus vite, et donc d'obtenir plus d'activités d'Hexploration par jour (voir @UUID[JournalEntry.HgyHZ3XzoqCnWz9O.JournalEntryPage.UL5N1PrFP7Rsq7Mr]{Nombre d'activités d'Hexploration par jour}).</p><p>Par exemple, un @UUID[Compendium.pf2e.pathfinder-monster-core.CLf9k9A9ApTAkZeL]{Cheval de selle} a une vitesse de <strong>40ft</strong>, il permet donc d'obtenir 2 activités d'Hexploration par jour.</p><p><em>Un PJ peut acheter un @UUID[Compendium.kctg-2e.kctg-2e.Item.z31h4NnuYbtl2z70]{Travel Horse} (@UUID[Compendium.pf2e.pathfinder-monster-core.CLf9k9A9ApTAkZeL]{Cheval de selle}), l'équipement de @UUID[Compendium.pf2e.equipment-srd.Bu2xT8NfB6xaeTJa]{Sellerie} et de la nourriture.</em></p><h2>Marche forcée</h2><p>Les règles officielles (@UUID[JournalEntry.HgyHZ3XzoqCnWz9O.JournalEntryPage.GiLBGF75QU1rr4Cz]{Règles d'Hexploration}) indiquent que les PJ peuvent choisir de gagner une activité de voyage supplémentaire en faisant une <strong>marche forcée</strong>. Le nombre de <strong>marche forcée</strong> dépend du modificateur de constitution des PJ.</p><p>Même lorsqu'une monture est utilisée, c'est toujours le modificateur de constitution du PJ qui est utilisé pour déterminer s'il est possible d'effectuer une marche forcée (reflétant le fait que monter à cheval toute la journée n'a rien d'une promenade). De la même façon, si un état @UUID[Compendium.pf2e.conditionitems.HL2l2VRSaQHu9lUw]{Fatigué} est appliqué lors du voyage, il est appliqué au PJ.</p><h2>Nourir sa monture</h2><p>Une monture a besoin de manger et d'avoir un accès régulier à l'eau. Des objets sont disponibles à l'achat, tels que :</p><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Objet</th><th>Coût, utilisations</th></tr></thead><tbody><tr><td>@UUID[Compendium.pf2e.equipment-srd.g190hQLpwU0jrSNa]{Alimentation (ordinaire)}</td><td>1pc / 7 utilisations</td></tr><tr><td>@UUID[Compendium.pf2e.equipment-srd.nb83vPkRwm47cu3z]{Alimentation (unique)}</td><td>1pa / 7 utilisations</td></tr></tbody></table><p>Une monture non nourrie accumule l'état @UUID[Compendium.pf2e.conditionitems.4D2KBtexWXa6oUMR]{Drainé}, sauf qu'il ne peut pas le réduire avec une nuit de repos, mais avec une nuit de repos ET de la nourriture.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287568,
+        "modifiedTime": 1781952287568,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!HgyHZ3XzoqCnWz9O.Gx8eiEIGApmT8Spn"
+    },
+    {
+      "sort": 325000,
+      "name": "Nombre d'activités d'Hexploration par jour",
+      "type": "text",
+      "_id": "UL5N1PrFP7Rsq7Mr",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Vitesse de déplacement</h2><p>Le tableau ci-dessous indique le nombre d'activités d'Hexploration de base en fonction de la vitesse du PJ le plus lent.</p><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Vitesse (du plus lent)</th><th>Activités par jour</th></tr></thead><tbody><tr><td>3 mètres ou moins (10ft)</td><td>1/2</td></tr><tr><td>4,50 à 7,50 mètres (15-25ft)</td><td>1</td></tr><tr><td>9 à 12 mètres (30-40ft)</td><td>2</td></tr><tr><td>13,50 à 16,50 mètres (45-55ft)</td><td>3</td></tr><tr><td>18 mètres ou plus (60ft)</td><td>4</td></tr></tbody></table><p>Il est possible de voir le nombre d'activités d'Hexploration de base (et d'autres informations sur la vitesse) dans l'onglet \"Exploration\" de la fiche du groupe :</p><img src=\"worlds/la-saison-du-feu/assets/pages/HgyHZ3XzoqCnWz9O-pages-UL5N1PrFP7Rsq7Mr-image-ZZN6IidLsIi0yuBm.webp\"><p>Si les PJ ont une monture, prendre en compte la vitesse de la monture.</p><p>Le nombre d'activités d'Hexploration nécessaire à la traversée d'un Hexagone dépend de la difficulté du terrain :</p><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Difficulté</th><th>Coût en activités de déplacement</th></tr></thead><tbody><tr><td><p>Terrain dégagé<br>(plaine)</p></td><td>1</td></tr><tr><td><p>Terrain difficile<br>(collines, désert, forêt)</p></td><td>2</td></tr><tr><td><p>Terrain très difficile<br>(aquatique, arctique, jungle dense, marais, montagne)</p></td><td>3</td></tr></tbody></table><h2>Infrastructures et modificateurs</h2><p>Certaines infrastructures ou conditions peuvent accorder des activités d'Hexploration supplémentaires.</p><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Infrastructure</th><th>Effet</th></tr></thead><tbody><tr><td>Routes</td><td>Voyager le long d'une route utilise un type de terrain d'un cran meilleur que le terrain environnant. Par exemple, si vous voyagez sur une route qui traverse une passe de montagne, le terrain est un terrain difficile au lieu d'un terrain très difficile.</td></tr></tbody></table><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287568,
+        "modifiedTime": 1781952287568,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!HgyHZ3XzoqCnWz9O.UL5N1PrFP7Rsq7Mr"
+    },
+    {
+      "sort": 337500,
+      "name": "Activités d'Hexploration",
+      "type": "text",
+      "_id": "HbYZoZT5USzguGni",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Activités de groupe</h2><h3>@UUID[Compendium.pf2e.actionspf2e.Item.QIrJJ1pl4H6DctaQ]{Partir en reconnaissance (Reconnoiter)}</h3><p>@Embed[Compendium.pf2e.actionspf2e.Item.QIrJJ1pl4H6DctaQ inline]</p><div data-visibility=\"gm\"><p>Ajout pour la campagne : reconnaître un hexagone permet également de révéler (retrait du brouillard de guerre) les hexagones adjacents. Cela simule le fait que lorsqu'on regarde à l'horizon on peut voir au moins le type de terrain dans cette direction.</p></div><hr><h3>@UUID[Compendium.pf2e.actionspf2e.Item.Z8aa6afUterlfh5i]{Voyager}</h3><p>@Embed[Compendium.pf2e.actionspf2e.Item.Z8aa6afUterlfh5i inline]</p><hr><h2>Activités individuelles</h2><h3>@UUID[Compendium.pf2e.actionspf2e.Item.KvVdGkUi0iJwapvD]{Fortifier le camp}</h3><p>@Embed[Compendium.pf2e.actionspf2e.Item.KvVdGkUi0iJwapvD inline]</p><hr><h3>@UUID[Compendium.pf2e.actionspf2e.Item.Ba9EuLV1I2b1ue9P]{Cartographier la zone}</h3><p>@Embed[Compendium.pf2e.actionspf2e.Item.Ba9EuLV1I2b1ue9P inline]</p><hr><h4><strong>Activités existantes</strong></h4><p>Les personnages peuvent utiliser l'activité d'exploration Subsister, qui suit les mêmes règles mais part du principe qu'elle est utilisée après 8 heures d'exploration. Tous les dons de compétence ou les autres capacités qui s'appliquent normalement à Subsister s'appliquent toujours ici. En général, les diverses @UUID[JournalEntry.1vlgWuy9vEqcIzCP.JournalEntryPage.qbFZJybp6aFvj1VR]{Activités d'exploration} (sauf S'Empresser) peuvent être utilisées pour des activités d'hexploration individuelles, comme peuvent l'être des @UUID[JournalEntry.8ylCl7rNcRfoRSw3.JournalEntryPage.tvaFaQs9gQQjdN6A]{Actions de compétence}, à la discrétion du MJ.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287568,
+        "modifiedTime": 1781952287568,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!HgyHZ3XzoqCnWz9O.HbYZoZT5USzguGni"
+    }
+  ],
+  "folder": "62UEuBt6cMUW6435",
+  "categories": [],
+  "sort": 150000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952287568,
+    "modifiedTime": 1781952287568,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!HgyHZ3XzoqCnWz9O"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": null,
+  "name": "Loge des Sans Passés",
+  "color": "#4a3d2f",
+  "sorting": "a",
+  "_id": "5BJ5faxw6szCJEoi",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "createdTime": 1770488777693,
+    "modifiedTime": 1770488777693,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!folders!5BJ5faxw6szCJEoi"
+}

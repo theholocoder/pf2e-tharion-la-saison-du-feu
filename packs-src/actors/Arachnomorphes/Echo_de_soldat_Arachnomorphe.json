@@ -1,0 +1,701 @@
+{
+  "name": "Echo de soldat Arachnomorphe",
+  "type": "npc",
+  "img": "tokenizer/npc-images/echo_de_soldat_arachnomorphe.avatar.webp?1775814539087",
+  "_id": "p9wa0B3ScD2Gnx1j",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 32,
+        "temp": 0,
+        "max": 32,
+        "details": ""
+      },
+      "ac": {
+        "value": 18,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [
+          {
+            "type": "fly",
+            "value": 25
+          }
+        ],
+        "details": "",
+        "total": 25,
+        "breakdown": "Vitesse Terrestre 25 pieds"
+      },
+      "immunities": [
+        {
+          "type": "unconscious",
+          "exceptions": []
+        },
+        {
+          "type": "disease",
+          "exceptions": []
+        },
+        {
+          "type": "paralyzed",
+          "exceptions": []
+        },
+        {
+          "type": "poison",
+          "exceptions": []
+        },
+        {
+          "type": "precision",
+          "exceptions": []
+        },
+        {
+          "type": "death-effects",
+          "exceptions": []
+        },
+        {
+          "type": "bleed",
+          "exceptions": []
+        }
+      ],
+      "resistances": [
+        {
+          "type": "all-damage",
+          "value": 5,
+          "exceptions": [
+            "spirit",
+            "force",
+            "ghost-touch",
+            "vitality",
+            "fire"
+          ],
+          "doubleVs": [
+            "non-magical"
+          ]
+        }
+      ],
+      "weaknesses": [
+        {
+          "type": "fire",
+          "value": 5,
+          "exceptions": []
+        }
+      ]
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 2
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": 0.959,
+      "previous": {
+        "schema": null,
+        "foundry": "14.364",
+        "system": "8.2.0"
+      }
+    },
+    "abilities": {
+      "str": {
+        "mod": -5
+      },
+      "dex": {
+        "mod": 1
+      },
+      "con": {
+        "mod": 0
+      },
+      "int": {
+        "mod": 1
+      },
+      "wis": {
+        "mod": 1
+      },
+      "cha": {
+        "mod": 3
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 8,
+      "senses": [
+        {
+          "type": "darkvision",
+          "acuity": "precise",
+          "range": null,
+          "source": null,
+          "label": "Vision dans le noir",
+          "emphasizeLabel": false
+        }
+      ],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 11,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 8,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 5,
+        "saveDetail": ""
+      }
+    },
+    "skills": {},
+    "traits": {
+      "value": [
+        "fantme",
+        "intangible",
+        "mort-vivant",
+        "spirit"
+      ],
+      "rarity": "uncommon",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Echo de soldat Arachnomorphe",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/echo_de_soldat_arachnomorphe.token.webp?1775814539087",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Main spectrale",
+      "type": "melee",
+      "system": {
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "traits": {
+          "value": [
+            "agile",
+            "finesse"
+          ],
+          "otherTags": [],
+          "config": {}
+        },
+        "bonus": {
+          "value": 11
+        },
+        "damageRolls": {
+          "wOO3cNSBXN0B3U4O": {
+            "damage": "1d10+4",
+            "damageType": "bludgeoning",
+            "category": null
+          }
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "range": null,
+        "subjectToMAP": true
+      },
+      "effects": [],
+      "_id": "iB1205v2Ufm6HkA5",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951617289,
+        "modifiedTime": 1781951617289,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!p9wa0B3ScD2Gnx1j.iB1205v2Ufm6HkA5"
+    },
+    {
+      "name": "Soins du néant",
+      "type": "action",
+      "system": {
+        "description": {
+          "value": "<p>Une créature possédant ce pouvoir tire sa santé de l'énergie du néant et non de celle de la vitalité. L'énergie de vitalité lui inflige des dégâts et des effets de vitalité de guérison ne la soignent pas. L'énergie du néant ne lui inflige pas de dégâts et elle est soignée par les effets du néant qui guérissent les mort-vivants.</p>",
+          "gm": ""
+        },
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "actions": {
+          "value": null
+        },
+        "actionType": {
+          "value": "passive"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "8e2pntH9VhAGaUUl",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951617289,
+        "modifiedTime": 1781951617289,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!p9wa0B3ScD2Gnx1j.8e2pntH9VhAGaUUl"
+    },
+    {
+      "folder": "LOmu7fmjWOthtbvt",
+      "img": "systems/pf2e/icons/actions/OneAction.webp",
+      "name": "(Fantôme) Lamentation d'épouvante",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>Le fantôme pleure sur son sort, ce qui oblige chaque créature vivante dans une @Template[emanation|distance:30]{émanation de 9 mètres} à faire un jet de @Check[will|dc:|options:area-effect,inflicts:frightened]. Si la créature obtient un échec à son jet de sauvegarde, elle devient @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Effrayée 2} (ou @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Effrayée 3} en cas d'échec critique). Si elle obtient un succès, elle est temporairement immunisée contre la lamentation d'épouvante de ce fantôme pendant 1 minute.</p>\n<p>Pour les DD, utiliser le DD de sort élevé du niveau du fantôme.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "auditory",
+            "divine",
+            "emotion",
+            "fear",
+            "mental"
+          ],
+          "otherTags": []
+        },
+        "slug": "ghost-frightful-moan",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951617289,
+        "modifiedTime": 1781951617289,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "(Ghost) Frightful Moan"
+        }
+      },
+      "_id": "GMsy51rvTR3IKSTd",
+      "_key": "!actors.items!p9wa0B3ScD2Gnx1j.GMsy51rvTR3IKSTd"
+    },
+    {
+      "folder": "LOmu7fmjWOthtbvt",
+      "img": "systems/pf2e/icons/actions/TwoActions.webp",
+      "name": "(Fantôme) Toucher affaiblissant",
+      "system": {
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 2
+        },
+        "category": "offensive",
+        "description": {
+          "value": "<p>D'un contact, le fantôme tente de drainer la force vitale d'une créature vivante. Il effectue une Frappe de main spectrale mais n'inflige aucun dégât s'il touche.</p>\n<p>À la place, la cible est @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drainée 1} pendant 1 jour et le fantôme récupère un @Damage[(max(1,floor(@actor.level/2)))[healing]]{nombre de PV égal à la moitié de son propre niveau}.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "ghost-draining-touch",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951617289,
+        "modifiedTime": 1781951617289,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "(Ghost) Draining Touch"
+        }
+      },
+      "_id": "eoPdot2POYg7LjGA",
+      "_key": "!actors.items!p9wa0B3ScD2Gnx1j.eoPdot2POYg7LjGA"
+    },
+    {
+      "folder": "LOmu7fmjWOthtbvt",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "(Fantôme) Lié à un site",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "interaction",
+        "description": {
+          "value": "<p>Un fantôme typique ne peut pas s'éloigner de l'endroit où il a été tué ou du site qu'il hante. La limite typique est de 36 mètres. Certains fantômes sont plutôt liés à une pièce, un bâtiment, un objet ou une créature qui avait de l'importance à ses yeux et non à un endroit.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "ghost-site-bound",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951617289,
+        "modifiedTime": 1781951617289,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "(Ghost) Site Bound"
+        }
+      },
+      "_id": "e6JUKsHsPnWV01h2",
+      "_key": "!actors.items!p9wa0B3ScD2Gnx1j.e6JUKsHsPnWV01h2"
+    },
+    {
+      "folder": "LOmu7fmjWOthtbvt",
+      "img": "systems/pf2e/icons/actions/Passive.webp",
+      "name": "(Fantôme) Reconstruction",
+      "system": {
+        "actionType": {
+          "value": "passive"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "deathNote": true,
+        "description": {
+          "value": "<p>Quand un fantôme est détruit, il reprend forme au bout de [[/gmr 2d4 #jours]]{2d4 jours} à l'intérieur du site auquel il est lié, totalement guéri. Un fantôme ne peut être définitivement détruit que si quelqu'un trouve la raison expliquant son existence et rétablit le tort qui empêche son esprit de trouver le repos.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [
+            "divine"
+          ],
+          "otherTags": []
+        },
+        "slug": "ghost-rejuvenation",
+        "_migration": {
+          "version": 0.959,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "14.364",
+            "system": "8.2.0"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781951617289,
+        "modifiedTime": 1781951617289,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "(Ghost) Rejuvenation"
+        }
+      },
+      "_id": "qD6Bdx8oypujU8UA",
+      "_key": "!actors.items!p9wa0B3ScD2Gnx1j.qD6Bdx8oypujU8UA"
+    }
+  ],
+  "effects": [],
+  "folder": "PSGkDufL6vta5BVF",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951617289,
+    "modifiedTime": 1781951617289,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "sort": 0,
+  "_key": "!actors!p9wa0B3ScD2Gnx1j"
+}

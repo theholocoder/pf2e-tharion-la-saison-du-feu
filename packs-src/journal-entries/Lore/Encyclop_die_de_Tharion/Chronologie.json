@@ -1,0 +1,104 @@
+{
+  "folder": "on8eN7PXKFU0AlX3",
+  "name": "Chronologie",
+  "_id": "hwFIqAPs69joLGWf",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Era Exodus",
+      "type": "text",
+      "_id": "MC52fw3Wcdqyxbek",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>L'Exode</h1><h2>De -400 à l'an 1</h2><p>La fuite d'une partie des habitants de @UUID[JournalEntry.JvPS1eCY8XlL3zuS]{Nyssor} vers Kaerith lors de la dernière @UUID[JournalEntry.GQWlxRl3pR12bh2q]{Saison du Feu}.</p><p>Cet exode a été oublié, volontairement par honte de l'abandon d'une partie de la population en Nyssor et pour des raisons philosophiques (voir: @UUID[JournalEntry.H7P1FZAQPDXTxrda]{Hégémonie Aethelgard}).</p><hr><h1>La refondation</h1><h2>De l'an 1 à 1000</h2><p>-</p><hr><h1>Les Guerres de Religion</h1><h2>De 1000 à 2000</h2><p>-</p><hr><h1>La Consolidation</h1><h2>De 2000 à 2500</h2><p>Consolidation des royaumes, exploration maritime.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952463869,
+        "modifiedTime": 1781952463869,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!hwFIqAPs69joLGWf.MC52fw3Wcdqyxbek"
+    },
+    {
+      "sort": 200000,
+      "name": "Era Concorda",
+      "type": "text",
+      "_id": "VWk8Qv26UbwdTa97",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Création de la Concorde de Kaerith</h1><h2>Le 01/07/2916</h2><p>-</p><hr><h1>Découverte du passage dans la Couronne Blanche</h1><h2>Le 30/09/2941</h2><p>-</p><hr><h1>Découverte de Nyssor</h1><h2>Le 26/11/2941</h2><p>-</p><hr><h1>Fondation de Port-Lointain</h1><h2>Le 29/11/2941</h2><p>La première pierre a été posée à @UUID[JournalEntry.Ey55hsVDSxFI6GMn]{Port-Lointain}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952463869,
+        "modifiedTime": 1781952463869,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!hwFIqAPs69joLGWf.VWk8Qv26UbwdTa97"
+    }
+  ],
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463869,
+    "modifiedTime": 1781952463869,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!hwFIqAPs69joLGWf"
+}

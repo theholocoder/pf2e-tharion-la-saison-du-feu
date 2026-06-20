@@ -1,0 +1,981 @@
+{
+  "name": "Commandant Aelys Tarn",
+  "type": "npc",
+  "img": "tokenizer/npc-images/commandant_aelys_tarn.avatar.webp?1769901881032",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 63,
+        "temp": 0,
+        "max": 63,
+        "details": ""
+      },
+      "ac": {
+        "value": 21,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 5
+      },
+      "blurb": "",
+      "publicNotes": "",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "resources": {},
+    "_migration": {
+      "version": null,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 5
+      },
+      "dex": {
+        "mod": 3
+      },
+      "con": {
+        "mod": 3
+      },
+      "int": {
+        "mod": 2
+      },
+      "wis": {
+        "mod": 2
+      },
+      "cha": {
+        "mod": 2
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 11,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 14,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 11,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 11,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "athletics": {
+        "base": 13
+      },
+      "deception": {
+        "base": 10
+      },
+      "diplomacy": {
+        "base": 10
+      },
+      "intimidation": {
+        "base": 13
+      },
+      "society": {
+        "base": 12
+      }
+    },
+    "traits": {
+      "value": [
+        "human",
+        "humanoid"
+      ],
+      "rarity": "unique",
+      "size": {
+        "value": "med"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Commandant Aelys Tarn",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/commandant_aelys_tarn.token.webp?1769901881032",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      },
+      "monks-tokenbar": {
+        "include": "default"
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "folder": "Qgu7lP9LU2T6cDMp",
+      "name": "Epée batarde de la Couronne Blanche",
+      "type": "weapon",
+      "effects": [],
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Cette <em>épée bâtarde de frappe de froid +1 en fer froid</em> est dotée d'un fragment de glace de la Couronne Blanche entre la garde et le pommeau.</p><p></p><p><strong>Rune de froid.</strong> Cette arme inflige 1d6 dégâts de froid supplémentaires sur une Frappe réussie. En cas de coup critique, la cible est également @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Ralenti} 1 jusqu'à la fin de votre prochain tour, à moins qu'elle ne réussisse un jet de @Check[type:fortitude|dc:24].</p><p><strong>Activation - Aspersion de froid</strong> <span class=\"action-glyph\">d</span> (cône, froid);<br /><strong>Fréquence</strong> 2/jour; <strong>Effet.</strong> Lance le sort @UUID[Compendium.pf2e.spells-srd.8TQiFzGf4feoHeH0]{Aspersion de froid} intensifié au rang 2 en utilisant votre DD de classe.</p>"
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.954,
+          "lastMigration": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cold",
+            "two-hand-d12"
+          ],
+          "rarity": "rare"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": "bastard-sword",
+        "bulk": {
+          "value": 1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {}
+        },
+        "equipped": {
+          "carryType": "held",
+          "invested": null,
+          "handsHeld": 2
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": "cold-iron",
+          "grade": "low"
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Arme inhabituel",
+            "img": "systems/pf2e/icons/equipment/weapons/greatsword.webp",
+            "data": {
+              "description": {
+                "value": "épée bâtarde dont la nature n'est pas claire."
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand"
+        },
+        "category": "martial",
+        "group": "sword",
+        "bonus": {
+          "value": 0
+        },
+        "damage": {
+          "dice": 1,
+          "die": "d6",
+          "damageType": "slashing",
+          "persistent": null
+        },
+        "splashDamage": {
+          "value": 0
+        },
+        "range": null,
+        "expend": null,
+        "ammo": null,
+        "reload": {
+          "value": null
+        },
+        "grade": null,
+        "runes": {
+          "potency": 1,
+          "striking": 1,
+          "property": [
+            "frost"
+          ]
+        },
+        "specific": null,
+        "subitems": []
+      },
+      "img": "systems/pf2e/icons/equipment/weapons/greatsword.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.GWXivQqc9KvYvKti",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1769899039237,
+        "modifiedTime": 1769899463622,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "T0h7f4HKd4U3eUNk",
+      "_key": "!actors.items!IQFycaYiPVFqJO9p.T0h7f4HKd4U3eUNk"
+    },
+    {
+      "_id": "VoP2dMJRShFi3gcI",
+      "name": "Epée batarde de la Couronne Blanche",
+      "type": "melee",
+      "system": {
+        "slug": "epée-batarde-de-la-couronne-blanche",
+        "bonus": {
+          "value": 15
+        },
+        "damageRolls": {
+          "4TA8bhTVi4VuEDMR": {
+            "damage": "2d6+7",
+            "damageType": "slashing",
+            "category": null
+          },
+          "5BcAnHbjkslHC4HP": {
+            "damage": "1d6",
+            "damageType": "cold",
+            "category": null
+          }
+        },
+        "traits": {
+          "value": [
+            "magical",
+            "two-hand-d12"
+          ],
+          "otherTags": []
+        },
+        "rules": [],
+        "range": null,
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.954,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.9.1"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        }
+      },
+      "flags": {
+        "pf2e": {
+          "linkedWeapon": "T0h7f4HKd4U3eUNk"
+        }
+      },
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1769899042674,
+        "modifiedTime": 1769899042674,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!actors.items!IQFycaYiPVFqJO9p.VoP2dMJRShFi3gcI"
+    },
+    {
+      "img": "icons/equipment/chest/breastplate-gorget-steel-white.webp",
+      "name": "Armure de plates",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>L'armure de plates est constituée pour l'essentiel de la partie des plates qui composent le haut du harnois, avec une protection de plaques en acier plus légère ou plus clairsemée au niveau des bras et des jambes. Cela procure une partie de la protection du harnois avec davantage de souplesse et de rapidité. Une telle armure comporte également une sous-couche d'@UUID[Compendium.pf2e.equipment-srd.Item.zBYEU9E7034ENCmh]{armure matelassée} et une paire de @UUID[Compendium.pf2e.equipment-srd.Item.Ix2vicchE79d6Cl3]{gantelets}.</p>"
+        },
+        "rules": [],
+        "slug": "half-plate",
+        "_migration": {
+          "version": 0.954,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder Player Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "quantity": 1,
+        "baseItem": "half-plate",
+        "bulk": {
+          "value": 3
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 18
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null,
+          "handsHeld": 0,
+          "inSlot": true
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "unidentified",
+          "unidentified": {
+            "name": "Armure de plates inhabituel",
+            "img": "icons/equipment/chest/breastplate-gorget-steel-white.webp",
+            "data": {
+              "description": {
+                "value": "armure de plates dont la nature n'est pas claire."
+              }
+            }
+          }
+        },
+        "category": "heavy",
+        "group": "plate",
+        "acBonus": 5,
+        "strength": 3,
+        "dexCap": 1,
+        "checkPenalty": -3,
+        "speedPenalty": -10,
+        "grade": null,
+        "runes": {
+          "potency": 1,
+          "resilient": 0,
+          "property": []
+        },
+        "subitems": [],
+        "specific": null
+      },
+      "type": "armor",
+      "_stats": {
+        "compendiumSource": "Compendium.pf2e.equipment-srd.Item.pRoikbRo5HFW6YUB",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1769899280882,
+        "modifiedTime": 1769899321565,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Half Plate"
+        }
+      },
+      "_id": "kp5sDF3fOd1HFTki",
+      "_key": "!actors.items!IQFycaYiPVFqJO9p.kp5sDF3fOd1HFTki"
+    },
+    {
+      "img": "systems/pf2e/icons/equipment/held-items/slates-of-distant-letters.webp",
+      "name": "Ardoises des lettres distantes",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Cette paire d'ardoises assorties, d'une largeur et d'une hauteur d'environ une main, possède des cadres ornés identiques. Les ardoises sont fabriquées par paires, et l'une ne fonctionne qu'avec l'autre. Si une ardoise de la paire est brisée, l'autre se brise en éclats non-magiques. Le prix indiqué est celui d'une paire d'ardoises.</p>\n<p><strong>Activation - Envoyer un message</strong> <span class=\"action-glyph\">2</span> (manipulation)</p>\n<p><strong>Fréquence</strong> Une fois par heure</p>\n<hr />\n<p><strong>Effet</strong> Vous utilisez un morceau de craie pour écrire jusqu'à 25 mots sur une ardoise. Au fur et à mesure que vous écrivez, l'écriture apparaît également sur l'autre ardoise de la paire correspondante, quelle que soit sa distance, tant qu'elle se trouve sur le même plan. Effacer une ardoise efface l'écriture des deux ardoises. Chaque ardoise peut être activée une fois par heure.</p>"
+        },
+        "rules": [],
+        "slug": "slates-of-distant-letters",
+        "_migration": {
+          "version": 0.954,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "magical"
+          ],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "Pathfinder GM Core",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 13
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0.1
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {
+            "gp": 2450
+          }
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "",
+            "img": "systems/pf2e/icons/equipment/held-items/slates-of-distant-letters.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-two-hands"
+        },
+        "subitems": []
+      },
+      "type": "equipment",
+      "_stats": {
+        "compendiumSource": "Compendium.pf2e.equipment-srd.Item.1IeT2jIpBxxUo1uD",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1769899396437,
+        "modifiedTime": 1769899396437,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Slates of Distant Letters"
+        }
+      },
+      "_id": "xYuM1s81JYqb9plS",
+      "_key": "!actors.items!IQFycaYiPVFqJO9p.xYuM1s81JYqb9plS"
+    },
+    {
+      "name": "Sort Arcanique Charges",
+      "type": "spellcastingEntry",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": ""
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.954,
+          "lastMigration": null
+        },
+        "traits": {
+          "otherTags": []
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "ability": {
+          "value": "str"
+        },
+        "spelldc": {
+          "value": 11,
+          "dc": 20
+        },
+        "tradition": {
+          "value": "arcane"
+        },
+        "prepared": {
+          "value": "charges"
+        },
+        "showSlotlessLevels": {
+          "value": false
+        },
+        "proficiency": {
+          "value": 1
+        },
+        "slots": {
+          "slot0": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot1": {
+            "prepared": [],
+            "value": 2,
+            "max": 2
+          },
+          "slot2": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot3": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot4": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot5": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot6": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot7": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot8": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot9": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot10": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          },
+          "slot11": {
+            "prepared": [],
+            "value": 0,
+            "max": 0
+          }
+        },
+        "autoHeightenLevel": {
+          "value": null
+        }
+      },
+      "_id": "EQlwRDN01wSxNTWz",
+      "img": "systems/pf2e/icons/default-icons/spellcastingEntry.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1769899565148,
+        "modifiedTime": 1769899810059,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!actors.items!IQFycaYiPVFqJO9p.EQlwRDN01wSxNTWz"
+    },
+    {
+      "folder": "T8AzYUgNIAgTJ9Iz",
+      "img": "systems/pf2e/icons/spells/chilling-spray.webp",
+      "name": "Aspersion de froid",
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Un cône d'échardes de glace jaillit de vos mains écartées et recouvre la cible d'une couche de givre. Vous infligez 2d4 dégâts de froid aux créatures dans la zone. Elles doivent chacune tenter un jet de Réflexes.</p>\n<hr />\n<p><strong>Succès critique</strong> La créature n'est pas affectée.</p>\n<p><strong>Succès</strong> La créature ne subit que la moitié des dégâts.</p>\n<p><strong>Échec</strong> La créature subit la totalité des dégâts et subit une pénalité de statut de -1,50 mètre à ses Vitesses pendant 2 rounds.</p>\n<p><strong>Échec critique</strong> La créature subit le double des dégâts et subit une pénalité de statut de -3 mètres à ses Vitesses pendant 2 rounds.</p>\n<hr />\n<p><strong>Intensifié (+1)</strong> Les dégâts augmentent de 2d4.</p>"
+        },
+        "rules": [],
+        "slug": "chilling-spray",
+        "_migration": {
+          "version": 0.954,
+          "lastMigration": null,
+          "previous": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [
+            "cold",
+            "concentrate",
+            "manipulate"
+          ],
+          "rarity": "common",
+          "traditions": [
+            "arcane",
+            "primal"
+          ]
+        },
+        "publication": {
+          "title": "Pathfinder Player Core 2",
+          "authors": "",
+          "license": "ORC",
+          "remaster": true
+        },
+        "level": {
+          "value": 1
+        },
+        "requirements": "",
+        "target": {
+          "value": ""
+        },
+        "range": {
+          "value": ""
+        },
+        "area": {
+          "type": "cone",
+          "value": 15
+        },
+        "time": {
+          "value": "2"
+        },
+        "duration": {
+          "value": "",
+          "sustained": false
+        },
+        "damage": {
+          "0": {
+            "applyMod": false,
+            "category": null,
+            "formula": "2d4",
+            "kinds": [
+              "damage"
+            ],
+            "materials": [],
+            "type": "cold"
+          }
+        },
+        "defense": {
+          "save": {
+            "basic": false,
+            "statistic": "reflex"
+          }
+        },
+        "cost": {
+          "value": ""
+        },
+        "location": {
+          "value": "EQlwRDN01wSxNTWz",
+          "heightenedLevel": 2
+        },
+        "counteraction": false,
+        "heightening": {
+          "area": 0,
+          "damage": {
+            "0": "2d4"
+          },
+          "interval": 1,
+          "type": "interval"
+        }
+      },
+      "type": "spell",
+      "_stats": {
+        "compendiumSource": "Compendium.pf2e.spells-srd.Item.8TQiFzGf4feoHeH0",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1769899568939,
+        "modifiedTime": 1769899614160,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "effects": [],
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "babele": {
+          "translated": true,
+          "hasTranslation": true,
+          "originalName": "Chilling Spray"
+        }
+      },
+      "_id": "sBFg8Z5TvKgTikfv",
+      "_key": "!actors.items!IQFycaYiPVFqJO9p.sBFg8Z5TvKgTikfv"
+    },
+    {
+      "folder": "WUh4rzn4LK5ZB3CL",
+      "name": "Ordre d'officier Thaldrissien",
+      "type": "action",
+      "effects": [],
+      "system": {
+        "_migration": {
+          "version": 0.954,
+          "previous": null
+        },
+        "description": {
+          "value": "<p>Donne un ordre tactique rapide à un membre de la <strong>République de Thaldris</strong>, la cible gagne un bonus de circonstances de +2 sur son prochain jet d'attaque.</p><p><strong>Effet.</strong> @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.I7J04WsaDaNfdhCz]{Ordre d'officier Thaldrissien (effet)}</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "actionType": {
+          "value": "action"
+        },
+        "actions": {
+          "value": 1
+        },
+        "category": null,
+        "deathNote": false,
+        "frequency": {
+          "max": 1,
+          "per": "round"
+        },
+        "selfEffect": null
+      },
+      "img": "systems/pf2e/icons/spells/agitate.webp",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {
+        "pf2e-toolbelt": {
+          "actionable": {}
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.cDe64lYFCxy1NTrD",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1769900856224,
+        "modifiedTime": 1769900856224,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "djVvbexCFyvNC95y",
+      "_key": "!actors.items!IQFycaYiPVFqJO9p.djVvbexCFyvNC95y"
+    }
+  ],
+  "effects": [],
+  "folder": "CdFUSxBswseJmTVd",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "pf2e-creature-sounds": {
+      "soundset": "Human_Female_B2"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.9.1",
+    "createdTime": 1769898965259,
+    "modifiedTime": 1770238279085,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "IQFycaYiPVFqJO9p",
+  "sort": 100000,
+  "_key": "!actors!IQFycaYiPVFqJO9p"
+}

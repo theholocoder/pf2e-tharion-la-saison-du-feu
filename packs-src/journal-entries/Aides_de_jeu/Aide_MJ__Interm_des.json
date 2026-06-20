@@ -1,0 +1,104 @@
+{
+  "name": "Aide MJ: Intermèdes",
+  "_id": "njHllrdSxUY7xQTE",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Gagner de l'argent",
+      "type": "text",
+      "_id": "z2TnKB3TiRrCJ3wo",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{Gagner de l'argent}</p><table class=\"pf2e remaster\"><thead><tr><th><p><span><strong>Task Level</strong></span></p></th><th><p><span><strong>DC</strong></span></p></th><th><p><span><strong>Failed</strong></span></p></th><th><p><span><strong>Trained</strong></span></p></th><th><p><span><strong>Expert</strong></span></p></th><th><p><span><strong>Master</strong></span></p></th><th><p><span><strong>Legendary</strong></span></p></th></tr></thead><tbody><tr><td><p><span>0</span></p></td><td><p><span>14</span></p></td><td><p><span>1 cp</span></p></td><td><p><span>5 cp</span></p></td><td><p><span>5 cp</span></p></td><td><p><span>5 cp</span></p></td><td><p><span>5 cp</span></p></td></tr><tr><td><p><span>1</span></p></td><td><p><span>15</span></p></td><td><p><span>2 cp</span></p></td><td><p><span>2 sp</span></p></td><td><p><span>2 sp</span></p></td><td><p><span>2 sp</span></p></td><td><p><span>2 sp</span></p></td></tr><tr><td><p><span>2</span></p></td><td><p><span>16</span></p></td><td><p><span>4 cp</span></p></td><td><p><span>3 sp</span></p></td><td><p><span>3 sp</span></p></td><td><p><span>3 sp</span></p></td><td><p><span>3 sp</span></p></td></tr><tr><td><p><span>3</span></p></td><td><p><span>18</span></p></td><td><p><span>8 cp</span></p></td><td><p><span>5 sp</span></p></td><td><p><span>5 sp</span></p></td><td><p><span>5 sp</span></p></td><td><p><span>5 sp</span></p></td></tr><tr><td><p><span>4</span></p></td><td><p><span>19</span></p></td><td><p><span>1 sp</span></p></td><td><p><span>7 sp</span></p></td><td><p><span>8 sp</span></p></td><td><p><span>8 sp</span></p></td><td><p><span>8 sp</span></p></td></tr><tr><td><p><span>5</span></p></td><td><p><span>20</span></p></td><td><p><span>2 sp</span></p></td><td><p><span>9 sp</span></p></td><td><p><span>1 gp</span></p></td><td><p><span>1 gp</span></p></td><td><p><span>1 gp</span></p></td></tr><tr><td><p><span>6</span></p></td><td><p><span>22</span></p></td><td><p><span>3 sp</span></p></td><td><p><span>1 gp, 5 sp</span></p></td><td><p><span>2 gp</span></p></td><td><p><span>2 gp</span></p></td><td><p><span>2 gp</span></p></td></tr><tr><td><p><span>7</span></p></td><td><p><span>23</span></p></td><td><p><span>4 sp</span></p></td><td><p><span>2 gp</span></p></td><td><p><span>2 gp, 5 sp</span></p></td><td><p><span>2 gp, 5 sp</span></p></td><td><p><span>2 gp, 5 sp</span></p></td></tr><tr><td><p><span>8</span></p></td><td><p><span>24</span></p></td><td><p><span>5 sp</span></p></td><td><p><span>2 gp, 5 sp</span></p></td><td><p><span>3 gp</span></p></td><td><p><span>3 gp</span></p></td><td><p><span>3 gp</span></p></td></tr><tr><td><p><span>9</span></p></td><td><p><span>26</span></p></td><td><p><span>6 sp</span></p></td><td><p><span>3 gp</span></p></td><td><p><span>4 gp</span></p></td><td><p><span>4 gp</span></p></td><td><p><span>4 gp</span></p></td></tr><tr><td><p><span>10</span></p></td><td><p><span>27</span></p></td><td><p><span>7 sp</span></p></td><td><p><span>4 gp</span></p></td><td><p><span>5 gp</span></p></td><td><p><span>6 gp</span></p></td><td><p><span>6 gp</span></p></td></tr><tr><td><p><span>11</span></p></td><td><p><span>28</span></p></td><td><p><span>8 sp</span></p></td><td><p><span>5 gp</span></p></td><td><p><span>6 gp</span></p></td><td><p><span>8 gp</span></p></td><td><p><span>8 gp</span></p></td></tr><tr><td><p><span>12</span></p></td><td><p><span>30</span></p></td><td><p><span>9 sp</span></p></td><td><p><span>6 gp</span></p></td><td><p><span>8 gp</span></p></td><td><p><span>10 gp</span></p></td><td><p><span>10 gp</span></p></td></tr><tr><td><p><span>13</span></p></td><td><p><span>31</span></p></td><td><p><span>1 gp</span></p></td><td><p><span>7 gp</span></p></td><td><p><span>10 gp</span></p></td><td><p><span>15 gp</span></p></td><td><p><span>15 gp</span></p></td></tr><tr><td><p><span>14</span></p></td><td><p><span>32</span></p></td><td><p><span>1 gp, 5 sp</span></p></td><td><p><span>8 gp</span></p></td><td><p><span>15 gp</span></p></td><td><p><span>20 gp</span></p></td><td><p><span>20 gp</span></p></td></tr><tr><td><p><span>15</span></p></td><td><p><span>34</span></p></td><td><p><span>2 gp</span></p></td><td><p><span>10 gp</span></p></td><td><p><span>20 gp</span></p></td><td><p><span>28 gp</span></p></td><td><p><span>28 gp</span></p></td></tr><tr><td><p><span>16</span></p></td><td><p><span>35</span></p></td><td><p><span>2 gp, 5 sp</span></p></td><td><p><span>13 gp</span></p></td><td><p><span>25 gp</span></p></td><td><p><span>36 gp</span></p></td><td><p><span>40 gp</span></p></td></tr><tr><td><p><span>17</span></p></td><td><p><span>36</span></p></td><td><p><span>3 gp</span></p></td><td><p><span>15 gp</span></p></td><td><p><span>30 gp</span></p></td><td><p><span>45 gp</span></p></td><td><p><span>55 gp</span></p></td></tr><tr><td><p><span>18</span></p></td><td><p><span>38</span></p></td><td><p><span>4 gp</span></p></td><td><p><span>20 gp</span></p></td><td><p><span>45 gp</span></p></td><td><p><span>70 gp</span></p></td><td><p><span>90 gp</span></p></td></tr><tr><td><p><span>19</span></p></td><td><p><span>39</span></p></td><td><p><span>6 gp</span></p></td><td><p><span>30 gp</span></p></td><td><p><span>60 gp</span></p></td><td><p><span>100 gp</span></p></td><td><p><span>130 gp</span></p></td></tr><tr><td><p><span>20</span></p></td><td><p><span>40</span></p></td><td><p><span>8 gp</span></p></td><td><p><span>40 gp</span></p></td><td><p><span>75 gp</span></p></td><td><p><span>150 gp</span></p></td><td><p><span>200 gp</span></p></td></tr><tr><td><p><span>20 (critical success)</span></p></td><td><p><span>—</span></p></td><td><p><span>—</span></p></td><td><p><span>50 gp</span></p></td><td><p><span>90 gp</span></p></td><td><p><span>175 gp</span></p></td><td><p><span>300 gp</span></p></td></tr></tbody></table>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287581,
+        "modifiedTime": 1781952287581,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!njHllrdSxUY7xQTE.z2TnKB3TiRrCJ3wo"
+    },
+    {
+      "sort": 200000,
+      "name": "Recueillir des Informations",
+      "type": "text",
+      "_id": "V25LYqJDMvhhuP81",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>[[/act gather-information]]</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287581,
+        "modifiedTime": 1781952287581,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!njHllrdSxUY7xQTE.V25LYqJDMvhhuP81"
+    }
+  ],
+  "folder": "62UEuBt6cMUW6435",
+  "categories": [],
+  "sort": -100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952287581,
+    "modifiedTime": 1781952287581,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!njHllrdSxUY7xQTE"
+}

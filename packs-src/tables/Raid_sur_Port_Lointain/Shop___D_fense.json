@@ -1,0 +1,165 @@
+{
+  "folder": "ekoK5aIIpEFAn0Lk",
+  "name": "Shop - Défense",
+  "_id": "7ZsJqLj0O3JkdaWm",
+  "img": "icons/svg/d20-grey.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "name": "Balistes de rechange",
+      "img": "modules/kctg-2e/images/Balista.webp",
+      "documentUuid": "Item.0hvV9sAdteCHp3VP",
+      "_id": "tlC30CmJ6ZB7cmm3",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959922448,
+        "modifiedTime": 1781959922448,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!7ZsJqLj0O3JkdaWm.tlC30CmJ6ZB7cmm3"
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        2,
+        3
+      ],
+      "name": "Barricades de fortune",
+      "img": "icons/environment/traps/spiked-wall.webp",
+      "documentUuid": "Item.k74WHmUwuEP2KN6B",
+      "_id": "hIM2AzNOKVtzRSYH",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959922448,
+        "modifiedTime": 1781959922448,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!7ZsJqLj0O3JkdaWm.hIM2AzNOKVtzRSYH"
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        4,
+        5
+      ],
+      "name": "Bataillon",
+      "img": "icons/environment/people/infantry-army.webp",
+      "documentUuid": "Item.bhr8IkltzkzNbYWi",
+      "_id": "NeMmU5KKGObk8D7g",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959922448,
+        "modifiedTime": 1781959922448,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!7ZsJqLj0O3JkdaWm.NeMmU5KKGObk8D7g"
+    },
+    {
+      "type": "document",
+      "weight": 2,
+      "range": [
+        6,
+        7
+      ],
+      "name": "Brouillard Kroass-goll",
+      "img": "icons/magic/air/fog-gas-smoke-blue-gray.webp",
+      "documentUuid": "Item.uX82pCENr7sZNFEN",
+      "_id": "Z0uUfHf8rlnJiJfS",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959922448,
+        "modifiedTime": 1781959922448,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!7ZsJqLj0O3JkdaWm.Z0uUfHf8rlnJiJfS"
+    },
+    {
+      "type": "document",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "name": "Garnison d'élite",
+      "img": "systems/pf2e/icons/abilities/military-organization-emblem.webp",
+      "documentUuid": "Item.eIAvv6ruWrYgOXWE",
+      "_id": "lyGnF3a1ZX0C0hau",
+      "description": "",
+      "drawn": false,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781959922448,
+        "modifiedTime": 1781959922448,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!tables.results!7ZsJqLj0O3JkdaWm.lyGnF3a1ZX0C0hau"
+    }
+  ],
+  "replacement": false,
+  "displayRoll": true,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781959922448,
+    "modifiedTime": 1781959924464,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "formula": "1d8",
+  "sort": 400000,
+  "_key": "!tables!7ZsJqLj0O3JkdaWm"
+}

@@ -1,0 +1,106 @@
+{
+  "folder": "y3fnfog0i80zp3VN",
+  "name": "Soie des âmes",
+  "type": "equipment",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<p>Cette cape fluide, couvre et dissimule le corps de son porteur. La cape vous permet de Lancer @UUID[Actor.Ot9kLPaNmBuWVFzG.Item.BnMZUSNc06Cvc9MK]{Fantasme} comme un tour de magie occulte inné. Bien qu'elle soit d'un gris terne naturellement, lorsqu'elle est investie la cape adopte les couleurs et les motifs de son environnement. Vous obtenez un bonus d'objet de <strong>+1 à vos tests de Discrétion</strong>.</p>"
+    },
+    "rules": [
+      {
+        "key": "FlatModifier",
+        "selector": [
+          "stealth"
+        ],
+        "value": 1,
+        "type": "item"
+      }
+    ],
+    "slug": null,
+    "_migration": {
+      "version": 0.955,
+      "lastMigration": null
+    },
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "invested",
+        "magical",
+        "occult"
+      ],
+      "rarity": "uncommon"
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "level": {
+      "value": 4
+    },
+    "quantity": 1,
+    "baseItem": null,
+    "bulk": {
+      "value": 0.1
+    },
+    "hp": {
+      "value": 0,
+      "max": 0
+    },
+    "hardness": 0,
+    "price": {
+      "value": {
+        "gp": 80
+      }
+    },
+    "equipped": {
+      "carryType": "worn",
+      "invested": null
+    },
+    "containerId": null,
+    "size": "med",
+    "material": {
+      "type": null,
+      "grade": null
+    },
+    "identification": {
+      "status": "identified",
+      "unidentified": {
+        "name": "Objet inhabituel",
+        "img": "modules/kctg-2e/images/apparel/Common%20Robes.webp",
+        "data": {
+          "description": {
+            "value": ""
+          }
+        }
+      }
+    },
+    "usage": {
+      "value": "worncloak"
+    },
+    "subitems": []
+  },
+  "img": "modules/kctg-2e/images/apparel/Common%20Robes.webp",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1775823107604,
+    "modifiedTime": 1781955438080,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "pvXpmh0FtRzWF5kz",
+  "sort": 800000,
+  "_key": "!items!pvXpmh0FtRzWF5kz"
+}

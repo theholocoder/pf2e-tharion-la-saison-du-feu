@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "oBeqXnUBL4TgLCul",
+  "name": "Armes",
+  "color": null,
+  "sorting": "a",
+  "_id": "sY5cEK8VtJwB8brZ",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781953529198,
+    "modifiedTime": 1781953529198,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!sY5cEK8VtJwB8brZ"
+}

@@ -1,0 +1,65 @@
+{
+  "name": "Règles : La Nuit des Sceaux",
+  "_id": "yF95mji4l1VFTmsq",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Influence",
+      "type": "text",
+      "_id": "pV6pHONEHxoy77sm",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Cadre</h2><p>Pour les événements \"Nuit des Sceaux\", on utilise le sous-système <strong>Influence</strong> de Pathfinder 2e. La soirée est découpée en rounds.</p><ul><li><strong>Initiative</strong> : on joue à l'initiative ; à ton tour, tu as <strong>3 minutes</strong> (timer Foundry) pour ton \"moment\".</li><li><p><strong>1 action par tour</strong> : tu choisis une table de faction (un conseiller) et tu fais <strong>1 action</strong> parmi :</p><ul><li><strong>Influencer</strong> : faire un jet adapté ; <strong>succès = +1</strong> point d'Influence, <strong>succès critique = +2</strong>, <strong>échec = +0</strong>, <strong>échec critique = -1</strong>.</li><li><strong>Découvrir</strong> : observer / discuter pour comprendre ses leviers (jet de Perception ou autre compétence) ; tu obtiens une info utile (faiblesse, résistance, etc...). Permet également de connaître gratuitement la position du conseiller à propos de l'un des points à l'ordre du jour.</li></ul></li><li><strong>RP libre</strong> : entre les actions, tu peux parler et jouer ton rôle ; seuls les \"moments d'action\" comptent mécaniquement.</li></ul><h2>Seuils d'influence</h2><ul><li><strong>Influence 2</strong> : posture mineure (le conseiller s'ouvre, révèle un vrai enjeu / une condition).</li><li><strong>Influence 4</strong> : soutien conditionnel (compromis possible, contrepartie explicite).</li><li><strong>Influence 6</strong> : <em>sway</em> possible (engagement officiel sur <strong>1</strong> des 3 points).</li></ul><h2>Cachets de faction</h2><p>Votre faction dispose d'un petit nombre de <strong>Cachets</strong> (réserve commune). Un Cachet représente un appui officiel (lettre scellée, recommandation, faveur, crédit, bénédiction...).</p><ul><li><p><strong>Dépense (1 Cachet)</strong> : tu gagnes <strong>+1</strong> point d'Influence sur le conseiller.</p></li><li><strong>Garde-fou</strong> : un seul Cachet peut être utilisé par joueur par round.</li></ul><h2>Plaidoirie finale</h2><p>Atteindre <strong>Influence 6</strong> rend le conseiller \"prêt à basculer\", mais la décision finale se joue en <strong>plaidoirie</strong>.</p><ul><li><strong>Éligibles</strong> : tout PJ ayant déjà gagné <strong>au moins 1 point d'Influence</strong> sur ce conseiller pendant la soirée.</li><li><strong>Moment</strong> : en général en fin de soirée (ou dès que le MJ annonce que le sujet se fige).</li><li><p><strong>Action</strong> : chaque PJ éligible peut utiliser son action <strong>Influencer</strong> pour une plaidoirie (30–60 s) et annoncer :</p><ul><li>quel <strong>point de l'ordre du jour</strong> il veut faire basculer ;</li><li>vers quelle <strong>position</strong> (sa version / son compromis).</li></ul></li><li><strong>Départage</strong> : si plusieurs PJ veulent modifier le même point à l'ordre du jour pour des positions différentes, alors jet d'Influence cohérent (compétence du conseiller, ou Diplomatie si justifiée, le meilleur résultat <strong>fixe la position</strong>.</li></ul><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287582,
+        "modifiedTime": 1781952287582,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!yF95mji4l1VFTmsq.pV6pHONEHxoy77sm"
+    }
+  ],
+  "folder": "62UEuBt6cMUW6435",
+  "categories": [],
+  "sort": 400000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952287582,
+    "modifiedTime": 1781952287582,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!yF95mji4l1VFTmsq"
+}

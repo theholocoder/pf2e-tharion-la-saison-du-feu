@@ -1,0 +1,347 @@
+{
+  "folder": "UolKw5udJByNBKLA",
+  "name": "Port-Lointain",
+  "_id": "nSrD7CYmIMXSO3nc",
+  "navigation": false,
+  "thumb": "worlds/la-saison-du-feu/assets/scenes/nSrD7CYmIMXSO3nc-thumb.webp",
+  "width": 1152,
+  "height": 768,
+  "padding": 0,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "grid": {
+    "type": 0,
+    "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": true,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 1
+  },
+  "environment": {
+    "darknessLevel": 0.34424694928543265,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0.13861386138613863,
+      "intensity": 0.3,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.634703196347032,
+      "intensity": 0.3,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [],
+  "walls": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "fog",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": false
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "off",
+      "forceInitialView": false
+    },
+    "hexplorer": {
+      "enabled": false
+    },
+    "pf2e-visioner": {
+      "disableAVS": false,
+      "hiddenIndicatorHalf": 10,
+      "dimThreshold": 0.25,
+      "partyTokenStateCache": {
+        "6818b8b5-aefd-5e84-ae83-e5f84e57ef67": {
+          "tokenId": "xiniYo0F3gQJiypQ",
+          "actorId": "hI8aw92xUf8JrGwW",
+          "actorSignature": "6818b8b5-aefd-5e84-ae83-e5f84e57ef67",
+          "name": "Crunch",
+          "savedAt": 1779381813749,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "267ab4f8-6e02-5381-9b17-1ca6b6fec20c": {
+          "tokenId": "3jy0ucar3OLRMBgw",
+          "actorId": "4JJx19WX3keKtWc3",
+          "actorSignature": "267ab4f8-6e02-5381-9b17-1ca6b6fec20c",
+          "name": "Chiro Kono",
+          "savedAt": 1779381813747,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "b45e14a2-cc58-56f3-9692-5fbc26403a7f": {
+          "tokenId": "fgWm6JocCgpSWBbh",
+          "actorId": "vnbxV9V5uO9VtNpf",
+          "actorSignature": "b45e14a2-cc58-56f3-9692-5fbc26403a7f",
+          "name": "Fenn Brindebois",
+          "savedAt": 1779381813748,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "fbda0cfc-3bac-5c3e-9678-3df02c200c68": {
+          "tokenId": "Va6fNuuhbMxvAMly",
+          "actorId": "5YzIiMtxAdWmeLGM",
+          "actorSignature": "fbda0cfc-3bac-5c3e-9678-3df02c200c68",
+          "name": "Biscotte",
+          "savedAt": 1779381813748,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "a349ff10-71c3-519b-9e6d-49ad3d0f537c": {
+          "tokenId": "KnqlWmNZRs9aHd8i",
+          "actorId": "v6Wg8Rj9Ulde9396",
+          "actorSignature": "a349ff10-71c3-519b-9e6d-49ad3d0f537c",
+          "name": "Voss Vitriox",
+          "savedAt": 1779381813749,
+          "visibility": {},
+          "cover": {},
+          "effects": [
+            {
+              "id": "I1BoeOH6skSPNy0M",
+              "sourceId": null,
+              "name": "Caché",
+              "flags": {
+                "aggregateOffGuard": true,
+                "visibilityState": "hidden",
+                "effectTarget": "subject"
+              },
+              "system": {
+                "description": {
+                  "value": "<p>Aggregated off-guard for hidden vs multiple observers.</p>",
+                  "gm": ""
+                },
+                "rules": [
+                  {
+                    "key": "EphemeralEffect",
+                    "predicate": [
+                      "target:signature:b4afa66a-826f-5957-b8c2-9b31b223219e"
+                    ],
+                    "selectors": [
+                      "strike-attack-roll",
+                      "spell-attack-roll",
+                      "strike-damage",
+                      "attack-spell-damage",
+                      "impulse-attack-roll"
+                    ],
+                    "uuid": "Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg",
+                    "slug": null,
+                    "priority": 100,
+                    "ignored": false,
+                    "requiresEquipped": null,
+                    "requiresInvestment": null,
+                    "affects": "target",
+                    "adjustName": true,
+                    "alterations": []
+                  }
+                ],
+                "slug": null,
+                "traits": {
+                  "otherTags": [],
+                  "value": []
+                },
+                "level": {
+                  "value": 1
+                },
+                "duration": {
+                  "value": -1,
+                  "unit": "unlimited",
+                  "expiry": null,
+                  "sustained": false
+                },
+                "tokenIcon": {
+                  "show": false
+                },
+                "unidentified": true,
+                "start": {
+                  "value": 90218255658,
+                  "initiative": 12
+                },
+                "badge": null,
+                "fromSpell": false,
+                "publication": {
+                  "title": "",
+                  "authors": "",
+                  "license": "OGL",
+                  "remaster": false
+                },
+                "_migration": {
+                  "version": 0.955,
+                  "previous": {
+                    "schema": null,
+                    "foundry": "13.351",
+                    "system": "7.12.2"
+                  }
+                },
+                "context": null
+              }
+            }
+          ],
+          "observerStates": {}
+        },
+        "294bc7ee-2448-56a7-9b24-ddf2987b8ed2": {
+          "tokenId": "dy9fOZe28cESy7q1",
+          "actorId": "lnFPuksqWTb5tWCn",
+          "actorSignature": "294bc7ee-2448-56a7-9b24-ddf2987b8ed2",
+          "name": "Logan",
+          "savedAt": 1779388406449,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        }
+      }
+    },
+    "simple-timekeeping": {
+      "darknessSync": "default"
+    },
+    "conversation-hud": {
+      "sceneConversation": "oIFIq4xcuswKMuIj",
+      "sceneConversationVisibilityOff": true
+    },
+    "pf2e": {
+      "rulesBasedVision": null,
+      "hearingRange": null,
+      "environmentTypes": [],
+      "syncDarkness": "default"
+    },
+    "levels-3d-preview": {
+      "particlePreset2": "dust"
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781956014737,
+    "modifiedTime": 1781956104605,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "navName": "",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Port-Lointain",
+      "background": {
+        "color": "#999999",
+        "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/lieux/port-lointain.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!nSrD7CYmIMXSO3nc.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "active": false,
+  "navOrder": 0,
+  "sort": 400000,
+  "_key": "!scenes!nSrD7CYmIMXSO3nc",
+  "templates": []
+}

@@ -1,0 +1,107 @@
+{
+  "name": "Maren Kestrel",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><h2>Apparence</h2><p>-</p><h2>Informations</h2><p>Employée aux docks pour la gestion des arrivages et marchandises en partance, logistique.</p></div><div style=\"flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 1rem;\"><div style=\"background: #0000000d; padding: 1rem; border-radius: 5px; border: 1px solid #0000001a;\"><p><strong>Ascendance</strong> <span>Humain</span></p><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Statut</strong> <span>Vivante</span></p></div></div></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.TCWqCSk2ZgjlefTy",
+          "JournalEntry.8VyXotuzt5R67msT",
+          "JournalEntry.bhWy3Ii5n8EQHf6y"
+        ],
+        "notes": "<p><strong>Vocation</strong> Employée aux docks pour la gestion des arrivages et marchandises en partance, logistique</p><h2>Interactions avec les PJ</h2><ul><li><p>Maren dit à Logan qu’il existe parfois des cargaisons à double trace :</p><ul><li><p>un manifeste officiel “propre” pour la Concorde et le Conseil de la Brèche,</p></li><li><p>et un second libellé (codes internes Mille Voiles) qui ne passe que par 2–3 mains.</p></li></ul><p>Elle n’accuse personne, mais elle dit que \"ces caisses sensibles sont envoyées hors des axes habituels, parfois vers le sud, quand la météo est mauvaise\". Elle le prévient : “Si tu veux être utile à Mille Voiles, apprends à reconnaître les caisses qu’on ne doit pas perdre… et celles qu’on ne doit pas voir.”</p></li></ul>",
+        "tagMode": false
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/maren-kestrel.webp",
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Maren Kestrel</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "k3uR0WtE4T6FiO1v",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463920,
+        "modifiedTime": 1781952463920
+      },
+      "_key": "!journal.pages!uLRv6S5RHlYYdz2M.k3uR0WtE4T6FiO1v"
+    }
+  ],
+  "_id": "uLRv6S5RHlYYdz2M",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 500000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463920,
+    "modifiedTime": 1781952463920,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!uLRv6S5RHlYYdz2M"
+}

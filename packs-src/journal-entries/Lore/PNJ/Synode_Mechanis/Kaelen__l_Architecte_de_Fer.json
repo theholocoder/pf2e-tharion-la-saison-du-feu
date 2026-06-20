@@ -1,0 +1,85 @@
+{
+  "name": "Kaelen, l'Architecte de Fer",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "",
+        "linkedLocations": [],
+        "linkedShops": [],
+        "associates": [],
+        "notes": "",
+        "tagMode": false,
+        "sheetTypeLabelOverride": "PNJ",
+        "tags": [
+          "synode-mechanis"
+        ]
+      },
+      "icon-override": "fa-solid fa-lock"
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Kaelen, l'Architecte de Fer</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "FFhG9CO6RQD8eoJE",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463927,
+        "modifiedTime": 1781952463927
+      },
+      "_key": "!journal.pages!nUJTCuJVi0IGhx3I.FFhG9CO6RQD8eoJE"
+    }
+  ],
+  "_id": "nUJTCuJVi0IGhx3I",
+  "folder": "nX6vOl55lCHct9X3",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463927,
+    "modifiedTime": 1781952463927,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!nUJTCuJVi0IGhx3I"
+}

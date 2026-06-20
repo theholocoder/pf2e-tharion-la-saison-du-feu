@@ -1,0 +1,107 @@
+{
+  "name": "Intendant Sébastien Valerion",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><p>Homme d'affaires élégant, manipulateur né. Chaleureux en public, impitoyable en privé, maître du \"cadeau empoisonné\".</p></div><div style=\"flex: 1; min-width: 250px; display: flex; flex-direction: column; gap: 1rem;\"><div style=\"background: #0000001a; padding: 1rem; border-radius: 5px; border: 1px solid #0000003b;\"><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Rôle</strong><br>Trésorier en chef et négociateur principal</p><p></p></div></div><div style=\"background: #0000001a; padding: 1rem; border-radius: 5px; border: 1px solid #0000003b;\"><div style=\"display: flex; justify-content: space-between; margin-bottom: 0.5rem;\"><p><strong>Age</strong> <span>62 ans</span></p><p></p></div></div></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [
+          "JournalEntry.yFJlaXDYOZLxEKw2"
+        ],
+        "associates": [
+          "JournalEntry.TCWqCSk2ZgjlefTy"
+        ],
+        "notes": "",
+        "tagMode": false
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/intendant-sebastien-valerion.webp",
+      "tab-overrides": [
+        {
+          "key": "info",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": true
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Intendant Sébastien Valerion</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "OPpjTQyFfSUKs21Y",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463912,
+        "modifiedTime": 1781952463912
+      },
+      "_key": "!journal.pages!WbYRhFGe0ublZS3z.OPpjTQyFfSUKs21Y"
+    }
+  ],
+  "_id": "WbYRhFGe0ublZS3z",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 400000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463912,
+    "modifiedTime": 1781952463912,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!WbYRhFGe0ublZS3z"
+}

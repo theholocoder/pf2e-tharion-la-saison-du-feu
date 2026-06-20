@@ -1,2 +1,10 @@
-packs/*/*.log
-packs/*/LOG*
+Session.vim
+node_modules/
+dist/
+pnpm-debug.log*
+packs/
+packs-src/.state/
+.tmp/
+packs-src-test/
+/public/modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork
+/public/modules/lazybobcat-pf2e-tharion-la-saison-du-feu/packs

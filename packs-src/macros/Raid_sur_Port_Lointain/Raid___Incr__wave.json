@@ -1,0 +1,28 @@
+{
+  "folder": "49K5RQHL3gSHGAp7",
+  "name": "Raid - Incr. wave",
+  "type": "script",
+  "_id": "7kwOmuKhMHAkWoq3",
+  "author": "cmVdgkCvP47fJwWP",
+  "img": "icons/svg/dice-target.svg",
+  "scope": "global",
+  "command": "const drawing = Tagger.getByTag(\"counter\")[0];\n\nif (!drawing) {\n  ui.notifications.warn(\"No object found with tag 'counter'\");\n  return;\n}\n\n// Handle both object/document cases\nconst doc = drawing.document ?? drawing;\n\n// Get text\nconst text = doc.text;\n\nif (!text) {\n  ui.notifications.warn(\"Object has no text\");\n  return;\n}\n\n// Find first number\nconst match = text.match(/\\d+/);\n\nif (!match) {\n  ui.notifications.warn(\"No number found\");\n  return;\n}\n\nconst current = parseInt(match[0]);\nconst updated = current + 1;\n\n// Replace number\nconst newText = text.replace(/\\d+/, updated);\n\n// Update\nawait doc.update({\n  text: newText\n});\n\nui.notifications.info(`Counter is now ${updated}`);",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952732959,
+    "modifiedTime": 1781952732959,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!macros!7kwOmuKhMHAkWoq3"
+}

@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "CdFUSxBswseJmTVd",
+  "name": "Raid sur Port-Lointain",
+  "color": null,
+  "sorting": "a",
+  "_id": "Dx6purTmgQESaGAi",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951983373,
+    "modifiedTime": 1781951983373,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!Dx6purTmgQESaGAi"
+}

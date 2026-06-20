@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "N2HjtIzi5S3sYSpf",
+  "name": "Cimetière",
+  "color": null,
+  "sorting": "a",
+  "_id": "6iWPxhhK8nkz2oZs",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951207520,
+    "modifiedTime": 1781951207520,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!6iWPxhhK8nkz2oZs"
+}

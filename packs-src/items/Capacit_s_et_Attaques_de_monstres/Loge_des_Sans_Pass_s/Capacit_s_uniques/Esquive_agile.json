@@ -1,0 +1,78 @@
+{
+  "img": "systems/pf2e/icons/actions/Reaction.webp",
+  "name": "Esquive agile",
+  "system": {
+    "actionType": {
+      "value": "reaction"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": "defensive",
+    "description": {
+      "value": "<p><strong>Déclencheur</strong> Une créature vous cible avec une attaque et vous pouvez voir l'attaquant.</p>\n<p><strong>Conditions</strong> Vous n'êtes pas Surchargé</p>\n<hr />\n<p>Vous esquivez habilement le coup et obtenez un bonus de circonstances de +2 à la CA contre l'attaque déclencheuse.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "license": "OGL",
+      "remaster": false,
+      "title": "Pathfinder Core Rulebook",
+      "authors": ""
+    },
+    "rules": [
+      {
+        "domain": "ac",
+        "key": "RollOption",
+        "option": "nimble-dodge",
+        "toggleable": true
+      },
+      {
+        "key": "FlatModifier",
+        "predicate": [
+          "nimble-dodge"
+        ],
+        "selector": "ac",
+        "type": "circumstance",
+        "value": 2
+      }
+    ],
+    "traits": {
+      "value": [],
+      "otherTags": []
+    },
+    "slug": "nimble-dodge",
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "deathNote": false
+  },
+  "type": "action",
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "createdTime": 1769277476656,
+    "modifiedTime": 1770487056732,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "effects": [],
+  "folder": "ooD0d1LOIJSNQnzl",
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {
+    "babele": {
+      "translated": true,
+      "hasTranslation": true,
+      "originalName": "Nimble Dodge"
+    }
+  },
+  "_id": "Qv57FFSPLQggCuTO",
+  "sort": 200000,
+  "_key": "!items!Qv57FFSPLQggCuTO"
+}

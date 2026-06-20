@@ -1,0 +1,78 @@
+{
+  "folder": "ZjholY5m0dq3NMZk",
+  "name": "Malédiction du phénix",
+  "type": "feat",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.955,
+      "previous": null
+    },
+    "description": {
+      "value": "<p>Utilisez la macro suivante pour automatiser : @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.macros.Macro.tKGvexjZDUZdbWLK]</p><hr /><p>Votre personnage est mort en portant la marque du phénix. Cela n'est pas sans conséquences. Sur un jet d'attaque, le phénix tente de prendre le contrôle sur votre personnage. Jetez un [[/r 1d20 #Malédiction du phénix]] :</p><ul><li><p>De 1 à 2 : vous êtes bien trop perturbé, c'est le phénix qui décide de votre action à la place de l'attaque. De plus, vous êtes @UUID[Compendium.pf2e.conditionitems.yblD8fOR1J8rDwEQ]{Confus} jusqu'au début de votre prochain tour. (action perdue).</p></li><li><p>De 2 à 5 : le phénix détourne votre attention, vous ne prenez pas cette attaque et devrez attendre une nouvelle opportunité (action perdue).</p></li><li><p>De 6 à 18 : rien ne se passe</p></li><li><p>de 19 à 20 : vous parvenez à canalyser la puissance du phénix dans votre attaque qui, si elle touche, inflige @Damage[(@actor.level)d6[fire]] supplémentaires.</p><p></p></li></ul>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "Note",
+        "selector": [
+          "attack-roll"
+        ],
+        "text": "Déclenchez la malédiction du phénix : @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.macros.Macro.tKGvexjZDUZdbWLK]"
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [],
+      "rarity": "unique"
+    },
+    "level": {
+      "value": 1
+    },
+    "category": "bonus",
+    "onlyLevel1": false,
+    "maxTakable": 1,
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "prerequisites": {
+      "value": []
+    },
+    "subfeatures": {
+      "proficiencies": {},
+      "senses": {},
+      "suppressedFeatures": []
+    },
+    "location": null
+  },
+  "_id": "Ep30MqmSz5TuT9cm",
+  "img": "icons/creatures/birds/songbird-yellow-flying.webp",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.12.2",
+    "createdTime": 1780339039750,
+    "modifiedTime": 1780648031382,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!Ep30MqmSz5TuT9cm"
+}

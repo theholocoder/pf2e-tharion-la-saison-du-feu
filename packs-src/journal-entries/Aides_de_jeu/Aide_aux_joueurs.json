@@ -1,0 +1,338 @@
+{
+  "name": "Aide aux joueurs",
+  "_id": "8ylCl7rNcRfoRSw3",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Actions de compétences",
+      "type": "text",
+      "_id": "tvaFaQs9gQQjdN6A",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<footer><p></p></footer><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Compétence</th><th>Attribut clé</th><th>Actions inexpérimentées</th><th>Actions qualifiées</th></tr></thead><tbody><tr><th>Acrobaties</th><td>Dextérité</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.21WIfSu7Xd7uKqV8]{Déplacement acrobatique} <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.Qf1ylAbdVi1rkc8M]{Manœuvrer en vol} <span class=\"action-glyph\">1</span></td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{Garder l'équilibre} <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.kMcV8e5EZUxa6evt]{Se faufiler}<sup>E</sup></td></tr><tr><th>Arcanes</th><td>Intelligence</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Se souvenir}<sup>G</sup> <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{Apprendre un sort}<sup>E, G</sup></td></tr><tr><td> </td><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.d9gbpiQjChYDYA2L]{Déchiffrer un texte}<sup>E, G</sup></td></tr><tr><td> </td><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.OizxuPb44g3eHPFh]{Emprunter un sort arcanique}<sup>E</sup></td></tr><tr><td> </td><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identifier la magie}<sup>E, G</sup></td></tr><tr><th>Artisanat</th><td>Intelligence</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]{Réparer}<sup>E</sup></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{Fabriquer}<sup>I</sup></td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Se souvenir}<sup>G</sup> <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{Gagner de l'argent}<sup>G, I</sup></td></tr><tr><td> </td><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.Q4kdWVOf2ztIBFg1]{Identifier l'alchimie}<sup>E</sup></td></tr><tr><th>Athlétisme</th><td>Force</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Croc-en-jambe} <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{Désarmer} <span class=\"action-glyph\">1</span></td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]{Escalader} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.c8TGiZ48ygoSPofx]{Nager} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Ouvrir de force} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pousser} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{Repositionner} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Saisir} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Sauter en longueur} <span class=\"action-glyph\">2</span></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Sauter en hauteur} <span class=\"action-glyph\">2</span></td><td> </td></tr><tr><th>Connaissance</th><td>Intelligence</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Se souvenir}<sup>G</sup> <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{Gagner de l'argent}<sup>G, I</sup></td></tr><tr><th>Diplomatie</th><td>Charisme</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.OX4fy22hQgUHDr0q]{Faire bonne impression}<sup>E</sup></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.plBGdZhqq5JBl1D8]{Recueillir des informations}<sup>E</sup></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.DCb62iCBrJXy0Ik6]{Solliciter} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><th>Discrétion</th><td>Dextérité</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV]{Dissimuler un objet} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Être furtif} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Se cacher} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><th>Duperie</th><td>Charisme</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.GkmbTGfg8KcgynOA]{Créer une diversion} <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Feinter} <span class=\"action-glyph\">1</span></td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{Mentir}</td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.AJstokjdG6iDjVjE]{Se faire passer pour}<sup>E</sup></td><td> </td></tr><tr><th>Intimidation</th><td>Charisme</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.tHCqgwjtQtzNqVvd]{Contraindre}<sup>E</sup></td><td> </td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Démoraliser} <span class=\"action-glyph\">1</span></td><td> </td></tr><tr><th>Médecine</th><td>Sagesse</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Administrer les premiers secours} <span class=\"action-glyph\">2</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.TC7OcDa7JlWbqMaN]{Soigner la maladie}<sup>I</sup></td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Se souvenir}<sup>G</sup> <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh]{Soigner le poison} <span class=\"action-glyph\">1</span></td></tr><tr><td> </td><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Soigner les blessures}<sup>E</sup></td></tr><tr><th>Nature</th><td>Sagesse</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.q9nbyIF0PEBqMtYe]{Diriger un animal} <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{Apprendre un sort}<sup>E, G</sup></td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Se souvenir}<sup>G</sup> <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identifier la magie}<sup>E, G</sup></td></tr><tr><th>Occultisme</th><td>Intelligence</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Se souvenir}<sup>G</sup> <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{Apprendre un sort}<sup>E, G</sup></td></tr><tr><td> </td><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.d9gbpiQjChYDYA2L]{Déchiffrer un texte}<sup>E, G</sup></td></tr><tr><td> </td><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identifier la magie}<sup>E, G</sup></td></tr><tr><th>Religion</th><td>Sagesse</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Se souvenir}<sup>G</sup> <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{Apprendre un sort}<sup>E, G</sup></td></tr><tr><td> </td><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.d9gbpiQjChYDYA2L]{Déchiffrer un texte}<sup>E, G</sup></td></tr><tr><td> </td><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{Identifier la magie}<sup>E, G</sup></td></tr><tr><th>Représentation</th><td>Charisme</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]{Se produire} <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{Gagner de l'argent}<sup>G, I</sup></td></tr><tr><th>Société</th><td>Intelligence</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Se souvenir}<sup>G</sup> <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.ftG89SjTSa9DYDOD]{Créer une contrefaçon}<sup>I</sup></td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]{Subsister}<sup>G, I</sup></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.d9gbpiQjChYDYA2L]{Déchiffrer un texte}<sup>E, G</sup></td></tr><tr><th>Survie</th><td>Sagesse</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.fJImDBQfqfjKJOhk]{S'orienter}<sup>E</sup></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.SB7cMECVtE06kByk]{Couvrir ses traces}<sup>E</sup></td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]{Subsister}<sup>G, I</sup></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]{Pister}<sup>E</sup></td></tr><tr><th>Vol</th><td>Dextérité</td><td>@UUID[Compendium.pf2e.actionspf2e.Item.ijZ0DDFpMkWqaShd]{Escamoter un objet} <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.2EE4aF4SZpYf0R6H]{Crocheter une serrure} <span class=\"action-glyph\">2</span></td></tr><tr><td> </td><td> </td><td>@UUID[Compendium.pf2e.actionspf2e.Item.RDXXE7wMrSPCLv5k]{Voler} <span class=\"action-glyph\">1</span></td><td>@UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{Désamorcer un dispositif} <span class=\"action-glyph\">2</span></td></tr><tr><td colspan=\"4\"><p><sup>E</sup> Cette action de compétence est utilisée au cours de l'exploration.<br><sup>G</sup> C'est une action de compétence générale.<br><sup>I</sup> Cette action de compétence est utilisée au cours des intermèdes.</p></td></tr></tbody></table><p><em>Partie : Règles du jeu</em><span style=\"float:right\"><em>Livre du joueur pg. 227</em></span></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287563,
+        "modifiedTime": 1781952287563,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!8ylCl7rNcRfoRSw3.tvaFaQs9gQQjdN6A"
+    },
+    {
+      "sort": 0,
+      "name": "Actions basiques",
+      "type": "text",
+      "_id": "hh6RMTI0KoLuJcAB",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Action</th><th>Traits</th><th>Description</th></tr></thead><tbody><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{Aider} <span class=\"pf2-icon\">R</span></td><td></td><td>Test DD 15 pour donner un bonus de circonstances de +1 au test de compétence assisté ou au jet d'attaque (succès critique : +2, +3 si maître, +4 si légendaire).</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.qm7xptMSozAinnPS]{Arrêter une chute} <span class=\"pf2-icon\">R</span></td><td></td><td>Utiliser Acrobaties pour ralentir votre chute lorsque vous volez.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Bondir} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Sauter horizontalement de 3 mètres (4,50 mètres si votre Vitesse est de 9 mètres ou plus) ou verticalement de 90 centimètres et de 1,50 mètre horizontalement.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Chercher} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>concentration</p></section><section class=\"traits\"><p>secret</p></section></td><td>Balayer une zone à la recherche de signes de créatures ou d'objets en utilisant la Perception.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.H6v1VgowHaKHnVlG]{Creuser} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Se déplacer jusqu'à sa vitesse de creusement.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.UWdRX1VelipCzrCg]{Détourner le regard} <span class=\"pf2-icon\">1</span></td><td></td><td>Obtenir un bonus de circonstances de +2 contre les capacités visuelles.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.1xRFPTFtWtGJ9ELw]{Deviner les intentions} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>concentration</p></section><section class=\"traits\"><p>secret</p></section></td><td>Voir si une créature est en train de mentir.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.UHpkTuCtyaPqiCAB]{Faire un pas} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Se déplacer de 1,50 mètre sans déclencher de réaction.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.VjxZFuUXrCU94MWR]{Frapper} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>attaquer</p></section></td><td>Attaquer avec une arme ou une attaque à mains nues.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.pvQ5rY2zrtPI614F]{Interagir} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>manipulation</p></section></td><td>Attraper un objet, ouvrir une porte, sortir un objet ou faire une action similaire.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Lever un bouclier} <span class=\"pf2-icon\">1</span></td><td></td><td>Interposer un bouclier pour bénéficier de son bonus à la CA.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.Bcxarzksqt9ezrs6]{Marcher rapidement} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Se déplacer jusqu'à votre Vitesse.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.3f5DMFu8fPiqHpRg]{Maintenir} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>concentration</p></section></td><td>Étendre la durée d'un effet qui possède une durée \"maintenu...\" ou un avantage lorsque vous le maintenez. Une durée étendue dure jusqu'à la fin de votre prochain tour.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Mise à l'abri} <span class=\"pf2-icon\">1</span></td><td></td><td>Obtenir un abri ou obtenir un abri supérieur si vous avez un abri.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Ramper} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Se déplacer de 1,50 mètre alors que vous êtes @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{À terre}.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.wQYmDStjdjn0I26t]{Relâcher} <span class=\"pf2-icon\">F</span></td><td><section class=\"traits\"><p>manipulation</p></section></td><td>Relâcher quelque chose que vous tenez sans déclencher de réaction.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Relever} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Vous vous relever d'être @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{À terre}.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.A72nHGUtNXgY5Ey9]{Retarder} <span class=\"pf2-icon\">1</span></td><td></td><td>Choisir ceci lorsque votre tour commence. Commencez votre tour plus tard.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.AjLSHZSWQ90exdLo]{Révoquer} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>concentration</p></section></td><td>Mettre un terme à un effet qui indique que vous pouvez le Révoquer. Met un terme entièrement à l'effet sauf indication contraire.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.HYNhdaPtF1QmQbR3]{Se jeter à terre} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Tomber @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{À terre}.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.PM5jvValFkbFH3TV]{Se mettre en selle} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Grimper sur un animal allié plus grand que vous pour obtenir de le chevaucher.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{Se raccrocher in extremis} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>manipulation</p></section></td><td>Tenter d'attraper quelque chose pour arrêter une chute.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{Signaler} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>audible</p></section><section class=\"traits\"><p>manipulation</p></section><section class=\"traits\"><p>visuel</p></section></td><td>Révéler une créature qui n'est pas observée.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{Voler} <span class=\"pf2-icon\">1</span></td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Se déplacer jusqu'à votre vitesse de vol. Se déplacer vers le haut compte comme un terrain difficile. Vous pouvez vous déplacer droit vers le bas de 3 mètre par tranche de 1,50 mètre de déplacement que vous dépensez. Si vous êtes en vol à la fin de votre tour et n'avez pas Voler durant ce round, vous chutez.</td></tr></tbody></table><hr><h3>Parler</h3><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"></tr></thead><tbody><tr><td><p>Tant que vous pouvez agir, vous pouvez aussi parler. Vous n'avez pas besoin de dépenser d'action pour parler, mais comme un round représente 6 secondes de temps, vous ne pouvez généralement prononcer qu'une seule phrase par round. Les utilisations spéciales de la parole, comme tenter un test de compétence de Duperie pour mentir, nécessitent de dépenser des actions et possèdent leurs propres conditions. Toutes les paroles ont un trait audible. Si vous communiquez autrement que par la parole, d'autres règles peuvent s'appliquer. Par exemple, le langage des signes est visuel et non audible.</p></td></tr></tbody></table><hr><p><em>Partie : Jouer la partie</em><span style=\"float:right\"><em>Livre des joueurs pg. 416-419</em></span></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287563,
+        "modifiedTime": 1781952287563,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!8ylCl7rNcRfoRSw3.hh6RMTI0KoLuJcAB"
+    },
+    {
+      "sort": 200000,
+      "name": "Etats",
+      "type": "text",
+      "_id": "wsT9TFce0I0ASFww",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"></tr></thead><tbody><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{À terre}</td><td>Vous êtes @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Pris au dépourvu} avec une pénalité de circonstances de -2 aux jets d'attaques. Les seuls actions que vous pouvez accomplir consistent à @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Ramper} et à Vous relever. Vous relever met un terme à l'état @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{À terre}. Vous pouvez vous @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Mettre à l'abri} lorsque vous êtes à terre, obtenant un abri supérieur contre les attaques à distance (mais restez Pris au dépourvu).</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Accéléré}</td><td>Vous obtenez 1 action supplémentaire au début de votre tour à chaque round. Nombre d'effets qui vous rendent Accéléré spécifient les types d'actions supplémentaires que vous pouvez utiliser. Comme accéléré prend effet au début de votre tour, vous n'obtenez pas des actions immédiatement si vous devenez Accéléré au cours de votre tour.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Affaibli}</td><td>Vous subissez une pénalité de statut égale à la valeur de votre état Affaibli aux jets et aux DD basés sur la Force, y compris les jets d'attaques au corps-à-corps basés sur la force, aux jets de dégâts basés sur la Force et aux tests d'Athlétisme.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agrippé}</td><td>Vous êtes @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilisé} et @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Pris au dépourvu}. Si vous tentez une action de manipulate, vous devez réussir un @Check[flat|dc:5] sous peine de la perdre.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Aveuglé}</td><td>Vous ne pouvez pas voir. Pour vous, tout terrain normal est considéré comme un terrain difficile. Vous ne pouvez rien détecter en utilisant la vision. Vous faites automatiquement un échec critique sur vos tests de Perception qui nécessitent que vous soyez capable de voir et si la vision est votre seul sens précis, vous subissez une pénalité de statut de –4 à vos tests de Perception. Vous êtes immunisé aux effets visuels. Aveuglé surpasse ébloui. Aveugle prend le pas sur @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ébloui}.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]{Brisé}</td><td>Un objet brisé ne peut être utilisé, pas plus qu'il n'accorde de bonus. Une armure brisée accirde son bonus d'objet à la CA, mais donne une pénalité de statut à la CA (-1 pour une armure légère, -2 pour une armure intermédiaire ou -3 pour une armure lourde). Un effet qui rend un objet brisé réduit les PV de l'objet à son Seuil de rupture.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Confus}</td><td>Vous êtes @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Pris au dépourvu}, ne considérez personne comme un allié et ne pouvez Retarder, Préparer ou utiliser des réactions. Utilisez toutes vos actions pour Frapper ou lancer des tours de magie offensifs. Le MJ détermine la cible aléatoirement. Si vous n'avez pas d'autre option, vous vous ciblez vous-même, vous touchant automatiquement. S'il est impossible pour vous d'attaquer ou de lancer des sorts, vous babillez de manière incohérente, en gâchant vos actions. Chaque fois que vous subissez des dégâts d'une attaque ou d'un sort, tentez un @Check[flat|dc:11] pour mettre un terme à cet état.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.9qGBRpbX9NEwtAAr]{Contrôlé}</td><td>Celui qui vous contrôle dirige vos actions.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.lDVqvLKA6eF3Df60]{Dégâts persistants}</td><td>Au lieu de subir les dégâts persistants immédiatement, vous les subissez à la fin de chacun de vos tours, lançant les dés de dégâts à chaque fois. Après avoir subi des dégâts persistants, lancez un @Check[flat|dc:15] pour voir si vous récupérez. Si vous réussissez, l'état se termine. Vous ou un allié peut aider à récupérer, vous permettant de faire un test nu supplémentaire. Il faut y passer 2 actions et il doit s'agir de quelque chose qui devrait raisonnablement aider contre la source des dégâts. Le MJ peut réduire le DD à 10, mettre un terme aux dégâts automatiquement ou changer le nombre d'actions.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drainé}</td><td>Vous subissez une pénalité de statut égale à la valeur de votre état Drainé sur les tests basés sur la Constitution, tels que les jets de Vigueur. Vous perdez des Points de vie égaux à votre niveaux multiplié par la valeur de l'état drainé et votre montant de Points de vie maximum est réduit du même montant. Lorsque vous regagnez des Points de vie en vous reposant pendant 8 heures, la valeur de votre état Drainé est réduite de 1, mais vous ne récupérez pas immédiatement les Points de vie perdus.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Ébloui}</td><td>Toutes les créatures et les objets vous sont masqués.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Effrayé}</td><td>Vous subissez une pénalité de statut égale à la valeur à tous les tests et DD. À la fin de chacun de vos tours, la valeur décroît de 1.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{En fuite}</td><td>Lors de votre tour, vous dépensez chaque action à tenter d'échapper de la source de l'état aussi rapidement que possible. Vous ne pouvez Retarder ou Préparer.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Entravé}</td><td>Vous êtes attaché et pouvez à peine bouger ou une créature vous a coincé. Vous êtes @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilisé} et @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Pris au dépourvu} et vous ne pouvez utiliser aucune action avec les traits attaque ou manipulation sauf pour tenter de @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Vous échapper} ou d'@UUID[Compendium.pf2e.actionspf2e.Item.SjmKHgI7a5Z9JzBx]{Ouvrir de force} vos liens. Entravé prend le pas sur @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Agrippé}.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Étourdi}</td><td>Vous ne pouvez agir. La valeur de l'état Étourdi indique combien d'actions totales vous perdez. Chaque fois que vous regagnez des actions, réduisez le nombre par la valeur de votre état Étourdi, puis réduiser la valeur de votre état Étourdi par le nombre d'actions perdues. Si Étourdi possède une durée, perdez toutes vos actions pendant la durée indiquée. Étourdi prend le pas sur Ralenti. Les actions perdues du fait d'être Étourdi sont décomptées de celles de l'état Ralenti.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fasciné}</td><td>Vous subissez une pénalité de statut de -2 à la Perception et aux tests de compétence et vous ne pouvez utiliser des actions avec le trait concentration à moins qu'elle ne soit en lien avec le sujet de ce qui vous fascine. Cet état se termine si une créature accomplit des actions hostiles envers vous ou n'importe lequel de vos alliés.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigué}</td><td>Vous subissez une pénalité de statut de -1 à la CA et aux jets de sauvegarde. Au cours de l'exploration, vous ne pouvez choisir d'activité d'exploration. Vous récupérez de la fatigue après une nuit entière de repos.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilisé}</td><td>Vous ne pouvez pas accomplir d'action avec le trait déplacement. Si vous êtes @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilisé} par quelque chose qui vous maintient en place et une force externe souhaite vous déplace, la force doit réussir un test contre le DD de l'effet qui vous maintient en place ou contre la défense applicable de la créature qui vous maintient en place (habituellement un DD de Vigueur) .</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Nauséeux}</td><td>Vous subissez une pénalité de statut égale à la valeur de l'état sur tous les tests et les DD. Vous ne pouvez ingérer volontairement quoi que ce soit. Vous pouvez passer une action à vomir pour tenter un test de Vigueur contre le DD de l'effet qui vous rend Nauséeux. En cas de succès, vous réduisez la valeur de 1 (de 2 sur un succès critique).</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Maladroit}</td><td>Vous subissez une pénalité de statut égale à la valeur de votre état Maladroit aux tests basés sur la Dextérité et les DD, y compris la CA, les jets de Réflexes, les attaques à distance et les tests de compétence qui utilisent Acrobaties, Discrétion et Vol.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralysé}</td><td>Vous êtes @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Pris au dépourvu} et ne pouvez accomplir d'action à l'exception de Vous souvenir et d'autres qui ne nécessitent que votre esprit. Vous ne pouvez pas @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Chercher}</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Pétrifié}</td><td>Vous ne pouvez agir, ni percevoir quoi que ce soit. Vous êtes un objet avec le double de votre Encombrement normal (typiquement 12 pour une taille Moyenne ou 6 pour une taille Petite), une CA 9, une Solidité 8 et le même nombre de Points de vie actuels que vous aviez lorsque vous étiez en vie.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Pris au dépourvu}</td><td>Vous subissez une pénalité de circonstances de -2 à la CA.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Ralenti}</td><td>Lorsque vous regagnez vos actions au début de votre tour, réduisez le nombre d'actions par la valeur de votre état Ralenti. Vous ne perdez pas d'actions immédiatement si vous êtes Ralenti au cours de votre tour.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Sourd}</td><td>Vous ne pouvez entendre. Vous obtenez automatiquement un échec critique aux tests de Perceptionqui nécessitent d'entendre. Vous subissez une pénalité de statut de -2 aux tests de Perception pour déterminer l'initiative et aux tests qui impliquent le sont mais qui sont également basés sur d'autres sens. Si vous accomplissez une action qui possède le trait audible, vous devez réussir un @Check[flat|dc:5] ou l'action est perdue. Vous êtes immunisé contre les effets audibles.</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.D5mg6Tc7Jzrj6ro7]{Surchargé}</td><td>Vous êtes @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Maladroit 1} et subissez une pénalité de -3 mètres à toutes vos Vitesses (minimum 1,50 mètre).</td></tr><tr><td>@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupéfié}</td><td>Vous subissez une pénalité de statut égal à la valeur de l'état aux tests et aux DD basés sur l'Intelligence, la Sagesse ou le Charisme, y compris les jets de Volonté, les attaques et les DD de sort et les tests de compétence appropriés. Si vous Lancez un sort, il est interrompu à moins que vous n'obteniez un succès au test nu (DD = 5 + valeur).</td></tr></tbody></table><hr><p><em>Partie : Appendice des états</em><span style=\"float:right\"><em>Livre des joueurs pg. 442</em></span></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287563,
+        "modifiedTime": 1781952287563,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!8ylCl7rNcRfoRSw3.wsT9TFce0I0ASFww"
+    },
+    {
+      "sort": 300000,
+      "name": "Traits",
+      "type": "text",
+      "_id": "hOaCMfLPt5lNyXaw",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h3>Traits d'armure</h3><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Trait</th><th>Description</th></tr></thead><tbody><tr><td><section class=\"traits\"><p>Bruyant</p></section></td><td>@Localize[PF2E.TraitDescriptionNoisy]</td></tr><tr><td><section class=\"traits\"><p>Confort</p></section></td><td>@Localize[PF2E.TraitDescriptionComfort]</td></tr><tr><td><section class=\"traits\"><p>Souple</p></section></td><td>@Localize[PF2E.TraitDescriptionFlexible]</td></tr><tr><td><section class=\"traits\"><p>Rempart</p></section></td><td>@Localize[PF2E.TraitDescriptionBulwark]</td></tr></tbody></table><p><span style=\"float:right\"><em>Livre du joueur pg. 271-272</em></span></p><hr><h3>Traits d'arme</h3><p>Les armes et les attaques à mains nues peuvent avoir ces traits. Les armes fabriquées et utilisées par une ascendance donnée (telles qu'une lame elfique incurvée) ont souvent le trait de cette ascendance.</p><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Trait</th><th>Description</th></tr></thead><tbody><tr><td><section class=\"traits\"><p>À mains nues</p></section></td><td>@Localize[PF2E.TraitDescriptionUnarmed]</td></tr><tr><td><section class=\"traits\"><p>Agile</p></section></td><td>@Localize[PF2E.TraitDescriptionAgile]</td></tr><tr><td><section class=\"traits\"><p>Allonge</p></section></td><td>@Localize[PF2E.TraitDescriptionReach]</td></tr><tr><td><section class=\"traits\"><p>Attaché</p></section></td><td>@Localize[PF2E.TraitDescriptionAttached]</td></tr><tr><td><section class=\"traits\"><p>Balayage</p></section></td><td>@Localize[PF2E.TraitDescriptionSweep]</td></tr><tr><td><section class=\"traits\"><p>Croc-en-jambe</p></section></td><td>@Localize[PF2E.TraitDescriptionTrip]</td></tr><tr><td><section class=\"traits\"><p>Croc-en-jambe à distance</p></section></td><td>@Localize[PF2E.TraitDescriptionRangedTrip]</td></tr><tr><td><section class=\"traits\"><p>Désarmer</p></section></td><td>@Localize[PF2E.TraitDescriptionDisarm]</td></tr><tr><td><section class=\"traits\"><p>Deux mains</p></section></td><td>@Localize[PF2E.TraitDescriptionTwoHand]</td></tr><tr><td><section class=\"traits\"><p>Dissimulable</p></section></td><td>@Localize[PF2E.TraitDescriptionConcealable]</td></tr><tr><td><section class=\"traits\"><p>Fatal</p></section></td><td>@Localize[PF2E.TraitDescriptionFatal]</td></tr><tr><td><section class=\"traits\"><p>Finesse</p></section></td><td>@Localize[PF2E.TraitDescriptionFinesse]</td></tr><tr><td><section class=\"traits\"><p>Jet</p></section></td><td>@Localize[PF2E.TraitDescriptionThrown]</td></tr><tr><td><section class=\"traits\"><p>Joute</p></section></td><td>@Localize[PF2E.TraitDescriptionJousting]</td></tr><tr><td><section class=\"traits\"><p>Jumelle</p></section></td><td>@Localize[PF2E.TraitDescriptionTwin]</td></tr><tr><td><section class=\"traits\"><p>Main libre</p></section></td><td>@Localize[PF2E.TraitDescriptionFreeHand]</td></tr><tr><td><section class=\"traits\"><p>Moine</p></section></td><td>@Localize[PF2E.TraitDescriptionMonk]</td></tr><tr><td><section class=\"traits\"><p>Mortel</p></section></td><td>@Localize[PF2E.TraitDescriptionDeadly]</td></tr><tr><td><section class=\"traits\"><p>Non-létal</p></section></td><td>@Localize[PF2E.TraitDescriptionNonlethal]</td></tr><tr><td><section class=\"traits\"><p>Parade</p></section></td><td>@Localize[PF2E.TraitDescriptionParry]</td></tr><tr><td><section class=\"traits\"><p>Percutant</p></section></td><td>@Localize[PF2E.TraitDescriptionForceful]</td></tr><tr><td><section class=\"traits\"><p>Polyvalent</p></section></td><td>@Localize[PF2E.TraitDescriptionVersatile]</td></tr><tr><td><section class=\"traits\"><p>Pousser</p></section></td><td>@Localize[PF2E.TraitDescriptionShove]</td></tr><tr><td><section class=\"traits\"><p>Prise d'élan</p></section></td><td>@Localize[PF2E.TraitDescriptionBackswing]</td></tr><tr><td><section class=\"traits\"><p>Propulsif</p></section></td><td>@Localize[PF2E.TraitDescriptionPropulsive]</td></tr><tr><td><section class=\"traits\"><p>Saisir</p></section></td><td>@Localize[PF2E.TraitDescriptionGrapple]</td></tr><tr><td><section class=\"traits\"><p>Traître</p></section></td><td>@Localize[PF2E.TraitDescriptionBackstabber]</td></tr><tr><td><section class=\"traits\"><p>Volée</p></section></td><td>@Localize[PF2E.TraitDescriptionVolley]</td></tr></tbody></table><p><span style=\"float:right\"><em>Pathfinder Player Core pg. 282-283</em></span></p><hr><h3>Trait Convocation</h3><p>Les sorts ayant le trait convocation peuvent convoquer des créatures, typiquement des créatures possédant un trait particulier. De telles créatures peuvent être trouvées dans le livre des monstres. Sauf indication contraire, la créature doit être courante. Elle obtient le trait convoqué et elle doit apparaître dans un espace inoccupé suffisant pour la contenir. Le niveau le plus élevé de créature que le sort peut invoquer dépend du rang du sort comme indiqué ci-dessous. Le sort peut toujours convoquer une créature de niveau inférieur si le personnage le désire. Ces règles ne s'appliquent qu'aux sorts qui possèdent le trait convocation. Les autres sorts qui appellent ou invoquent des objets ou des êtres mais qui n'ont pas le trait, comme <em>Convocation d'instrument</em>, fonctionnent comme cela est expliqué dans le sort.</p><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Rang de sort</th><th>Niveau de créature maximal</th></tr></thead><tbody><tr><td>1er</td><td>-1</td></tr><tr><td>2e</td><td>1</td></tr><tr><td>3e</td><td>2</td></tr><tr><td>4e</td><td>3</td></tr><tr><td>5e</td><td>5</td></tr><tr><td>6e</td><td>7</td></tr><tr><td>7e</td><td>9</td></tr><tr><td>8e</td><td>11</td></tr><tr><td>9e</td><td>13</td></tr><tr><td>10e</td><td>15</td></tr></tbody></table><p><span style=\"float:right\"><em>Livre du joueur pg. 360</em></span></p><hr><h3>Traits généraux</h3><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Trait</th><th>Description</th></tr></thead><tbody><tr><td><section class=\"traits\"><p>Additif</p></section></td><td>@Localize[PF2E.TraitDescriptionAdditive]</td></tr><tr><td><section class=\"traits\"><p>Déplacement</p></section></td><td>@Localize[PF2E.TraitDescriptionMove]</td></tr><tr><td><section class=\"traits\"><p>Finesse</p></section></td><td>@Localize[PF2E.TraitDescriptionFinesse]</td></tr><tr><td><section class=\"traits\"><p>Mort</p></section></td><td>@Localize[PF2E.TraitDescriptionDeath]</td></tr><tr><td><section class=\"traits\"><p>Mortel</p></section></td><td>@Localize[PF2E.TraitDescriptionDeadly]</td></tr><tr><td><section class=\"traits\"><p>Mutamagie</p></section></td><td>@Localize[PF2E.TraitDescriptionSpellshape]</td></tr><tr><td><section class=\"traits\"><p>Persévérer</p></section></td><td>@Localize[PF2E.TraitDescriptionPress]</td></tr><tr><td><section class=\"traits\"><p>Posture</p></section></td><td>@Localize[PF2E.TraitDescriptionStance]</td></tr><tr><td><section class=\"traits\"><p>Sophistication</p></section></td><td>@Localize[PF2E.TraitDescriptionFlourish]</td></tr></tbody></table><p><em>Partie : Règles du jeu</em><span style=\"float:right\"><em>Livre du joueur</em></span></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287563,
+        "modifiedTime": 1781952287563,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!8ylCl7rNcRfoRSw3.hOaCMfLPt5lNyXaw"
+    },
+    {
+      "sort": 150000,
+      "name": "Activités d'exploration",
+      "type": "text",
+      "_id": "dVdyKyWTceQ3pBuC",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Vous devez vous déplacer à la moitié de votre vitesse pour utiliser n'importe quelle activité sauf S'empresser.</p><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Activité</th><th>Traits</th><th>Description</th></tr></thead><tbody><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.cYtYKa1gDEl7y2N0]{Défendre}</td><td></td><td>Lever un bouclier avant que le premier tour ne commence.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.Yb0C1uLzeHrVLl7a]{Détection de la magie}</td><td><section class=\"traits\"><p>concentration</p></section></td><td>Détecter la magie à intervalles réguliers.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]{Échapper aux regards}</td><td></td><td>Utiliser Discrétion pour éviter d'être remarqué.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.EwgTZBWsc8qKaViP]{Enquêter}</td><td><section class=\"traits\"><p>concentration</p></section></td><td>Utiliser Se souvenir pour découvrir des indices.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]{Fouiller}</td><td><section class=\"traits\"><p>concentration</p></section></td><td>Chercher les portes secrètes et les dangers.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.UqUDWO0TuSzEAKpw]{Maintenir un effet}</td><td><section class=\"traits\"><p>concentration</p></section></td><td>Maintenir un effet qui peut être maintenu.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.kV3XM0YJeS2KCSOb]{Reconnaître}</td><td><section class=\"traits\"><p>concentration</p></section></td><td>Les membres du groupe obtiennent un bonus de circonstances de +1à leurs tests d'initiative.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.OQaFzDtVEOMWizJJ]{Répéter un sort}</td><td><section class=\"traits\"><p>concentration</p></section></td><td>Lancer de manière répétitive le même sort, poursuivre une Activation ou Maintenir un sort.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.JuqmIAnkL9hVGai8]{S'Empresser}</td><td><section class=\"traits\"><p>déplacement</p></section></td><td>Se déplacer au double de la Vitesse pendant un maximum de modificateur de Constitution x 10 minutes.</td></tr><tr><td>@UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]{Suivre l'expert}</td><td><section class=\"traits\"><p>audible</p></section><section class=\"traits\"><p>concentration</p></section><section class=\"traits\"><p>visuel</p></section></td><td>Obtenir un bonus avec une compétence d'un allié expert. Ajoutez votre niveau si vous êtes inexpérimenté et obtenez un bonus de circonstances de +2 (+3 si votre allié est maître, +4 s'il est légendaire).</td></tr></tbody></table><p><em>Partie : Règles du jeu</em><span style=\"float:right\"><em>Livre du joueur pg. 438</em></span></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287563,
+        "modifiedTime": 1781952287563,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!8ylCl7rNcRfoRSw3.dVdyKyWTceQ3pBuC"
+    },
+    {
+      "sort": 175000,
+      "name": "Soigner les blessures",
+      "type": "text",
+      "_id": "auZQFRGVhr9owPbE",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Afin de @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{Soigner les blessures}, il faut être au moins Qualifié en Médecine et avoir du </p><p>@UUID[Compendium.pf2e.equipment-srd.Item.s1vB3HdXjMigYAnY]{Matériel de guérisseur}.</p><p>Faites un Test de Médecine :</p><p></p><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"></tr><tr><th>Maîtrise</th><th>DD</th><th>Succès des soins</th><th>Soins critiques</th></tr></thead><tbody><tr><td>Qualifié</td><td>15</td><td>2d8</td><td>4d8</td></tr><tr><td>Expert*</td><td>20</td><td>2d8+10</td><td>4d8+10</td></tr><tr><td>Maître*</td><td>30</td><td>2d8+30</td><td>4d8+30</td></tr><tr><td>Légendaire*</td><td>40</td><td>2d8+50</td><td>4d8+50</td></tr></tbody></table><blockquote><p>* Faire un jet contre un DD plus élevé est optionnel.</p></blockquote><hr><p><em>Partie : Règles du jeu</em><span style=\"float:right\"><em>Livre du joueur pg. 242</em></span></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287563,
+        "modifiedTime": 1781952287563,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!8ylCl7rNcRfoRSw3.auZQFRGVhr9owPbE"
+    },
+    {
+      "sort": -100000,
+      "name": "Sommaire",
+      "type": "text",
+      "_id": "BDMVOHx2M1pLAtPB",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@OrderedToC</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287563,
+        "modifiedTime": 1781952287563,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!8ylCl7rNcRfoRSw3.BDMVOHx2M1pLAtPB"
+    },
+    {
+      "sort": -50000,
+      "name": "Macros utiles",
+      "type": "text",
+      "_id": "jDSZIro8yD1f52fu",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Voici une liste de \"macros\" utiles à mettre dans votre barre de sort en bas de l'écran afin d'effectuer certaines actions et jets en un clic.</p><section class=\"info\"><p>La majorité de ces macros nécessitent que vous ayez une cible (touche <strong>T</strong>).</p></section><section class=\"info\"><p>Vous pouvez glisser-déposer la boite de la colonne \"Macro\" directement dans votre barre.</p></section><h2>Utile en toute circonstance</h2><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:left\"><th>Macro</th><th>Description</th></tr></thead><tbody><tr><td>@UUID[Macro.IZTlCR2ba3m1CQzg]{Basic Action Macros}</td><td>Ouvre un menu avec toutes les actions de combat, d'exploration et d'intermède (downtime)</td></tr><tr><td>@UUID[Macro.OAzmKa7V93VkWhlq]{Se souvenir}</td><td>Effectue un jet secret pour <strong>Se souvenir</strong> couvrant toutes les compétences d'un coup. Utile pour le GM !</td></tr><tr><td>@UUID[Macro.dwWN00HRnePMqruH]{Soigner les blessures}</td><td>Soigner les blessures hors combat ou en combat avec le don @UUID[Actor.4JJx19WX3keKtWc3.Item.oFjD4cEzJDeyFRd0]{Médecine militaire} (<strong>nécessite</strong>: qualifié en Médecine)</td></tr></tbody></table><p></p><h2>Actions de combat</h2><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:left\"><th>Macro</th><th>Description</th></tr></thead><tbody><tr><td>@UUID[Macro.yJB05b6Z10NoOXIh]{Chercher : Perception}</td><td>Cherche un ennemi ou un élément caché (en combat), effetue un jet de perception.</td></tr><tr><td>@UUID[Macro.o2e9ATD7KfPXg86J]{Démoraliser : Intimidation}</td><td>Effectue un jet d'Intimidation sur la cible pour la démoraliser et indique si c'est un succès ou un échec.</td></tr><tr><td>@UUID[Macro.S9hMtH45aqKoj8dm]{Saisir : Athlétisme}</td><td>Effectue un jet d'Atlhétisme sur la cible pour l'attraper et indique si c'est un succès ou un échec.</td></tr><tr><td>@UUID[Macro.6nnWt53Id5rLszUd]{Croc-en-jambe : Athlétisme}</td><td>Effectue un jet d'Athlétisme sur la cible pour la faire tomber au sol et indique si c'est un succès ou un échec.</td></tr><tr><td>@UUID[Macro.tzAAVZEeoE6QyCYu]{S'échapper : Acrobaties}@UUID[Macro.fOwfaFpltNJVqILs]{S'échapper : Athlétisme}</td><td>Effectue un jet pour s'échapper lorsqu'on est saisi et indique si c'est un succès ou un échec.</td></tr><tr><td>@UUID[Macro.Kpl40K0TqepIrNWZ]{Feinter : Duperie}</td><td>Effectue une feinte de coquinou sur la cible et indique si c'est un succès ou un échec.</td></tr><tr><td>@UUID[Macro.JM0KQ89e7GWNmjQk]{Se cacher : Discrétion}</td><td>Tentative pour se cacher derrière un élément de décor et détermine le succès pour les ennemis.</td></tr></tbody></table><p></p><h2>Actions d'exploration</h2><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:left\"><th>Macro</th><th>Description</th></tr></thead><tbody><tr><td>@UUID[Macro.Csmku82QAwKj8VMF]{Exploration : Échapper aux regards}</td><td>Pour se faire discret dans un donjon</td></tr><tr><td>@UUID[Macro.uT3c7izTdhzvf77W]{Pister : Survie}</td><td>Pour pister une cible</td></tr></tbody></table><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287563,
+        "modifiedTime": 1781952287563,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!8ylCl7rNcRfoRSw3.jDSZIro8yD1f52fu"
+    }
+  ],
+  "folder": "62UEuBt6cMUW6435",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952287563,
+    "modifiedTime": 1781952287563,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!8ylCl7rNcRfoRSw3"
+}

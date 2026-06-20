@@ -1,0 +1,135 @@
+{
+  "name": "Ordre de Myrr",
+  "flags": {
+    "campaign-codex": {
+      "type": "tag",
+      "data": {
+        "linkedActor": null,
+        "description": "",
+        "linkedLocations": [],
+        "linkedShops": [
+          "JournalEntry.cvXCuWvWdIFnojqK"
+        ],
+        "associates": [
+          "JournalEntry.MzKNwNaWzs4Le8wo",
+          "JournalEntry.FzpB2P2FDVVFqyFH",
+          "JournalEntry.5go5O8rMNA4aBVTc",
+          "JournalEntry.kasEOC715unnGmFv",
+          "JournalEntry.1DeW3hkjT1pqlO8R"
+        ],
+        "notes": "",
+        "tagMode": true,
+        "widgets": {
+          "relationship tracker extended": {},
+          "relationshiptrackerscale": {
+            "vnZiV2CIvjRw36Yx": {
+              "relationships": [
+                {
+                  "uuid": "Actor.pjNjM6WinYbh026P",
+                  "value": 0
+                }
+              ]
+            }
+          },
+          "relationship tracker scale": {},
+          "relationshiptrackerextended": {
+            "K1KDpXHkxffFuhM1": {
+              "relationships": [
+                {
+                  "uuid": "Actor.pjNjM6WinYbh026P",
+                  "value": 2
+                }
+              ]
+            }
+          },
+          "reputationtracker": {
+            "cESIHvLeZhTVtB1q": {
+              "reputationValue": 2
+            }
+          }
+        }
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-myrr.webp",
+      "icon-override": "fa-solid fa-moon",
+      "sheet-widgets": [
+        {
+          "id": "cESIHvLeZhTVtB1q",
+          "widgetName": "Reputation Tracker",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        },
+        {
+          "id": "K1KDpXHkxffFuhM1",
+          "widgetName": "Relationship Tracker Extended",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.TagSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Ordre de Myrr</h1><p>Faction details...</p>",
+        "format": 1
+      },
+      "_id": "m9aKIZlC5ODm9PYY",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463877,
+        "modifiedTime": 1781952463877
+      },
+      "_key": "!journal.pages!DDIlm470xhfPF8nU.m9aKIZlC5ODm9PYY"
+    }
+  ],
+  "_id": "DDIlm470xhfPF8nU",
+  "folder": "dJUxAkCzyNimYCar",
+  "categories": [],
+  "sort": 12500,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463877,
+    "modifiedTime": 1781952463877,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!DDIlm470xhfPF8nU"
+}

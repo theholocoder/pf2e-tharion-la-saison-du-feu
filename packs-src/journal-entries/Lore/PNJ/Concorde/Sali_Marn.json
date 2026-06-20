@@ -1,0 +1,169 @@
+{
+  "name": "Sali Marn",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p></p><h2>Informations</h2><p></p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>humain</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn",
+          "JournalEntry.2aL2rdX5TPUpIsiO"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.4K4hSLMVfuGnpzui"
+        ],
+        "notes": "<p>Boniment facile, notes mentales impecables; motivation : vendre tout, surtout aux nouveaux, et glaner les histoires “qui valent plus que l’or” ; particularite : vend aussi des infos (toujours vraies… mais jamais completes).</p>",
+        "tagMode": false,
+        "inventory": [
+          {
+            "itemUuid": "Item.mzTgS8Rzv1YYxp3Z",
+            "itemId": "mzTgS8Rzv1YYxp3Z",
+            "name": "Pansement auto-compressif",
+            "img": "icons/commodities/cloth/cloth-worn-gold.webp",
+            "type": "consumable",
+            "inventoryCategory": "consumable",
+            "ownership": {
+              "default": 0,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 3,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 12,
+            "currency": "gp",
+            "weight": null
+          },
+          {
+            "itemUuid": "Compendium.pf2e.equipment-srd.Item.mSOYAQb8iq1N1S1I",
+            "itemId": "mSOYAQb8iq1N1S1I",
+            "name": "Couteau de chemise",
+            "img": "icons/weapons/daggers/dagger-straight-thin-black.webp",
+            "type": "weapon",
+            "inventoryCategory": "weapon",
+            "ownership": {
+              "default": 2
+            },
+            "quantity": 5,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 0.3,
+            "currency": "gp",
+            "weight": null
+          }
+        ],
+        "widgets": {
+          "actordropper": {
+            "Jytpa3lnVTryAQtw": {
+              "actors": [
+                {
+                  "uuid": "Actor.4j7TT0QD0KMOQuJ3",
+                  "quantity": 1
+                }
+              ]
+            }
+          }
+        },
+        "inventoryCacheVersion": 1
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/sali-marn.webp",
+      "tab-overrides": [
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ],
+      "sheet-widgets": [
+        {
+          "id": "Jytpa3lnVTryAQtw",
+          "widgetName": "Actor Dropper",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Sali Marn</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "lPtdfjocnX7g4ciY",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463910,
+        "modifiedTime": 1781952463910
+      },
+      "_key": "!journal.pages!BI46CY14vbzu3lGr.lPtdfjocnX7g4ciY"
+    }
+  ],
+  "_id": "BI46CY14vbzu3lGr",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 462500,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463910,
+    "modifiedTime": 1781952463910,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!BI46CY14vbzu3lGr"
+}

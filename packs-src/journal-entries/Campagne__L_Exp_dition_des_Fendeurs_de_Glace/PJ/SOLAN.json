@@ -1,0 +1,67 @@
+{
+  "folder": "qxyXuM5bDFpdAn8w",
+  "name": "SOLAN",
+  "_id": "BVW8ZriuS5FVMUbd",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "illustration",
+      "type": "text",
+      "_id": "UchBiZkpl80L2t4f",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/la-saison-du-feu/assets/Max-MJ-Assets/PJs/SOLAN/centaure-rouge-sans-arme.webp\" width=\"300\"><img src=\"worlds/la-saison-du-feu/assets/Max-MJ-Assets/PJs/SOLAN/centaure-rouge-zoome.webp\" width=\"300\">"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952453975,
+        "modifiedTime": 1781952453975,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!BVW8ZriuS5FVMUbd.UchBiZkpl80L2t4f"
+    }
+  ],
+  "categories": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3,
+    "kRrsM5lNzz4djOXr": 3,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453975,
+    "modifiedTime": 1781952453985,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!BVW8ZriuS5FVMUbd"
+}

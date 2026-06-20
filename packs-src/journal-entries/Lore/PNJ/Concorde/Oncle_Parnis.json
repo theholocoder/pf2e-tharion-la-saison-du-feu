@@ -1,0 +1,151 @@
+{
+  "name": "Oncle Parnis",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>Il sent le goudron.</p><h2>Informations</h2><p></p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>nain</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.2aL2rdX5TPUpIsiO",
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.4K4hSLMVfuGnpzui"
+        ],
+        "notes": "<p>Rire gras, odeur de goudron; motivation : ecouler du materiel “tombe du ciel” (ou des docks) sans poser de questions ; particularite : si on gratte, il a vu/entendu parler des tubes de Ligue de Veyra.</p>",
+        "tagMode": false,
+        "inventory": [
+          {
+            "itemUuid": "Item.csOpZa56j46MuIPB",
+            "itemId": "csOpZa56j46MuIPB",
+            "name": "Cristal d'Ether",
+            "img": "modules/kctg-2e/images/Aradite.webp",
+            "type": "treasure",
+            "inventoryCategory": "treasure",
+            "ownership": {
+              "default": 0,
+              "4aaH8Ynb1RGRYofG": 3,
+              "cmVdgkCvP47fJwWP": 3
+            },
+            "quantity": 1,
+            "customPrice": null,
+            "infinite": false,
+            "visibleToPlayers": true,
+            "removeAllLocked": false,
+            "basePrice": 125,
+            "currency": "gp",
+            "weight": null
+          }
+        ],
+        "widgets": {
+          "actordropper": {
+            "vHooYw14212TWsCC": {
+              "actors": [
+                {
+                  "uuid": "Actor.YWa4Vdusb3Ew0RUA",
+                  "quantity": 1
+                }
+              ]
+            }
+          }
+        },
+        "inventoryCacheVersion": 1
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/oncle-parnis.webp",
+      "tab-overrides": [
+        {
+          "key": "inventory",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ],
+      "sheet-widgets": [
+        {
+          "id": "vHooYw14212TWsCC",
+          "widgetName": "Actor Dropper",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Oncle Parnis</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "bJxHUXg9uSAMN4G0",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463908,
+        "modifiedTime": 1781952463908
+      },
+      "_key": "!journal.pages!9IdjfKfNj2hLUrLs.bJxHUXg9uSAMN4G0"
+    }
+  ],
+  "_id": "9IdjfKfNj2hLUrLs",
+  "folder": "svhrDwVyVCe6zUYw",
+  "categories": [],
+  "sort": 184375,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463908,
+    "modifiedTime": 1781952463908,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!9IdjfKfNj2hLUrLs"
+}

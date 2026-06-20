@@ -1,0 +1,93 @@
+{
+  "name": "Théobald Greyheart",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": "Actor.Ot9kLPaNmBuWVFzG",
+        "description": "<div style=\"display: flex; flex-wrap: wrap; gap: 2rem;\"><div style=\"flex: 2; min-width: 250px;\"><h2>Description</h2><p>-</p><h2>Missions effectuées</h2><ul><li><p>01/02 - Port-Lointain</p></li><li><p>19/02 - Les ruines du nord</p></li></ul></div></div>",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.TCWqCSk2ZgjlefTy",
+          "JournalEntry.4K4hSLMVfuGnpzui",
+          "JournalEntry.b9rgIwrWcw6IY3Ac"
+        ],
+        "notes": "",
+        "tagMode": false,
+        "sheetTypeLabelOverride": "PJ",
+        "linkedQuests": [
+          "JournalEntry.mu1zLCiorc5pCkbB"
+        ],
+        "tags": [
+          "PJ"
+        ]
+      }
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Théobald Greyheart - Journal</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "6J6BalBi7GCfAIkZ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952453978,
+        "modifiedTime": 1781952453978
+      },
+      "_key": "!journal.pages!S048cOTREKz1Wkng.6J6BalBi7GCfAIkZ"
+    }
+  ],
+  "_id": "S048cOTREKz1Wkng",
+  "folder": "qxyXuM5bDFpdAn8w",
+  "categories": [],
+  "sort": 103125,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952453978,
+    "modifiedTime": 1781952453978,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!S048cOTREKz1Wkng"
+}

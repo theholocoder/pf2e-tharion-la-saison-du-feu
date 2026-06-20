@@ -1,0 +1,142 @@
+{
+  "name": "Aldren Var",
+  "flags": {
+    "campaign-codex": {
+      "type": "npc",
+      "data": {
+        "linkedActor": null,
+        "description": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><h2>Apparence</h2><p>20–30 ans, cheveux bruns, tenue verte, cape sombre a capuche, grande épée.</p><h2>Informations</h2><p></p></div><div class=\"simple-npc__attributes\"><section><div><p><strong>Ascendance</strong> <span>demi-elfe</span></p></div><div><p><strong>Statut</strong> <span>vivant</span></p></div></section></div></div><p></p>",
+        "linkedLocations": [
+          "JournalEntry.2aL2rdX5TPUpIsiO",
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [],
+        "associates": [
+          "JournalEntry.F7pEQazPGVEfCo5n",
+          "JournalEntry.d1p9pJaEBdfksWdM"
+        ],
+        "notes": "<div class=\"lgc-box-text simple-npc\"><div class=\"simple-npc__description\"><p><strong>Motivation</strong> : revendre de la contrebande importée (dont les tubes) et repartir sans etre mémorisé.</p><p><strong>Particularité</strong> : ne paye jamais en pièces identifiables, seulement en échanges “propres” (cristaux bleus, plaques, outils).</p><p><strong>Oral, signe distinctif</strong> Parle peu et précisément ; ne confirme jamais, il “dévie” et propose un autre sujet.</p><h2>Influence</h2><p><strong>Découverte</strong> Perception DD 16 (il sécurise les sorties et les angles morts), Société DD 15 (vocabulaire de commission/sous-traitance), Connaissances (Lore Contrebande) DD 14 (codes, signaux), Connaissances (Lore Veyra / Guildes) DD 16 (une guilde précise plutôt que “la Ligue”)</p><p><strong>Compétences d'influence</strong> Diplomatie DD 16 (porte de sortie crédible), Duperie DD 17 (se présenter comme un contact/acheteur), Société DD 18 (parler contrat, commission, traçabilité), Larcin DD 18 (preuve contre info), Intimidation DD 20 (menace immédiate et réaliste)</p><p><strong>Influence 2.</strong> Il admet être contrebandier pour une guilde.</p><p><strong>Influence 4.</strong> Il révèle qu'il travaille pour l'Œil de Verre.</p><p><strong>Influence 6.</strong> Il donne le nom de son commanditaire : Maelis Vornac.</p><p><strong>Influence 8.</strong> Il donne un levier exploitable : un jeton d’identification (sceau, ruban, billet codé) et un prochain rendez-vous (date/lieu/signe) avec son contact et/ou le porteur qui récupère le lot. Il décrit aussi un autre convoyeur (capuche différente) déjà croisé.</p><p><strong>Résistances</strong> Accusation frontale “tu travailles pour l’Intendant / la Main de Platine” (+3 DD), exiger des noms complets (+2 DD), parler de justice/morale (+2 DD), humiliation publique au Marché (+3 DD).</p><p><strong>Faiblesses</strong> Promesse de protection/escorte (-3 DD), dire qu’un autre le dénoncera (-2 DD), parler commissions et survie plutôt que trahison (-2 DD), montrer une preuve matérielle (tube, cire, marque) (-2 DD).</p></div></div>",
+        "tagMode": false,
+        "widgets": {
+          "actordropper": {
+            "UvTyZ5pyK5KPy2TL": {
+              "actors": [
+                {
+                  "uuid": "Actor.L8ae8sGqRYls0v0W",
+                  "quantity": 1
+                },
+                {
+                  "uuid": "Actor.8Elh35LmGnYNqVmp",
+                  "quantity": 3
+                }
+              ],
+              "title": "Tokens"
+            }
+          }
+        },
+        "linkedQuests": [
+          "JournalEntry.0vyjjskuhqYKfnFq",
+          "JournalEntry.0Wg1amYyVGFqZ3FM"
+        ],
+        "linkCardNotes": {
+          "linkedLocations": [
+            {
+              "uuid": "JournalEntry.2aL2rdX5TPUpIsiO",
+              "note": "Lieu d'échange de contrebande"
+            }
+          ]
+        },
+        "hiddenAssociates": [
+          "JournalEntry.2aL2rdX5TPUpIsiO"
+        ]
+      },
+      "tab-overrides": [
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": false,
+          "hidden": false
+        }
+      ],
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/aldren-var.webp",
+      "sheet-widgets": [
+        {
+          "id": "UvTyZ5pyK5KPy2TL",
+          "widgetName": "Actor Dropper",
+          "counter": 1,
+          "active": true,
+          "tab": "info"
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.NPCSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Aldren Var</h1><p>NPC details...</p>",
+        "format": 1
+      },
+      "_id": "mpacnQHmF4u00At0",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463925,
+        "modifiedTime": 1781952463925
+      },
+      "_key": "!journal.pages!d24yWSYOeeYePyZY.mpacnQHmF4u00At0"
+    }
+  ],
+  "_id": "d24yWSYOeeYePyZY",
+  "folder": "osBdzL1yz7jtTgfS",
+  "categories": [],
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463925,
+    "modifiedTime": 1781952463925,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!d24yWSYOeeYePyZY"
+}

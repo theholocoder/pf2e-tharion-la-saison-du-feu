@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "gpga7gLDBjeBanmH",
+  "name": "Effets",
+  "color": "#1d9f5c",
+  "sorting": "a",
+  "_id": "gd8rS1C2w7o2zK8H",
+  "description": "",
+  "sort": 400000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781953032965,
+    "modifiedTime": 1781955125863,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!gd8rS1C2w7o2zK8H"
+}

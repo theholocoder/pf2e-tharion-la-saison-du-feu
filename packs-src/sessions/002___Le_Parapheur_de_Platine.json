@@ -1,0 +1,2299 @@
+{
+  "name": "002 - Le Parapheur de Platine",
+  "img": "https://cloudy-foundry.s3.gra.io.cloud.ovh.net/scene/statique/bureau-austere.webp",
+  "caption": "Le bureau est étroit, rectangulaire, taillé dans la pierre claire et trop propre pour être confortable. La lumière y tombe d’une seule fenêtre haute, froide, découpant des ombres nettes sur un tapis sombre sans motif. L’air sent le papier sec, la cire à cacheter et le cuir entretenu.",
+  "description": "<p>Mini-session : un émissaire de la Main de Platine reçoit les PJ dans son bureau à la Citadelle Blanche pour cadrer leur loyauté et leur discrétion. Les PJ peuvent révéler l'existence des tubes trouvés à l'entrepôt et, s'ils le souhaitent, signer une clause de confidentialité provisoire.</p>",
+  "sort": 0,
+  "actors": [
+    {
+      "name": "Soren Carthain, Le Parapheur de Platine",
+      "type": "npc",
+      "_id": "4VVbC0cuOnhpteVE",
+      "img": "tokenizer/npc-images/soren_carthain_le_parapheur_de_platine.avatar.webp?1770487007114",
+      "system": {
+        "attributes": {
+          "hp": {
+            "value": 34,
+            "temp": 0,
+            "max": 34,
+            "details": ""
+          },
+          "ac": {
+            "value": 18,
+            "details": ""
+          },
+          "allSaves": {
+            "value": ""
+          },
+          "speed": {
+            "value": 25,
+            "otherSpeeds": [],
+            "details": ""
+          }
+        },
+        "initiative": {
+          "statistic": "perception"
+        },
+        "details": {
+          "languages": {
+            "value": [],
+            "details": ""
+          },
+          "level": {
+            "value": 3
+          },
+          "blurb": "",
+          "publicNotes": "<p>Commissaire aux contrats de la Main de Platine, Carthain “achète” la certitude et vend du silence.</p><hr /><p><strong>Historique</strong> Issu du réseau bancaire de la Ligue de Veyra, Soren Carthain a appris à convertir les crises en clauses et les rumeurs en preuves écrites. Affecté à Port-Lointain, il sert de filtre : il écoute, encadre, scelle — puis laisse le temps travailler.</p><p><strong>Apparence</strong> Sobre et précis : manteau sombre, gants, parapheur, chaîne de platine. Jamais décoiffé, jamais pressé.</p><p><strong>Personnalité</strong> Froid, méthodique, implacable.</p><p><strong>Oral, signe distinctif</strong> Phrases courtes. N'élève presque jamais la voix. Répète : “Sans écrit, il n'y a pas de vérité.”</p><hr /><p><strong>Découverte</strong> Société DD 16 (comprendre son rôle de filtre), Connaissances (Finance) DD 17 (voir qu'il raisonne en risques), Perception DD 18 (noter qu'il évite soigneusement de “promettre” quoi que ce soit)</p><p><strong>Compétences d'influence</strong> Connaissances (Contrats &amp; Droit commercial) DD 18, Diplomatie DD 20, Duperie DD 21, Intimidation DD 22</p><p><strong>Influence 4</strong>. Il délivre un “cadre” : clause de confidentialité provisoire + canal de dépôt scellé.</p><p><strong>Influence 5.</strong> Il accélère/ralentit un dossier administratif au bénéfice des PJ (accès à un guichet, réduction d'un délai), sans jamais le reconnaître.</p><p><strong>Influence 8.</strong> Il offre une ligne de crédit officieuse (sur le papier avantageuse), au prix d'une dette de rôle-play.</p><p><strong>Résistances.</strong> Tenter de l'émouvoir (+3 au DD), discours moraliste anti-argent (+3), contradictions sans preuve (+2).</p><p><strong>Faiblesses.</strong> Parler clauses/garanties (-3), fournir des faits vérifiables (-2), accepter un cadre écrit (-2).</p>",
+          "privateNotes": "",
+          "publication": {
+            "title": "",
+            "authors": "",
+            "license": "OGL",
+            "remaster": false
+          }
+        },
+        "resources": {},
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "abilities": {
+          "str": {
+            "mod": 3
+          },
+          "dex": {
+            "mod": 3
+          },
+          "con": {
+            "mod": 3
+          },
+          "int": {
+            "mod": 4
+          },
+          "wis": {
+            "mod": 4
+          },
+          "cha": {
+            "mod": 4
+          }
+        },
+        "perception": {
+          "details": "",
+          "mod": 9,
+          "senses": [],
+          "vision": true
+        },
+        "saves": {
+          "fortitude": {
+            "value": 6,
+            "saveDetail": ""
+          },
+          "reflex": {
+            "value": 9,
+            "saveDetail": ""
+          },
+          "will": {
+            "value": 12,
+            "saveDetail": ""
+          }
+        },
+        "skills": {
+          "deception": {
+            "base": 10
+          },
+          "diplomacy": {
+            "base": 10
+          },
+          "performance": {
+            "base": 7
+          },
+          "society": {
+            "base": 9
+          }
+        },
+        "traits": {
+          "value": [
+            "humanoid",
+            "tengu"
+          ],
+          "rarity": "unique",
+          "size": {
+            "value": "med"
+          }
+        }
+      },
+      "prototypeToken": {
+        "name": "Soren Carthain, Le Parapheur de Platine",
+        "displayName": 20,
+        "actorLink": false,
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "tokenizer/npc-images/soren_carthain_le_parapheur_de_platine.token.webp?1770487007114",
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "fit": "contain",
+          "scaleX": 1,
+          "scaleY": 1,
+          "tint": "#ffffff",
+          "alphaThreshold": 0.75
+        },
+        "lockRotation": true,
+        "rotation": 0,
+        "alpha": 1,
+        "disposition": -1,
+        "displayBars": 20,
+        "bar1": {
+          "attribute": "attributes.hp"
+        },
+        "bar2": {
+          "attribute": null
+        },
+        "light": {
+          "negative": false,
+          "priority": 0,
+          "alpha": 0.5,
+          "angle": 360,
+          "bright": 0,
+          "color": null,
+          "coloration": 1,
+          "dim": 0,
+          "attenuation": 0.5,
+          "luminosity": 0.5,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "animation": {
+            "type": null,
+            "speed": 5,
+            "intensity": 5,
+            "reverse": false
+          },
+          "darkness": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "sight": {
+          "enabled": true,
+          "range": 0,
+          "angle": 360,
+          "visionMode": "basic",
+          "color": null,
+          "attenuation": 0.1,
+          "brightness": 0,
+          "saturation": 0,
+          "contrast": 0
+        },
+        "detectionModes": {},
+        "occludable": {
+          "radius": 0
+        },
+        "ring": {
+          "enabled": false,
+          "colors": {
+            "ring": null,
+            "background": null
+          },
+          "effects": 0,
+          "subject": {
+            "scale": 1,
+            "texture": null
+          }
+        },
+        "turnMarker": {
+          "mode": 1,
+          "animation": null,
+          "src": null,
+          "disposition": false
+        },
+        "movementAction": null,
+        "flags": {
+          "monks-tokenbar": {
+            "include": "default"
+          }
+        },
+        "randomImg": false,
+        "appendNumber": false,
+        "prependAdjective": false,
+        "depth": 1
+      },
+      "items": [
+        {
+          "name": "Strike",
+          "type": "melee",
+          "system": {
+            "damageRolls": {
+              "strikeDamageID": {
+                "damage": "1d6+5",
+                "damageType": "bludgeoning",
+                "category": null
+              }
+            },
+            "bonus": {
+              "value": 8
+            },
+            "description": {
+              "value": "",
+              "gm": ""
+            },
+            "publication": {
+              "title": "",
+              "authors": "",
+              "license": "OGL",
+              "remaster": false
+            },
+            "rules": [],
+            "slug": null,
+            "traits": {
+              "otherTags": [],
+              "value": [],
+              "config": {}
+            },
+            "_migration": {
+              "version": null,
+              "previous": null
+            },
+            "action": "strike",
+            "area": null,
+            "attackEffects": {
+              "value": []
+            },
+            "range": null
+          },
+          "_id": "otvQW5MWxcPpr88b",
+          "img": "systems/pf2e/icons/default-icons/melee.svg",
+          "effects": [],
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "createdTime": 1770486657820,
+            "modifiedTime": 1770486657820,
+            "lastModifiedBy": "cmVdgkCvP47fJwWP"
+          },
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Spellcasting",
+          "type": "spellcastingEntry",
+          "system": {
+            "description": {
+              "gm": "",
+              "value": ""
+            },
+            "rules": [],
+            "slug": null,
+            "_migration": {
+              "version": null,
+              "lastMigration": null
+            },
+            "traits": {
+              "otherTags": []
+            },
+            "publication": {
+              "title": "",
+              "authors": "",
+              "license": "OGL",
+              "remaster": false
+            },
+            "ability": {
+              "value": "cha"
+            },
+            "spelldc": {
+              "value": 12,
+              "dc": 20
+            },
+            "tradition": {
+              "value": "arcane"
+            },
+            "prepared": {
+              "value": "innate"
+            },
+            "showSlotlessLevels": {
+              "value": true
+            },
+            "proficiency": {
+              "value": 1
+            },
+            "slots": {
+              "slot0": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot1": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot2": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot3": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot4": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot5": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot6": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot7": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot8": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot9": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot10": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              },
+              "slot11": {
+                "prepared": [],
+                "value": 0,
+                "max": 0
+              }
+            },
+            "autoHeightenLevel": {
+              "value": null
+            },
+            "showUnpreparedSpells": {
+              "value": true
+            }
+          },
+          "_id": "gHdP27Qcj0ZBjv7b",
+          "img": "systems/pf2e/icons/default-icons/spellcastingEntry.svg",
+          "effects": [],
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "createdTime": 1770486657852,
+            "modifiedTime": 1770486657852,
+            "lastModifiedBy": "cmVdgkCvP47fJwWP"
+          },
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "name": "Contrats & Droit commercial",
+          "type": "lore",
+          "system": {
+            "description": {
+              "gm": "",
+              "value": ""
+            },
+            "rules": [],
+            "slug": null,
+            "_migration": {
+              "version": 0.955,
+              "lastMigration": null,
+              "previous": {
+                "schema": null,
+                "foundry": "13.351",
+                "system": "7.10.0"
+              }
+            },
+            "traits": {
+              "otherTags": []
+            },
+            "publication": {
+              "title": "",
+              "authors": "",
+              "license": "OGL",
+              "remaster": false
+            },
+            "mod": {
+              "value": 13
+            },
+            "proficient": {
+              "value": 0
+            }
+          },
+          "effects": [],
+          "_id": "oIhh9BUrF4VWbaCU",
+          "img": "systems/pf2e/icons/default-icons/lore.svg",
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "createdTime": 1770486864149,
+            "modifiedTime": 1770486867470,
+            "lastModifiedBy": "cmVdgkCvP47fJwWP"
+          },
+          "ownership": {
+            "default": 0
+          }
+        }
+      ],
+      "effects": [],
+      "folder": "QtX9e8GFavVjed0i",
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Actor.4VVbC0cuOnhpteVE",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770486594317,
+        "modifiedTime": 1770487007125,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Eliror Thruwin Stromo",
+      "type": "npc",
+      "img": "tokenizer/npc-images/eliror_thruwin_stromo.avatar.webp?1769975037484",
+      "system": {
+        "attributes": {
+          "hp": {
+            "value": 15,
+            "temp": 0,
+            "max": 15,
+            "details": ""
+          },
+          "ac": {
+            "value": 15,
+            "details": ""
+          },
+          "allSaves": {
+            "value": ""
+          },
+          "speed": {
+            "value": 25,
+            "otherSpeeds": [],
+            "details": ""
+          }
+        },
+        "initiative": {
+          "statistic": "perception"
+        },
+        "details": {
+          "languages": {
+            "value": [],
+            "details": ""
+          },
+          "level": {
+            "value": "0"
+          },
+          "blurb": "",
+          "publicNotes": "<p><strong>Historique</strong> Employé des entrepôts depuis l'arrivée à Port-Lointain, spécialisé dans le tri et la conservation des denrées. A vu plusieurs attaques de créatures mais jamais rien d'aussi organisé. Vit seul dans le quartier du Rempart. Payé 2po/mois.</p><p><strong>Apparence</strong> Petit et nerveux (1m10), doigts fins et habiles marqués par le travail de triage. Porte des lunettes de protection et une tunique de bureau adaptée aux entrepôts. Cheveux en bataille, regard perçant mais fatigué.</p><p><strong>Personnalité</strong> Meticuleux, anxieux, observateur.</p><p><strong>Oral, signe distinctif</strong> Voix aiguë qui tremble quand il est stressé. Cligne des yeux fréquemment, joue avec un petit outil de tri quand il réfléchit.</p><hr /><p><strong>Découverte Perception</strong> DD 15 (remarquer sa présence), Médecine DD 13 (état de choc), Connaissances (Entrepôts/Docks) DD 11/Artisanat DD 14 (vêtements et outils d'un spécialiste du tri et conservation)</p><p><strong>Compétences d'influence Duperie</strong> DD 14 (se faire passer pour un secouriste ou une autorité médicale), Intimidation DD 16, Diplomatie DD 16 (l'approcher calmement, valider sa peur ou reconnaître son expertise professionnelle), Persuasion DD 18 (le convaincre que son témoignage est vital pour la sécurité de Port-Lointain et que les autorités ont besoin de son aide)</p><p><strong>Influence 2.</strong> Description précise du comportement des Cisarelles (coordination, sélection ciblée des aliments).</p><p><strong>Influence 4.</strong> Révélation qu'il a vu une créature plus grande diriger les autres depuis l'ombre d'une poutre, ET il mentionne nerveusement une caisse \"spéciale\" marquée de la Ligue de Veyra qui n'a pas été touchée par les Cisarelles (Le Marché Secret).</p><p><strong>Influence 6.</strong> Information détaillée sur la substance résineuse laissée sur les caisses et sa propre expérience des marquages territoriaux d'insectes géants. ET il avoue, en regardant autour de lui, avoir déjà vu des représentants de la Ligue de Veyra récupérer discrètement des caisses similaires ces dernières semaines. Il a trop peur pour en dire plus. (Le Marché Secret).</p><p><strong>Résistances.</strong> Approche agressive (+3 au DD), langage militaire/technique (+2 au DD), ignorer son expertise professionnelle (+2 au DD)</p><p><strong>Faiblesses.</strong> Approche médicale (-3 au DD), valider son travail d'expert (-2 au DD), protection promise (-2 au DD)</p>",
+          "privateNotes": "",
+          "publication": {
+            "title": "",
+            "authors": "",
+            "license": "OGL",
+            "remaster": false
+          },
+          "ethnicity": {
+            "value": "gnome"
+          },
+          "gender": {
+            "value": "masculin"
+          }
+        },
+        "resources": {},
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.10.0"
+          }
+        },
+        "abilities": {
+          "str": {
+            "mod": 2
+          },
+          "dex": {
+            "mod": 2
+          },
+          "con": {
+            "mod": 2
+          },
+          "int": {
+            "mod": 2
+          },
+          "wis": {
+            "mod": 2
+          },
+          "cha": {
+            "mod": 2
+          }
+        },
+        "perception": {
+          "details": "",
+          "mod": 6,
+          "senses": [],
+          "vision": true
+        },
+        "saves": {
+          "fortitude": {
+            "value": 6,
+            "saveDetail": ""
+          },
+          "reflex": {
+            "value": 6,
+            "saveDetail": ""
+          },
+          "will": {
+            "value": 6,
+            "saveDetail": ""
+          }
+        },
+        "skills": {
+          "crafting": {
+            "base": 4,
+            "special": []
+          }
+        },
+        "traits": {
+          "value": [
+            "gnome",
+            "humanoid"
+          ],
+          "rarity": "unique",
+          "size": {
+            "value": "sm"
+          }
+        }
+      },
+      "prototypeToken": {
+        "name": "Eliror Thruwin Stromo",
+        "displayName": 20,
+        "actorLink": false,
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "tokenizer/npc-images/eliror_thruwin_stromo.token.webp?1769975037484",
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "fit": "contain",
+          "scaleX": 1,
+          "scaleY": 1,
+          "tint": "#ffffff",
+          "alphaThreshold": 0.75
+        },
+        "lockRotation": true,
+        "rotation": 0,
+        "alpha": 1,
+        "disposition": -1,
+        "displayBars": 20,
+        "bar1": {
+          "attribute": "attributes.hp"
+        },
+        "bar2": {
+          "attribute": null
+        },
+        "light": {
+          "negative": false,
+          "priority": 0,
+          "alpha": 0.5,
+          "angle": 360,
+          "bright": 0,
+          "color": null,
+          "coloration": 1,
+          "dim": 0,
+          "attenuation": 0.5,
+          "luminosity": 0.5,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "animation": {
+            "type": null,
+            "speed": 5,
+            "intensity": 5,
+            "reverse": false
+          },
+          "darkness": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "sight": {
+          "enabled": true,
+          "range": 0,
+          "angle": 360,
+          "visionMode": "basic",
+          "color": null,
+          "attenuation": 0.1,
+          "brightness": 0,
+          "saturation": 0,
+          "contrast": 0
+        },
+        "detectionModes": {},
+        "occludable": {
+          "radius": 0
+        },
+        "ring": {
+          "enabled": false,
+          "colors": {
+            "ring": null,
+            "background": null
+          },
+          "effects": 0,
+          "subject": {
+            "scale": 1,
+            "texture": null
+          }
+        },
+        "turnMarker": {
+          "mode": 1,
+          "animation": null,
+          "src": null,
+          "disposition": false
+        },
+        "movementAction": null,
+        "flags": {
+          "pf2e": {
+            "linkToActorSize": true,
+            "autoscale": true
+          },
+          "monks-tokenbar": {
+            "include": "default"
+          }
+        },
+        "randomImg": false,
+        "appendNumber": false,
+        "prependAdjective": false,
+        "depth": 1
+      },
+      "items": [
+        {
+          "name": "Strike",
+          "type": "melee",
+          "system": {
+            "damageRolls": {
+              "strikeDamageID": {
+                "damage": "1d4+2",
+                "damageType": "bludgeoning",
+                "category": null
+              }
+            },
+            "bonus": {
+              "value": 6
+            },
+            "description": {
+              "value": "",
+              "gm": ""
+            },
+            "publication": {
+              "title": "",
+              "authors": "",
+              "license": "OGL",
+              "remaster": false
+            },
+            "rules": [],
+            "slug": null,
+            "traits": {
+              "otherTags": [],
+              "value": [],
+              "config": {}
+            },
+            "_migration": {
+              "version": 0.955,
+              "previous": {
+                "schema": null,
+                "foundry": "13.351",
+                "system": "7.10.0"
+              }
+            },
+            "action": "strike",
+            "area": null,
+            "attackEffects": {
+              "value": []
+            },
+            "range": null
+          },
+          "_id": "vR2KnKdWP3WdnDEg",
+          "img": "systems/pf2e/icons/default-icons/melee.svg",
+          "effects": [],
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "lastModifiedBy": null,
+            "createdTime": null,
+            "modifiedTime": null
+          },
+          "ownership": {
+            "default": 0
+          }
+        }
+      ],
+      "effects": [],
+      "folder": "QtX9e8GFavVjed0i",
+      "sort": 200000,
+      "flags": {
+        "core": {
+          "sheetClass": "pf2e.SimpleNPCSheet"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Actor.hsWv5oCPteQNPipD",
+        "duplicateSource": "Actor.Rv46ifnzSk02uqPk",
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770487030816,
+        "modifiedTime": 1770487216349,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "hsWv5oCPteQNPipD",
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "name": "Korran Vraxx",
+      "type": "npc",
+      "_id": "zRW5DbOFuopi0B2Y",
+      "img": "tokenizer/npc-images/korran_vraxx.avatar.webp?1770487334833",
+      "system": {
+        "attributes": {
+          "hp": {
+            "value": 75,
+            "temp": 0,
+            "max": 75,
+            "details": ""
+          },
+          "ac": {
+            "value": 18,
+            "details": ""
+          },
+          "allSaves": {
+            "value": ""
+          },
+          "speed": {
+            "value": 25,
+            "otherSpeeds": [],
+            "details": ""
+          }
+        },
+        "initiative": {
+          "statistic": "perception"
+        },
+        "details": {
+          "languages": {
+            "value": [],
+            "details": ""
+          },
+          "level": {
+            "value": 4
+          },
+          "blurb": "",
+          "publicNotes": "<p>Garde du corps sous contrat, Korran est une porte qui respire.</p><hr /><p><strong>Historique</strong> Mercenaire de longue date, Korran a travaillé pour des caravanes, des banques et des négociateurs. À Port-Lointain, la Main de Platine l'emploie comme dissuasion : présence, contrôle de l'espace, intervention rapide si un “entretien” dégénère.</p><p><strong>Apparence</strong> Minotaure imposant, cornes entretenues, cuir sombre renforcé, mains calleuses.</p><p><strong>Personnalité</strong> Taciturne, patient, professionnel.</p><p><strong>Oral, signe distinctif</strong> Parle peu. Quand il parle, c'est en constats simples. Craque parfois ses doigts avant de se placer.</p><hr /><p><strong>Découverte</strong> Perception DD 16 (comprendre qu'il lit les intentions par les gestes), Société DD 17 (voir qu'il est sous contrat, pas un soldat), Intimidation DD 18 (deviner qu'il sait exactement jusqu'où aller sans “faire scandale”)</p><p><strong>Compétences d'influence</strong> Diplomatie DD 19 (le traiter avec respect), Société DD 18 (parler contrats/emploi), Intimidation DD 21 (le défier—mauvaise idée), Duperie DD 20 (tenter de l'amadouer—rarement efficace)</p><p><strong>Influence 4.</strong> Il “laisse passer” une entorse mineure de protocole (ex : une minute de plus), si cela ne contredit pas un ordre direct.</p><p><strong>Influence 5.</strong> Il glisse un avertissement utile sur une surveillance, un contrôle, ou un piège social.</p><p><strong>Influence 8.</strong> Il choisit de détourner une escalade (retenir quelqu'un, fermer une porte, imposer le calme), évitant un incident politique.</p><p><strong>Résistances.</strong> Menaces directes (+3), gestes brusques (+2), irrespect du protocole (+2).</p><p><strong>Faiblesses.</strong> Professionnalisme et respect (-2), rappeler qu'un incident nuit au paiement (-2), offrir une sortie “propre” (-3).</p>",
+          "privateNotes": "",
+          "publication": {
+            "title": "",
+            "authors": "",
+            "license": "OGL",
+            "remaster": false
+          }
+        },
+        "resources": {},
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "abilities": {
+          "str": {
+            "mod": 6
+          },
+          "dex": {
+            "mod": 2
+          },
+          "con": {
+            "mod": 5
+          },
+          "int": {
+            "mod": 2
+          },
+          "wis": {
+            "mod": 2
+          },
+          "cha": {
+            "mod": 2
+          }
+        },
+        "perception": {
+          "details": "",
+          "mod": 8,
+          "senses": [],
+          "vision": true
+        },
+        "saves": {
+          "fortitude": {
+            "value": 14,
+            "saveDetail": ""
+          },
+          "reflex": {
+            "value": 8,
+            "saveDetail": ""
+          },
+          "will": {
+            "value": 8,
+            "saveDetail": ""
+          }
+        },
+        "skills": {
+          "acrobatics": {
+            "base": 8
+          },
+          "athletics": {
+            "base": 12
+          },
+          "intimidation": {
+            "base": 12
+          },
+          "survival": {
+            "base": 8
+          }
+        },
+        "traits": {
+          "value": [
+            "humanoid",
+            "minotaur"
+          ],
+          "rarity": "unique",
+          "size": {
+            "value": "med"
+          }
+        }
+      },
+      "prototypeToken": {
+        "name": "Korran Vraxx",
+        "displayName": 20,
+        "actorLink": false,
+        "width": 1,
+        "height": 1,
+        "texture": {
+          "src": "tokenizer/npc-images/korran_vraxx.token.webp?1770487334833",
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "fit": "contain",
+          "scaleX": 1,
+          "scaleY": 1,
+          "tint": "#ffffff",
+          "alphaThreshold": 0.75
+        },
+        "lockRotation": true,
+        "rotation": 0,
+        "alpha": 1,
+        "disposition": -1,
+        "displayBars": 20,
+        "bar1": {
+          "attribute": "attributes.hp"
+        },
+        "bar2": {
+          "attribute": null
+        },
+        "light": {
+          "negative": false,
+          "priority": 0,
+          "alpha": 0.5,
+          "angle": 360,
+          "bright": 0,
+          "color": null,
+          "coloration": 1,
+          "dim": 0,
+          "attenuation": 0.5,
+          "luminosity": 0.5,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "animation": {
+            "type": null,
+            "speed": 5,
+            "intensity": 5,
+            "reverse": false
+          },
+          "darkness": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "sight": {
+          "enabled": false,
+          "range": 0,
+          "angle": 360,
+          "visionMode": "basic",
+          "color": null,
+          "attenuation": 0.1,
+          "brightness": 0,
+          "saturation": 0,
+          "contrast": 0
+        },
+        "detectionModes": {},
+        "occludable": {
+          "radius": 0
+        },
+        "ring": {
+          "enabled": false,
+          "colors": {
+            "ring": null,
+            "background": null
+          },
+          "effects": 0,
+          "subject": {
+            "scale": 1,
+            "texture": null
+          }
+        },
+        "turnMarker": {
+          "mode": 1,
+          "animation": null,
+          "src": null,
+          "disposition": false
+        },
+        "movementAction": null,
+        "flags": {
+          "monks-tokenbar": {
+            "include": "default"
+          }
+        },
+        "randomImg": false,
+        "appendNumber": false,
+        "prependAdjective": false,
+        "depth": 1
+      },
+      "items": [
+        {
+          "name": "Strike",
+          "type": "melee",
+          "system": {
+            "damageRolls": {
+              "strikeDamageID": {
+                "damage": "2d10+7",
+                "damageType": "bludgeoning",
+                "category": null
+              }
+            },
+            "bonus": {
+              "value": 12
+            },
+            "description": {
+              "value": "",
+              "gm": ""
+            },
+            "publication": {
+              "title": "",
+              "authors": "",
+              "license": "OGL",
+              "remaster": false
+            },
+            "rules": [],
+            "slug": null,
+            "traits": {
+              "otherTags": [],
+              "value": [],
+              "config": {}
+            },
+            "_migration": {
+              "version": null,
+              "previous": null
+            },
+            "action": "strike",
+            "area": null,
+            "attackEffects": {
+              "value": []
+            },
+            "range": null
+          },
+          "_id": "gjLLSPGQvtSNn8XX",
+          "img": "systems/pf2e/icons/default-icons/melee.svg",
+          "effects": [],
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "createdTime": 1770487291464,
+            "modifiedTime": 1770487291464,
+            "lastModifiedBy": "cmVdgkCvP47fJwWP"
+          },
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "img": "icons/weapons/swords/sword-guard-blue.webp",
+          "name": "Épée longue",
+          "system": {
+            "description": {
+              "gm": "",
+              "value": "<p>Les épées longues, également appelées épées d'armement, peuvent avoir un ou deux tranchants. Leurs lames sont lourdes et mesurent entre 1 et 1,20 mètre de long.</p>"
+            },
+            "rules": [],
+            "slug": "longsword",
+            "_migration": {
+              "version": 0.955,
+              "lastMigration": null,
+              "previous": null
+            },
+            "traits": {
+              "otherTags": [],
+              "value": [
+                "versatile-p"
+              ],
+              "rarity": "common"
+            },
+            "publication": {
+              "title": "Pathfinder Player Core",
+              "authors": "",
+              "license": "ORC",
+              "remaster": true
+            },
+            "level": {
+              "value": 0
+            },
+            "quantity": 1,
+            "baseItem": "longsword",
+            "bulk": {
+              "value": 1
+            },
+            "hp": {
+              "value": 0,
+              "max": 0
+            },
+            "hardness": 0,
+            "price": {
+              "value": {
+                "gp": 1
+              }
+            },
+            "equipped": {
+              "carryType": "held",
+              "invested": null,
+              "handsHeld": 1
+            },
+            "containerId": null,
+            "size": "med",
+            "material": {
+              "type": null,
+              "grade": null
+            },
+            "identification": {
+              "status": "identified",
+              "unidentified": {
+                "name": "",
+                "img": "icons/weapons/swords/sword-guard-blue.webp",
+                "data": {
+                  "description": {
+                    "value": ""
+                  }
+                }
+              }
+            },
+            "usage": {
+              "value": "held-in-one-hand",
+              "canBeAmmo": false
+            },
+            "category": "martial",
+            "group": "sword",
+            "bonus": {
+              "value": 0
+            },
+            "damage": {
+              "dice": 1,
+              "die": "d8",
+              "damageType": "slashing",
+              "persistent": null
+            },
+            "splashDamage": {
+              "value": 0
+            },
+            "range": null,
+            "expend": null,
+            "ammo": null,
+            "reload": {
+              "value": "-"
+            },
+            "grade": null,
+            "runes": {
+              "potency": 0,
+              "striking": 0,
+              "property": []
+            },
+            "specific": null,
+            "subitems": [],
+            "bonusDamage": {
+              "value": 0
+            }
+          },
+          "type": "weapon",
+          "_stats": {
+            "compendiumSource": "Compendium.pf2e.equipment-srd.Item.LJdbVTOZog39EEbi",
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "createdTime": 1770487397003,
+            "modifiedTime": 1770487403222,
+            "lastModifiedBy": "cmVdgkCvP47fJwWP"
+          },
+          "effects": [],
+          "folder": null,
+          "sort": 0,
+          "flags": {
+            "babele": {
+              "translated": true,
+              "hasTranslation": true,
+              "originalName": "Longsword"
+            }
+          },
+          "_id": "yXv2gcNcD2bN5e3Q",
+          "ownership": {
+            "default": 0
+          }
+        },
+        {
+          "_id": "e7YCT5P0QogXOG96",
+          "name": "Épée longue",
+          "type": "melee",
+          "system": {
+            "slug": "longsword",
+            "bonus": {
+              "value": 13
+            },
+            "damageRolls": {
+              "8uttJpQNAjhee3gc": {
+                "damage": "2d8+8",
+                "damageType": "slashing",
+                "category": null
+              }
+            },
+            "traits": {
+              "value": [
+                "versatile-p"
+              ],
+              "otherTags": [],
+              "config": {}
+            },
+            "rules": [],
+            "range": null,
+            "description": {
+              "value": "",
+              "gm": ""
+            },
+            "publication": {
+              "title": "",
+              "authors": "",
+              "license": "OGL",
+              "remaster": false
+            },
+            "_migration": {
+              "version": 0.955,
+              "previous": {
+                "schema": null,
+                "foundry": "13.351",
+                "system": "7.10.0"
+              }
+            },
+            "action": "strike",
+            "area": null,
+            "attackEffects": {
+              "value": []
+            }
+          },
+          "flags": {
+            "pf2e": {
+              "linkedWeapon": "yXv2gcNcD2bN5e3Q"
+            }
+          },
+          "img": "systems/pf2e/icons/default-icons/melee.svg",
+          "effects": [],
+          "folder": null,
+          "sort": 0,
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "createdTime": 1770487404062,
+            "modifiedTime": 1770487404062,
+            "lastModifiedBy": "cmVdgkCvP47fJwWP"
+          },
+          "ownership": {
+            "default": 0
+          }
+        }
+      ],
+      "effects": [],
+      "folder": "QtX9e8GFavVjed0i",
+      "sort": 300000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Actor.zRW5DbOFuopi0B2Y",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770487246085,
+        "modifiedTime": 1770487509211,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "combats": [],
+  "items": [
+    {
+      "name": "Jeton de la Main de Platine",
+      "type": "equipment",
+      "effects": [],
+      "system": {
+        "description": {
+          "gm": "",
+          "value": "<p>Preuve d'entretien ; utile pour franchir certains filtres administratifs Veyra, sans être un laissez-passer</p>"
+        },
+        "rules": [],
+        "slug": null,
+        "_migration": {
+          "version": 0.955,
+          "lastMigration": null
+        },
+        "traits": {
+          "otherTags": [],
+          "value": [],
+          "rarity": "common"
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "level": {
+          "value": 0
+        },
+        "quantity": 1,
+        "baseItem": null,
+        "bulk": {
+          "value": 0
+        },
+        "hp": {
+          "value": 0,
+          "max": 0
+        },
+        "hardness": 0,
+        "price": {
+          "value": {}
+        },
+        "equipped": {
+          "carryType": "worn",
+          "invested": null
+        },
+        "containerId": null,
+        "size": "med",
+        "material": {
+          "type": null,
+          "grade": null
+        },
+        "identification": {
+          "status": "identified",
+          "unidentified": {
+            "name": "Objet inhabituel",
+            "img": "modules/kctg-2e/images/Smiths%20Coin.webp",
+            "data": {
+              "description": {
+                "value": ""
+              }
+            }
+          }
+        },
+        "usage": {
+          "value": "held-in-one-hand"
+        },
+        "subitems": []
+      },
+      "_id": "v6svb52Vcov2pTQO",
+      "img": "modules/kctg-2e/images/Smiths%20Coin.webp",
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Item.v6svb52Vcov2pTQO",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770488174964,
+        "modifiedTime": 1770488225497,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "journal": [
+    {
+      "name": "002 - Conversation",
+      "folder": "9KiT1ZgCWKYqY3RZ",
+      "flags": {
+        "core": {
+          "sheetClass": "conversation-sheet.ConversationSheet"
+        },
+        "conversation-hud": {
+          "type": "conversation-sheet"
+        }
+      },
+      "_id": "iyFyq7zIQ5B628E9",
+      "pages": [
+        {
+          "text": {
+            "content": "{\"type\":\"gm-controlled\",\"background\":\"\",\"conversation\":{\"data\":{\"participants\":[{\"name\":\"Soren Carthain, Le Parapheur de Platine\",\"displayName\":true,\"img\":\"tokenizer/npc-images/soren_carthain_le_parapheur_de_platine.avatar.webp?1770487007114\",\"imgScale\":1,\"portraitAnchor\":{\"vertical\":\"centerVertical\",\"horizontal\":\"centerHorizontal\"},\"linkedJournal\":\"\",\"linkedActor\":\"4VVbC0cuOnhpteVE\",\"faction\":{\"displayFaction\":true,\"factionName\":\"Ligue de Veyra\",\"factionLogo\":\"modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-veyra.webp\",\"factionBannerEnabled\":false,\"factionBannerShape\":\"shape-1\",\"factionBannerTint\":\"#000000\",\"selectedFaction\":\"t950wWaJPontYLnl\"}},{\"name\":\"Korran Vraxx\",\"displayName\":true,\"img\":\"tokenizer/npc-images/korran_vraxx.avatar.webp?1770487334833\",\"imgScale\":1,\"portraitAnchor\":{\"vertical\":\"centerVertical\",\"horizontal\":\"centerHorizontal\"},\"linkedJournal\":\"\",\"linkedActor\":\"zRW5DbOFuopi0B2Y\",\"faction\":{\"displayFaction\":true,\"factionName\":\"Ligue de Veyra\",\"factionLogo\":\"modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-veyra.webp\",\"factionBannerEnabled\":false,\"factionBannerShape\":\"shape-1\",\"factionBannerTint\":\"#000000\",\"selectedFaction\":\"t950wWaJPontYLnl\"}}]},\"features\":{\"isMinimized\":false,\"isMinimizationLocked\":false,\"isSpeakingAs\":false,\"isBackgroundVisible\":true}}}",
+            "format": 1
+          },
+          "name": "_chud_conversation_data",
+          "flags": {
+            "conversation-hud": {
+              "type": "conversation-sheet-data"
+            }
+          },
+          "_id": "m2063ttnGmg0WtxW",
+          "type": "text",
+          "system": {},
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {},
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": null,
+          "category": null,
+          "sort": 0,
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "createdTime": 1770490125757,
+            "modifiedTime": 1770490125757,
+            "lastModifiedBy": "cmVdgkCvP47fJwWP"
+          },
+          "ownership": {
+            "default": -1
+          }
+        }
+      ],
+      "categories": [],
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770490125732,
+        "modifiedTime": 1770490125732,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "ownership": {
+        "default": 0
+      }
+    },
+    {
+      "folder": "9KiT1ZgCWKYqY3RZ",
+      "name": "002 - Le Parapheur de Platine - Déroulé",
+      "pages": [
+        {
+          "sort": 100000,
+          "name": "Handouts",
+          "type": "text",
+          "_id": "fOcKnrHMjUsqDcSz",
+          "system": {},
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {},
+          "text": {
+            "format": 1,
+            "content": "<h2>Portraits / Lieux</h2><h2>Documents</h2><p>@UUID[Item.v6svb52Vcov2pTQO]{Jeton de la Main de Platine}</p><h2>Macros</h2><p></p>"
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": null,
+          "category": null,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "lastModifiedBy": "cmVdgkCvP47fJwWP",
+            "modifiedTime": 1770492205944,
+            "createdTime": null
+          },
+          "ownership": {
+            "default": -1
+          }
+        },
+        {
+          "sort": 0,
+          "name": "Aperçu de la session",
+          "type": "text",
+          "_id": "t8OitSfGtNORy0pu",
+          "system": {},
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {},
+          "text": {
+            "format": 1,
+            "content": "<p>@SceneMenu[Scene.4h7opW7OcmlA9EJW]</p><h2>Demande des PJ à l'Intendant Valérion</h2><blockquote><p>\"Intendant Valerion, permettez-nous de vous dérober un court instant.</p><p>Les remerciements officiels du Conseil pour la défense de la ville nous ont honorés, mais nous ne sommes pas venus chercher de nouveaux lauriers. Au contraire, cet événement nous a fait comprendre que nous pouvions — et devions — faire bien plus pour la Ligue de Veyra.</p><p>Nous avons de l'ambition, Intendant. Une ambition qui place les intérêts de la Guilde en priorité absolue. Mais l'ambition sans direction ne vaut rien.</p><p>C'est pourquoi nous sollicitons une audience privée avec vous. Courtement.</p><p>Nous souhaitons vous exposer comment nous comptons faire fructifier notre récent succès pour le bien de la Ligue, et surtout, vous demander comment nous pouvons, dès aujourd'hui, devenir vos atouts les plus fiables. Nous sommes prêts à faire nos preuves, immédiatement.\"</p></blockquote><h2>Introduction</h2><div class=\"box-text narrative\"><p>Dans le tumulte des remerciements et des rapports d'après-assaut, l'Intendant vous a accordé exactement ce que vous aviez demandé : un court instant. Son sourire était impeccable, sa voix douce — et ses yeux, déjà ailleurs.</p><p><em>\"Votre zèle vous honore.\"</em> Il ajuste calmement ses gants. <em>\"Mais Port-Lointain n'est pas gouvernée à l'émotion. Laissez-moi le temps de mesurer votre… fiabilité.\"</em></p></div><p></p><p>@UUID[JournalEntry.HdFw4U57gXYzjBhI.JournalEntryPage.KvHp07q3wy4E8wTs]{Scène 1 - La convocation}</p><hr><p>@OrderedToC</p>"
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": null,
+          "category": null,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "lastModifiedBy": "cmVdgkCvP47fJwWP",
+            "modifiedTime": 1770490617011,
+            "createdTime": null
+          },
+          "ownership": {
+            "default": -1
+          }
+        },
+        {
+          "sort": 25000,
+          "name": "Scène 1 - La Convocation",
+          "type": "text",
+          "_id": "KvHp07q3wy4E8wTs",
+          "system": {},
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {},
+          "text": {
+            "format": 1,
+            "content": "<p>Demander aux PJ où ils sont après cette journée, après la bataille, s'ils sont à la caserne ou ailleurs.</p><p>Un messager vient les trouver avec une convocation pour le lendemain.</p><div data-visibility=\"gm\" class=\"box-text narrative\"><p>Un messager en tenue civile demande vos noms, vérifie deux fois, puis vous tend une enveloppe scellée. La cire sombre porte une petite empreinte de clef stylisée.</p><p><em>\"Présence requise. Citadelle Blanche — Galerie des Archives, bureau du Parapheur de Platine. Demain, 9 heure.\"</em></p></div><hr><p>@UUID[JournalEntry.HdFw4U57gXYzjBhI.JournalEntryPage.aYLe9PEiSocb8Zoo]{Scène 2 - Audience avec le Parapheur de Platine}</p>"
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": null,
+          "category": null,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": "JournalEntry.HdFw4U57gXYzjBhI.JournalEntryPage.KvHp07q3wy4E8wTs",
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "lastModifiedBy": "cmVdgkCvP47fJwWP",
+            "modifiedTime": 1770490890573,
+            "createdTime": null
+          },
+          "ownership": {
+            "default": -1
+          }
+        },
+        {
+          "sort": 37500,
+          "name": "Scène 2 - Audience avec le Parapheur de Platine",
+          "type": "text",
+          "_id": "aYLe9PEiSocb8Zoo",
+          "system": {},
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {},
+          "text": {
+            "format": 1,
+            "content": "<div data-visibility=\"gm\" class=\"box-text narrative\"><p>Le hall d'entrée de la Galerie des Archives est bien protégé, des gardes vous font signe de vous présenter au bureau d'accueil. Le reste de bâtiment se trouve de l'autre côté d'une grille fermée. Une fois présenté, on vous indique que le garde du corps du Parapheur de Platine va vous accompagner jusqu'à son bureau. En effet, un minotaure massif aux cornes épaisses et portant des cicatrices sur le museau ouvre la grille de l'autre côté et vous guide à travers les couloirs.</p><p>La pierre blanche renvoie le froid de la glace. Dans ces couloirs, les pas résonnent trop fort et les conversations s'arrêtent lorsque vous approchez. </p><p>Le minotaure frappe deux fois à une porte sur laquelle il est inscrit: \"Soren Carthain, Parapheur de Platine\". Une voix à l'intérieur ordonne d'entrer.</p></div><hr><div data-visibility=\"gm\" class=\"box-text narrative\"><p>Le bureau est étroit, rectangulaire, taillé dans une pierre claire. La lumière y tombe d'une seule fenêtre haute. L'air sent le papier sec, la cire à cacheter et le cuir entretenu.</p><p>Le mobilier est minimal : une table de travail lourde, des chaises droites aux accoudoirs lisses, et deux armoires basses fermées par de petites serrures identiques. Rien d'inutile, rien de personnel — pas de bibelot, pas de portrait, pas de tasse.</p><p>Sur le bureau, tout est aligné au doigt : un parapheur épais, des feuillets vierges, un sablier fin, un encrier sombre, un sceau métallique et une petite boîte de cire. À l'opposé, une simple clochette.</p></div><p>Montrer Soren dans la conversation.</p><div data-visibility=\"gm\" class=\"box-text narrative\"><p>Un tengu d'âge mûr, tenue sombre impeccable. Plumage noir profond aux reflets ternes, bec parfaitement entretenu, regard fixe. Sa main est posée sur un parapheur épais et un stylet sur le bureau.</p><p><em>\"L'Intendant Valerion n'accorde pas de temps. Il achète de la certitude.\"</em></p><p><em>\"Trois choses seulement m'intéressent : ce que vous voulez, ce que vous savez, et ce que vous êtes prêts à signer.\"</em></p></div><p>@UUID[JournalEntry.HdFw4U57gXYzjBhI.JournalEntryPage.HgDqr6rmSt5Fsgro]{Soren Carthain, Parapheur de Platine}</p>"
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": null,
+          "category": null,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": "JournalEntry.HdFw4U57gXYzjBhI.JournalEntryPage.aYLe9PEiSocb8Zoo",
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "lastModifiedBy": "cmVdgkCvP47fJwWP",
+            "modifiedTime": 1770491604659,
+            "createdTime": null
+          },
+          "ownership": {
+            "default": -1
+          }
+        },
+        {
+          "sort": 40625,
+          "name": "Scène 3 - Sortie",
+          "type": "text",
+          "_id": "ceQvEGhcJC136goQ",
+          "system": {},
+          "title": {
+            "show": true,
+            "level": 1
+          },
+          "image": {},
+          "text": {
+            "format": 1,
+            "content": "<p class=\"box-text narrative\">Quand vous ressortez, l'air du dehors a un goût de liberté — et d'excitation. Derrière vous, la pierre blanche ne promet rien. Elle attend.</p><ul><li><p>Carthain annonce un <strong>audit interne</strong> : recoupements, vérification des registres, contrôle des sous-traitants.</p></li><li><p>Il donne un jeton et renvoie les PJ à leurs missions “officielles”. Puis sonne la clochette.<br>@UUID[Item.v6svb52Vcov2pTQO]{Jeton scellé de la Main de Platine} (preuve d'entretien ; utile pour franchir certains filtres administratifs Veyra, sans être un laissez-passer). En réalité un moyen de les contacter en cas de besoin.</p></li></ul><p class=\"box-text narrative\"><em>\"Nous recoupons. Nous auditons. Nous décidons. Si vous êtes utiles, vous serez contactés. Pas avant.\"</em></p>"
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": null,
+          "category": null,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": "JournalEntry.HdFw4U57gXYzjBhI.JournalEntryPage.ceQvEGhcJC136goQ",
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "lastModifiedBy": "cmVdgkCvP47fJwWP",
+            "modifiedTime": 1770492170863,
+            "createdTime": null
+          },
+          "ownership": {
+            "default": -1
+          }
+        },
+        {
+          "sort": 39063,
+          "name": "Soren Carthain, Parapheur de Platine",
+          "type": "text",
+          "_id": "HgDqr6rmSt5Fsgro",
+          "system": {},
+          "title": {
+            "show": true,
+            "level": 2
+          },
+          "image": {},
+          "text": {
+            "format": 1,
+            "content": "<p>@UUID[Actor.4VVbC0cuOnhpteVE]{Soren Carthain, Le Parapheur de Platine}</p><section class=\"box-text encounter\"><header><img src=\"modules/pf2e-beginner-box/assets/artwork-other/icon-monster.webp\" width=\"100\"><h2>Structure</h2></header><article><ol><li><p><strong>Ambition</strong> — pourquoi vous, pourquoi maintenant ?</p></li><li><p><strong>Discrétion</strong> — qui sait que vous êtes ici ? à qui avez-vous parlé ?</p></li><li><p><strong>Utilité</strong> — qu'avez-vous de concret à déposer dans un parapheur ?</p></li></ol></article></section><p>La discussion peut brancher selon si les PJ révèle ce qu'ils ont découvert dans l'entrepôt.</p><section class=\"box-text fvtt\"><header><img src=\"icons/vtt-512.png\" width=\"100\"><h2>Branche : les PJ révèlent les tubes</h2></header><article><p>Carthain ne montre rien, pose des questions factuelles (combien, où, témoins, divulgation).</p><ul><li><p>Il propose un <strong>cadre</strong>, pas une mission : <strong>CCP/PL-01</strong> (confidentialité provisoire) + dépôt scellé possible.</p></li><li><p><em>\"Ce n'est pas une faveur. C'est un cadre. Vous voulez servir la Ligue ? Commencez par ne pas lui créer un problème.\"</em></p></li></ul><p><strong>Choix possibles :</strong></p><ul><li><p>Dépôt scellé (Main de Platine) : les tubes sont mis sous scellés (reçu daté).</p></li><li><p><strong>Conservation par les PJ</strong> : ils signent qu'ils comprennent le risque et s'interdisent toute divulgation.</p></li><li><p><strong>Refus / temporisation</strong> : Carthain note, clôt, et le dossier devient “incertain” (retour plus lent, plus froid).</p></li></ul></article></section><section class=\"box-text fvtt\"><header><img src=\"icons/vtt-512.png\" width=\"100\"><h2>Branche : les PJ ne révèlent rien</h2></header><article><p>Carthain conclut qu'ils n'ont <strong>rien de monnayable</strong> pour l'instant.</p><p>Il laisse une porte entrouverte : rapport écrit, dépôt ultérieur.</p></article></section><p>@UUID[JournalEntry.HdFw4U57gXYzjBhI.JournalEntryPage.ceQvEGhcJC136goQ]{Scène 3 - Sortie}</p>"
+          },
+          "video": {
+            "controls": true,
+            "volume": 0.5
+          },
+          "src": null,
+          "category": null,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": "JournalEntry.HdFw4U57gXYzjBhI.JournalEntryPage.HgDqr6rmSt5Fsgro",
+            "duplicateSource": null,
+            "exportSource": null,
+            "coreVersion": "14.364",
+            "systemId": "pf2e",
+            "systemVersion": "7.10.0",
+            "createdTime": 1770491576607,
+            "modifiedTime": 1770491980207,
+            "lastModifiedBy": "cmVdgkCvP47fJwWP"
+          },
+          "ownership": {
+            "default": -1
+          }
+        }
+      ],
+      "categories": [],
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "JournalEntry.HdFw4U57gXYzjBhI",
+        "duplicateSource": "JournalEntry.Yl2lg8NhuontecBb",
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770490209078,
+        "modifiedTime": 1770490227264,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_id": "HdFw4U57gXYzjBhI",
+      "ownership": {
+        "default": 0
+      }
+    }
+  ],
+  "scenes": [
+    {
+      "folder": "R7q2uobZuqN3k1GQ",
+      "name": "Bureau de Soren Carthain",
+      "_id": "4h7opW7OcmlA9EJW",
+      "navigation": true,
+      "navOrder": 0,
+      "thumb": "worlds/la-saison-du-feu/assets/scenes/4h7opW7OcmlA9EJW-thumb.webp",
+      "width": 1536,
+      "height": 1024,
+      "padding": 0,
+      "initial": {
+        "x": null,
+        "y": null,
+        "scale": null
+      },
+      "grid": {
+        "type": 0,
+        "size": 100,
+        "style": "solidLines",
+        "thickness": 1,
+        "color": "#000000",
+        "alpha": 0.2,
+        "distance": 5,
+        "units": "ft"
+      },
+      "tokenVision": false,
+      "fog": {
+        "colors": {
+          "explored": null,
+          "unexplored": null
+        },
+        "mode": 0
+      },
+      "environment": {
+        "darknessLevel": 0,
+        "darknessLock": false,
+        "globalLight": {
+          "enabled": false,
+          "alpha": 0.5,
+          "bright": false,
+          "color": null,
+          "coloration": 1,
+          "luminosity": 0,
+          "saturation": 0,
+          "contrast": 0,
+          "shadows": 0,
+          "darkness": {
+            "min": 0,
+            "max": 1
+          }
+        },
+        "cycle": true,
+        "base": {
+          "hue": 0,
+          "intensity": 0,
+          "luminosity": 0,
+          "saturation": 0,
+          "shadows": 0
+        },
+        "dark": {
+          "hue": 0.7138888888888889,
+          "intensity": 0,
+          "luminosity": -0.25,
+          "saturation": 0,
+          "shadows": 0
+        }
+      },
+      "drawings": [],
+      "tokens": [
+        {
+          "name": "Soren Carthain, Le Parapheur de Platine",
+          "displayName": 20,
+          "actorLink": false,
+          "width": 1,
+          "height": 1,
+          "texture": {
+            "src": "tokenizer/npc-images/soren_carthain_le_parapheur_de_platine.token.webp?1770487007114",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "fit": "contain",
+            "scaleX": 1,
+            "scaleY": 1,
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "lockRotation": true,
+          "rotation": 0,
+          "alpha": 1,
+          "disposition": -1,
+          "displayBars": 20,
+          "bar1": {
+            "attribute": "attributes.hp"
+          },
+          "bar2": {
+            "attribute": null
+          },
+          "light": {
+            "negative": false,
+            "priority": 0,
+            "alpha": 0.5,
+            "angle": 360,
+            "bright": 0,
+            "color": null,
+            "coloration": 1,
+            "dim": 0,
+            "attenuation": 0.5,
+            "luminosity": 0.5,
+            "saturation": 0,
+            "contrast": 0,
+            "shadows": 0,
+            "animation": {
+              "type": null,
+              "speed": 5,
+              "intensity": 5,
+              "reverse": false
+            },
+            "darkness": {
+              "min": 0,
+              "max": 1
+            }
+          },
+          "sight": {
+            "enabled": true,
+            "range": 0,
+            "angle": 360,
+            "visionMode": "basic",
+            "color": null,
+            "attenuation": 0.1,
+            "brightness": 0,
+            "saturation": 0,
+            "contrast": 0
+          },
+          "detectionModes": {},
+          "occludable": {
+            "radius": 0
+          },
+          "ring": {
+            "enabled": false,
+            "colors": {
+              "ring": null,
+              "background": null
+            },
+            "effects": 0,
+            "subject": {
+              "scale": 1,
+              "texture": null
+            }
+          },
+          "turnMarker": {
+            "mode": 1,
+            "animation": null,
+            "src": null,
+            "disposition": false
+          },
+          "movementAction": null,
+          "flags": {
+            "monks-tokenbar": {
+              "include": "default"
+            }
+          },
+          "actorId": "4VVbC0cuOnhpteVE",
+          "hidden": false,
+          "sort": 0,
+          "shape": 4,
+          "_id": "QgFsAM4l7mgxL2bi",
+          "delta": {
+            "_id": "gwGY9h5XFCJnbwWl",
+            "system": {},
+            "items": [],
+            "effects": [],
+            "flags": {},
+            "name": null,
+            "type": null,
+            "img": null,
+            "ownership": null
+          },
+          "x": 719,
+          "y": 293,
+          "elevation": 0,
+          "locked": false,
+          "_movementHistory": [],
+          "_regions": [],
+          "depth": 1,
+          "level": "defaultLevel0000"
+        },
+        {
+          "name": "Korran Vraxx",
+          "displayName": 20,
+          "actorLink": false,
+          "width": 1,
+          "height": 1,
+          "texture": {
+            "src": "tokenizer/npc-images/korran_vraxx.token.webp?1770487334833",
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "fit": "contain",
+            "scaleX": 1,
+            "scaleY": 1,
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "lockRotation": true,
+          "rotation": 0,
+          "alpha": 1,
+          "disposition": -1,
+          "displayBars": 20,
+          "bar1": {
+            "attribute": "attributes.hp"
+          },
+          "bar2": {
+            "attribute": null
+          },
+          "light": {
+            "negative": false,
+            "priority": 0,
+            "alpha": 0.5,
+            "angle": 360,
+            "bright": 0,
+            "color": null,
+            "coloration": 1,
+            "dim": 0,
+            "attenuation": 0.5,
+            "luminosity": 0.5,
+            "saturation": 0,
+            "contrast": 0,
+            "shadows": 0,
+            "animation": {
+              "type": null,
+              "speed": 5,
+              "intensity": 5,
+              "reverse": false
+            },
+            "darkness": {
+              "min": 0,
+              "max": 1
+            }
+          },
+          "sight": {
+            "enabled": false,
+            "range": 0,
+            "angle": 360,
+            "visionMode": "basic",
+            "color": null,
+            "attenuation": 0.1,
+            "brightness": 0,
+            "saturation": 0,
+            "contrast": 0
+          },
+          "detectionModes": {},
+          "occludable": {
+            "radius": 0
+          },
+          "ring": {
+            "enabled": false,
+            "colors": {
+              "ring": null,
+              "background": null
+            },
+            "effects": 0,
+            "subject": {
+              "scale": 1,
+              "texture": null
+            }
+          },
+          "turnMarker": {
+            "mode": 1,
+            "animation": null,
+            "src": null,
+            "disposition": false
+          },
+          "movementAction": null,
+          "flags": {
+            "monks-tokenbar": {
+              "include": "default"
+            }
+          },
+          "actorId": "zRW5DbOFuopi0B2Y",
+          "hidden": false,
+          "sort": 1,
+          "shape": 4,
+          "_id": "rWM862wVTJAsh5ww",
+          "delta": {
+            "_id": "5BtfwB0PKX5uwLmW",
+            "system": {},
+            "items": [],
+            "effects": [],
+            "flags": {},
+            "name": null,
+            "type": null,
+            "img": null,
+            "ownership": null
+          },
+          "x": 1434,
+          "y": 285,
+          "elevation": 0,
+          "locked": false,
+          "_movementHistory": [],
+          "_regions": [],
+          "depth": 1,
+          "level": "defaultLevel0000"
+        }
+      ],
+      "lights": [],
+      "notes": [],
+      "sounds": [],
+      "regions": [],
+      "tiles": [],
+      "walls": [],
+      "playlist": null,
+      "playlistSound": null,
+      "journal": null,
+      "journalEntryPage": null,
+      "weather": "",
+      "sort": 0,
+      "flags": {
+        "LockView": {
+          "locks": {
+            "pan": false,
+            "zoom": false,
+            "boundingBox": false
+          },
+          "ui": {
+            "hideOn": "off",
+            "scene-controls": false,
+            "hotbar": false,
+            "scene-navigation": false,
+            "players": false,
+            "sidebar": false,
+            "chat-notifications": false,
+            "camera-views": false
+          },
+          "sidebar": {
+            "sceneLoad": "noChange",
+            "exclude": false,
+            "blacken": false
+          },
+          "autoscale": "off",
+          "forceInitialView": false
+        },
+        "hexplorer": {
+          "enabled": false
+        },
+        "pf2e-visioner": {
+          "disableAVS": false,
+          "hiddenIndicatorHalf": 10,
+          "dimThreshold": 0.25
+        },
+        "simple-timekeeping": {
+          "darknessSync": "noSync"
+        },
+        "conversation-hud": {
+          "sceneConversation": "iyFyq7zIQ5B628E9",
+          "sceneConversationVisibilityOff": true
+        },
+        "pf2e": {
+          "rulesBasedVision": null,
+          "hearingRange": null,
+          "environmentTypes": [],
+          "syncDarkness": "default"
+        }
+      },
+      "_stats": {
+        "compendiumSource": "Scene.4h7opW7OcmlA9EJW",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770487785110,
+        "modifiedTime": 1770490177625,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "navName": "",
+      "ownership": {
+        "default": 0
+      },
+      "active": false,
+      "shiftX": 0,
+      "shiftY": 0,
+      "levels": [
+        {
+          "_id": "defaultLevel0000",
+          "name": "Bureau de Soren Carthain",
+          "background": {
+            "color": "#999999",
+            "src": "https://cloudy-foundry.s3.gra.io.cloud.ovh.net/scene/statique/bureau-austere.webp",
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "elevation": {
+            "bottom": 0,
+            "top": 20
+          },
+          "foreground": {
+            "src": null,
+            "tint": "#ffffff",
+            "alphaThreshold": 0.75
+          },
+          "fog": {
+            "src": null
+          },
+          "textures": {
+            "anchorX": 0.5,
+            "anchorY": 0.5,
+            "offsetX": 0,
+            "offsetY": 0,
+            "fit": "fill",
+            "scaleX": 1,
+            "scaleY": 1,
+            "rotation": 0
+          },
+          "visibility": {
+            "levels": []
+          },
+          "sort": 0,
+          "flags": {}
+        }
+      ],
+      "initialLevel": "defaultLevel0000",
+      "transition": {
+        "type": null,
+        "duration": 1500,
+        "activeOnly": false
+      }
+    }
+  ],
+  "tables": [],
+  "macros": [],
+  "cards": [],
+  "playlists": [],
+  "folders": [
+    {
+      "type": "Actor",
+      "folder": "hICqPmHRTmbO3ptr",
+      "name": "002 - Le Parapheur de Platine",
+      "color": null,
+      "sorting": "a",
+      "_id": "QtX9e8GFavVjed0i",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Folder.QtX9e8GFavVjed0i",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770486526686,
+        "modifiedTime": 1770486526686,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      }
+    },
+    {
+      "type": "Actor",
+      "folder": null,
+      "name": "Sessions",
+      "color": null,
+      "sorting": "a",
+      "_id": "hICqPmHRTmbO3ptr",
+      "description": "",
+      "sort": 800000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770473905000,
+        "modifiedTime": 1770473908337,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      }
+    },
+    {
+      "type": "Scene",
+      "folder": "1oNvRxnfWVZDV0Ye",
+      "name": "002 - Le Parapheur de Platine",
+      "color": null,
+      "sorting": "a",
+      "_id": "R7q2uobZuqN3k1GQ",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Folder.R7q2uobZuqN3k1GQ",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770487628869,
+        "modifiedTime": 1770487628869,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      }
+    },
+    {
+      "name": "Sessions",
+      "type": "Scene",
+      "color": "#000000",
+      "_id": "1oNvRxnfWVZDV0Ye",
+      "description": "",
+      "folder": null,
+      "sorting": "a",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770472897068,
+        "modifiedTime": 1770473863080,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": "wTCGQlnenIY6HtAg",
+      "name": "002 - Le Parapheur de Platine",
+      "color": null,
+      "sorting": "a",
+      "_id": "9KiT1ZgCWKYqY3RZ",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Folder.9KiT1ZgCWKYqY3RZ",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.10.0",
+        "createdTime": 1770488266044,
+        "modifiedTime": 1770488266044,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "folder": null,
+      "name": "Sessions",
+      "color": null,
+      "sorting": "a",
+      "_id": "wTCGQlnenIY6HtAg",
+      "description": "",
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "createdTime": 1769721108547,
+        "modifiedTime": 1770477939891,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      }
+    }
+  ],
+  "_id": "aPSsqxEuaLsq3x6f",
+  "folder": null,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.10.0",
+    "createdTime": 1770488284036,
+    "modifiedTime": 1770492287137,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!adventures!aPSsqxEuaLsq3x6f"
+}

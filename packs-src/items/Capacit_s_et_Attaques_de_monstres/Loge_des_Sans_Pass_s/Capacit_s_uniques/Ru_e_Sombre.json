@@ -1,0 +1,60 @@
+{
+  "folder": "ooD0d1LOIJSNQnzl",
+  "name": "Ruée Sombre",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p><strong>Conditions</strong> Le personnage est dans une lumière faible.</p><hr /><p><strong>Effet</strong> Le personnage Marche rapidement. Il bénéficie d'un bonus de statut de +3 mètres à sa Vitesse pendant cette Marche rapide. Le DD de @UUID[Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.items.Item.pmdWTyx6GHSTobPw]{Fusion avec les ombres} augmente à @Check[flat|dc:11]{11} pendant cette Marche rapide et le personnage demeure @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Masqué} par la lumière faible jusqu'à la fin de ce déplacement même s'il quitte la lumière faible pendant sa Marche.</p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": [
+        "illusion",
+        "occult",
+        "shadow"
+      ]
+    },
+    "actionType": {
+      "value": "action"
+    },
+    "actions": {
+      "value": 1
+    },
+    "category": null,
+    "deathNote": false
+  },
+  "_id": "Q0y07tOim7Fi1KNO",
+  "img": "systems/pf2e/icons/default-icons/action.svg",
+  "sort": 300000,
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1769338317620,
+    "modifiedTime": 1769340057494,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!items!Q0y07tOim7Fi1KNO"
+}

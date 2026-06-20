@@ -1,0 +1,32 @@
+{
+  "folder": "dDbeQfR6Rn9C8qG5",
+  "name": "Jet de groupe - Reconnaissance",
+  "type": "script",
+  "_id": "EXytuvPN0jvfKv5J",
+  "author": "cmVdgkCvP47fJwWP",
+  "img": "icons/svg/dice-target.svg",
+  "scope": "global",
+  "command": "game.MonksTokenBar.requestRoll([],{request:[{\"type\":\"attribute\",\"key\":\"perception\",\"count\":1}], dc:16, silent:false, fastForward:false, flavor:\"Reconnaissance\", rollMode:'blindroll'})",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "macro-wheel": {
+      "activeCondition": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952756763,
+    "modifiedTime": 1781952756763,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!macros!EXytuvPN0jvfKv5J"
+}

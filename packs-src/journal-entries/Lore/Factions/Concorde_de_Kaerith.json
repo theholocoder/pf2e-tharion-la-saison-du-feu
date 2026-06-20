@@ -1,0 +1,292 @@
+{
+  "name": "Concorde de Kaerith",
+  "flags": {
+    "campaign-codex": {
+      "type": "tag",
+      "data": {
+        "linkedActor": null,
+        "description": "",
+        "linkedLocations": [
+          "JournalEntry.Ey55hsVDSxFI6GMn"
+        ],
+        "linkedShops": [
+          "JournalEntry.cvXCuWvWdIFnojqK",
+          "JournalEntry.yFJlaXDYOZLxEKw2"
+        ],
+        "associates": [
+          "JournalEntry.7t012fCFcyTbGlUI",
+          "JournalEntry.bhWy3Ii5n8EQHf6y",
+          "JournalEntry.bUjjZ0pqLBqhSqBk",
+          "JournalEntry.yrd3NEInJRyRPGSb",
+          "JournalEntry.unszTqZ36TzTNhmJ",
+          "JournalEntry.S048cOTREKz1Wkng",
+          "JournalEntry.MzKNwNaWzs4Le8wo",
+          "JournalEntry.FMjGiZUB9OJ8mZxT",
+          "JournalEntry.ZmNJKUkkqdhDOW64",
+          "JournalEntry.qkLOVmxVSWQcxHyq",
+          "JournalEntry.IPhHtDIAkIFQ5Mbd",
+          "JournalEntry.0YenFSrLIymjTea7",
+          "JournalEntry.FzpB2P2FDVVFqyFH",
+          "JournalEntry.b9rgIwrWcw6IY3Ac",
+          "JournalEntry.M9JiYanowrVfxOIl",
+          "JournalEntry.BI46CY14vbzu3lGr",
+          "JournalEntry.9IdjfKfNj2hLUrLs",
+          "JournalEntry.MxpZyi68k7vKedLl",
+          "JournalEntry.9k6qKHqRb4JmRLyC",
+          "JournalEntry.AiAEytveTRsJFWS6",
+          "JournalEntry.kasEOC715unnGmFv"
+        ],
+        "notes": "",
+        "tagMode": true,
+        "widgets": {
+          "orgchart": {
+            "5raBeDWyYGJRGYxk": {
+              "viewState": "matrix(0.470557, 0, 0, 0.470557, -377, -25)",
+              "hierarchy": [
+                {
+                  "id": "JournalEntry.bhWy3Ii5n8EQHf6y",
+                  "parentId": "JournalEntry.4K4hSLMVfuGnpzui",
+                  "name": "Eliror Thruwin Stromo",
+                  "title": "npc",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true
+                },
+                {
+                  "id": "JournalEntry.4K4hSLMVfuGnpzui",
+                  "parentId": null,
+                  "className": "root-node",
+                  "name": "Concorde de Kaerith",
+                  "title": "Tag"
+                },
+                {
+                  "id": "JournalEntry.7t012fCFcyTbGlUI",
+                  "parentId": "JournalEntry.4K4hSLMVfuGnpzui",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Commandant Aelys Tarn",
+                  "title": "npc"
+                },
+                {
+                  "id": "JournalEntry.bUjjZ0pqLBqhSqBk",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Yoko",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.yrd3NEInJRyRPGSb",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Yojimbo Mizunomu",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.unszTqZ36TzTNhmJ",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Voss Vitriox",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.S048cOTREKz1Wkng",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Théobald Greyheart",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.MzKNwNaWzs4Le8wo",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Sylorn",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.FMjGiZUB9OJ8mZxT",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Noctis",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.ZmNJKUkkqdhDOW64",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Lyra",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.qkLOVmxVSWQcxHyq",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Logan",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.IPhHtDIAkIFQ5Mbd",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Korvax Oeil-de-fer",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.0YenFSrLIymjTea7",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Fenn Brindebois",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.FzpB2P2FDVVFqyFH",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Citolin",
+                  "title": "Journal : Joueur"
+                },
+                {
+                  "id": "JournalEntry.PzihYiyQFTGMMYBm",
+                  "parentId": "JournalEntry.7t012fCFcyTbGlUI",
+                  "className": "standard-node true",
+                  "hidden": false,
+                  "permission": true,
+                  "name": "Chiro Kono",
+                  "title": "Journal : Joueur"
+                }
+              ]
+            }
+          },
+          "networkgraph": {},
+          "progressclock": {
+            "K1cowmVoN5QmP0Hq": {
+              "current": 2
+            }
+          },
+          "progress clock": {}
+        },
+        "tags": [
+          "alliance"
+        ],
+        "sheetTypeLabelOverride": "Faction / Alliance"
+      },
+      "image": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/factions/cdk-blason.webp",
+      "sheet-widgets": [
+        {
+          "id": "5raBeDWyYGJRGYxk",
+          "widgetName": "orgChart",
+          "counter": 1,
+          "active": true,
+          "tab": "widgets"
+        }
+      ],
+      "widgets-position": true,
+      "icon-override": "fa-solid fa-shield-halved",
+      "tab-overrides": [
+        {
+          "key": "widgets",
+          "label": "Organigramme",
+          "visible": true,
+          "hidden": true
+        },
+        {
+          "key": "imageArea",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        },
+        {
+          "key": "mapMarker",
+          "label": "",
+          "visible": true,
+          "hidden": false
+        }
+      ]
+    },
+    "core": {
+      "sheetClass": "campaign-codex.TagSheet"
+    }
+  },
+  "pages": [
+    {
+      "name": "Overview",
+      "type": "text",
+      "text": {
+        "content": "<h1>Concorde de Kaerith</h1><p>Tag details...</p>",
+        "format": 1
+      },
+      "_id": "uC8EjXCQkqzY1RhU",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "lastModifiedBy": "cmVdgkCvP47fJwWP",
+        "createdTime": 1781952463872,
+        "modifiedTime": 1781952463872
+      },
+      "_key": "!journal.pages!4K4hSLMVfuGnpzui.uC8EjXCQkqzY1RhU"
+    }
+  ],
+  "_id": "4K4hSLMVfuGnpzui",
+  "folder": "dJUxAkCzyNimYCar",
+  "categories": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 2,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952463872,
+    "modifiedTime": 1781952463872,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!4K4hSLMVfuGnpzui"
+}

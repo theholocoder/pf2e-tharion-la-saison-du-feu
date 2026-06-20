@@ -1,0 +1,305 @@
+{
+  "name": "Jon Verdan",
+  "type": "npc",
+  "img": "tokenizer/npc-images/thomas_verdan.avatar.webp?1769939286984",
+  "system": {
+    "attributes": {
+      "hp": {
+        "value": 12,
+        "temp": 0,
+        "max": 12,
+        "details": ""
+      },
+      "ac": {
+        "value": 13,
+        "details": ""
+      },
+      "allSaves": {
+        "value": ""
+      },
+      "speed": {
+        "value": 25,
+        "otherSpeeds": [],
+        "details": ""
+      }
+    },
+    "initiative": {
+      "statistic": "perception"
+    },
+    "details": {
+      "languages": {
+        "value": [],
+        "details": ""
+      },
+      "level": {
+        "value": 0
+      },
+      "blurb": "",
+      "publicNotes": "<p>Jeune garçon curieux ayant grandi trop vite à cause des dangers de Port-Lointain.</p><hr /><p><strong>Historique</strong> Fils unique de Maela et Tomas, Jon a suivi ses parents à Nyssor sans réellement comprendre l’ampleur du changement. Il passe son temps à explorer les ruelles, à écouter les soldats parler et à se fabriquer des jouets avec les chutes de bois de son père.</p><p><strong>Apparence</strong> 9–10 ans, cheveux bruns en bataille, vêtements trop grands raccommodés plusieurs fois. Garde souvent un petit jouet de bois (animal ou soldat) serré dans sa main.</p><p><strong>Personnalité</strong> Curieux, impressionnable, courageux malgré lui.</p><p><strong>Oral, signe distinctif</strong> Parle vite quand il est excité, mais bute sur les mots quand il a peur. Regarde souvent vers les toits et les ombres au-dessus des bâtiments.</p><hr /><p><strong>Découverte</strong></p><ul><li><p><strong>Perception</strong> DD 11 : Noter qu’il observe tout, même quand il fait semblant de regarder ailleurs.</p></li><li><p><strong>Perception </strong>(Psychologie) DD 12 : Comprendre qu’il minimise ce qu’il a vu pour ne pas inquiéter ses parents.</p></li><li><p><strong>Société</strong> DD 11 : Deviner qu’il écoute souvent les conversations des soldats et des dockers.</p></li></ul><p><strong>Compétences d'influence</strong></p><ul><li><p><strong>Diplomatie</strong> DD 13 : Le rassurer et le traiter comme un “grand” pour qu’il s’ouvre.</p></li><li><p><strong>Duperie</strong> DD 14 : Se présenter comme des héros invincibles pour gagner son admiration.</p></li><li><p><strong>Intimidation</strong> DD 18 : Le faire parler par la peur (forte chance de l’endurcir contre les PJ ensuite).</p></li><li><p><strong>Représentation</strong> (Histoires, tours, magie mineure) DD 12 : Le captiver assez pour qu’il parle librement.</p></li></ul><p><strong>Influence 2.</strong> Jon décrit la scène telle qu’il l’a vue : où étaient les Cisarelles, comment elles ont bougé, qui elles ont pris pour cible en premier.</p><p><strong>Influence 4.</strong> Il révèle avoir déjà vu “des ombres d’insectes” sur les toits avant l’attaque, et peut indiquer des ruelles ou toits qu’il connaît bien comme chemins rapides.</p><p><strong>Influence 6.</strong> Il devient un petit éclaireur officieux : promet de prévenir les PJ s’il “revoit des choses bizarres en hauteur”, fournissant un prétexte pour relier plus tard à la rumeur L'enfant Arraché.</p><p><strong>Résistances</strong>. Présence d’armes dégainées (+2 au DD), ton sec ou autoritaire (+2 au DD).</p><p><strong>Faiblesses</strong>. Promesse de protéger ses parents (-3 au DD), cadeaux simples (jouet, sucrerie, talisman de “protection”) (-2 au DD).</p>",
+      "privateNotes": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      },
+      "alliance": null
+    },
+    "resources": {},
+    "_migration": {
+      "version": null,
+      "previous": null
+    },
+    "abilities": {
+      "str": {
+        "mod": 4
+      },
+      "dex": {
+        "mod": 0
+      },
+      "con": {
+        "mod": 3
+      },
+      "int": {
+        "mod": 0
+      },
+      "wis": {
+        "mod": 0
+      },
+      "cha": {
+        "mod": 0
+      }
+    },
+    "perception": {
+      "details": "",
+      "mod": 3,
+      "senses": [],
+      "vision": true
+    },
+    "saves": {
+      "fortitude": {
+        "value": 9,
+        "saveDetail": ""
+      },
+      "reflex": {
+        "value": 3,
+        "saveDetail": ""
+      },
+      "will": {
+        "value": 3,
+        "saveDetail": ""
+      }
+    },
+    "skills": {
+      "stealth": {
+        "base": 5,
+        "special": []
+      },
+      "society": {
+        "base": 3,
+        "special": []
+      }
+    },
+    "traits": {
+      "value": [
+        "humanoid",
+        "nephilim"
+      ],
+      "rarity": "unique",
+      "size": {
+        "value": "sm"
+      }
+    }
+  },
+  "prototypeToken": {
+    "name": "Jon Verdan",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "tokenizer/npc-images/thomas_verdan.token.webp?1769939286984",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": true,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "pf2e": {
+        "linkToActorSize": true,
+        "autoscale": true
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false,
+    "depth": 1
+  },
+  "items": [
+    {
+      "name": "Strike",
+      "type": "melee",
+      "system": {
+        "damageRolls": {
+          "strikeDamageID": {
+            "damage": "1d6+3",
+            "damageType": "bludgeoning",
+            "category": null
+          }
+        },
+        "bonus": {
+          "value": 6
+        },
+        "description": {
+          "value": "",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "attackEffects": {
+          "value": []
+        },
+        "range": null
+      },
+      "_id": "QPLXL0UWgGYVSGEe",
+      "img": "systems/pf2e/icons/default-icons/melee.svg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "7.9.1",
+        "lastModifiedBy": null,
+        "createdTime": null,
+        "modifiedTime": null
+      },
+      "_key": "!actors.items!g4Wh0Q0BhWRsCITR.QPLXL0UWgGYVSGEe"
+    }
+  ],
+  "effects": [],
+  "folder": "beXBdJWQrl0HqFqE",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "core": {
+      "sheetClass": "pf2e.SimpleNPCSheet"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "7.9.1",
+    "createdTime": 1770299624733,
+    "modifiedTime": 1770419226338,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_id": "g4Wh0Q0BhWRsCITR",
+  "sort": 100000,
+  "_key": "!actors!g4Wh0Q0BhWRsCITR"
+}

@@ -1,0 +1,32 @@
+{
+  "folder": null,
+  "name": "Timer",
+  "type": "script",
+  "_id": "W0hhjV7FiUR3Czsd",
+  "author": "cmVdgkCvP47fJwWP",
+  "img": "systems/pf2e/icons/equipment/adventuring-gear/clockwork-dial.webp",
+  "scope": "global",
+  "command": "const time = 10 * 60; // Temps en secondes\nconst name = \"Faites vite !\"; // Nom du timer\nconst color = \"#eb9b34\";\nconst style = \"sand\"; // \"sand\" | \"digits\" | \"circle\"\n\nawait CombatTimer.createTimer(time, {\n  name,\n  color,\n  style,\n  paused: false\n});",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "macro-wheel": {
+      "activeCondition": ""
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952798090,
+    "modifiedTime": 1781952798090,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!macros!W0hhjV7FiUR3Czsd"
+}

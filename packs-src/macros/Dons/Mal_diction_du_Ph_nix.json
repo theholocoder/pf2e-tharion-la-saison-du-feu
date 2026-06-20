@@ -1,0 +1,28 @@
+{
+  "folder": "AmFFfTZQfoFbQWVP",
+  "name": "Malédiction du Phénix",
+  "type": "script",
+  "_id": "tKGvexjZDUZdbWLK",
+  "author": "cmVdgkCvP47fJwWP",
+  "img": "icons/creatures/birds/songbird-yellow-flying.webp",
+  "scope": "global",
+  "command": "const actor = token?.actor;\nif (!actor) {\n    ui.notifications.error(\"Aucun token sélectionné.\");\n    return;\n}\n\nconst roll = await new Roll(\"1d20\").roll({ async: true });\n\nawait roll.toMessage({\n    speaker: ChatMessage.getSpeaker({ actor }),\n    flavor: \"🔥 Malédiction du Phénix\"\n});\n\nlet content = \"\";\nlet fireRoll = null;\n\nif (roll.total <= 2) {\n    content = `\n    <p><strong>${actor.name}</strong> devient @UUID[Compendium.pf2e.conditionitems.yblD8fOR1J8rDwEQ]{Confus} !</p>\n    `;\n    \n    const confused = await fromUuid(\n        \"Compendium.pf2e.conditionitems.yblD8fOR1J8rDwEQ\"\n    );\n    \n    if (confused) {\n        await actor.toggleCondition(\"confused\");\n    }\n}\n\nelse if (roll.total <= 5) {\n    content = `\n    <p><strong>Attaque annulée !</strong></p>\n    <p>Ignorez le résultat de l'attaque.</p>\n    `;\n}\n\nelse if (roll.total >= 19) {\n    content = `\n    <p><strong>Coup embrasé !</strong></p>\n    <p>Vous infligez @Damage[(@actor.level)d6[fire]] supplémentaires.</p>\n    `;\n}\n\nif (content.length) {\n  await ChatMessage.create({\n      speaker: ChatMessage.getSpeaker({ actor }),\n      content\n  });\n}",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.12.2",
+    "createdTime": 1780647338244,
+    "modifiedTime": 1780647881964,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!macros!tKGvexjZDUZdbWLK"
+}

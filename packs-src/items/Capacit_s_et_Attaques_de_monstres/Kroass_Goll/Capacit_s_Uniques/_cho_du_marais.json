@@ -1,0 +1,64 @@
+{
+  "folder": "5MaLhOL5fBUNbyh9",
+  "name": "Écho du marais",
+  "type": "action",
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.953,
+      "previous": null
+    },
+    "description": {
+      "value": "<p><span>Ce sens permet à un monstre de ressentir les vibrations causées par un déplacement. Perception des ondes IMPRECIS, 6m, il fonctionne que si le monstre et le sujet se trouvent sur la même surface, ou dans un même environnement liquide.<br /></span></p>",
+      "gm": ""
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "rules": [
+      {
+        "key": "Sense",
+        "selector": "tremorsense",
+        "range": 30,
+        "acuity": "imprecise",
+        "label": "Sens des vibrations"
+      }
+    ],
+    "slug": null,
+    "traits": {
+      "otherTags": [],
+      "value": []
+    },
+    "actionType": {
+      "value": "passive"
+    },
+    "actions": {
+      "value": null
+    },
+    "category": null,
+    "deathNote": false
+  },
+  "_id": "BqtKas8cYUuT1S8n",
+  "img": "systems/pf2e/icons/default-icons/action.svg",
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "PvPjXusFjWDUZTa6": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.8.0",
+    "createdTime": 1768919363219,
+    "modifiedTime": 1769011560899,
+    "lastModifiedBy": "PvPjXusFjWDUZTa6"
+  },
+  "_key": "!items!BqtKas8cYUuT1S8n"
+}

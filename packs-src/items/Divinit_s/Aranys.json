@@ -1,0 +1,86 @@
+{
+  "folder": "LooHfTBuBP6OxnPP",
+  "name": "Aranys",
+  "type": "deity",
+  "effects": [],
+  "system": {
+    "description": {
+      "gm": "",
+      "value": "<h2>La Déesse Lune</h2><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Aranys guide les voyageurs sous sa lumière lunaire, honorant les cycles de la vie et offrant réconfort aux rêveurs, aux voyageurs et aux solitaires.</span></p><p><strong>Préoccupations</strong> <span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">lune, voyage, vie</span></p><p><strong>Edits.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Voyager</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Honorer les cycles de la lune et de la vie</span></p></li><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Aider les voyageurs, les rêveurs et les solitaires</span></p></li></ul><p><strong>Anathèmes.</strong></p><ul><li><p><span style=\"font-size:10pt;font-family:Arial;font-style:normal\" data-sheets-root=\"1\">Entraver la liberté d’autrui</span></p></li></ul>"
+    },
+    "rules": [],
+    "slug": null,
+    "_migration": {
+      "version": 0.943,
+      "lastMigration": null
+    },
+    "traits": {
+      "otherTags": []
+    },
+    "publication": {
+      "title": "",
+      "authors": "",
+      "license": "OGL",
+      "remaster": false
+    },
+    "category": "deity",
+    "sanctification": {
+      "modal": "can",
+      "what": [
+        "holy"
+      ]
+    },
+    "domains": {
+      "primary": [
+        "moon",
+        "star",
+        "travel",
+        "healing",
+        "freedom"
+      ],
+      "alternate": [
+        "soul",
+        "air"
+      ]
+    },
+    "font": [
+      "heal"
+    ],
+    "attribute": [
+      "dex",
+      "wis"
+    ],
+    "skill": [
+      "acrobatics",
+      "survival"
+    ],
+    "weapons": [
+      "crossbow"
+    ],
+    "spells": {
+      "1": "Compendium.pf2e.spells-srd.Item.D442XMADp01qJ7Cs",
+      "2": "Compendium.pf2e.spells-srd.Item.8ViwItUgwT4lOvvb",
+      "6": "Compendium.pf2e.spells-srd.Item.7Iela4GgVeO3LfAo"
+    }
+  },
+  "_id": "AzhG58o0DkxhGMG0",
+  "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pantheon/aranys.webp",
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "pf2e",
+    "systemVersion": "7.5.1",
+    "createdTime": 1761559820861,
+    "modifiedTime": 1761560054182,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!items!AzhG58o0DkxhGMG0"
+}

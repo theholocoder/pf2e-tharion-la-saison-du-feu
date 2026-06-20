@@ -1,0 +1,182 @@
+{
+  "name": "Custom Saves and Skill Checks",
+  "_id": "jNx1Mo4WhDXFDk2j",
+  "pages": [
+    {
+      "name": "To Send to Chat",
+      "_id": "JGtdamD5Lz3JlZeP",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>@Check[type:reflex|traits:|dc:18|]</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "sort": 0,
+      "ownership": {
+        "default": -1,
+        "cmVdgkCvP47fJwWP": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287576,
+        "modifiedTime": 1781952287576,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!jNx1Mo4WhDXFDk2j.JGtdamD5Lz3JlZeP"
+    },
+    {
+      "_id": "pBS3DUjlzVuFgapv",
+      "category": null,
+      "image": {},
+      "name": "DD par niveau",
+      "sort": 100000,
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Niveau</th><th>DD</th><th></th><th>Niveau</th><th>DD</th></tr></thead><tbody><tr><td>0</td><td>14</td><td></td><td>13</td><td>31</td></tr><tr><td>1</td><td>15</td><td></td><td>14</td><td>32</td></tr><tr><td>2</td><td>16</td><td></td><td>15</td><td>34</td></tr><tr><td>3</td><td>18</td><td></td><td>16</td><td>35</td></tr><tr><td>4</td><td>19</td><td></td><td>17</td><td>36</td></tr><tr><td>5</td><td>20</td><td></td><td>18</td><td>38</td></tr><tr><td>6</td><td>22</td><td></td><td>19</td><td>39</td></tr><tr><td>7</td><td>23</td><td></td><td>20</td><td>40</td></tr><tr><td>8</td><td>24</td><td></td><td>21</td><td>42</td></tr><tr><td>9</td><td>26</td><td></td><td>22</td><td>44</td></tr><tr><td>10</td><td>27</td><td></td><td>23</td><td>46</td></tr><tr><td>11</td><td>28</td><td></td><td>24</td><td>48</td></tr><tr><td>12</td><td>30</td><td></td><td>25</td><td>50</td></tr></tbody></table><hr><table border=\"1\" class=\"pf2e remaster\"><thead><tr style=\"text-align:right\"><th>Rang du sort*</th><th>DD</th></tr></thead><tbody><tr><td>1er</td><td>15</td></tr><tr><td>2e</td><td>18</td></tr><tr><td>3e</td><td>20</td></tr><tr><td>4e</td><td>23</td></tr><tr><td>5e</td><td>26</td></tr><tr><td>6e</td><td>28</td></tr><tr><td>7e</td><td>31</td></tr><tr><td>8e</td><td>34</td></tr><tr><td>9e</td><td>36</td></tr><tr><td>10e</td><td>39</td></tr><tr><td colspan=\"2\"><p>* Si un sort est peu courant ou rare,<br>ajuster sa difficulté en conséquence.</p></td></tr></tbody></table><p><em>Partie : Règles du jeu</em><span style=\"float:right\"> <em>Guide du maître pg. 53</em></span></p>",
+        "format": 1
+      },
+      "title": {
+        "level": 2,
+        "show": true
+      },
+      "type": "text",
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "_stats": {
+        "compendiumSource": "JournalEntry.1vlgWuy9vEqcIzCP.JournalEntryPage.pBS3DUjlzVuFgapv",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287576,
+        "modifiedTime": 1781952287576,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "ownership": {
+        "default": -1,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_key": "!journal.pages!jNx1Mo4WhDXFDk2j.pBS3DUjlzVuFgapv"
+    },
+    {
+      "_id": "7zHsWW9q6YqiMIwy",
+      "category": null,
+      "image": {},
+      "name": "Ajustements des DD",
+      "sort": 200000,
+      "src": null,
+      "system": {},
+      "text": {
+        "content": "<table border=\"1\" class=\"pf2e remaster\">\n<thead>\n<tr style=\"text-align:right\">\n<th>Difficulté</th>\n<th>Ajustement</th>\n<th>Rareté</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Incroyablement facile</td>\n<td>-10</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Très facile</td>\n<td>-5</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Facile</td>\n<td>-2</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Difficile</td>\n<td>+2</td>\n<td>Peu courant</td>\n</tr>\n<tr>\n<td>Très difficile</td>\n<td>+5</td>\n<td>Rare</td>\n</tr>\n<tr>\n<td>Incroyablement difficile</td>\n<td>+10</td>\n<td>Unique</td>\n</tr>\n</tbody>\n</table>\n<p><em>Partie : Règles du jeu</em><span style=\"float:right\"> <em>Livre du joueur pg. 53</em></span></p>",
+        "format": 1
+      },
+      "title": {
+        "level": 2,
+        "show": true
+      },
+      "type": "text",
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "_stats": {
+        "compendiumSource": "JournalEntry.1vlgWuy9vEqcIzCP.JournalEntryPage.7zHsWW9q6YqiMIwy",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287576,
+        "modifiedTime": 1781952287576,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "ownership": {
+        "default": -1,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_key": "!journal.pages!jNx1Mo4WhDXFDk2j.7zHsWW9q6YqiMIwy"
+    },
+    {
+      "sort": 300000,
+      "name": "DD LVL2",
+      "type": "text",
+      "_id": "22uDauBvLgCVFTxv",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Normal :</p><p>@Check[type:fortitude|traits:|dc:16|]</p><p>@Check[type:reflex|traits:|dc:16|]</p><p>@Check[type:will|traits:|dc:16|]</p><p></p><p>Difficile :</p><p>@Check[type:fortitude|traits:|dc:18|]</p><p>@Check[type:reflex|traits:|dc:18|]</p><p>@Check[type:will|traits:|dc:18|]</p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "PvPjXusFjWDUZTa6": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.364",
+        "systemId": "pf2e",
+        "systemVersion": "8.2.0",
+        "createdTime": 1781952287576,
+        "modifiedTime": 1781952287576,
+        "lastModifiedBy": "cmVdgkCvP47fJwWP"
+      },
+      "_key": "!journal.pages!jNx1Mo4WhDXFDk2j.22uDauBvLgCVFTxv"
+    }
+  ],
+  "folder": "62UEuBt6cMUW6435",
+  "categories": [],
+  "sort": -200000,
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952287576,
+    "modifiedTime": 1781952287576,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP"
+  },
+  "_key": "!journal!jNx1Mo4WhDXFDk2j"
+}

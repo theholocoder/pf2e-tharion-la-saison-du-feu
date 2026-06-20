@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "gLpk1X4PfyTWoyj4",
+  "name": "Roi Raptor",
+  "color": null,
+  "sorting": "a",
+  "_id": "tHu4ehXaDxoamUaE",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952101816,
+    "modifiedTime": 1781952101816,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!tHu4ehXaDxoamUaE"
+}

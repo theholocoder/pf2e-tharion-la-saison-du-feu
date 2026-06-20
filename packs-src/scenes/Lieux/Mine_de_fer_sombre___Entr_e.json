@@ -1,0 +1,2341 @@
+{
+  "folder": "uvNCs9PBejTATYkR",
+  "name": "Mine de fer sombre - Entrée",
+  "navigation": false,
+  "thumb": "worlds/la-saison-du-feu/assets/scenes/thumb-QInhnMNpbQfgfa9QVPf_-w.webp",
+  "width": 2520,
+  "height": 7700,
+  "padding": 0,
+  "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+  },
+  "grid": {
+    "type": 1,
+    "size": 140,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": true,
+  "fog": {
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    },
+    "mode": 1
+  },
+  "environment": {
+    "darknessLevel": 0.35,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": false,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0.13861386138613863,
+      "intensity": 0.3,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.634703196347032,
+      "intensity": 0.3,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [],
+  "tokens": [
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": true,
+          "autoscale": true
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "tagger": {
+          "tags": ""
+        },
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "encounterMasterTokenId": "",
+          "visionMasterTokenId": ""
+        }
+      },
+      "height": 1,
+      "width": 1,
+      "name": "Bolgoth Bonesmasher",
+      "displayName": 20,
+      "actorLink": false,
+      "texture": {
+        "src": "https://cloudy-foundry.s3.gra.io.cloud.ovh.net/too-many-tokens-dnd/commonerhalforcurbanmale-(8).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": true,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "SNDNgSekWWgJeIZz",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "R47BbfdbDctXbDrg",
+      "delta": {
+        "_id": "z3JzDNYNxcLq96uX",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!lED82rLXQvjHY0HL.R47BbfdbDctXbDrg.z3JzDNYNxcLq96uX"
+      },
+      "x": 1680,
+      "y": 2240,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!lED82rLXQvjHY0HL.R47BbfdbDctXbDrg"
+    },
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": true,
+          "autoscale": true
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "tagger": {
+          "tags": ""
+        },
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "encounterMasterTokenId": "",
+          "visionMasterTokenId": ""
+        }
+      },
+      "height": 1,
+      "width": 1,
+      "name": "Ishara Onyxclaw",
+      "displayName": 20,
+      "actorLink": false,
+      "texture": {
+        "src": "https://cloudy-foundry.s3.gra.io.cloud.ovh.net/too-many-tokens-dnd/commonertieflingurbanmale-(1).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": true,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "SNDNgSekWWgJeIZz",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "eptz6wiHCjO89jNW",
+      "delta": {
+        "_id": "11PV1QMcgNuxpezd",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!lED82rLXQvjHY0HL.eptz6wiHCjO89jNW.11PV1QMcgNuxpezd"
+      },
+      "x": 280,
+      "y": 1960,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!lED82rLXQvjHY0HL.eptz6wiHCjO89jNW"
+    },
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": true,
+          "autoscale": true
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "tagger": {},
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "encounterMasterTokenId": "",
+          "visionMasterTokenId": ""
+        }
+      },
+      "height": 1,
+      "width": 1,
+      "name": "Egloïn Stonehaven",
+      "displayName": 20,
+      "actorLink": false,
+      "texture": {
+        "src": "https://cloudy-foundry.s3.gra.io.cloud.ovh.net/too-many-tokens-dnd/commonerhalfelfurbanfemale-(17).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": true,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "SNDNgSekWWgJeIZz",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "HZraKOg9IBPPNCyR",
+      "delta": {
+        "_id": "fh8ttlSQGf3VSoSd",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!lED82rLXQvjHY0HL.HZraKOg9IBPPNCyR.fh8ttlSQGf3VSoSd"
+      },
+      "x": 1820,
+      "y": 2520,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!lED82rLXQvjHY0HL.HZraKOg9IBPPNCyR"
+    },
+    {
+      "flags": {
+        "pf2e": {
+          "linkToActorSize": true,
+          "autoscale": true
+        },
+        "monks-tokenbar": {
+          "include": "default"
+        },
+        "tagger": {
+          "tags": ""
+        },
+        "conversation-hud": {
+          "excludeFromBeingPulled": false,
+          "linkedConversation": ""
+        },
+        "monks-bloodsplats": {
+          "bloodsplat-type": "",
+          "bloodsplat-colour": ""
+        },
+        "pf2e-visioner": {
+          "coverOverride": "auto",
+          "encounterMasterTokenId": "",
+          "visionMasterTokenId": ""
+        }
+      },
+      "height": 1,
+      "width": 1,
+      "name": "Tilly Sagebrush",
+      "displayName": 20,
+      "actorLink": false,
+      "texture": {
+        "src": "https://cloudy-foundry.s3.gra.io.cloud.ovh.net/too-many-tokens-dnd/commonergnomeurbanfemale-(4).webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": true,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": true,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "SNDNgSekWWgJeIZz",
+      "hidden": false,
+      "sort": 0,
+      "shape": 4,
+      "_id": "LwDfJvuy6M5VQvjW",
+      "delta": {
+        "_id": "RUzHxFj7GsZEF5a5",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!lED82rLXQvjHY0HL.LwDfJvuy6M5VQvjW.RUzHxFj7GsZEF5a5"
+      },
+      "x": 1960,
+      "y": 2380,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!lED82rLXQvjHY0HL.LwDfJvuy6M5VQvjW"
+    },
+    {
+      "name": "Mount Draft Horse A2 Beast 01",
+      "actorId": "D5sICDpIgeSqiyCN",
+      "actorLink": true,
+      "x": 685,
+      "y": 3252,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "fa-nexus-tokens/Creatures/Mounts/mount_draft_horse_a2_large_scale200_beast_01.webp",
+        "scaleX": 2,
+        "scaleY": 2,
+        "fit": "contain",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "rotation": 0,
+      "lockRotation": false,
+      "flags": {
+        "fa-nexus": {
+          "customScale": true,
+          "originalScale": 2
+        },
+        "pf2e": {
+          "linkToActorSize": false
+        }
+      },
+      "shape": 4,
+      "_id": "Gu52AAemESFVUMd9",
+      "displayName": 0,
+      "delta": null,
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "alpha": 1,
+      "hidden": false,
+      "disposition": -1,
+      "displayBars": 0,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": true,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "_movementHistory": [],
+      "_regions": [],
+      "depth": 2,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!lED82rLXQvjHY0HL.Gu52AAemESFVUMd9"
+    },
+    {
+      "name": "Mount Draft Horse A2 Beast 01",
+      "texture": {
+        "src": "fa-nexus-tokens/Creatures/Mounts/mount_draft_horse_a2_large_scale200_beast_01.webp",
+        "scaleX": 2,
+        "scaleY": 2,
+        "fit": "contain",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 2,
+      "height": 2,
+      "actorLink": false,
+      "flags": {
+        "fa-nexus": {
+          "customScale": true,
+          "originalScale": 2
+        },
+        "pf2e": {
+          "linkToActorSize": false
+        }
+      },
+      "displayName": 0,
+      "lockRotation": false,
+      "rotation": 90,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "attributes.hp"
+      },
+      "bar2": {
+        "attribute": null
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": true,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": {},
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 1,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "actorId": "D5sICDpIgeSqiyCN",
+      "x": 243,
+      "y": 3311,
+      "shape": 4,
+      "delta": {
+        "_id": "w3Hsu966JVMczhpU",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!lED82rLXQvjHY0HL.01nMd1xwHVHuoIk0.w3Hsu966JVMczhpU"
+      },
+      "elevation": 0,
+      "sort": 0,
+      "locked": false,
+      "hidden": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_id": "01nMd1xwHVHuoIk0",
+      "depth": 2,
+      "level": "defaultLevel0000",
+      "_key": "!scenes.tokens!lED82rLXQvjHY0HL.01nMd1xwHVHuoIk0"
+    }
+  ],
+  "lights": [
+    {
+      "_id": "ohtg5l094VhxD6SM",
+      "x": 1890,
+      "y": 2450,
+      "elevation": 0,
+      "rotation": 0,
+      "walls": true,
+      "vision": false,
+      "config": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.1,
+        "angle": 360,
+        "bright": 20,
+        "color": "#ea9c43",
+        "coloration": 1,
+        "dim": 40,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "torch",
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0.5,
+          "max": 1
+        }
+      },
+      "hidden": false,
+      "flags": {
+        "pf2e-visioner": {
+          "heightenedDarkness": false,
+          "darknessRank": ""
+        },
+        "tagger": {
+          "tags": ""
+        }
+      },
+      "levels": [],
+      "locked": false,
+      "_key": "!scenes.lights!lED82rLXQvjHY0HL.ohtg5l094VhxD6SM"
+    }
+  ],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "tiles": [
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Lightsources/Campfires_and_Firepits/campfire_wood_dark_stone_sandstone_lit_c1_2x2.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 277,
+      "height": 277,
+      "x": 1743,
+      "y": 2310,
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 2,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "y5pUQWEidGSHOUG8",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.y5pUQWEidGSHOUG8"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Shelters/Tents/tent_cloth_olive_a1_3x3.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 416,
+      "height": 416,
+      "x": 2100,
+      "y": 2098,
+      "rotation": 30,
+      "hidden": true,
+      "locked": false,
+      "elevation": 0,
+      "sort": 4,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "3j8xWdU8fqiFftfV",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.3j8xWdU8fqiFftfV"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Shelters/Tents/tent_cloth_olive_a1_3x3.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 416,
+      "height": 416,
+      "x": 2311,
+      "y": 2533,
+      "rotation": 90,
+      "hidden": true,
+      "locked": false,
+      "elevation": 0,
+      "sort": 6,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "XplaYnhzpV9W5hep",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.XplaYnhzpV9W5hep"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Shelters/Tents/tent_cloth_olive_a1_3x3.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 416,
+      "height": 416,
+      "x": 2041,
+      "y": 2927,
+      "rotation": 150,
+      "hidden": true,
+      "locked": false,
+      "elevation": 0,
+      "sort": 8,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "1vcNJvcRwaPjyZf6",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.1vcNJvcRwaPjyZf6"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Vehicles/Carts_and_Wagons/Filled/wagon_wood_dark_filled_a3_3x6.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 416,
+      "height": 831,
+      "x": 1510,
+      "y": 2973,
+      "rotation": 165,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 10,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "52Xn66nGcMlPh17W",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.52Xn66nGcMlPh17W"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Vehicles/Carts_and_Wagons/wagon_wood_dark_b3_3x6.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 416,
+      "height": 831,
+      "x": 1452,
+      "y": 2248,
+      "rotation": 30,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 12,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "IIYRu2QN16gC2i94",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.IIYRu2QN16gC2i94"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Fence_Wood_B/Posts/fence_wood_dark_b_post_a1_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": -28,
+      "y": 2984,
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 14,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "H0HmezwqekmmPKBY",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.H0HmezwqekmmPKBY"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Fence_Wood_B/Posts/fence_wood_dark_b_post_a1_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 676,
+      "y": 2993,
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 16,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "NlKJNcHYZI0b7iMe",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.NlKJNcHYZI0b7iMe"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Fence_Wood_B/Posts/fence_wood_dark_b_post_a1_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 1224,
+      "y": 3812,
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 64,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "R1iJgxaghiOj87i3",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.R1iJgxaghiOj87i3"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Fence_Wood_B/Posts/fence_wood_dark_b_post_a1_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0,
+        "anchorY": 0,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 3,
+      "y": 3702,
+      "rotation": 0,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 20,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "6gssY1MybekpGZrh",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.6gssY1MybekpGZrh"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 95,
+      "y": 3685,
+      "rotation": 90,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 22,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "pFBIGArqRGop4YRG",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.pFBIGArqRGop4YRG"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 92,
+      "y": 3506,
+      "rotation": 88,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 24,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "K028K41N0v9kFuQN",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.K028K41N0v9kFuQN"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 84,
+      "y": 3323,
+      "rotation": 88,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 26,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "dMy1wqy8TwJi2zQc",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.dMy1wqy8TwJi2zQc"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 79,
+      "y": 3183,
+      "rotation": 88,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 28,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "3tvyX5fROp59CwOn",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.3tvyX5fROp59CwOn"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 174,
+      "y": 3080,
+      "rotation": 180,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 30,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "VZDR521AdzbobUPp",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.VZDR521AdzbobUPp"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 358,
+      "y": 3080,
+      "rotation": 180,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 32,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "pjQFQCyRlRWt9Oj6",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.pjQFQCyRlRWt9Oj6"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 527,
+      "y": 3080,
+      "rotation": 180,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 34,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "QcjsbxAP9qFIBANd",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.QcjsbxAP9qFIBANd"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 664,
+      "y": 3078,
+      "rotation": 180,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 36,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "VfcG0eAGBzmgBXFq",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.VfcG0eAGBzmgBXFq"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 834,
+      "y": 3178,
+      "rotation": 236,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 38,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "Mcpx9wA51ZdltyAp",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.Mcpx9wA51ZdltyAp"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 936,
+      "y": 3328,
+      "rotation": 236,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 40,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "9VFyYBx0oEDoQAX9",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.9VFyYBx0oEDoQAX9"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 1035,
+      "y": 3476,
+      "rotation": 236,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 42,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "sfbzThWhMe3dwSQW",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.sfbzThWhMe3dwSQW"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 1131,
+      "y": 3620,
+      "rotation": 236,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 44,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "3E8gMgh6rEJw0OfQ",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.3E8gMgh6rEJw0OfQ"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 1195,
+      "y": 3718,
+      "rotation": 236,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 46,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "MHt3b0IHgbhDkVFp",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.MHt3b0IHgbhDkVFp"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 1276,
+      "y": 3838,
+      "rotation": 236,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 63,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "KbY9hRaZyUS95pMK",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.KbY9hRaZyUS95pMK"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 204,
+      "y": 3812,
+      "rotation": 186,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 50,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "myowlv2tNoiIBYvj",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.myowlv2tNoiIBYvj"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 381,
+      "y": 3830,
+      "rotation": 186,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 52,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "tv63hpLvhlqwIo2j",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.tv63hpLvhlqwIo2j"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 560,
+      "y": 3850,
+      "rotation": 186,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 54,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "EHDvzU3qrsejv1Qd",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.EHDvzU3qrsejv1Qd"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 741,
+      "y": 3869,
+      "rotation": 186,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 56,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "kAhrCAKKStFgUpfX",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.kAhrCAKKStFgUpfX"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 910,
+      "y": 3886,
+      "rotation": 186,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 58,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "t5trNgTkWfK2Gfuk",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.t5trNgTkWfK2Gfuk"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 1092,
+      "y": 3898,
+      "rotation": 181,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 60,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "RnKLVVBf23EUfmN4",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.RnKLVVBf23EUfmN4"
+    },
+    {
+      "texture": {
+        "src": "fa-nexus-assets/!Core_Settlements/Structures/Building/Railings_and_Fences/Railings/Rope/railing_rope_ashen_a2_1x1.webp",
+        "scaleX": 1,
+        "scaleY": 1,
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "fit": "fill",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "width": 186,
+      "height": 186,
+      "x": 1221,
+      "y": 3900,
+      "rotation": 181,
+      "hidden": false,
+      "locked": false,
+      "elevation": 0,
+      "sort": 62,
+      "occlusion": {
+        "alpha": 0,
+        "modes": []
+      },
+      "restrictions": {
+        "light": false,
+        "weather": false
+      },
+      "_id": "gIY10Dxm6tkm87gx",
+      "alpha": 1,
+      "video": {
+        "loop": true,
+        "autoplay": true,
+        "volume": 0
+      },
+      "flags": {},
+      "levels": [],
+      "_key": "!scenes.tiles!lED82rLXQvjHY0HL.gIY10Dxm6tkm87gx"
+    }
+  ],
+  "walls": [],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "fog",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {
+    "LockView": {
+      "locks": {
+        "pan": false,
+        "zoom": false,
+        "boundingBox": false
+      },
+      "ui": {
+        "hideOn": "off",
+        "scene-controls": false,
+        "hotbar": false,
+        "scene-navigation": false,
+        "players": false,
+        "sidebar": false,
+        "chat-notifications": false,
+        "camera-views": false
+      },
+      "sidebar": {
+        "sceneLoad": "noChange",
+        "exclude": false,
+        "blacken": false
+      },
+      "autoscale": "off",
+      "forceInitialView": false
+    },
+    "hexplorer": {
+      "enabled": false
+    },
+    "pf2e-visioner": {
+      "disableAVS": false,
+      "hiddenIndicatorHalf": 10,
+      "dimThreshold": 0.25,
+      "deletedEntryCache": {
+        "8hqR8JrOe3E4xuBE": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "SZoho7vXJBC313GJ": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        },
+        "cMdSuWOf89oNxS13": {
+          "visibilityByObserver": {},
+          "coverByObserver": {}
+        }
+      },
+      "partyTokenStateCache": {
+        "267ab4f8-6e02-5381-9b17-1ca6b6fec20c": {
+          "tokenId": "xhzbNx1rEK159AYw",
+          "actorId": "4JJx19WX3keKtWc3",
+          "actorSignature": "267ab4f8-6e02-5381-9b17-1ca6b6fec20c",
+          "name": "Chiro Kono",
+          "savedAt": 1775831933526,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {
+            "axt4Re6OMIFOWUQb": {
+              "visibility": "observed",
+              "cover": "none"
+            },
+            "zgj3rvnWusI9rIxc": {
+              "visibility": "observed",
+              "cover": "none"
+            }
+          }
+        },
+        "6818b8b5-aefd-5e84-ae83-e5f84e57ef67": {
+          "tokenId": "QlhbtBV8bzpPwQu8",
+          "actorId": "hI8aw92xUf8JrGwW",
+          "actorSignature": "6818b8b5-aefd-5e84-ae83-e5f84e57ef67",
+          "name": "Crunch",
+          "savedAt": 1775831933526,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "b45e14a2-cc58-56f3-9692-5fbc26403a7f": {
+          "tokenId": "i9sfrd2ld4VXGOhI",
+          "actorId": "vnbxV9V5uO9VtNpf",
+          "actorSignature": "b45e14a2-cc58-56f3-9692-5fbc26403a7f",
+          "name": "Fenn Brindebois",
+          "savedAt": 1775831933527,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        },
+        "a349ff10-71c3-519b-9e6d-49ad3d0f537c": {
+          "tokenId": "fWRmPDttyrhl1wut",
+          "actorId": "v6Wg8Rj9Ulde9396",
+          "actorSignature": "a349ff10-71c3-519b-9e6d-49ad3d0f537c",
+          "name": "Voss Vitriox",
+          "savedAt": 1775831933527,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {
+            "axt4Re6OMIFOWUQb": {
+              "visibility": "undetected",
+              "cover": "none"
+            },
+            "zgj3rvnWusI9rIxc": {
+              "visibility": "undetected",
+              "cover": "none"
+            }
+          }
+        },
+        "fbda0cfc-3bac-5c3e-9678-3df02c200c68": {
+          "tokenId": "DDunIAGnt0abJy8f",
+          "actorId": "5YzIiMtxAdWmeLGM",
+          "actorSignature": "fbda0cfc-3bac-5c3e-9678-3df02c200c68",
+          "name": "Biscotte",
+          "savedAt": 1775831933527,
+          "visibility": {},
+          "cover": {},
+          "effects": [],
+          "observerStates": {}
+        }
+      }
+    },
+    "simple-timekeeping": {
+      "darknessSync": "default"
+    },
+    "conversation-hud": {
+      "sceneConversation": "",
+      "sceneConversationVisibilityOff": false
+    },
+    "pf2e": {
+      "rulesBasedVision": null,
+      "hearingRange": null,
+      "environmentTypes": [],
+      "syncDarkness": "default"
+    },
+    "levels-3d-preview": {
+      "particlePreset2": "dust"
+    },
+    "wall-height": {
+      "advancedVision": true
+    },
+    "pf2e-hud": {
+      "visible": [
+        "persistent",
+        "token",
+        "tooltip",
+        "tracker"
+      ]
+    }
+  },
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781955792189,
+    "modifiedTime": 1781959328407,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "navName": "",
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "Plaine",
+      "background": {
+        "color": "#999999",
+        "src": "https://cloudy-foundry.s3.gra.io.cloud.ovh.net/battlemap/gl_caravanroadblock_drought.webp",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": 20
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!lED82rLXQvjHY0HL.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
+  "_id": "lED82rLXQvjHY0HL",
+  "active": false,
+  "navOrder": 0,
+  "sort": 100000,
+  "_key": "!scenes!lED82rLXQvjHY0HL",
+  "templates": []
+}

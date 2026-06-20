@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "N2HjtIzi5S3sYSpf",
+  "name": "Nuit des Sceaux",
+  "color": null,
+  "sorting": "a",
+  "_id": "xbNk8z805rv28FgT",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781951201004,
+    "modifiedTime": 1781951201004,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!xbNk8z805rv28FgT"
+}

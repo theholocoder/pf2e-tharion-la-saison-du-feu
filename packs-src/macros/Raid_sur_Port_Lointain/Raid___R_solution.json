@@ -1,0 +1,28 @@
+{
+  "folder": "49K5RQHL3gSHGAp7",
+  "name": "Raid - Résolution",
+  "type": "script",
+  "author": "cmVdgkCvP47fJwWP",
+  "img": "icons/svg/dice-target.svg",
+  "scope": "global",
+  "command": "ChatMessage.create({\n\tuser: game.userId,\n\tcontent: \"<table><thead>    <tr>        <th>Résultat</th>        <th>Effet</th>    </tr></thead><tbody>    <tr>        <td><strong>Succès critique</strong></td>        <td>0 captif emporté, la zone tient</td>    </tr>    <tr>        <td><strong>Succès</strong></td>        <td>1 captif emporté, la zone tient</td>    </tr>    <tr>        <td><strong>Échec</strong></td>        <td>2 captifs emportés, la zone devient <strong>Affaiblie</strong></td>    </tr>    <tr>        <td><strong>Échec critique</strong></td>        <td>3 captifs emportés, la zone devient <strong>Affaiblie</strong></td>    </tr></tbody></table>\",\n\ttype: CONST.CHAT_MESSAGE_TYPES.IC\n})",
+  "ownership": {
+    "default": 0,
+    "cmVdgkCvP47fJwWP": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "pf2e",
+    "systemVersion": "8.2.0",
+    "createdTime": 1781952735515,
+    "modifiedTime": 1781952735515,
+    "lastModifiedBy": "cmVdgkCvP47fJwWP",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "_id": "gVIth5QeISPemcJh",
+  "sort": 0,
+  "_key": "!macros!gVIth5QeISPemcJh"
+}

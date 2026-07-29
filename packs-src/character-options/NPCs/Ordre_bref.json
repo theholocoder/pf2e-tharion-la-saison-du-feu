@@ -1,0 +1,35 @@
+{
+  "folder": "qZstI1hmLOR33TfC",
+  "name": "Ordre bref",
+  "type": "feature",
+  "_id": "ePGXJIEfr55qo4p9",
+  "img": "icons/sundries/documents/blueprint-helmet.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p><strong>Choice</strong> : Au début d’uncombat, choisissez un PJ que Korvag estime le plus susceptible de compromettre la mission.</p><p><strong>Trigger</strong> : Ce PJ est à Close range de Korvag et échoue à un jet qui met en danger la mission.</p><p><strong>Effect</strong> : Korvag aboie un ordre précis et immédiatement exploitable. La prochaine action du PJ liée à cette ordre est effectuée avec Advantage.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "reaction"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.4",
+    "createdTime": 1785344018502,
+    "modifiedTime": 1785344138426,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!ePGXJIEfr55qo4p9"
+}

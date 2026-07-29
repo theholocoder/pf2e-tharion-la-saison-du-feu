@@ -1,0 +1,295 @@
+{
+  "folder": "Du239rOZurG1xDgE",
+  "name": "Epée bâtarde de la Couronne Blanche",
+  "type": "weapon",
+  "_id": "jlLtgK468rO5IssR",
+  "img": "icons/weapons/swords/sword-guard-flanged.webp",
+  "system": {
+    "description": "",
+    "actions": {
+      "G7pAyfTwQ8uteLsP": {
+        "type": "effect",
+        "actionType": "action",
+        "chatDisplay": true,
+        "name": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.name",
+        "description": "DAGGERHEART.CONFIG.WeaponFeature.brutal.actions.addDamage.description",
+        "img": "icons/skills/melee/strike-dagger-blood-red.webp",
+        "_id": "G7pAyfTwQ8uteLsP",
+        "effects": [],
+        "systemPath": "actions",
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": null,
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "baseAction": false,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "triggers": [],
+        "areas": []
+      },
+      "exnyqmKZPBAJiC86": {
+        "damage": {
+          "parts": {},
+          "includeBase": false,
+          "direct": false
+        },
+        "range": "far",
+        "roll": {
+          "type": null,
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "_id": "exnyqmKZPBAJiC86",
+        "systemPath": "actions",
+        "type": "attack",
+        "baseAction": false,
+        "name": "Cryo Injector",
+        "description": "",
+        "img": "modules/daggerheart-scifi-content/artwork/icons/spells/ice-storm.webp",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "key": "stress",
+            "itemId": null,
+            "value": 1,
+            "scalable": false,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "1",
+          "recovery": "scene",
+          "consumeOnSuccess": false
+        },
+        "target": {
+          "type": "any",
+          "amount": 1
+        },
+        "effects": [
+          {
+            "_id": "eSCtlHFOsiTZotnT",
+            "onSave": false
+          }
+        ],
+        "save": {
+          "trait": null,
+          "difficulty": null,
+          "damageMod": "none"
+        }
+      }
+    },
+    "attached": [],
+    "tier": 3,
+    "equipped": false,
+    "secondary": false,
+    "burden": "twoHanded",
+    "weaponFeatures": [
+      {
+        "value": "brutal",
+        "effectIds": [],
+        "actionIds": []
+      },
+      {
+        "value": "fgitnVoePV8pf5AD",
+        "effectIds": [],
+        "actionIds": []
+      }
+    ],
+    "attack": {
+      "name": "Attack",
+      "img": "icons/skills/melee/blood-slash-foam-red.webp",
+      "_id": "tSwiEa50USNh6uEJ",
+      "baseAction": true,
+      "systemPath": "attack",
+      "type": "attack",
+      "range": "melee",
+      "target": {
+        "type": "any",
+        "amount": 1
+      },
+      "roll": {
+        "trait": "strength",
+        "type": "attack",
+        "difficulty": null,
+        "bonus": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "damage": {
+        "parts": {
+          "hitPoints": {
+            "value": {
+              "dice": "d10",
+              "bonus": 10,
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "type": [
+              "physical"
+            ],
+            "applyTo": "hitPoints",
+            "resultBased": false,
+            "valueAlt": {
+              "multiplier": "prof",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": null,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "base": false
+          }
+        },
+        "includeBase": false,
+        "direct": false
+      },
+      "description": "",
+      "chatDisplay": false,
+      "actionType": "action",
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      },
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "triggers": [],
+      "areas": []
+    },
+    "rules": {
+      "attack": {
+        "roll": {
+          "trait": null
+        }
+      }
+    },
+    "attribution": {
+      "source": "Daggerheart SRD",
+      "page": 48,
+      "artist": ""
+    },
+    "resource": null,
+    "quantity": 1
+  },
+  "effects": [
+    {
+      "name": "Frozen",
+      "disabled": false,
+      "img": "modules/daggerheart-scifi-content/artwork/icons/spells/ectoplasmic-interstice.webp",
+      "description": "<p>Cannot move util the end of its next spotlight.</p>",
+      "transfer": false,
+      "statuses": [],
+      "system": {
+        "rangeDependence": null,
+        "changes": [],
+        "duration": {
+          "type": "act",
+          "description": ""
+        },
+        "stacking": null,
+        "targetDispositions": []
+      },
+      "type": "base",
+      "start": {
+        "time": 0,
+        "combat": null,
+        "combatant": null,
+        "initiative": null,
+        "round": null,
+        "turn": null
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "origin": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "folder": null,
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.5.4",
+        "createdTime": 1785342432218,
+        "modifiedTime": 1785342432218,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_id": "eSCtlHFOsiTZotnT",
+      "_key": "!items.effects!jlLtgK468rO5IssR.eSCtlHFOsiTZotnT"
+    }
+  ],
+  "ownership": {
+    "default": 0,
+    "FecEtPuoQh6MpjQ0": 3,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.4",
+    "createdTime": 1785342369950,
+    "modifiedTime": 1785342507395,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!items!jlLtgK468rO5IssR"
+}

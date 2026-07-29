@@ -1,18 +1,18 @@
 {
-  "name": "Signal the Hive",
+  "name": "Joie malsaine",
   "type": "feature",
   "system": {
     "featureForm": "reaction",
-    "description": "<p>Quand la @Lookup[@name] subit des dégâts, dépensez un Fear pour appeler les Cisarelles proches. Démarrez un Countdown (4). Quand il se déclenche, des renforts arrivent ou la zone devient encerclée.</p>",
+    "description": "<p>Quand une Cisarelle alliée inflige des dégâts à une cible à Far range de la @Lookup[@name], la @Lookup[@name] peut marquer un Stress pour retirer un Stress à cette Cisarelle alliée ou lui permettre de se déplacer à Very Close range.</p>",
     "attribution": {},
     "resource": null,
     "actions": {},
     "originItemType": null,
     "multiclassOrigin": false
   },
-  "img": "icons/magic/symbols/star-solid-gold.webp",
-  "folder": "WMy6sj0MDkMGIGs2",
-  "_id": "TVFaiirykMZHJg6z",
+  "img": "icons/magic/control/fear-fright-shadow-monster-purple.webp",
+  "folder": "n8HLByBdUCvXdCgv",
+  "_id": "qbgpNw0WDDJxhYe4",
   "effects": [],
   "ownership": {
     "default": 0,
@@ -23,13 +23,13 @@
     "coreVersion": "14.364",
     "systemId": "daggerheart",
     "systemVersion": "2.5.1",
-    "createdTime": 1785323780897,
-    "modifiedTime": 1785323780897,
+    "createdTime": 1785323774422,
+    "modifiedTime": 1785336643087,
     "lastModifiedBy": "0qb2POwXFxKbaibe",
     "exportSource": null,
     "compendiumSource": null,
     "duplicateSource": null
   },
   "sort": 0,
-  "_key": "!items!TVFaiirykMZHJg6z"
+  "_key": "!items!qbgpNw0WDDJxhYe4"
 }

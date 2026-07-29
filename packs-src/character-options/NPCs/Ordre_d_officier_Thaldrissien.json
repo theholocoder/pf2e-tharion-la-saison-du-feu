@@ -1,0 +1,35 @@
+{
+  "folder": "qZstI1hmLOR33TfC",
+  "name": "Ordre d'officier Thaldrissien",
+  "type": "feature",
+  "_id": "4GiNSq0qWyg5yogP",
+  "img": "icons/skills/targeting/crosshair-pointed-orange.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Une fois par scène, @Lookup[@name] peut ordonner à un allié proche d'attaquer une cible. Si l'allié est un joueur et qu'il attaque la cible, il peut utiliser un <strong>d20</strong> pour son Hope die et il a <strong>avantage</strong> sur l'attaque.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "action"
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.4",
+    "createdTime": 1785342071839,
+    "modifiedTime": 1785342193606,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!4GiNSq0qWyg5yogP"
+}

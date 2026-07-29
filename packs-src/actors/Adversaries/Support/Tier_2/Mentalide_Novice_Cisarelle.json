@@ -747,28 +747,28 @@
         "originItemType": null,
         "multiclassOrigin": false
       },
-      "img": "icons/magic/symbols/star-solid-gold.webp",
-      "_id": "7r6wzAhDHDyLx2uW",
+      "img": "icons/magic/unholy/orb-contained-pink.webp",
+      "folder": "WMy6sj0MDkMGIGs2",
       "effects": [],
+      "ownership": {
+        "default": 0,
+        "0qb2POwXFxKbaibe": 3
+      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.364",
         "systemId": "daggerheart",
         "systemVersion": "2.5.1",
-        "createdTime": 1785323977287,
-        "modifiedTime": 1785323977287,
+        "createdTime": 1785335336520,
+        "modifiedTime": 1785335336520,
         "lastModifiedBy": "0qb2POwXFxKbaibe",
         "exportSource": null,
-        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.character-options.Item.7r6wzAhDHDyLx2uW",
+        "compendiumSource": null,
         "duplicateSource": null
       },
-      "ownership": {
-        "default": 0,
-        "0qb2POwXFxKbaibe": 3
-      },
-      "folder": null,
       "sort": 0,
-      "_key": "!actors.items!dOcb2wlG04vpg8p1.7r6wzAhDHDyLx2uW"
+      "_id": "mARkwXFslkLhPwNb",
+      "_key": "!actors.items!dOcb2wlG04vpg8p1.mARkwXFslkLhPwNb"
     },
     {
       "name": "Ordre réflexe",
@@ -782,28 +782,28 @@
         "originItemType": null,
         "multiclassOrigin": false
       },
-      "img": "icons/magic/symbols/star-solid-gold.webp",
-      "_id": "LzDoCiY6xaMrM4IZ",
+      "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+      "folder": "WMy6sj0MDkMGIGs2",
       "effects": [],
+      "ownership": {
+        "default": 0,
+        "0qb2POwXFxKbaibe": 3
+      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.364",
         "systemId": "daggerheart",
         "systemVersion": "2.5.1",
-        "createdTime": 1785323983740,
-        "modifiedTime": 1785323983740,
+        "createdTime": 1785335342561,
+        "modifiedTime": 1785335342561,
         "lastModifiedBy": "0qb2POwXFxKbaibe",
         "exportSource": null,
-        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.character-options.Item.LzDoCiY6xaMrM4IZ",
+        "compendiumSource": null,
         "duplicateSource": null
       },
-      "ownership": {
-        "default": 0,
-        "0qb2POwXFxKbaibe": 3
-      },
-      "folder": null,
       "sort": 0,
-      "_key": "!actors.items!dOcb2wlG04vpg8p1.LzDoCiY6xaMrM4IZ"
+      "_id": "yjWJ8e3lFNVmRfdT",
+      "_key": "!actors.items!dOcb2wlG04vpg8p1.yjWJ8e3lFNVmRfdT"
     }
   ],
   "folder": "vBiyyPwk1tDSqEFl",

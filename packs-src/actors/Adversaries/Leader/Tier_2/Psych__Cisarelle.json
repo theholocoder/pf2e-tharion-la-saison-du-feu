@@ -602,28 +602,28 @@
         "originItemType": null,
         "multiclassOrigin": false
       },
-      "img": "icons/magic/symbols/star-solid-gold.webp",
-      "_id": "X5kaXZZpd7oTXRkH",
+      "img": "icons/skills/targeting/crosshair-mark-rough-pink.webp",
+      "folder": "WMy6sj0MDkMGIGs2",
       "effects": [],
+      "ownership": {
+        "default": 0,
+        "0qb2POwXFxKbaibe": 3
+      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.364",
         "systemId": "daggerheart",
         "systemVersion": "2.5.1",
-        "createdTime": 1785323893880,
-        "modifiedTime": 1785323893880,
+        "createdTime": 1785335361073,
+        "modifiedTime": 1785335361073,
         "lastModifiedBy": "0qb2POwXFxKbaibe",
         "exportSource": null,
-        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.character-options.Item.X5kaXZZpd7oTXRkH",
+        "compendiumSource": null,
         "duplicateSource": null
       },
-      "ownership": {
-        "default": 0,
-        "0qb2POwXFxKbaibe": 3
-      },
-      "folder": null,
-      "sort": 0,
-      "_key": "!actors.items!s9nASKFFXL587N1f.X5kaXZZpd7oTXRkH"
+      "sort": 200000,
+      "_id": "W1rDu0E2P9bTedVK",
+      "_key": "!actors.items!s9nASKFFXL587N1f.W1rDu0E2P9bTedVK"
     },
     {
       "name": "Joie malsaine",
@@ -637,28 +637,28 @@
         "originItemType": null,
         "multiclassOrigin": false
       },
-      "img": "icons/magic/symbols/star-solid-gold.webp",
-      "_id": "qbgpNw0WDDJxhYe4",
+      "img": "icons/magic/control/fear-fright-shadow-monster-purple.webp",
+      "folder": "WMy6sj0MDkMGIGs2",
       "effects": [],
+      "ownership": {
+        "default": 0,
+        "0qb2POwXFxKbaibe": 3
+      },
       "flags": {},
       "_stats": {
         "coreVersion": "14.364",
         "systemId": "daggerheart",
         "systemVersion": "2.5.1",
-        "createdTime": 1785323897722,
-        "modifiedTime": 1785323897722,
+        "createdTime": 1785335366618,
+        "modifiedTime": 1785335366618,
         "lastModifiedBy": "0qb2POwXFxKbaibe",
         "exportSource": null,
-        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.character-options.Item.qbgpNw0WDDJxhYe4",
+        "compendiumSource": null,
         "duplicateSource": null
       },
-      "ownership": {
-        "default": 0,
-        "0qb2POwXFxKbaibe": 3
-      },
-      "folder": null,
-      "sort": 0,
-      "_key": "!actors.items!s9nASKFFXL587N1f.qbgpNw0WDDJxhYe4"
+      "sort": 300000,
+      "_id": "f4ym59xAmj2NwDhK",
+      "_key": "!actors.items!s9nASKFFXL587N1f.f4ym59xAmj2NwDhK"
     }
   ],
   "folder": "sqUOataGSPgYaLXF",

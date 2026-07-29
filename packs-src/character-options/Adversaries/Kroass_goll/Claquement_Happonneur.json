@@ -1,0 +1,35 @@
+{
+  "folder": "rPdOMxuvbxYfKL3V",
+  "name": "Claquement Happonneur",
+  "type": "feature",
+  "_id": "QetQXCwFnZg8UDsp",
+  "img": "icons/creatures/amphibians/treefrog-leaf-green.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>When a creature within Close range moves away from this adversary or one of its allies, <strong>mark a Stress</strong> to make an attack against them. On a success, pull them into Melee range and stop their movement.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "reaction"
+  },
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785336570239,
+    "modifiedTime": 1785336640435,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!QetQXCwFnZg8UDsp"
+}

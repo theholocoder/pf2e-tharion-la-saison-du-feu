@@ -10,8 +10,8 @@
     "originItemType": null,
     "multiclassOrigin": false
   },
-  "img": "icons/magic/symbols/star-solid-gold.webp",
-  "folder": "WMy6sj0MDkMGIGs2",
+  "img": "icons/magic/unholy/strike-hand-glow-pink.webp",
+  "folder": "n8HLByBdUCvXdCgv",
   "_id": "LzDoCiY6xaMrM4IZ",
   "effects": [],
   "ownership": {
@@ -24,12 +24,12 @@
     "systemId": "daggerheart",
     "systemVersion": "2.5.1",
     "createdTime": 1785323971688,
-    "modifiedTime": 1785323971688,
+    "modifiedTime": 1785336657328,
     "lastModifiedBy": "0qb2POwXFxKbaibe",
     "exportSource": null,
     "compendiumSource": null,
     "duplicateSource": null
   },
-  "sort": 0,
+  "sort": 100000,
   "_key": "!items!LzDoCiY6xaMrM4IZ"
 }

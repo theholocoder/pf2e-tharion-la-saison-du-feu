@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "WMy6sj0MDkMGIGs2",
+  "name": "Cisarelle",
+  "color": null,
+  "sorting": "a",
+  "_id": "n8HLByBdUCvXdCgv",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785336630922,
+    "modifiedTime": 1785336630922,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!n8HLByBdUCvXdCgv"
+}

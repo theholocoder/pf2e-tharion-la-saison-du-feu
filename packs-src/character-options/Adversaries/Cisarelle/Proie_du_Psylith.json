@@ -10,8 +10,8 @@
     "originItemType": null,
     "multiclassOrigin": false
   },
-  "img": "icons/magic/symbols/star-solid-gold.webp",
-  "folder": "WMy6sj0MDkMGIGs2",
+  "img": "icons/skills/targeting/crosshair-mark-rough-pink.webp",
+  "folder": "n8HLByBdUCvXdCgv",
   "_id": "X5kaXZZpd7oTXRkH",
   "effects": [],
   "ownership": {
@@ -24,12 +24,12 @@
     "systemId": "daggerheart",
     "systemVersion": "2.5.1",
     "createdTime": 1785323776395,
-    "modifiedTime": 1785323776413,
+    "modifiedTime": 1785336658829,
     "lastModifiedBy": "0qb2POwXFxKbaibe",
     "exportSource": null,
     "compendiumSource": null,
     "duplicateSource": null
   },
-  "sort": 200000,
+  "sort": 50000,
   "_key": "!items!X5kaXZZpd7oTXRkH"
 }

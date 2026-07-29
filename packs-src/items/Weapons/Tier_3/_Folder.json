@@ -1,0 +1,23 @@
+{
+  "type": "Item",
+  "folder": "DhZdv3MNaAnWPy3E",
+  "name": "Tier 3",
+  "color": null,
+  "sorting": "a",
+  "_id": "Du239rOZurG1xDgE",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.4",
+    "createdTime": 1785342271608,
+    "modifiedTime": 1785342271608,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!Du239rOZurG1xDgE"
+}

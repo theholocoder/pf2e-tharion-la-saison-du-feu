@@ -1,0 +1,35 @@
+{
+  "folder": "rPdOMxuvbxYfKL3V",
+  "name": "Langue de Vase",
+  "type": "feature",
+  "_id": "pRfoXnf0k8Ozjgkr",
+  "img": "icons/creatures/amphibians/treefrog-underneath-teal.webp",
+  "system": {
+    "attribution": {},
+    "description": "<p>Make an attack against a target within Close range. On a success, deal standard damage and pull the target into Melee or Very Close of another Kroass-Goll. <strong>Spend a Fear</strong> to also make the target <em>Vulnerable</em> until they spend an action to get free.</p>",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false,
+    "featureForm": "action"
+  },
+  "effects": [],
+  "sort": 200000,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785336474958,
+    "modifiedTime": 1785336654775,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!pRfoXnf0k8Ozjgkr"
+}

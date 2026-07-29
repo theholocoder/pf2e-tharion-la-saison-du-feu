@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": "gwPaz3zGMebLTczs",
+  "name": "Kroass-Goll",
+  "color": null,
+  "sorting": "a",
+  "_id": "ECqMGL1NTQCGNqRD",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.4",
+    "createdTime": 1785344827716,
+    "modifiedTime": 1785344827716,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!ECqMGL1NTQCGNqRD"
+}

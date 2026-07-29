@@ -373,41 +373,6 @@
       "_key": "!actors.items!Z4vYgVSsHKCk01F1.OgktfmGaFR2wkOpm"
     },
     {
-      "name": "Signal the Hive",
-      "type": "feature",
-      "system": {
-        "featureForm": "reaction",
-        "description": "<p>Quand la @Lookup[@name] subit des dégâts, dépensez un Fear pour appeler les Cisarelles proches. Démarrez un Countdown (4). Quand il se déclenche, des renforts arrivent ou la zone devient encerclée.</p>",
-        "attribution": {},
-        "resource": null,
-        "actions": {},
-        "originItemType": null,
-        "multiclassOrigin": false
-      },
-      "img": "icons/magic/symbols/star-solid-gold.webp",
-      "_id": "TVFaiirykMZHJg6z",
-      "effects": [],
-      "flags": {},
-      "_stats": {
-        "coreVersion": "14.364",
-        "systemId": "daggerheart",
-        "systemVersion": "2.5.1",
-        "createdTime": 1785323820991,
-        "modifiedTime": 1785323820991,
-        "lastModifiedBy": "0qb2POwXFxKbaibe",
-        "exportSource": null,
-        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.character-options.Item.TVFaiirykMZHJg6z",
-        "duplicateSource": null
-      },
-      "ownership": {
-        "default": 0,
-        "0qb2POwXFxKbaibe": 3
-      },
-      "folder": null,
-      "sort": 0,
-      "_key": "!actors.items!Z4vYgVSsHKCk01F1.TVFaiirykMZHJg6z"
-    },
-    {
       "name": "Horde",
       "type": "feature",
       "img": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp",
@@ -450,6 +415,41 @@
       "folder": null,
       "sort": 0,
       "_key": "!actors.items!Z4vYgVSsHKCk01F1.8SQAKcfOrHUU1NnJ"
+    },
+    {
+      "name": "Signal the Hive",
+      "type": "feature",
+      "system": {
+        "featureForm": "reaction",
+        "description": "<p>Quand la @Lookup[@name] subit des dégâts, dépensez un Fear pour appeler les Cisarelles proches. Démarrez un Countdown (4). Quand il se déclenche, des renforts arrivent ou la zone devient encerclée.</p>",
+        "attribution": {},
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "img": "icons/magic/control/encase-creature-spider-hold.webp",
+      "folder": "WMy6sj0MDkMGIGs2",
+      "effects": [],
+      "ownership": {
+        "default": 0,
+        "0qb2POwXFxKbaibe": 3
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.5.1",
+        "createdTime": 1785335192856,
+        "modifiedTime": 1785335192856,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "sort": 0,
+      "_id": "I5Nv84I9s1xP3WhV",
+      "_key": "!actors.items!Z4vYgVSsHKCk01F1.I5Nv84I9s1xP3WhV"
     }
   ],
   "folder": "gRhRWJEqr6QZxTFX",

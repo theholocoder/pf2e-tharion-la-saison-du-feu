@@ -1,0 +1,538 @@
+{
+  "name": "Serpents Volants",
+  "type": "adversary",
+  "system": {
+    "tier": 2,
+    "type": "horde",
+    "hordeHp": 5,
+    "description": "<p>Dozens of fist-sized mosquitoes, flying together for protection.</p>",
+    "motivesAndTactics": "Fly away, harass, steal blood",
+    "resources": {
+      "hitPoints": {
+        "value": 0,
+        "max": 6
+      },
+      "stress": {
+        "value": 0,
+        "max": 2
+      }
+    },
+    "attack": {
+      "chatDisplay": false,
+      "roll": {
+        "type": "attack",
+        "bonus": 0,
+        "trait": null,
+        "difficulty": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "img": "icons/magic/death/skull-humanoid-white-blue.webp",
+      "damage": {
+        "parts": {
+          "hitPoints": {
+            "value": {
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "flatMultiplier": 2,
+              "dice": "d8",
+              "bonus": 4,
+              "multiplier": "flat"
+            },
+            "type": [
+              "physical"
+            ],
+            "applyTo": "hitPoints",
+            "valueAlt": {
+              "multiplier": "flat",
+              "flatMultiplier": 2,
+              "dice": "d4",
+              "bonus": 1,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "resultBased": false,
+            "base": false
+          }
+        },
+        "includeBase": false,
+        "direct": false
+      },
+      "name": "Proboscis",
+      "range": "melee",
+      "type": "attack",
+      "_id": "fC3nK780uThtijaK",
+      "systemPath": "actions",
+      "baseAction": false,
+      "description": "",
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "actionType": "action",
+      "triggers": [],
+      "areas": [],
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "target": {
+        "type": "any",
+        "amount": null
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      }
+    },
+    "experiences": {
+      "I163g8KPhNuzZxAH": {
+        "name": "Camouflage",
+        "value": 2,
+        "description": ""
+      }
+    },
+    "difficulty": 12,
+    "damageThresholds": {
+      "major": 11,
+      "severe": 20
+    },
+    "attribution": {},
+    "resistance": {
+      "physical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      },
+      "magical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      }
+    },
+    "size": "medium",
+    "advantageSources": [],
+    "disadvantageSources": [],
+    "notes": "",
+    "criticalThreshold": 20,
+    "rules": {
+      "conditionImmunities": {
+        "hidden": false,
+        "restrained": false,
+        "vulnerable": false
+      },
+      "damageReduction": {
+        "thresholdImmunities": {
+          "minor": false
+        },
+        "reduceSeverity": {
+          "magical": 0,
+          "physical": 0
+        }
+      },
+      "attack": {
+        "damage": {
+          "hpDamageMultiplier": 1,
+          "hpDamageTakenMultiplier": 1
+        }
+      }
+    },
+    "bonuses": {
+      "roll": {
+        "attack": {
+          "bonus": 0,
+          "dice": []
+        },
+        "action": {
+          "bonus": 0,
+          "dice": []
+        },
+        "reaction": {
+          "bonus": 0,
+          "dice": []
+        }
+      },
+      "damage": {
+        "physical": {
+          "bonus": 0,
+          "dice": []
+        },
+        "magical": {
+          "bonus": 0,
+          "dice": []
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "name": "Flying",
+      "type": "feature",
+      "img": "icons/commodities/biological/wing-insect-green.webp",
+      "system": {
+        "description": "<p>While flying, the @Lookup[@name] have a +2 bonus to their Difficulty.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "attribution": {},
+        "multiclassOrigin": false,
+        "featureForm": "passive"
+      },
+      "folder": "2oQstOMEQ1YAP6Xo",
+      "effects": [
+        {
+          "name": "Flying",
+          "type": "base",
+          "_id": "aATxfjeOzUYtKuU6",
+          "img": "icons/commodities/biological/wing-insect-green.webp",
+          "system": {
+            "rangeDependence": null,
+            "changes": [
+              {
+                "key": "system.difficulty",
+                "value": 2,
+                "priority": null,
+                "type": "add",
+                "phase": "initial"
+              }
+            ],
+            "duration": {
+              "description": ""
+            },
+            "stacking": null,
+            "targetDispositions": []
+          },
+          "disabled": true,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "<p>While flying, the Mosquitoes have a +2 bonus to their Difficulty.</p>",
+          "origin": null,
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "coreVersion": "14.364",
+            "systemId": "daggerheart",
+            "systemVersion": "2.5.1",
+            "createdTime": 1785324648005,
+            "modifiedTime": 1785324648005,
+            "lastModifiedBy": "0qb2POwXFxKbaibe",
+            "compendiumSource": null,
+            "duplicateSource": null,
+            "exportSource": null
+          },
+          "start": null,
+          "showIcon": 1,
+          "folder": null,
+          "_key": "!actors.items.effects!0b4566TQHKLGQwsb.mMe3YsDtg4UhfbOM.aATxfjeOzUYtKuU6"
+        }
+      ],
+      "flags": {
+        "importedFrom": {
+          "compendium": "daggerheart.adversaries",
+          "adversary": "Giant Mosquitoes",
+          "tier": 1,
+          "type": "Horde",
+          "originalId": "gxYV6iTMM1S9Vv5v",
+          "isSpecialCase": false
+        },
+        "dhImporter": {
+          "isCompendium": true
+        }
+      },
+      "_id": "mMe3YsDtg4UhfbOM",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "GDXePEMsAu5yRTkz": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.5.1",
+        "createdTime": 1785324648005,
+        "modifiedTime": 1785324648005,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!0b4566TQHKLGQwsb.mMe3YsDtg4UhfbOM"
+    },
+    {
+      "name": "Bloodsucker",
+      "type": "feature",
+      "img": "icons/skills/wounds/blood-drip-droplet-red.webp",
+      "system": {
+        "description": "<p>When the @Lookup[@name]’s attack causes a target to mark HP, you can <strong>mark a Stress</strong> to force the target to mark an additional HP.</p>",
+        "resource": null,
+        "actions": {
+          "7ee6IhkKYDehjLmg": {
+            "type": "effect",
+            "_id": "7ee6IhkKYDehjLmg",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "step": null,
+                "itemId": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "self",
+              "amount": null
+            },
+            "name": "Mark Stress",
+            "img": "icons/skills/wounds/blood-drip-droplet-red.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
+        "originItemType": null,
+        "featureForm": "reaction",
+        "attribution": {},
+        "multiclassOrigin": false
+      },
+      "folder": "m9a0XSpBhIj21ALB",
+      "effects": [],
+      "flags": {
+        "importedFrom": {
+          "compendium": "daggerheart.adversaries",
+          "adversary": "Giant Mosquitoes",
+          "tier": 1,
+          "type": "Horde",
+          "originalId": "BTlMLjG65KQs0Jk2",
+          "isSpecialCase": false
+        },
+        "dhImporter": {
+          "isCompendium": true
+        }
+      },
+      "_id": "7ruL4ornKP1RZKNB",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "GDXePEMsAu5yRTkz": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.5.1",
+        "createdTime": 1785324648005,
+        "modifiedTime": 1785324648005,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!0b4566TQHKLGQwsb.7ruL4ornKP1RZKNB"
+    },
+    {
+      "name": "Horde",
+      "type": "feature",
+      "img": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp",
+      "system": {
+        "description": "<p>When the @Lookup[@name] has marked half or more of their HP, their standard attack deals <strong>@Lookup[@system.attack.altDamageFormula]</strong> physical damage instead.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "attribution": {},
+        "multiclassOrigin": false,
+        "featureForm": "passive"
+      },
+      "effects": [],
+      "flags": {
+        "importedFrom": {
+          "compendium": "daggerheart.adversaries",
+          "adversary": "Archer Squadron",
+          "tier": 2,
+          "type": "Horde",
+          "originalId": "uPwtE9d63PHtQitG",
+          "isSpecialCase": false
+        }
+      },
+      "_id": "8SQAKcfOrHUU1NnJ",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.5.1",
+        "createdTime": 1785324980003,
+        "modifiedTime": 1785324980003,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": "Compendium.dh-statblock-importer.all-features.Item.8SQAKcfOrHUU1NnJ",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "0qb2POwXFxKbaibe": 3
+      },
+      "folder": null,
+      "sort": 0,
+      "_key": "!actors.items!0b4566TQHKLGQwsb.8SQAKcfOrHUU1NnJ"
+    }
+  ],
+  "folder": "gRhRWJEqr6QZxTFX",
+  "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/tokens/monsters/serpent-volant.token.webp",
+  "_id": "0b4566TQHKLGQwsb",
+  "prototypeToken": {
+    "name": "Serpents Volants",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/tokens/monsters/serpent-volant.token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": "default"
+      },
+      "wall-height": {
+        "tokenHeight": 0
+      },
+      "token-hud-wildcard": {
+        "default": ""
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785324648005,
+    "modifiedTime": 1785324994069,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!actors!0b4566TQHKLGQwsb"
+}

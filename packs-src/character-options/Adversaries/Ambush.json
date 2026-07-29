@@ -1,0 +1,35 @@
+{
+  "name": "Ambush",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Quand l’@Lookup[@name] attaque depuis une position cachée ou inattendue, il inflige [[/r 1d6]] physical supplémentaire.</p>",
+    "attribution": {},
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/skills/melee/blood-slash-foam-red.webp",
+  "folder": "WMy6sj0MDkMGIGs2",
+  "_id": "Bati6wPHIzLV3f1M",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785323422204,
+    "modifiedTime": 1785323776413,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 100000,
+  "_key": "!items!Bati6wPHIzLV3f1M"
+}

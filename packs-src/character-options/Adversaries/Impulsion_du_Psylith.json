@@ -1,0 +1,35 @@
+{
+  "name": "Impulsion du Psylith",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Marquez un Stress pour mettre sous le spotlight une Cisarelle ou un Mutant allié à Far range. Cet allié peut se déplacer jusqu’à Close range ou effectuer son attaque standard.</p>",
+    "attribution": {},
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/magic/symbols/star-solid-gold.webp",
+  "folder": "WMy6sj0MDkMGIGs2",
+  "_id": "7r6wzAhDHDyLx2uW",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785323970096,
+    "modifiedTime": 1785323970096,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!items!7r6wzAhDHDyLx2uW"
+}

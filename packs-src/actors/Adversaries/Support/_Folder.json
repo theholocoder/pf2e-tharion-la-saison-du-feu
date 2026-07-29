@@ -1,0 +1,23 @@
+{
+  "name": "Support",
+  "type": "Actor",
+  "folder": "1qS3hYxQuIfHNS9t",
+  "color": "#004d40",
+  "sorting": "a",
+  "_id": "ZuYnEnzKbB48uzf4",
+  "description": "",
+  "sort": 600000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785323764471,
+    "modifiedTime": 1785323764511,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!ZuYnEnzKbB48uzf4"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Bruiser",
+  "type": "Actor",
+  "folder": "1qS3hYxQuIfHNS9t",
+  "color": "#4a0404",
+  "sorting": "a",
+  "_id": "LvKnCtyC8Sf5wUJe",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785323471320,
+    "modifiedTime": 1785323471348,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!LvKnCtyC8Sf5wUJe"
+}

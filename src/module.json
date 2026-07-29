@@ -1,7 +1,7 @@
 {
   "id": "lazybobcat-pf2e-tharion-la-saison-du-feu",
-  "title": "Lazybobcat - PF2e - Tharion, La saison du feu",
-  "description": "<p><em>Module contenant le contenu de la campagne Tharion, La saison du feu, pour Pathfinder 2e édition.</em></p>",
+  "title": "TheHolocoder - Tharion, La saison du feu",
+  "description": "<p><em>Module contenant le contenu de la campagne Tharion, La saison du feu.</em></p>",
   "version": "14.0.0",
   "compatibility": {
     "minimum": "14",
@@ -9,14 +9,13 @@
   },
   "authors": [
     {
-      "name": "Lazybobcat",
-      "url": "https://github.com/lazybobcat",
-      "discord": "lazybobcat_",
+      "name": "TheHolocoder",
+      "url": "https://github.com/theholocoder",
       "flags": {}
     }
   ],
   "readme": "README.md",
-  "url": "https://github.com/lazybobcat/pf2e-tharion-la-saison-du-feu",
+  "url": "https://github.com/theholocoder/pf2e-tharion-la-saison-du-feu",
   "flags": {
     "canUpload": true
   },
@@ -42,7 +41,7 @@
       "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/actors",
       "type": "Actor",
-      "system": "pf2e",
+      "system": "daggerheart",
       "ownership": {
         "PLAYER": "LIMITED",
         "ASSISTANT": "OWNER"
@@ -54,7 +53,19 @@
       "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/items",
       "type": "Item",
-      "system": "pf2e",
+      "system": "daggerheart",
+      "ownership": {
+        "PLAYER": "LIMITED",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "character-options",
+      "label": "Options de personnage",
+      "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
+      "path": "packs/character-options",
+      "type": "Item",
+      "system": "daggerheart",
       "ownership": {
         "PLAYER": "LIMITED",
         "ASSISTANT": "OWNER"
@@ -66,7 +77,6 @@
       "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/journal-entries",
       "type": "JournalEntry",
-      "system": "pf2e",
       "ownership": {
         "PLAYER": "LIMITED",
         "ASSISTANT": "OWNER"
@@ -78,7 +88,6 @@
       "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/macros",
       "type": "Macro",
-      "system": "pf2e",
       "ownership": {
         "PLAYER": "LIMITED",
         "ASSISTANT": "OWNER"
@@ -90,7 +99,6 @@
       "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/playlists",
       "type": "Playlist",
-      "system": "pf2e",
       "ownership": {
         "PLAYER": "LIMITED",
         "ASSISTANT": "OWNER"
@@ -102,7 +110,6 @@
       "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/tables",
       "type": "RollTable",
-      "system": "pf2e",
       "ownership": {
         "PLAYER": "LIMITED",
         "ASSISTANT": "OWNER"
@@ -114,7 +121,6 @@
       "banner": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/foundry-thumbnail.webp",
       "path": "packs/scenes",
       "type": "Scene",
-      "system": "pf2e",
       "ownership": {
         "PLAYER": "LIMITED",
         "ASSISTANT": "OWNER"
@@ -129,13 +135,13 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       },
-      "system": "pf2e"
+      "system": "daggerheart"
     }
   ],
   "relationships": {
     "systems": [
       {
-        "id": "pf2e",
+        "id": "daggerheart",
         "type": "system",
         "compatibility": {}
       }

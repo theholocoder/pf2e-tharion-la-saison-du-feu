@@ -1,0 +1,23 @@
+{
+  "name": "Minion",
+  "type": "Actor",
+  "folder": "1qS3hYxQuIfHNS9t",
+  "color": "#2f3f4f",
+  "sorting": "a",
+  "_id": "OjTYH4dP47fx3FTF",
+  "description": "",
+  "sort": 700000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785324397940,
+    "modifiedTime": 1785324397962,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!OjTYH4dP47fx3FTF"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Skulk",
+  "type": "Actor",
+  "folder": "1qS3hYxQuIfHNS9t",
+  "color": "#1a0033",
+  "sorting": "a",
+  "_id": "i3LWxFjSVxHgHSdY",
+  "description": "",
+  "sort": 300000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785323480763,
+    "modifiedTime": 1785323480789,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!i3LWxFjSVxHgHSdY"
+}

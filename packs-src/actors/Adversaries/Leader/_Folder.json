@@ -1,0 +1,23 @@
+{
+  "name": "Leader",
+  "type": "Actor",
+  "folder": "1qS3hYxQuIfHNS9t",
+  "color": "#5c4905",
+  "sorting": "a",
+  "_id": "pFXUxFELtmlLFkuN",
+  "description": "",
+  "sort": 500000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785323760664,
+    "modifiedTime": 1785323760707,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!pFXUxFELtmlLFkuN"
+}

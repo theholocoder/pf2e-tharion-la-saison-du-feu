@@ -1,0 +1,35 @@
+{
+  "name": "Proie du Psylith",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Dépensez un Fear pour désigner une cible à Far range comme Proie du Psylith. Jusqu’à la fin du prochain tour du GM, la première Cisarelle alliée qui réussit une attaque contre cette cible inflige **[[/r 1d8]]** magic supplémentaire.</p>",
+    "attribution": {},
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/magic/symbols/star-solid-gold.webp",
+  "folder": "WMy6sj0MDkMGIGs2",
+  "_id": "X5kaXZZpd7oTXRkH",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785323776395,
+    "modifiedTime": 1785323776413,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 200000,
+  "_key": "!items!X5kaXZZpd7oTXRkH"
+}

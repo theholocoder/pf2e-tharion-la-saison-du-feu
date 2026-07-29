@@ -1,0 +1,582 @@
+{
+  "name": "Patrouille Cisarelle",
+  "type": "adversary",
+  "system": {
+    "tier": 2,
+    "type": "horde",
+    "hordeHp": 1,
+    "description": "<p>Un groupe de six à huit Cisarelles mâles avançant par saccades dans la cendre, guidées par le Psylith. Elles encerclent les intrus, harcèlent les isolés et cherchent à ramener des corps vivants vers la colonie.</p>",
+    "motivesAndTactics": "Patrouiller le territoire, encercler les proies, isoler les blessés, capturer les vivants, battre en retraite avec les corps",
+    "resources": {
+      "hitPoints": {
+        "value": 0,
+        "max": 6
+      },
+      "stress": {
+        "value": 0,
+        "max": 2
+      }
+    },
+    "attack": {
+      "chatDisplay": false,
+      "roll": {
+        "type": "attack",
+        "bonus": 0,
+        "trait": null,
+        "difficulty": null,
+        "advState": "neutral",
+        "diceRolling": {
+          "multiplier": "prof",
+          "flatMultiplier": 1,
+          "dice": "d6",
+          "compare": null,
+          "treshold": null
+        },
+        "useDefault": false
+      },
+      "img": "icons/magic/death/skull-humanoid-white-blue.webp",
+      "damage": {
+        "parts": {
+          "hitPoints": {
+            "value": {
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "flatMultiplier": 2,
+              "dice": "d6",
+              "bonus": 3,
+              "multiplier": "flat"
+            },
+            "type": [
+              "physical"
+            ],
+            "applyTo": "hitPoints",
+            "valueAlt": {
+              "multiplier": "flat",
+              "flatMultiplier": 1,
+              "dice": "d6",
+              "bonus": 3,
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              }
+            },
+            "resultBased": false,
+            "base": false
+          }
+        },
+        "includeBase": false,
+        "direct": false
+      },
+      "name": "Mandibules et pics",
+      "range": "veryClose",
+      "type": "attack",
+      "_id": "vkirqh28Ch0A9ZuC",
+      "systemPath": "actions",
+      "baseAction": false,
+      "description": "",
+      "originItem": {
+        "type": "itemCollection"
+      },
+      "actionType": "action",
+      "triggers": [],
+      "areas": [],
+      "cost": [],
+      "uses": {
+        "value": null,
+        "max": null,
+        "recovery": null,
+        "consumeOnSuccess": false
+      },
+      "target": {
+        "type": "any",
+        "amount": null
+      },
+      "effects": [],
+      "save": {
+        "trait": null,
+        "difficulty": null,
+        "damageMod": "none"
+      }
+    },
+    "experiences": {
+      "vr7yoetL0xM8akoM": {
+        "name": "Coordination du Psylith",
+        "value": 3,
+        "description": ""
+      },
+      "VscMjc9D8NR3A0L4": {
+        "name": "Embuscade dans la cendre",
+        "value": 3,
+        "description": ""
+      }
+    },
+    "difficulty": 13,
+    "damageThresholds": {
+      "major": 14,
+      "severe": 19
+    },
+    "attribution": {},
+    "resistance": {
+      "physical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      },
+      "magical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      }
+    },
+    "size": "large",
+    "advantageSources": [],
+    "disadvantageSources": [],
+    "notes": "",
+    "criticalThreshold": 20,
+    "rules": {
+      "conditionImmunities": {
+        "hidden": false,
+        "restrained": false,
+        "vulnerable": false
+      },
+      "damageReduction": {
+        "thresholdImmunities": {
+          "minor": false
+        },
+        "reduceSeverity": {
+          "magical": 0,
+          "physical": 0
+        }
+      },
+      "attack": {
+        "damage": {
+          "hpDamageMultiplier": 1,
+          "hpDamageTakenMultiplier": 1
+        }
+      }
+    },
+    "bonuses": {
+      "roll": {
+        "attack": {
+          "bonus": 0,
+          "dice": []
+        },
+        "action": {
+          "bonus": 0,
+          "dice": []
+        },
+        "reaction": {
+          "bonus": 0,
+          "dice": []
+        }
+      },
+      "damage": {
+        "physical": {
+          "bonus": 0,
+          "dice": []
+        },
+        "magical": {
+          "bonus": 0,
+          "dice": []
+        }
+      }
+    }
+  },
+  "items": [
+    {
+      "name": "Too Many to Handle",
+      "type": "feature",
+      "img": "icons/magic/death/undead-zombie-grave-green.webp",
+      "system": {
+        "description": "<p>When the @Lookup[@name] is within Melee range of a creature and at least one other @Lookup[@name] is within Close range, all attacks against that creature have advantage.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "attribution": {},
+        "multiclassOrigin": false,
+        "featureForm": "passive"
+      },
+      "folder": "1JAXMMusik7VrOwL",
+      "effects": [],
+      "flags": {
+        "importedFrom": {
+          "compendium": "daggerheart.adversaries",
+          "adversary": "Shambling Zombie",
+          "tier": 1,
+          "type": "Standard",
+          "originalId": "IpUWqXjwP2Lp5Zhs",
+          "isSpecialCase": false
+        },
+        "dhImporter": {
+          "isCompendium": true
+        }
+      },
+      "_id": "9BABklqVxninx1us",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "GDXePEMsAu5yRTkz": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.5.1",
+        "createdTime": 1785323758421,
+        "modifiedTime": 1785323758421,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Z4vYgVSsHKCk01F1.9BABklqVxninx1us"
+    },
+    {
+      "name": "Paralyzing Shock",
+      "type": "feature",
+      "img": "icons/magic/lightning/bolt-strike-sparks-teal.webp",
+      "system": {
+        "description": "<p><strong>Mark a Stress</strong> to make a standard attack against all targets within Very Close range. You gain a Fear for each target that marks HP.</p>",
+        "resource": null,
+        "actions": {
+          "L4Rpg7fnFuxpD3im": {
+            "type": "attack",
+            "_id": "L4Rpg7fnFuxpD3im",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "action",
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "step": null,
+                "itemId": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "parts": {
+                "hitPoints": {
+                  "value": {
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    },
+                    "flatMultiplier": 2,
+                    "dice": "d6",
+                    "bonus": 4,
+                    "multiplier": "flat"
+                  },
+                  "applyTo": "hitPoints",
+                  "type": [
+                    "physical"
+                  ],
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": {
+                    "multiplier": "prof",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null,
+                    "custom": {
+                      "enabled": false,
+                      "formula": ""
+                    }
+                  }
+                }
+              },
+              "includeBase": false,
+              "direct": false
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": "attack",
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": null,
+              "difficulty": null,
+              "damageMod": "none"
+            },
+            "name": "Attack",
+            "img": "icons/magic/lightning/bolt-strike-sparks-teal.webp",
+            "range": "veryClose",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
+        "originItemType": null,
+        "featureForm": "action",
+        "attribution": {},
+        "multiclassOrigin": false
+      },
+      "folder": "q0JTsBVoL4GXvS2E",
+      "effects": [],
+      "flags": {
+        "importedFrom": {
+          "compendium": "daggerheart.adversaries",
+          "adversary": "Electric Eels",
+          "tier": 2,
+          "type": "Horde",
+          "originalId": "u5NL1eUJeAkIEpgt",
+          "isSpecialCase": false
+        },
+        "dhImporter": {
+          "isCompendium": true
+        }
+      },
+      "_id": "OgktfmGaFR2wkOpm",
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "GDXePEMsAu5yRTkz": 3
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.5.1",
+        "createdTime": 1785323758421,
+        "modifiedTime": 1785323758421,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Z4vYgVSsHKCk01F1.OgktfmGaFR2wkOpm"
+    },
+    {
+      "name": "Signal the Hive",
+      "type": "feature",
+      "system": {
+        "featureForm": "reaction",
+        "description": "<p>Quand la @Lookup[@name] subit des dégâts, dépensez un Fear pour appeler les Cisarelles proches. Démarrez un Countdown (4). Quand il se déclenche, des renforts arrivent ou la zone devient encerclée.</p>",
+        "attribution": {},
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "img": "icons/magic/symbols/star-solid-gold.webp",
+      "_id": "TVFaiirykMZHJg6z",
+      "effects": [],
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.5.1",
+        "createdTime": 1785323820991,
+        "modifiedTime": 1785323820991,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.character-options.Item.TVFaiirykMZHJg6z",
+        "duplicateSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "0qb2POwXFxKbaibe": 3
+      },
+      "folder": null,
+      "sort": 0,
+      "_key": "!actors.items!Z4vYgVSsHKCk01F1.TVFaiirykMZHJg6z"
+    },
+    {
+      "name": "Horde",
+      "type": "feature",
+      "img": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp",
+      "system": {
+        "description": "<p>When the @Lookup[@name] has marked half or more of their HP, their standard attack deals <strong>@Lookup[@system.attack.altDamageFormula]</strong> physical damage instead.</p>",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "attribution": {},
+        "multiclassOrigin": false,
+        "featureForm": "passive"
+      },
+      "effects": [],
+      "flags": {
+        "importedFrom": {
+          "compendium": "daggerheart.adversaries",
+          "adversary": "Archer Squadron",
+          "tier": 2,
+          "type": "Horde",
+          "originalId": "uPwtE9d63PHtQitG",
+          "isSpecialCase": false
+        }
+      },
+      "_id": "8SQAKcfOrHUU1NnJ",
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.5.1",
+        "createdTime": 1785324964163,
+        "modifiedTime": 1785324964163,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": "Compendium.dh-statblock-importer.all-features.Item.8SQAKcfOrHUU1NnJ",
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "ownership": {
+        "default": 0,
+        "0qb2POwXFxKbaibe": 3
+      },
+      "folder": null,
+      "sort": 0,
+      "_key": "!actors.items!Z4vYgVSsHKCk01F1.8SQAKcfOrHUU1NnJ"
+    }
+  ],
+  "folder": "gRhRWJEqr6QZxTFX",
+  "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/tokens/monsters/cisarelle-patrouille.token.webp",
+  "_id": "Z4vYgVSsHKCk01F1",
+  "prototypeToken": {
+    "name": "PATROUILLE CISARELLE",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/tokens/monsters/cisarelle-patrouille.token.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": true,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 0,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {
+      "monks-tokenbar": {
+        "include": [
+          "default",
+          "default"
+        ]
+      },
+      "wall-height": {
+        "tokenHeight": 0
+      },
+      "token-hud-wildcard": {
+        "default": ""
+      }
+    },
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.5.1",
+    "createdTime": 1785323758421,
+    "modifiedTime": 1785324064941,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!Z4vYgVSsHKCk01F1"
+}

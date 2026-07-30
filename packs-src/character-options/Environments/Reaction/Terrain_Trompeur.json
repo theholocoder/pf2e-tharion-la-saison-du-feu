@@ -1,0 +1,36 @@
+{
+  "name": "Terrain Trompeur",
+  "type": "feature",
+  "system": {
+    "featureForm": "reaction",
+    "description": "<p>Quand un PJ obtient un Failure with Fear lors d'un Action Roll effectué pour voyager, explorer les abords de la route ou surveiller les environs, il s'engage dans un passage défavorable : talus abrupt, sous-bois dense, lit de ruisseau glissant ou végétation épaisse.Jusqu'à ce qu'il retrouve une position sûre, ce PJ effectue ses déplacements avec Disadvantage et la prochaine attaque effectuée contre lui bénéficie d'Advantage.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "OL9qxUzXpLe1pFAu",
+  "_id": "oeGw8BwSMo6GviKV",
+  "effects": [],
+  "sort": 100000,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401550756,
+    "modifiedTime": 1785402093751,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!oeGw8BwSMo6GviKV"
+}

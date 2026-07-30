@@ -1,0 +1,36 @@
+{
+  "name": "Les Sentiers du Marais",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Les chenaux se déplacent, les passerelles disparaissent sous les eaux et les bancs de tourbe s'effondrent sans prévenir.Lorsqu'un PJ guide le groupe à travers le marais ou cherche un itinéraire sûr, il effectue un Instinct Roll.Critical Success: Le groupe atteint rapidement sa destination et découvre un raccourci, une ressource utile ou un indice intéressant. Success with Hope: Le groupe progresse sans difficulté. Success with Fear: Le groupe progresse, mais doit contourner un obstacle naturel. Chaque PJ choisit de subir 1 Stress ou de perdre un objet mineur emporté par les eaux ou la vase. Failure with Hope: Le groupe s'égare et n'atteint pas la destination prévue. Failure with Fear: Le groupe traverse une zone infestée de parasites, de spores ou d'eaux stagnantes. Déclenchez immédiatement Fièvre des Marais.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "WVQbPdY2tYTm4l1d",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402023502,
+    "modifiedTime": 1785402074760,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 700000,
+  "_key": "!items!WVQbPdY2tYTm4l1d"
+}

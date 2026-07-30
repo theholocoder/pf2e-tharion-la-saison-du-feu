@@ -1,0 +1,417 @@
+{
+  "name": "Le Pont des Kroass-Golls",
+  "type": "environment",
+  "system": {
+    "tier": 2,
+    "type": "social",
+    "description": "<p>Construit en bois, en roseaux tressés et soutenu par d'épais pilotis enfoncés dans la vase, ce pont constitue le seul passage sûr vers le Marais Kroass-Goll. Des sentinelles observent les voyageurs depuis les plateformes et les huttes voisines. Ici, personne ne traverse sans l'autorisation de ceux qui entretiennent l'ouvrage.</p>",
+    "impulses": "évéler la culture des Kroass-Goll, transformer une négociation en opportunité ou en dilemme, montrer que le marais est un territoire organisé, récompenser les personnages qui cherchent à comprendre leurs interlocuteurs.",
+    "notes": "Animaux sauvages (Giant Mosquitoes)",
+    "potentialAdversaries": {
+      "B1XrAEqpSHvmOHtu": {
+        "label": "Animaux sauvages",
+        "adversaries": [
+          "Compendium.daggerheart.adversaries.Actor.IIWV4ysJPFPnTP7W",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.oHypLDGWTn4YJuIn",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.7k28hoJ4V2ZEXgnA"
+        ]
+      },
+      "FGwTX6QNP7f1ySc0": {
+        "label": "Cisarelles",
+        "adversaries": [
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.Z4vYgVSsHKCk01F1",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.s9nASKFFXL587N1f"
+        ]
+      }
+    },
+    "difficulty": 14,
+    "attribution": {}
+  },
+  "items": [
+    {
+      "name": "C'est Pont Kroass-Goll",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Les Kroass-Goll considèrent le pont comme une ressource communautaire qu'ils entretiennent au prix de nombreux efforts. Les voyageurs doivent offrir quelque chose en échange de son utilisation : un grigri, des vivres, des informations, un objet inhabituel ou un service rendu.Les Kroass-Goll cherchent toujours à trouver un accord avant d'envisager toute autre solution.\"Qu'offrez-vous spontanément pour montrer que vous respectez leurs coutumes ?\"</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "eNKod7MO6XjoUYqy",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401748613,
+        "modifiedTime": 1785401748613,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!zIxThfmjS7IqZAwS.eNKod7MO6XjoUYqy"
+    },
+    {
+      "name": "Hospitalité au Vase-Vrai",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Les Kroass-Goll apprécient les visiteurs honnêtes, curieux et respectueux de leur territoire.Lorsqu'un PJ entreprend sincèrement de comprendre leurs coutumes ou de négocier de bonne foi, il peut effectuer un Presence Roll.Critical Success : Les Kroass-Goll renoncent au péage et offrent également une information utile, un conseil sur le marais ou une petite aide matérielle. Success with Hope : Un accord satisfaisant est trouvé. Success with Fear : L'accord est conclu, mais le GM gagne 1 Fear. Failure : Les Kroass-Goll demandent une contrepartie plus importante ou refusent momentanément le passage.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "daiVRmcbXvDS2lUR",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401748613,
+        "modifiedTime": 1785401748613,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!zIxThfmjS7IqZAwS.daiVRmcbXvDS2lUR"
+    },
+    {
+      "name": "Grigri pas assez",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend 1 Fear.Les Kroass-Goll modifient leur proposition. Plutôt qu'un simple péage, ils demandent un service ou une faveur avant d'autoriser le passage.Choisissez ou inventez une demande appropriée, comme retrouver un objet perdu, résoudre un différend, rapporter des nouvelles de Port-Lointain, capturer une créature nuisible ou escorter l'un des leurs jusqu'à l'avant-poste.</p>",
+        "actions": {
+          "KxXy2CwLIVGIBvpq": {
+            "type": "effect",
+            "_id": "KxXy2CwLIVGIBvpq",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "UjmOqVwVvAeweHM4",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401748613,
+        "modifiedTime": 1785401748613,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!zIxThfmjS7IqZAwS.UjmOqVwVvAeweHM4"
+    },
+    {
+      "name": "Le Marais ne Patiente pas",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend 1 Fear.Un événement extérieur interrompt les négociations. Choisissez une complication adaptée à la situation : un essaim de moustiques géants envahit le pont, un chargement tombe dans les eaux sombres, une plateforme cède sous le poids d'un chariot ou une patrouille volante Cisarelle est aperçue au loin.Cette complication ne met pas immédiatement fin aux discussions, mais oblige chacun à réagir.</p>",
+        "actions": {
+          "Qninwc7ownOu6kkF": {
+            "type": "effect",
+            "_id": "Qninwc7ownOu6kkF",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "SLsQNwmOi9yll5bd",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401748613,
+        "modifiedTime": 1785401748613,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!zIxThfmjS7IqZAwS.SLsQNwmOi9yll5bd"
+    },
+    {
+      "name": "Grand Boutou mais Petit Clapet",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "reaction",
+        "description": "<p>Lorsqu'un PJ obtient un Failure with Fear pendant une interaction avec les Kroass-Goll, un malentendu culturel ou une maladresse complique la négociation.Le GM choisit l'une des conséquences suivantes :Les Kroass-Goll augmentent la contrepartie demandée. Un ancien ou un chef intervient avec des exigences différentes. Une nouvelle personne revendique son mot à dire dans la décision. Les négociations sont interrompues par une urgence locale qui devra être résolue avant que les discussions puissent reprendre.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "3jBqSxhaGqL2LuCS",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401748613,
+        "modifiedTime": 1785401748613,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!zIxThfmjS7IqZAwS.3jBqSxhaGqL2LuCS"
+    }
+  ],
+  "folder": "pd0nxVFtTkl2yKQT",
+  "img": "icons/environment/settlement/bridge-stone.webp",
+  "_id": "zIxThfmjS7IqZAwS",
+  "prototypeToken": {
+    "name": "Le Pont des Kroass-Golls",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/environment/wilderness/cave-entrance.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401748613,
+    "modifiedTime": 1785402224688,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!actors!zIxThfmjS7IqZAwS"
+}

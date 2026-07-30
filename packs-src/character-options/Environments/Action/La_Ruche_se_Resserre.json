@@ -1,0 +1,74 @@
+{
+  "name": "La Ruche se Resserre",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Spend 1 Fear.Choisissez l'un des effets suivants :Faites progresser le Countdown de Chasse de 1. Déclenchez immédiatement une rencontre avec un adversaire de la liste Potential Adversaries, qui commence la scène dans une position avantageuse.</p>",
+    "actions": {
+      "apLORAgP5YRSOjWh": {
+        "type": "effect",
+        "_id": "apLORAgP5YRSOjWh",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "fear",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Fear",
+        "range": ""
+      }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "v90x4adKL7cRaVW7",
+  "_id": "IZ6zh0h0KBiEpyq2",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402067821,
+    "modifiedTime": 1785402067821,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!items!IZ6zh0h0KBiEpyq2"
+}

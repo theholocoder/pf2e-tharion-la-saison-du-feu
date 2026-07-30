@@ -1,0 +1,126 @@
+{
+  "name": "Fièvre des Marais",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Spend 1 Fear.L'humidité, les insectes et les eaux stagnantes finissent par avoir raison des voyageurs.Choisissez un PJ qui doit effectuer un Strength Reaction Roll (15).En cas de Failure, il contracte la Fièvre des Marais. Tant qu'il est malade, il effectue tous ses Action Rolls avec Disadvantage.Cette maladie persiste jusqu'à ce que le PJ renonce à récupérer au moins 1 HP grâce à un soin magique, une potion ou une autre capacité de guérison appropriée. À la place, la Fièvre des Marais est soignée.</p>",
+    "actions": {
+      "rhCFxmKhzU0yyVVr": {
+        "type": "effect",
+        "_id": "rhCFxmKhzU0yyVVr",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "fear",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Fear",
+        "range": ""
+      },
+      "7gpQ3MoIpunsQmnS": {
+        "type": "attack",
+        "_id": "7gpQ3MoIpunsQmnS",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "damage": {
+          "main": null,
+          "resources": {}
+        },
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "effects": [],
+        "roll": {
+          "type": null,
+          "trait": null,
+          "difficulty": null,
+          "bonus": null,
+          "advState": "neutral",
+          "diceRolling": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "compare": null,
+            "treshold": null
+          },
+          "useDefault": false
+        },
+        "save": {
+          "trait": "strength",
+          "difficulty": null,
+          "damageMod": "none"
+        },
+        "name": "Strength Reaction Roll",
+        "range": ""
+      }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "v90x4adKL7cRaVW7",
+  "_id": "Fm20B8BPLbcqafvI",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402016351,
+    "modifiedTime": 1785402043547,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 800000,
+  "_key": "!items!Fm20B8BPLbcqafvI"
+}

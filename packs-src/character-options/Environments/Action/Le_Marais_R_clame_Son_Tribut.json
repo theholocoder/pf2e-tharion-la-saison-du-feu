@@ -1,0 +1,74 @@
+{
+  "name": "Le Marais Réclame Son Tribut",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Spend 1 Fear.Le terrain se retourne contre les personnages.Choisissez une complication appropriée : une passerelle s'effondre, une fondrière s'ouvre sous leurs pieds, un courant entraîne une embarcation, un nuage d'insectes envahit la zone ou une pluie soudaine réduit fortement la visibilité.</p>",
+    "actions": {
+      "tubvvfQjT281e3U1": {
+        "type": "effect",
+        "_id": "tubvvfQjT281e3U1",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "fear",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Fear",
+        "range": ""
+      }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "v90x4adKL7cRaVW7",
+  "_id": "xVmbsfWDbZK5SRaK",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402018317,
+    "modifiedTime": 1785402043547,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 700000,
+  "_key": "!items!xVmbsfWDbZK5SRaK"
+}

@@ -1,0 +1,550 @@
+{
+  "name": "Marais Vase-Goll",
+  "type": "environment",
+  "system": {
+    "tier": 2,
+    "type": "exploration",
+    "description": "<p>Le marais s'étend à perte de vue, mêlant eaux noires, îlots de tourbe, roseaux géants et arbres noueux. Les Kroass-Goll y circulent avec une aisance déconcertante, tandis que les étrangers peinent à distinguer un simple sentier d'un bourbier. Derrière chaque voile de brume se cache un nouveau détour, une créature ou une découverte.</p>",
+    "impulses": "Récompenser la curiosité, faire du terrain un obstacle naturel, montrer que le marais est un écosystème vivant, rappeler que les Cisarelles menacent même ce territoire allié.",
+    "notes": "Animaux sauvages (Giant Mosquitoes, Electric Eels, Giant Eagle)",
+    "potentialAdversaries": {
+      "n7n3S69A3oHI69rD": {
+        "label": "Animaux sauvages",
+        "adversaries": [
+          "Compendium.daggerheart.adversaries.Actor.TLzY1nDw0Bu9Ud40",
+          "Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.0b4566TQHKLGQwsb"
+        ]
+      },
+      "onDMS3BJpyALWUEt": {
+        "label": "Cisarelles",
+        "adversaries": [
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.dOcb2wlG04vpg8p1",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.loN7To6mxd2voBWv",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.tAKTXOEqaqC9m0TE",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.s9nASKFFXL587N1f",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.Z4vYgVSsHKCk01F1",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.MlikkIcmx0eHO8D4"
+        ]
+      }
+    },
+    "difficulty": 15,
+    "attribution": {}
+  },
+  "items": [
+    {
+      "name": "Les Sentiers du Marais",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Les chenaux se déplacent, les passerelles disparaissent sous les eaux et les bancs de tourbe s'effondrent sans prévenir.Lorsqu'un PJ guide le groupe à travers le marais ou cherche un itinéraire sûr, il effectue un Instinct Roll.Critical Success: Le groupe atteint rapidement sa destination et découvre un raccourci, une ressource utile ou un indice intéressant. Success with Hope: Le groupe progresse sans difficulté. Success with Fear: Le groupe progresse, mais doit contourner un obstacle naturel. Chaque PJ choisit de subir 1 Stress ou de perdre un objet mineur emporté par les eaux ou la vase. Failure with Hope: Le groupe s'égare et n'atteint pas la destination prévue. Failure with Fear: Le groupe traverse une zone infestée de parasites, de spores ou d'eaux stagnantes. Déclenchez immédiatement Fièvre des Marais.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "m3rYc95dDL3EWnP8",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401852251,
+        "modifiedTime": 1785401852251,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!P1xrvsovrbmrNHCb.m3rYc95dDL3EWnP8"
+    },
+    {
+      "name": "Fièvre des Marais",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend 1 Fear.L'humidité, les insectes et les eaux stagnantes finissent par avoir raison des voyageurs.Choisissez un PJ qui doit effectuer un Strength Reaction Roll (15).En cas de Failure, il contracte la Fièvre des Marais. Tant qu'il est malade, il effectue tous ses Action Rolls avec Disadvantage.Cette maladie persiste jusqu'à ce que le PJ renonce à récupérer au moins 1 HP grâce à un soin magique, une potion ou une autre capacité de guérison appropriée. À la place, la Fièvre des Marais est soignée.</p>",
+        "actions": {
+          "rhCFxmKhzU0yyVVr": {
+            "type": "effect",
+            "_id": "rhCFxmKhzU0yyVVr",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          },
+          "7gpQ3MoIpunsQmnS": {
+            "type": "attack",
+            "_id": "7gpQ3MoIpunsQmnS",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "main": null,
+              "resources": {}
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": "strength",
+              "difficulty": null,
+              "damageMod": "none"
+            },
+            "name": "Strength Reaction Roll",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "dv5s3LNtKNcnCfxk",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401852251,
+        "modifiedTime": 1785401852251,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!P1xrvsovrbmrNHCb.dv5s3LNtKNcnCfxk"
+    },
+    {
+      "name": "Sous la Surface",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Le marais dissimule autant de dangers que de richesses.Lorsqu'un PJ prend le temps d'explorer une zone, d'observer les environs ou de fouiller un lieu inhabituel, le GM révèle toujours quelque chose d'intéressant. Il peut s'agir d'une ressource, d'une information, d'une trace récente, d'un ancien vestige, d'un raccourci ou d'un danger encore invisible.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "Nr769Dxm145ZXJIJ",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401852251,
+        "modifiedTime": 1785401852251,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!P1xrvsovrbmrNHCb.Nr769Dxm145ZXJIJ"
+    },
+    {
+      "name": "Le Marais Réclame Son Tribut",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend 1 Fear.Le terrain se retourne contre les personnages.Choisissez une complication appropriée : une passerelle s'effondre, une fondrière s'ouvre sous leurs pieds, un courant entraîne une embarcation, un nuage d'insectes envahit la zone ou une pluie soudaine réduit fortement la visibilité.</p>",
+        "actions": {
+          "tubvvfQjT281e3U1": {
+            "type": "effect",
+            "_id": "tubvvfQjT281e3U1",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "5U4bfVdozRJqtsol",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401852251,
+        "modifiedTime": 1785401852251,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!P1xrvsovrbmrNHCb.5U4bfVdozRJqtsol"
+    },
+    {
+      "name": "Une Présence dans la Brume",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend 1 Fear.Quelque chose émerge de la brume ou des eaux.Choisissez immédiatement une rencontre dans la liste Potential Adversaries. Les adversaires apparaissent à courte distance, profitant naturellement du couvert offert par le marais.</p>",
+        "actions": {
+          "Pahxko0p14E5M0eL": {
+            "type": "effect",
+            "_id": "Pahxko0p14E5M0eL",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "W7bM0Gj6Zh3aodYJ",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401852251,
+        "modifiedTime": 1785401852251,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!P1xrvsovrbmrNHCb.W7bM0Gj6Zh3aodYJ"
+    },
+    {
+      "name": "Englouti",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "reaction",
+        "description": "<p>Lorsqu'un PJ obtient un Failure with Fear pendant un Action Roll impliquant un déplacement ou une interaction avec le terrain, il s'enfonce dans la vase, glisse d'une passerelle ou perd momentanément l'équilibre.Avant de pouvoir quitter sa position, il doit réussir un Reaction Roll (15).En cas de Failure, il subit [[/r 2d8]] dégâts physiques et devient momentanément Restrained (ou l'équivalent narratif approprié) jusqu'à ce qu'un allié l'aide ou qu'il parvienne à se dégager.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "Ro0uZuwBPT83NMHw",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401852251,
+        "modifiedTime": 1785401852251,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!P1xrvsovrbmrNHCb.Ro0uZuwBPT83NMHw"
+    }
+  ],
+  "folder": "knfADlux9t1HtZbV",
+  "img": "icons/environment/wilderness/cave-entrance-dwarven-hill.webp",
+  "_id": "P1xrvsovrbmrNHCb",
+  "prototypeToken": {
+    "name": "Marais Vase-Goll",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/environment/wilderness/cave-entrance.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401852251,
+    "modifiedTime": 1785402361838,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!P1xrvsovrbmrNHCb"
+}

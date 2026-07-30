@@ -1,0 +1,74 @@
+{
+  "name": "Une Présence dans la Brume",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Spend 1 Fear.Quelque chose émerge de la brume ou des eaux.Choisissez immédiatement une rencontre dans la liste Potential Adversaries. Les adversaires apparaissent à courte distance, profitant naturellement du couvert offert par le marais.</p>",
+    "actions": {
+      "Pahxko0p14E5M0eL": {
+        "type": "effect",
+        "_id": "Pahxko0p14E5M0eL",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "fear",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Fear",
+        "range": ""
+      }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "v90x4adKL7cRaVW7",
+  "_id": "6stjIXEVMALT7mvx",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402020120,
+    "modifiedTime": 1785402043547,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 100000,
+  "_key": "!items!6stjIXEVMALT7mvx"
+}

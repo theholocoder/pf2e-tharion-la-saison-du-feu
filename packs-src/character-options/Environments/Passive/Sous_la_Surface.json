@@ -1,0 +1,36 @@
+{
+  "name": "Sous la Surface",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Le marais dissimule autant de dangers que de richesses.Lorsqu'un PJ prend le temps d'explorer une zone, d'observer les environs ou de fouiller un lieu inhabituel, le GM révèle toujours quelque chose d'intéressant. Il peut s'agir d'une ressource, d'une information, d'une trace récente, d'un ancien vestige, d'un raccourci ou d'un danger encore invisible.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "fXeRmj3U8jZfMioO",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402025253,
+    "modifiedTime": 1785402074760,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 900000,
+  "_key": "!items!fXeRmj3U8jZfMioO"
+}

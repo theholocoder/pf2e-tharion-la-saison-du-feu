@@ -1,0 +1,36 @@
+{
+  "name": "Hors des Sentiers",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Aucune route ne traverse ces terres.Lorsqu'un personnage tente de quitter un passage relativement praticable afin de couper à travers la végétation, franchir un obstacle ou chercher un raccourci, il doit effectuer un Action Roll approprié à son approche.En cas de Failure, le groupe ne progresse pas lors de cette tentative.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "ZX2nJOVa6YJRlB2Z",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402074741,
+    "modifiedTime": 1785402074760,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 300000,
+  "_key": "!items!ZX2nJOVa6YJRlB2Z"
+}

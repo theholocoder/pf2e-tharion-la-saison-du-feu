@@ -1,0 +1,23 @@
+{
+  "name": "Traversal",
+  "type": "Actor",
+  "folder": "BGJBtkfM2jSZAEEW",
+  "color": "#0f3d0f",
+  "sorting": "a",
+  "_id": "lScthWmdIC4kqsud",
+  "description": "",
+  "sort": 100000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401570148,
+    "modifiedTime": 1785401570175,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!lScthWmdIC4kqsud"
+}

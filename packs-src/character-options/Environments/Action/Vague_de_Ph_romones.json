@@ -1,0 +1,74 @@
+{
+  "name": "Vague de Phéromones",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Spend 1 Fear.Une onde de phéromones, de vibrations et de perceptions émanant de la colonie Cisarelle envahit l'esprit des intrus.Chaque PJ doit effectuer un Reaction Roll (14).En cas de Failure, il subit des dégâts psychiques directs selon la progression de la traversée.Progress Countdown restantDégâts10-61d85-32d82-13d8Les PJ qui réussissent leur Reaction Roll ne subissent aucun dégât. Les murmures deviennent plus insistants à mesure que les personnages s'enfoncent dans le territoire. Les phéromones, les vibrations du sol et les perceptions de la colonie se mêlent jusqu'à provoquer une sensation de vertige et de paranoïa chez les intrus.</p>",
+    "actions": {
+      "aN6xbsBI3unia5Le": {
+        "type": "effect",
+        "_id": "aN6xbsBI3unia5Le",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "fear",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Fear",
+        "range": ""
+      }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "v90x4adKL7cRaVW7",
+  "_id": "Ei5adVKkofnsMxfX",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402069698,
+    "modifiedTime": 1785402069698,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!items!Ei5adVKkofnsMxfX"
+}

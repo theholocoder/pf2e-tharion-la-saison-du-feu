@@ -1,0 +1,36 @@
+{
+  "name": "Hospitalité Frontalière",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Lorsque les personnages rencontrent un hameau, une ferme ou une caravane alliée, un PJ peut effectuer un Presence Roll afin d'obtenir des informations, des provisions ou un refuge temporaire.Critical Success : Ils obtiennent de l'aide ainsi qu'une information précieuse concernant la frontière. Success : Les habitants leur apportent une aide raisonnable. Failure : Les habitants sont méfiants ou préoccupés par un événement récent. Pourquoi les habitants parlent-ils tous de la même inquiétude ?</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "cULPk136TMzyZrxU",
+  "effects": [],
+  "sort": 600000,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401547172,
+    "modifiedTime": 1785402074760,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!cULPk136TMzyZrxU"
+}

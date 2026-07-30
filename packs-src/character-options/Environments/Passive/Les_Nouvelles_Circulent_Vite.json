@@ -1,0 +1,36 @@
+{
+  "name": "Les Nouvelles Circulent Vite",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>À Brume-Cendre, chacun dépend des informations rapportées par les patrouilles, les chasseurs Kroass-Goll et les rares voyageurs venus de Port-Lointain.Un PJ peut interroger les habitants en effectuant un Presence Roll.Critical Success : Apprenez deux informations importantes. Vous pouvez poser une question supplémentaire sur l'une d'elles et le GM répond honnêtement. Success with Hope : Apprenez deux informations utiles concernant Brume-Cendre, les Kroass-Goll ou les Cisarelles. Success with Fear : Apprenez une information inquiétante ou urgente, mais quelqu'un interprète mal votre intérêt ou attend quelque chose en retour. Any Failure : Les habitants sont trop occupés, méfiants ou épuisés pour répondre utilement. \"Quelle rumeur semble revenir dans toutes les conversations, quel que soit votre interlocuteur ?\"</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "tfzJU945vCIDp52J",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402051403,
+    "modifiedTime": 1785402074760,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 200000,
+  "_key": "!items!tfzJU945vCIDp52J"
+}

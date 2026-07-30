@@ -1,0 +1,23 @@
+{
+  "name": "Action",
+  "type": "Item",
+  "folder": "Xj3RY6ar0BUaMz7g",
+  "_id": "v90x4adKL7cRaVW7",
+  "description": "",
+  "sorting": "a",
+  "sort": 100000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401543906,
+    "modifiedTime": 1785401543928,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!v90x4adKL7cRaVW7"
+}

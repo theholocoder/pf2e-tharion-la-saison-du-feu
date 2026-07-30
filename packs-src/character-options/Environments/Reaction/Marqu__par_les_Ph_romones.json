@@ -1,0 +1,36 @@
+{
+  "name": "Marqué par les Phéromones",
+  "type": "feature",
+  "system": {
+    "featureForm": "reaction",
+    "description": "<p>Lorsqu'un PJ subit des dégâts psychiques de \"Vague de Phéromones\", il est marqué par les phéromones de la ruche.Jusqu'à la fin de la scène ou jusqu'à ce que cette marque soit effacée par une action appropriée, les Actions de cet Environment qui ciblent un PJ doivent cibler ce personnage si possible.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "OL9qxUzXpLe1pFAu",
+  "_id": "ILejADHt1qdusblE",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402093731,
+    "modifiedTime": 1785402093751,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 400000,
+  "_key": "!items!ILejADHt1qdusblE"
+}

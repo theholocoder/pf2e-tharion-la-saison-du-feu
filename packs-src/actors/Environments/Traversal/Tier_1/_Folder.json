@@ -1,0 +1,23 @@
+{
+  "name": "Tier 1",
+  "type": "Actor",
+  "folder": "lScthWmdIC4kqsud",
+  "sorting": "a",
+  "_id": "m0wnSCtj07iwDNoV",
+  "description": "",
+  "sort": 0,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401570148,
+    "modifiedTime": 1785401570148,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!m0wnSCtj07iwDNoV"
+}

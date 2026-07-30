@@ -1,0 +1,36 @@
+{
+  "name": "Route Bien Battue",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Les pistes sont faciles à suivre. Lorsqu'un PJ entreprend de guider le groupe ou de chercher le meilleur itinéraire, il peut effectuer un Instinct Roll.Critical Success : Le groupe progresse rapidement et chacun peut effacer 1 Stress en apercevant Halte-de-l'Est ou poser une question sur la région à laquelle le GM répond honnêtement. Success with Hope : Le groupe progresse sans incident. Success with Fear : Le groupe progresse, mais le GM gagne 1 Fear. Any Failure : Le groupe perd du temps ou rencontre une complication appropriée à la route. Quels indices montrent que Port-Lointain étend progressivement son influence jusque dans cette région ? Quels voyageurs avez-vous croisés aujourd'hui ?</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "fmnKdTvEiowX00JS",
+  "effects": [],
+  "sort": 500000,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401547172,
+    "modifiedTime": 1785402074760,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!fmnKdTvEiowX00JS"
+}

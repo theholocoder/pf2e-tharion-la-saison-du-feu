@@ -1,0 +1,340 @@
+{
+  "name": "Route de Halte-de-l'Est",
+  "type": "environment",
+  "system": {
+    "tier": 1,
+    "type": "traversal",
+    "description": "<p>Une route entretenue traverse les plaines cultivées. Les voyageurs y sont nombreux, mais les dangers de la frontière ne sont jamais bien loin.</p>",
+    "impulses": "Accélérer les voyageurs, révéler les premiers signes de la frontière, récompenser la vigilance.",
+    "notes": "Tim et Kongar (Bandits) (Tim, Kongar), Animaux sauvage (Dire Wolf, Bear, Trembleterre Krosian)",
+    "potentialAdversaries": {
+      "VlC100ReHEsYxuzM": {
+        "label": "Tim et Kangar (bandits)",
+        "adversaries": [
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.XF4tYTq9nPJAy2ox",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.CBKixLH3yhivZZuL"
+        ]
+      },
+      "08PjLpPj1iGiJtwL": {
+        "label": "Animaux sauvage",
+        "adversaries": [
+          "Compendium.daggerheart.adversaries.Actor.wNzeuQLfLUMvgHlQ",
+          "Compendium.daggerheart.adversaries.Actor.71qKDLKO3CsrNkdy",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.7k28hoJ4V2ZEXgnA"
+        ]
+      }
+    },
+    "difficulty": 11,
+    "attribution": {}
+  },
+  "items": [
+    {
+      "name": "Embuscade Opportuniste",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend a Fear.Des adversaires profitent d'un couvert naturel, d'un virage de la route ou d'un terrain favorable pour tendre une embuscade.Choisissez immédiatement une rencontre de la liste Potential Adversaries. Les adversaires apparaissent dans une position avantageuse, déterminée par la fiction, et prennent l'initiative de la scène.</p>",
+        "actions": {
+          "0wCqeRwS1Yvb3k7P": {
+            "type": "effect",
+            "_id": "0wCqeRwS1Yvb3k7P",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "2hCvj6VuOwykqiwa",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401570168,
+        "modifiedTime": 1785401570168,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Hi8qJCTmsqZzGrWh.2hCvj6VuOwykqiwa"
+    },
+    {
+      "name": "Terrain Trompeur",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "reaction",
+        "description": "<p>Quand un PJ obtient un Failure with Fear lors d'un Action Roll effectué pour voyager, explorer les abords de la route ou surveiller les environs, il s'engage dans un passage défavorable : talus abrupt, sous-bois dense, lit de ruisseau glissant ou végétation épaisse.Jusqu'à ce qu'il retrouve une position sûre, ce PJ effectue ses déplacements avec Disadvantage et la prochaine attaque effectuée contre lui bénéficie d'Advantage.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "sHyrGOeVG1hzISJQ",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401570168,
+        "modifiedTime": 1785401570168,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Hi8qJCTmsqZzGrWh.sHyrGOeVG1hzISJQ"
+    },
+    {
+      "name": "Route Bien Battue",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Les pistes sont faciles à suivre. Lorsqu'un PJ entreprend de guider le groupe ou de chercher le meilleur itinéraire, il peut effectuer un Instinct Roll.Critical Success : Le groupe progresse rapidement et chacun peut effacer 1 Stress en apercevant Halte-de-l'Est ou poser une question sur la région à laquelle le GM répond honnêtement. Success with Hope : Le groupe progresse sans incident. Success with Fear : Le groupe progresse, mais le GM gagne 1 Fear. Any Failure : Le groupe perd du temps ou rencontre une complication appropriée à la route. Quels indices montrent que Port-Lointain étend progressivement son influence jusque dans cette région ? Quels voyageurs avez-vous croisés aujourd'hui ?</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "iJXVX9gOSnJUxiSJ",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401570168,
+        "modifiedTime": 1785401570168,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Hi8qJCTmsqZzGrWh.iJXVX9gOSnJUxiSJ"
+    },
+    {
+      "name": "Hospitalité Frontalière",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Lorsque les personnages rencontrent un hameau, une ferme ou une caravane alliée, un PJ peut effectuer un Presence Roll afin d'obtenir des informations, des provisions ou un refuge temporaire.Critical Success : Ils obtiennent de l'aide ainsi qu'une information précieuse concernant la frontière. Success : Les habitants leur apportent une aide raisonnable. Failure : Les habitants sont méfiants ou préoccupés par un événement récent. Pourquoi les habitants parlent-ils tous de la même inquiétude ?</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "qRJXaekcNdW8LFxI",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401570168,
+        "modifiedTime": 1785401570168,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!Hi8qJCTmsqZzGrWh.qRJXaekcNdW8LFxI"
+    }
+  ],
+  "folder": "m0wnSCtj07iwDNoV",
+  "img": "icons/environment/settlement/house-farmland.webp",
+  "_id": "Hi8qJCTmsqZzGrWh",
+  "prototypeToken": {
+    "name": "Route de Halte-de-l'Est",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/environment/wilderness/cave-entrance.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401570168,
+    "modifiedTime": 1785401992847,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!Hi8qJCTmsqZzGrWh"
+}

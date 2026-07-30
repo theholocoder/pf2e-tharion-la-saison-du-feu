@@ -1,0 +1,74 @@
+{
+  "name": "Une Nouvelle Urgente",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Spend 1 Fear.Une patrouille revient au camp avec une mauvaise nouvelle.Choisissez ou inventez une situation appropriée :une nouvelle piste Cisarelle a été découverte ; une équipe de bûcherons ou de cueilleurs n'est pas rentrée ; une section de la palissade s'est effondrée ; un messager venant de Port-Lointain arrive avec de nouveaux ordres ; les Kroass-Goll signalent un danger inhabituel dans le marais. Cette annonce modifie immédiatement les priorités de l'avant-poste.</p>",
+    "actions": {
+      "cQeFKS3z4pqFlnpY": {
+        "type": "effect",
+        "_id": "cQeFKS3z4pqFlnpY",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "fear",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Fear",
+        "range": ""
+      }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "v90x4adKL7cRaVW7",
+  "_id": "px9n4keoAaZyfp9i",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402043524,
+    "modifiedTime": 1785402043547,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 300000,
+  "_key": "!items!px9n4keoAaZyfp9i"
+}

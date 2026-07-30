@@ -1,0 +1,23 @@
+{
+  "name": "Exploration",
+  "type": "Actor",
+  "folder": "BGJBtkfM2jSZAEEW",
+  "color": "#5c4905",
+  "sorting": "a",
+  "_id": "S99OzCCxnPDCUWfS",
+  "description": "",
+  "sort": 300000,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401852235,
+    "modifiedTime": 1785401852261,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!S99OzCCxnPDCUWfS"
+}

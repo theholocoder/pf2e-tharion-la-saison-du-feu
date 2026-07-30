@@ -1,0 +1,415 @@
+{
+  "name": "Avant Poste de Brume-Cendre",
+  "type": "environment",
+  "system": {
+    "tier": 2,
+    "type": "social",
+    "description": "<p>Érigé il y a à peine quelques semaines à la lisière du Marais Kroass-Goll, Brume-Cendre est un chantier autant qu'un fort. Des palissades inachevées entourent quelques bâtiments en bois fraîchement construits. Les soldats montent la garde entre deux corvées, les charpentiers travaillent sans relâche, et chacun sait que les Cisarelles cherchent et finiront par tomber sur le camp.</p>",
+    "impulses": "Révéler les difficultés de la colonisation, offrir des opportunités de coopération, montrer que les ressources sont limitées, transformer chaque visiteur en aide potentielle.",
+    "notes": "PNJ (Merchant), Animaux sauvages (Giant Mosquitoes, Giant Eagle)",
+    "potentialAdversaries": {
+      "sfWTJUl2DFB4KwEx": {
+        "label": "PNJ",
+        "adversaries": [
+          "Compendium.daggerheart.adversaries.Actor.Al3w2CgjfdT3p9ma"
+        ]
+      },
+      "SAhTZRgDqqZcucVc": {
+        "label": "Animaux sauvages",
+        "adversaries": [
+          "Compendium.daggerheart.adversaries.Actor.IIWV4ysJPFPnTP7W",
+          "Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K"
+        ]
+      }
+    },
+    "difficulty": 14,
+    "attribution": {}
+  },
+  "items": [
+    {
+      "name": "Les Nouvelles Circulent Vite",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>À Brume-Cendre, chacun dépend des informations rapportées par les patrouilles, les chasseurs Kroass-Goll et les rares voyageurs venus de Port-Lointain.Un PJ peut interroger les habitants en effectuant un Presence Roll.Critical Success : Apprenez deux informations importantes. Vous pouvez poser une question supplémentaire sur l'une d'elles et le GM répond honnêtement. Success with Hope : Apprenez deux informations utiles concernant Brume-Cendre, les Kroass-Goll ou les Cisarelles. Success with Fear : Apprenez une information inquiétante ou urgente, mais quelqu'un interprète mal votre intérêt ou attend quelque chose en retour. Any Failure : Les habitants sont trop occupés, méfiants ou épuisés pour répondre utilement. \"Quelle rumeur semble revenir dans toutes les conversations, quel que soit votre interlocuteur ?\"</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "cxMOGEWeNjTles8n",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401675702,
+        "modifiedTime": 1785401675702,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!RuEDK3IBbwElLP0T.cxMOGEWeNjTles8n"
+    },
+    {
+      "name": "Tout le Monde Donne un Coup de Main",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Personne n'est réellement \"de garde\" ou \"au repos\". Ici, les soldats transportent des poutres, les mages consolident les fondations, et les charpentiers prennent les armes lorsque l'alarme retentit.Lorsqu'un PJ propose spontanément son aide pour une tâche utile au camp, il obtient Advantage sur le premier Presence Roll ou Instinct Roll directement lié à cette activité.\"Qui est visiblement au bord de l'épuisement malgré ses efforts pour le cacher ?\"</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "t5ryv1IFI2xqjUMx",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401675702,
+        "modifiedTime": 1785401675702,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!RuEDK3IBbwElLP0T.t5ryv1IFI2xqjUMx"
+    },
+    {
+      "name": "Une Nouvelle Urgente",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend 1 Fear.Une patrouille revient au camp avec une mauvaise nouvelle.Choisissez ou inventez une situation appropriée :une nouvelle piste Cisarelle a été découverte ; une équipe de bûcherons ou de cueilleurs n'est pas rentrée ; une section de la palissade s'est effondrée ; un messager venant de Port-Lointain arrive avec de nouveaux ordres ; les Kroass-Goll signalent un danger inhabituel dans le marais. Cette annonce modifie immédiatement les priorités de l'avant-poste.</p>",
+        "actions": {
+          "cQeFKS3z4pqFlnpY": {
+            "type": "effect",
+            "_id": "cQeFKS3z4pqFlnpY",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "zNeHQeGeT2IU2PcG",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401675702,
+        "modifiedTime": 1785401675702,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!RuEDK3IBbwElLP0T.zNeHQeGeT2IU2PcG"
+    },
+    {
+      "name": "Les Ressources S'Épuisent",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend 1 Fear.Une ressource essentielle vient à manquer : nourriture, bois, clous, remèdes, huile, flèches ou composants magiques.Jusqu'à ce que le problème soit résolu, toute demande adressée aux habitants de Brume-Cendre implique une contrepartie ou un délai.</p>",
+        "actions": {
+          "jjjyErSa3BYN1Sc5": {
+            "type": "effect",
+            "_id": "jjjyErSa3BYN1Sc5",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "W3FEWsQolMygcAVL",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401675702,
+        "modifiedTime": 1785401675702,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!RuEDK3IBbwElLP0T.W3FEWsQolMygcAVL"
+    },
+    {
+      "name": "L'Alarme Retentit",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "reaction",
+        "description": "<p>Lorsqu'un PJ obtient un Failure with Fear pendant une interaction importante dans l'avant-poste, une sentinelle donne l'alerte sous la forme d'un sifflet aigu (qui ne peut pas être entendu par les Cisarelles).Il ne s'agit pas nécessairement d'une attaque. Une silhouette a été aperçue dans les roseaux, des moustiques géants envahissent une zone du camp, un garde manque à l'appel ou un mouvement suspect est signalé à proximité.La conversation est immédiatement interrompue et la situation évolue.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "7TZPdSLmCt3tUgds",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401675702,
+        "modifiedTime": 1785401675702,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!RuEDK3IBbwElLP0T.7TZPdSLmCt3tUgds"
+    }
+  ],
+  "folder": "pd0nxVFtTkl2yKQT",
+  "img": "icons/environment/wilderness/camp-improvised.webp",
+  "_id": "RuEDK3IBbwElLP0T",
+  "prototypeToken": {
+    "name": "Avant Poste de Brume-Cendre",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/environment/wilderness/cave-entrance.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401675702,
+    "modifiedTime": 1785402384456,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!RuEDK3IBbwElLP0T"
+}

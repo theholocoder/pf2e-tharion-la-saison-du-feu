@@ -1,0 +1,74 @@
+{
+  "name": "Le Marais ne Patiente pas",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Spend 1 Fear.Un événement extérieur interrompt les négociations. Choisissez une complication adaptée à la situation : un essaim de moustiques géants envahit le pont, un chargement tombe dans les eaux sombres, une plateforme cède sous le poids d'un chariot ou une patrouille volante Cisarelle est aperçue au loin.Cette complication ne met pas immédiatement fin aux discussions, mais oblige chacun à réagir.</p>",
+    "actions": {
+      "Qninwc7ownOu6kkF": {
+        "type": "effect",
+        "_id": "Qninwc7ownOu6kkF",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "fear",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Fear",
+        "range": ""
+      }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "v90x4adKL7cRaVW7",
+  "_id": "fiPOrAtjpYx9fTg7",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402038939,
+    "modifiedTime": 1785402043547,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 400000,
+  "_key": "!items!fiPOrAtjpYx9fTg7"
+}

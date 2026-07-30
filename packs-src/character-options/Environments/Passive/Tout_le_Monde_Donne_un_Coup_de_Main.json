@@ -1,0 +1,36 @@
+{
+  "name": "Tout le Monde Donne un Coup de Main",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Personne n'est réellement \"de garde\" ou \"au repos\". Ici, les soldats transportent des poutres, les mages consolident les fondations, et les charpentiers prennent les armes lorsque l'alarme retentit.Lorsqu'un PJ propose spontanément son aide pour une tâche utile au camp, il obtient Advantage sur le premier Presence Roll ou Instinct Roll directement lié à cette activité.\"Qui est visiblement au bord de l'épuisement malgré ses efforts pour le cacher ?\"</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "fexVl1V36VymUF5P",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402052912,
+    "modifiedTime": 1785402074760,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 400000,
+  "_key": "!items!fexVl1V36VymUF5P"
+}

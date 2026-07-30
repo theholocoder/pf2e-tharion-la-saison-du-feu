@@ -1,0 +1,74 @@
+{
+  "name": "Embuscade Opportuniste",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>Spend a Fear.Des adversaires profitent d'un couvert naturel, d'un virage de la route ou d'un terrain favorable pour tendre une embuscade.Choisissez immédiatement une rencontre de la liste Potential Adversaries. Les adversaires apparaissent dans une position avantageuse, déterminée par la fiction, et prennent l'initiative de la scène.</p>",
+    "actions": {
+      "0wCqeRwS1Yvb3k7P": {
+        "type": "effect",
+        "_id": "0wCqeRwS1Yvb3k7P",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "fear",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Fear",
+        "range": ""
+      }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "v90x4adKL7cRaVW7",
+  "_id": "vuarpKoTGK4ZH1OS",
+  "effects": [],
+  "sort": 600000,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401543920,
+    "modifiedTime": 1785402043547,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!items!vuarpKoTGK4ZH1OS"
+}

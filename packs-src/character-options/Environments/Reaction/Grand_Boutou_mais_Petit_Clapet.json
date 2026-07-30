@@ -1,0 +1,36 @@
+{
+  "name": "Grand Boutou mais Petit Clapet",
+  "type": "feature",
+  "system": {
+    "featureForm": "reaction",
+    "description": "<p>Lorsqu'un PJ obtient un Failure with Fear pendant une interaction avec les Kroass-Goll, un malentendu culturel ou une maladresse complique la négociation.Le GM choisit l'une des conséquences suivantes :Les Kroass-Goll augmentent la contrepartie demandée. Un ancien ou un chef intervient avec des exigences différentes. Une nouvelle personne revendique son mot à dire dans la décision. Les négociations sont interrompues par une urgence locale qui devra être résolue avant que les discussions puissent reprendre.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "OL9qxUzXpLe1pFAu",
+  "_id": "MkcjqAEM2Xkp7Xfu",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402056743,
+    "modifiedTime": 1785402093751,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 300000,
+  "_key": "!items!MkcjqAEM2Xkp7Xfu"
+}

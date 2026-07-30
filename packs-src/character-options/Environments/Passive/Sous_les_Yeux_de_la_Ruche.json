@@ -1,0 +1,36 @@
+{
+  "name": "Sous les Yeux de la Ruche",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Lorsque les personnages pénètrent sur ce territoire, créez un Countdown de Chasse (8).Il représente les efforts des Cisarelles pour retrouver la piste des intrus.Le Countdown diminue de 1 lorsque :un PJ obtient un Failure pendant une action de déplacement, de discrétion ou de survie ; le GM choisit cette option en dépensant de la Fear via une Feature de cet Environment. Lorsque le Countdown atteint 0, une rencontre avec une patrouille Cisarelle est immédiatement déclenchée.\"Quels indices vous font comprendre que quelque chose suit votre progression sans jamais se montrer ?\"</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "12jYQ5pQMvmz2Rt0",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402085394,
+    "modifiedTime": 1785402085394,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!items!12jYQ5pQMvmz2Rt0"
+}

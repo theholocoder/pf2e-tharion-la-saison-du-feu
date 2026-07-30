@@ -1,0 +1,36 @@
+{
+  "name": "L'Alarme Retentit",
+  "type": "feature",
+  "system": {
+    "featureForm": "reaction",
+    "description": "<p>Lorsqu'un PJ obtient un Failure with Fear pendant une interaction importante dans l'avant-poste, une sentinelle donne l'alerte sous la forme d'un sifflet aigu (qui ne peut pas être entendu par les Cisarelles).Il ne s'agit pas nécessairement d'une attaque. Une silhouette a été aperçue dans les roseaux, des moustiques géants envahissent une zone du camp, un garde manque à l'appel ou un mouvement suspect est signalé à proximité.La conversation est immédiatement interrompue et la situation évolue.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "OL9qxUzXpLe1pFAu",
+  "_id": "JwKsBqeVQFNmZBNL",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402058704,
+    "modifiedTime": 1785402093751,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 500000,
+  "_key": "!items!JwKsBqeVQFNmZBNL"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "C'est Pont Kroass-Goll",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Les Kroass-Goll considèrent le pont comme une ressource communautaire qu'ils entretiennent au prix de nombreux efforts. Les voyageurs doivent offrir quelque chose en échange de son utilisation : un grigri, des vivres, des informations, un objet inhabituel ou un service rendu.Les Kroass-Goll cherchent toujours à trouver un accord avant d'envisager toute autre solution.\"Qu'offrez-vous spontanément pour montrer que vous respectez leurs coutumes ?\"</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "vJP3sG2Pw1wXpQre",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402047454,
+    "modifiedTime": 1785402074760,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 800000,
+  "_key": "!items!vJP3sG2Pw1wXpQre"
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Reaction",
+  "type": "Item",
+  "folder": "Xj3RY6ar0BUaMz7g",
+  "_id": "OL9qxUzXpLe1pFAu",
+  "description": "",
+  "sorting": "a",
+  "sort": 300000,
+  "color": null,
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401550738,
+    "modifiedTime": 1785401550766,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!folders!OL9qxUzXpLe1pFAu"
+}

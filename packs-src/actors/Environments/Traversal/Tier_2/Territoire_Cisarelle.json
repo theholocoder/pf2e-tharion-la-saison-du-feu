@@ -1,0 +1,449 @@
+{
+  "name": "Territoire Cisarelle",
+  "type": "environment",
+  "system": {
+    "tier": 2,
+    "type": "traversal",
+    "description": "Les champs disparaissent progressivement au profit d'herbes hautes et d'une végétation sauvage. Le silence devient pesant. Des monticules de cendres grises, des troncs noircis et d'étranges marques laissées dans la terre témoignent de la présence des Cisarelles. Ici, vous êtes observés bien avant d'apercevoir votre premier ennemi.",
+    "impulses": "Faire sentir que les personnages sont en territoire ennemi, récompenser la discrétion, isoler le groupe, faire monter la tension avant toute confrontation.",
+    "notes": "Animaux sauvages (Giant Eagle, Demonic Hound Pack, Mortal Hunter)",
+    "potentialAdversaries": {
+      "KY13qGCJYnUafdfP": {
+        "label": "Animaux sauvages",
+        "adversaries": [
+          "Compendium.daggerheart.adversaries.Actor.OMQ0v6PE8s1mSU0K",
+          "Compendium.daggerheart.adversaries.Actor.NoRZ1PqB8N5wcIw0",
+          "Compendium.daggerheart.adversaries.Actor.mVV7a7KQAORoPMgZ"
+        ]
+      }
+    },
+    "difficulty": 14,
+    "attribution": {}
+  },
+  "items": [
+    {
+      "name": "Traversée du Territoire",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Lorsque le groupe progresse à travers le @Lookup[@name], créez un Progress Countdown (10).Chaque Action Roll contribuant réellement à la progression du groupe modifie ce Countdown :Critical Success: -3 Success with Hope: -2 Success with Fear: -1 Failure with Hope: aucun progrès Failure with Fear: +1 Lorsque ce Countdown atteint 0, le groupe quitte le @Lookup[@name].</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "oDe0MdslMWpvFy42",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401963420,
+        "modifiedTime": 1785401963420,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ZmXSUQgNUdXuqmBe.oDe0MdslMWpvFy42"
+    },
+    {
+      "name": "Sous les Yeux de la Ruche",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Lorsque les personnages pénètrent sur ce territoire, créez un Countdown de Chasse (8).Il représente les efforts des Cisarelles pour retrouver la piste des intrus.Le Countdown diminue de 1 lorsque :un PJ obtient un Failure pendant une action de déplacement, de discrétion ou de survie ; le GM choisit cette option en dépensant de la Fear via une Feature de cet Environment. Lorsque le Countdown atteint 0, une rencontre avec une patrouille Cisarelle est immédiatement déclenchée.\"Quels indices vous font comprendre que quelque chose suit votre progression sans jamais se montrer ?\"</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "FKQalnCf7FCRKRT3",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401963420,
+        "modifiedTime": 1785401963420,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ZmXSUQgNUdXuqmBe.FKQalnCf7FCRKRT3"
+    },
+    {
+      "name": "Hors des Sentiers",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Aucune route ne traverse ces terres.Lorsqu'un personnage tente de quitter un passage relativement praticable afin de couper à travers la végétation, franchir un obstacle ou chercher un raccourci, il doit effectuer un Action Roll approprié à son approche.En cas de Failure, le groupe ne progresse pas lors de cette tentative.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "XYStnCDHAM7L7R5x",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401963420,
+        "modifiedTime": 1785401963420,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ZmXSUQgNUdXuqmBe.XYStnCDHAM7L7R5x"
+    },
+    {
+      "name": "La Ruche se Resserre",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend 1 Fear.Choisissez l'un des effets suivants :Faites progresser le Countdown de Chasse de 1. Déclenchez immédiatement une rencontre avec un adversaire de la liste Potential Adversaries, qui commence la scène dans une position avantageuse.</p>",
+        "actions": {
+          "apLORAgP5YRSOjWh": {
+            "type": "effect",
+            "_id": "apLORAgP5YRSOjWh",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "YN34BmCx13tL81wS",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401963420,
+        "modifiedTime": 1785401963420,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ZmXSUQgNUdXuqmBe.YN34BmCx13tL81wS"
+    },
+    {
+      "name": "Vague de Phéromones",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend 1 Fear.Une onde de phéromones, de vibrations et de perceptions émanant de la colonie Cisarelle envahit l'esprit des intrus.Chaque PJ doit effectuer un Reaction Roll (14).En cas de Failure, il subit des dégâts psychiques directs selon la progression de la traversée.Progress Countdown restantDégâts10-61d85-32d82-13d8Les PJ qui réussissent leur Reaction Roll ne subissent aucun dégât. Les murmures deviennent plus insistants à mesure que les personnages s'enfoncent dans le territoire. Les phéromones, les vibrations du sol et les perceptions de la colonie se mêlent jusqu'à provoquer une sensation de vertige et de paranoïa chez les intrus.</p>",
+        "actions": {
+          "aN6xbsBI3unia5Le": {
+            "type": "effect",
+            "_id": "aN6xbsBI3unia5Le",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "2TikDnefG6v01gbW",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401963420,
+        "modifiedTime": 1785401963420,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ZmXSUQgNUdXuqmBe.2TikDnefG6v01gbW"
+    },
+    {
+      "name": "Marqué par les Phéromones",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "reaction",
+        "description": "<p>Lorsqu'un PJ subit des dégâts psychiques de \"Vague de Phéromones\", il est marqué par les phéromones de la ruche.Jusqu'à la fin de la scène ou jusqu'à ce que cette marque soit effacée par une action appropriée, les Actions de cet Environment qui ciblent un PJ doivent cibler ce personnage si possible.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "Veh1ojbCpryOMJjg",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785401963420,
+        "modifiedTime": 1785401963420,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "_key": "!actors.items!ZmXSUQgNUdXuqmBe.Veh1ojbCpryOMJjg"
+    }
+  ],
+  "folder": "ZtMQkmS4dy6RQ7Wv",
+  "img": "icons/environment/wilderness/cave-entrance-mountain-blue.webp",
+  "_id": "ZmXSUQgNUdXuqmBe",
+  "prototypeToken": {
+    "name": "Territoire Cisarelle",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/environment/wilderness/cave-entrance.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785401963420,
+    "modifiedTime": 1785401979242,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!ZmXSUQgNUdXuqmBe"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Hospitalité au Vase-Vrai",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>Les Kroass-Goll apprécient les visiteurs honnêtes, curieux et respectueux de leur territoire.Lorsqu'un PJ entreprend sincèrement de comprendre leurs coutumes ou de négocier de bonne foi, il peut effectuer un Presence Roll.Critical Success : Les Kroass-Goll renoncent au péage et offrent également une information utile, un conseil sur le marais ou une petite aide matérielle. Success with Hope : Un accord satisfaisant est trouvé. Success with Fear : L'accord est conclu, mais le GM gagne 1 Fear. Failure : Les Kroass-Goll demandent une contrepartie plus importante ou refusent momentanément le passage.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "twgjT4jUuCbTL6Km",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402049467,
+    "modifiedTime": 1785402074760,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 100000,
+  "_key": "!items!twgjT4jUuCbTL6Km"
+}

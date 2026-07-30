@@ -1,0 +1,36 @@
+{
+  "name": "Englouti",
+  "type": "feature",
+  "system": {
+    "featureForm": "reaction",
+    "description": "<p>Lorsqu'un PJ obtient un Failure with Fear pendant un Action Roll impliquant un déplacement ou une interaction avec le terrain, il s'enfonce dans la vase, glisse d'une passerelle ou perd momentanément l'équilibre.Avant de pouvoir quitter sa position, il doit réussir un Reaction Roll (15).En cas de Failure, il subit [[/r 2d8]] dégâts physiques et devient momentanément Restrained (ou l'équivalent narratif approprié) jusqu'à ce qu'un allié l'aide ou qu'il parvienne à se dégager.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "OL9qxUzXpLe1pFAu",
+  "_id": "oBmj0hMX0uUVpfOV",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785402031479,
+    "modifiedTime": 1785402093751,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 200000,
+  "_key": "!items!oBmj0hMX0uUVpfOV"
+}

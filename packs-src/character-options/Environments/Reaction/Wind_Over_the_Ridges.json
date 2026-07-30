@@ -1,0 +1,74 @@
+{
+  "name": "Wind Over the Ridges",
+  "type": "feature",
+  "system": {
+    "featureForm": "reaction",
+    "description": "<p>When the party makes camp or lingers too long, the wind carries their scent and vibrations through the grass. Spend a Fear to reveal their position to nearby Décousus.</p>",
+    "actions": {
+      "T1TXoRxggl9qSMKF": {
+        "type": "effect",
+        "_id": "T1TXoRxggl9qSMKF",
+        "systemPath": "actions",
+        "baseAction": false,
+        "description": "",
+        "chatDisplay": true,
+        "originItem": {
+          "type": "itemCollection"
+        },
+        "actionType": "action",
+        "triggers": [],
+        "areas": [],
+        "cost": [
+          {
+            "scalable": false,
+            "key": "fear",
+            "value": 1,
+            "itemId": null,
+            "step": null,
+            "consumeOnSuccess": false
+          }
+        ],
+        "uses": {
+          "value": null,
+          "max": "",
+          "recovery": null,
+          "consumeOnSuccess": false
+        },
+        "effects": [],
+        "target": {
+          "type": "any",
+          "amount": null
+        },
+        "name": "Spend Fear",
+        "range": ""
+      }
+    },
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "OL9qxUzXpLe1pFAu",
+  "_id": "97JSOTXat0Wql44M",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785403924523,
+    "modifiedTime": 1785403924523,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!items!97JSOTXat0Wql44M"
+}

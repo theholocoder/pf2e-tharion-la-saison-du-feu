@@ -1,0 +1,36 @@
+{
+  "name": "Unsteady Ground",
+  "type": "feature",
+  "system": {
+    "featureForm": "passive",
+    "description": "<p>When a creature moves quickly across the slopes without caution, the GM can ask for an Agility Roll. On a failure, they take 1 Stress or lose something unsecured in the stones and grass.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "5FR3JMcsiUvK4vvJ",
+  "_id": "WmbVQPiNchqHBEDo",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785403918292,
+    "modifiedTime": 1785403918292,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!items!WmbVQPiNchqHBEDo"
+}

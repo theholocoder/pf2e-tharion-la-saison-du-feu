@@ -1,0 +1,36 @@
+{
+  "name": "Find the Low Pass",
+  "type": "feature",
+  "system": {
+    "featureForm": "action",
+    "description": "<p>A PC can make an Instinct Roll to locate a safer route through the hills. On a success, the party avoids the next environmental consequence. On a success with Hope, they also discover signs of recent Décousu movement.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "v90x4adKL7cRaVW7",
+  "_id": "IuA0RxEYnHQMR1Hy",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785403911893,
+    "modifiedTime": 1785403911893,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!items!IuA0RxEYnHQMR1Hy"
+}

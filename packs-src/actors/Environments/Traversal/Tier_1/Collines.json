@@ -1,0 +1,548 @@
+{
+  "name": "Collines",
+  "type": "environment",
+  "system": {
+    "tier": 1,
+    "type": "traversal",
+    "description": "Des collines rousses et venteuses ondulent sous un ciel trop clair. Les sentiers se perdent entre les herbes hautes, les pierres instables et des fils de soie presque invisibles tendus entre les ajoncs.",
+    "impulses": "Separate explorers, Consume supplies, Obscure safe paths, Draw out the Decousu",
+    "notes": "Bagarreur Décousu Gobe'lié, Décousu Gobe'lié Embusqué",
+    "potentialAdversaries": {
+      "koSFF0yGsETLHiOJ": {
+        "label": "Adversaries",
+        "adversaries": [
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.EhhNtWebyG5FcEit",
+          "Compendium.lazybobcat-pf2e-tharion-la-saison-du-feu.actors.Actor.hGgAW6cFTNFOmLZW"
+        ]
+      }
+    },
+    "difficulty": 11,
+    "attribution": {}
+  },
+  "items": [
+    {
+      "name": "Unsteady Ground",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>When a creature moves quickly across the slopes without caution, the GM can ask for an Agility Roll. On a failure, they take 1 Stress or lose something unsecured in the stones and grass.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "LtZ12kRQe0wVSPIa",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785403821771,
+        "modifiedTime": 1785403821771,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!B0Gas3uX0CKPSAzZ.LtZ12kRQe0wVSPIa"
+    },
+    {
+      "name": "Spider-Silk Snags",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "passive",
+        "description": "<p>Thin strands of Gobe’lié silk cross the safest-looking paths. A creature who notices them can mark 1 Stress to follow the webbing toward a hidden trail, cache, or watcher.</p>",
+        "actions": {
+          "EbvmPhYu4Eyje7OY": {
+            "type": "effect",
+            "_id": "EbvmPhYu4Eyje7OY",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Mark Stress",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "AP0h7824Vp09NSZ5",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785403821771,
+        "modifiedTime": 1785403821771,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!B0Gas3uX0CKPSAzZ.AP0h7824Vp09NSZ5"
+    },
+    {
+      "name": "Find the Low Pass",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>A PC can make an Instinct Roll to locate a safer route through the hills. On a success, the party avoids the next environmental consequence. On a success with Hope, they also discover signs of recent Décousu movement.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "HXGjTFbvXa3wygf1",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785403821771,
+        "modifiedTime": 1785403821771,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!B0Gas3uX0CKPSAzZ.HXGjTFbvXa3wygf1"
+    },
+    {
+      "name": "Loose Stones",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "action",
+        "description": "<p>Spend a Fear to trigger a small rockslide or collapsing slope. Creatures in the affected area must make an Agility Roll. On a failure, they take **[[/r 1d8]]** physical damage and are pushed down the slope.</p>",
+        "actions": {
+          "xVugZP9uhvrFtS8c": {
+            "type": "effect",
+            "_id": "xVugZP9uhvrFtS8c",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          },
+          "Q8vmFiS5PfjgPSrz": {
+            "type": "damage",
+            "_id": "Q8vmFiS5PfjgPSrz",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "main": {
+                "value": {
+                  "custom": {
+                    "enabled": true,
+                    "formula": "1d8"
+                  },
+                  "multiplier": "flat",
+                  "flatMultiplier": 1,
+                  "dice": "d6",
+                  "bonus": null
+                },
+                "applyTo": "hitPoints",
+                "type": [
+                  "physical"
+                ],
+                "base": false,
+                "resultBased": false,
+                "valueAlt": {
+                  "multiplier": "flat",
+                  "flatMultiplier": 1,
+                  "dice": "d6",
+                  "bonus": null,
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
+                  }
+                },
+                "includeBase": false,
+                "direct": false,
+                "fullRestore": false
+              },
+              "resources": {}
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "name": "Damage (1d8)",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "ykakD0OXcKFrSysI",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785403821771,
+        "modifiedTime": 1785403821771,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!B0Gas3uX0CKPSAzZ.ykakD0OXcKFrSysI"
+    },
+    {
+      "name": "Décousu Ambush",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "reaction",
+        "description": "<p>When a PC fails a roll to navigate, climb, or investigate the hills, a Décousu Gobe’lié or Araignée Décousue hidden nearby may immediately act from cover.</p>",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "xRQIyp38qNewrwkV",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785403821771,
+        "modifiedTime": 1785403821771,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!B0Gas3uX0CKPSAzZ.xRQIyp38qNewrwkV"
+    },
+    {
+      "name": "Wind Over the Ridges",
+      "type": "feature",
+      "img": "icons/environment/wilderness/cave-entrance.webp",
+      "system": {
+        "featureForm": "reaction",
+        "description": "<p>When the party makes camp or lingers too long, the wind carries their scent and vibrations through the grass. Spend a Fear to reveal their position to nearby Décousus.</p>",
+        "actions": {
+          "T1TXoRxggl9qSMKF": {
+            "type": "effect",
+            "_id": "T1TXoRxggl9qSMKF",
+            "systemPath": "actions",
+            "baseAction": false,
+            "description": "",
+            "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "actionType": "action",
+            "triggers": [],
+            "areas": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "fear",
+                "value": 1,
+                "itemId": null,
+                "step": null,
+                "consumeOnSuccess": false
+              }
+            ],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "effects": [],
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "name": "Spend Fear",
+            "range": ""
+          }
+        },
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "originItemType": null,
+        "multiclassOrigin": false
+      },
+      "flags": {
+        "dhImporter": {
+          "isCompendium": false
+        }
+      },
+      "_id": "XUXOXLlmjSzJ1c0I",
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "daggerheart",
+        "systemVersion": "2.6.1",
+        "createdTime": 1785403821771,
+        "modifiedTime": 1785403821771,
+        "lastModifiedBy": "0qb2POwXFxKbaibe",
+        "exportSource": null,
+        "compendiumSource": null,
+        "duplicateSource": null
+      },
+      "_key": "!actors.items!B0Gas3uX0CKPSAzZ.XUXOXLlmjSzJ1c0I"
+    }
+  ],
+  "folder": "m0wnSCtj07iwDNoV",
+  "img": "icons/environment/wilderness/cave-entrance-rocky.webp",
+  "_id": "B0Gas3uX0CKPSAzZ",
+  "prototypeToken": {
+    "name": "Collines",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "icons/environment/wilderness/cave-entrance.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785403821771,
+    "modifiedTime": 1785403829474,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!actors!B0Gas3uX0CKPSAzZ"
+}

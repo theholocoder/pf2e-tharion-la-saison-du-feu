@@ -1,0 +1,36 @@
+{
+  "name": "Décousu Ambush",
+  "type": "feature",
+  "system": {
+    "featureForm": "reaction",
+    "description": "<p>When a PC fails a roll to navigate, climb, or investigate the hills, a Décousu Gobe’lié or Araignée Décousue hidden nearby may immediately act from cover.</p>",
+    "attribution": {},
+    "gmNotes": "",
+    "resource": null,
+    "actions": {},
+    "originItemType": null,
+    "multiclassOrigin": false
+  },
+  "img": "icons/environment/wilderness/cave-entrance.webp",
+  "folder": "OL9qxUzXpLe1pFAu",
+  "_id": "EirfV7DfQTSWPCBn",
+  "effects": [],
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.6.1",
+    "createdTime": 1785403923108,
+    "modifiedTime": 1785403923108,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "exportSource": null,
+    "compendiumSource": null,
+    "duplicateSource": null
+  },
+  "sort": 0,
+  "_key": "!items!EirfV7DfQTSWPCBn"
+}

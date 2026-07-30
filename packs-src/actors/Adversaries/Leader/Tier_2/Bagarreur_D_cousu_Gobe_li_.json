@@ -1,5 +1,5 @@
 {
-  "name": "Bagarreur Gobe'lié (Décousu)",
+  "name": "Bagarreur Décousu Gobe'lié",
   "type": "adversary",
   "system": {
     "tier": 2,
@@ -762,7 +762,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.5.1",
     "createdTime": 1785324404056,
-    "modifiedTime": 1785324437666,
+    "modifiedTime": 1785403659025,
     "lastModifiedBy": "0qb2POwXFxKbaibe",
     "exportSource": null,
     "compendiumSource": null,

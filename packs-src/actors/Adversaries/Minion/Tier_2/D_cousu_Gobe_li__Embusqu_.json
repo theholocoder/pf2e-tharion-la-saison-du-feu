@@ -1,5 +1,5 @@
 {
-  "name": "Gobe'lié Embusqué (Décousu)",
+  "name": "Décousu Gobe'lié Embusqué",
   "type": "adversary",
   "system": {
     "tier": 2,
@@ -488,7 +488,7 @@
     "systemId": "daggerheart",
     "systemVersion": "2.5.1",
     "createdTime": 1785324397950,
-    "modifiedTime": 1785324514120,
+    "modifiedTime": 1785403676634,
     "lastModifiedBy": "0qb2POwXFxKbaibe",
     "compendiumSource": null,
     "duplicateSource": null,

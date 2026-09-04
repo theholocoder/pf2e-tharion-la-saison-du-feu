@@ -1,0 +1,126 @@
+{
+  "folder": "gwPaz3zGMebLTczs",
+  "name": "Adrien",
+  "type": "npc",
+  "_id": "rIyPafDFWTMXk2ML",
+  "img": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/adrien.webp",
+  "system": {
+    "attribution": {},
+    "description": "",
+    "difficulty": 15,
+    "notes": "<p><strong>Poste de Brume-Cendre</strong></p><p>Adrien fait venir des équipements et marchandises de Port-Lointain ou détourne certaines ressources destinées à d'autres avant-postes. Il en tire un profit personnel en vendant ce qu'il peut. La Commandante Aelys Tarn le laisse faire en échange elle récupère des armures pour protéger ses hommes et un peu d'argent qu'elle peut utiliser dans la région pour renforcer la position.</p>",
+    "motives": ""
+  },
+  "prototypeToken": {
+    "name": "Adrien",
+    "displayName": 0,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "depth": 1,
+    "texture": {
+      "src": "modules/lazybobcat-pf2e-tharion-la-saison-du-feu/artwork/pnj/adrien.webp",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": false,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": 1,
+    "displayBars": 0,
+    "bar1": {
+      "attribute": "resources.hitPoints"
+    },
+    "bar2": {
+      "attribute": "resources.stress"
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "detectionModes": {},
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "flags": {},
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "items": [],
+  "effects": [],
+  "sort": 0,
+  "ownership": {
+    "default": 0,
+    "0qb2POwXFxKbaibe": 3
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "daggerheart",
+    "systemVersion": "2.8.2",
+    "createdTime": 1788507340464,
+    "modifiedTime": 1788509458368,
+    "lastModifiedBy": "0qb2POwXFxKbaibe",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+  },
+  "_key": "!actors!rIyPafDFWTMXk2ML"
+}

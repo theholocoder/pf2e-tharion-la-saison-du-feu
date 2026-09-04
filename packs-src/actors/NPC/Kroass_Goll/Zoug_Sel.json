@@ -7,8 +7,9 @@
   "system": {
     "attribution": {},
     "description": "",
-    "difficulty": null,
-    "notes": ""
+    "difficulty": 15,
+    "notes": "",
+    "motives": ""
   },
   "prototypeToken": {
     "name": "Zoug'Sel",
@@ -112,9 +113,9 @@
   "_stats": {
     "coreVersion": "14.364",
     "systemId": "daggerheart",
-    "systemVersion": "2.5.4",
+    "systemVersion": "2.8.2",
     "createdTime": 1785344838062,
-    "modifiedTime": 1785344838085,
+    "modifiedTime": 1788509491664,
     "lastModifiedBy": "0qb2POwXFxKbaibe",
     "exportSource": null,
     "compendiumSource": null,
